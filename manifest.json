@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "days": [
     {
       "id": 1,
@@ -96,6 +96,22 @@
       "title": "Tag 12: Wetter & Kleidung",
       "file": "days/12.json",
       "sha256": "0121e8ea1e1461c1325459d5ee8a87add633bb6bc03b7c4f334af94c54fb141c"
+    },
+    {
+      "id": 13,
+      "date": "",
+      "level": "A1.1",
+      "title": "Tag 13: Reisen & Fahrkarten",
+      "file": "days/13.json",
+      "sha256": "608855a1abaeda23590f7f11348e107b41b2e8699da1b1fffc1cb15bd8aca49b"
+    },
+    {
+      "id": 14,
+      "date": "",
+      "level": "A1.1",
+      "title": "Tag 14: Verabredungen & Wiederholung",
+      "file": "days/14.json",
+      "sha256": "b448778596f064b60f20046e597093c44c849c7e688fec6a889b813e33cbe343"
     }
   ]
 }

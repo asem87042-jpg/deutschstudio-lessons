@@ -1,0 +1,36 @@
+Day 13 - Reisen & Fahrkarten
+Level: A1.1 | Focus: travel, train station, tickets, modal verb müssen | Model: Muse
+
+Objectives:
+  - Name things at the train station: der Zug, der Bahnhof, die Fahrkarte
+  - Buy a ticket at the station
+  - Conjugate the modal verb 'müssen' in the present tense
+  - Build sentences with 'müssen': the second verb goes to the end
+  - Use 'fahren' to talk about travelling
+
+Vocabulary:
+  - der Zug | the train (القطار) | Der Zug ist schnell.
+  - der Bahnhof | the train station (محطة القطار) | Der Bahnhof ist groß.
+  - die Fahrkarte | the ticket (تذكرة السفر) | Die Fahrkarte kostet zehn Euro.
+  - müssen | must / to have to (يجب أن) | Ich muss eine Fahrkarte kaufen.
+  - fahren | to travel / to go by vehicle (يسافر / يركب) | Wir fahren mit dem Zug.
+
+Dialogues:
+  - Am Bahnhof: Tim: Guten Tag! Wo ist der Bahnhof?
+Frau Schmidt: Guten Tag! Der Bahnhof ist hier links.
+Tim: Danke!...
+  - Eine Fahrkarte, bitte: Lukas: Guten Tag! Eine Fahrkarte nach Berlin, bitte.
+Frau Weber: Guten Tag! Die Fahrkarte kostet zwanzig Euro.
+Lukas: Hier, bitte....
+  - Wann fährt der Zug?: Sarah: Wann fährt der Zug?
+Tim: Der Zug fährt um neun Uhr.
+Sarah: Wir müssen schnell sein!...
+  - Mit der U-Bahn: Anna: Fahren wir mit der U-Bahn?
+Lukas: Nein, wir fahren mit dem Zug.
+Anna: Gut, der Zug ist schnell....
+  - Zu spät!: Tim: Oh nein! Der Zug!
+Sarah: Wir müssen laufen!
+Tim: Ja, schnell! Der Bahnhof ist da....
+
+Recycled words: die U-Bahn + die Uhr + der Euro (review + dialogues), der Kaffee (reading), links (dialogue), die Frau (dialogues), haben (listening)
+Notes: 'müssen' with infinitive at the end of the sentence; 'fahren' with a->ä change (du fährst, er fährt). Accusative correct (eine Fahrkarte kaufen). No subordinate clauses, present tense + modals only.

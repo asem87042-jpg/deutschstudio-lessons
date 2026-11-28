@@ -1,0 +1,207 @@
+{
+  "level": "A1.1",
+  "title": "Tag 14: Verabredungen & Wiederholung",
+  "subtitle": "Making Arrangements and the Big A1.1 Review",
+  "description": "Today, we make plans with friends: today, tomorrow and the days of the week. This is also our big review day: we repeat the most important words and verbs from A1.1.",
+  "focus": "making arrangements, days of the week, A1.1 review",
+  "objectives": [
+    "Use 'heute' and 'morgen' to talk about plans",
+    "Name the days of the week: Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag",
+    "Make an arrangement with 'treffen': Wir treffen uns morgen",
+    "Talk about a friend with 'der Freund'",
+    "Review the A1.1 verbs: sein, haben, können, müssen, mögen and tragen"
+  ],
+  "vocabulary": [
+    [
+      "heute",
+      "today (اليوم)",
+      "Heute ist Montag."
+    ],
+    [
+      "morgen",
+      "tomorrow (غدًا)",
+      "Morgen ist Dienstag."
+    ],
+    [
+      "die Woche",
+      "the week (الأسبوع)",
+      "Die Woche hat sieben Tage."
+    ],
+    [
+      "treffen",
+      "to meet (يقابل / يلتقي)",
+      "Wir treffen uns morgen."
+    ],
+    [
+      "der Freund",
+      "the friend (الصديق)",
+      "Mein Freund heißt Lukas."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Ein Plan für morgen",
+      "body": "Sarah: Hallo, Lukas! Was machst du morgen?\nLukas: Morgen habe ich Zeit. Wir treffen uns im Café.\nSarah: Gut! Um drei Uhr?"
+    },
+    {
+      "title": "Heute oder morgen?",
+      "body": "Tim: Triffst du mich heute?\nAnna: Nein, heute muss ich arbeiten.\nTim: Und morgen?\nAnna: Morgen geht es gut!"
+    },
+    {
+      "title": "Am Wochenende",
+      "body": "Lukas: Das Wochenende ist da!\nSarah: Ja! Am Samstag treffen wir uns.\nLukas: Wir spielen und hören Musik."
+    },
+    {
+      "title": "Ein Freund",
+      "body": "Frau Schmidt: Wer ist das?\nTim: Das ist mein Freund Paul.\nFrau Schmidt: Guten Tag, Paul!\nPaul: Guten Tag, Frau Schmidt!"
+    },
+    {
+      "title": "Die Woche",
+      "body": "Anna: Heute ist Freitag.\nLukas: Und morgen ist Samstag.\nAnna: Die Woche ist schnell!"
+    }
+  ],
+  "reading": {
+    "title": "Meine Woche",
+    "text": "Hallo! Ich heiße Sarah. Heute ist Montag. Ich muss früh aufstehen und arbeiten. Am Mittwoch treffe ich meinen Freund Lukas. Wir trinken Kaffee und essen Kuchen. Am Freitag kaufe ich ein Hemd. Am Wochenende schlafe ich lange. Ich mag meine Woche!"
+  },
+  "culture": {
+    "title": "Termine in Deutschland",
+    "body": "In Germany, appointments are important. People are punctual: five minutes early is on time! Friends often say: 'Wir treffen uns um drei Uhr.' Sundays are quiet: the shops are closed, and families are at home or in the park."
+  },
+  "grammar": {
+    "title": "Days of the Week and 'treffen'",
+    "body": "1. The days: der Montag, der Dienstag, der Mittwoch, der Donnerstag, der Freitag, der Samstag, der Sonntag. We say 'am Montag' (on Monday). Example: Am Freitag treffe ich meinen Freund.\n2. 'treffen' (to meet): ich treffe, du triffst, er/sie trifft, wir treffen. With 'uns': Wir treffen uns morgen.\n3. Review: ich bin (sein), ich habe (haben), ich kann (können), ich muss (müssen), ich mag (mögen), ich trage (tragen).",
+    "quizzes": [
+      {
+        "question": "Wir ___ uns morgen.",
+        "options": [
+          "treffen",
+          "trifft",
+          "treffe"
+        ],
+        "answer": "treffen"
+      },
+      {
+        "question": "Heute ist Montag. Morgen ist ___.",
+        "options": [
+          "Sonntag",
+          "Dienstag",
+          "Freitag"
+        ],
+        "answer": "Dienstag"
+      },
+      {
+        "question": "Review: Ich ___ Deutsch sprechen.",
+        "options": [
+          "kann",
+          "muss",
+          "mag"
+        ],
+        "answer": "kann"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "We meet tomorrow.",
+      "answer": "Wir treffen uns morgen."
+    },
+    {
+      "question": "Today is Friday.",
+      "answer": "Heute ist Freitag."
+    }
+  ],
+  "listening": {
+    "title": "Listening: A Plan",
+    "steps": [
+      "Listen for the day.",
+      "Listen: Where do they meet?"
+    ],
+    "script": "Hallo! Heute ist Donnerstag. Morgen treffe ich meinen Freund im Café. Wir trinken Kaffee um vier Uhr.",
+    "quiz": {
+      "question": "When do they meet the friend?",
+      "options": [
+        "heute",
+        "morgen",
+        "am Sonntag"
+      ],
+      "answer": "morgen"
+    }
+  },
+  "writing": "Write three sentences about your week. Use 'Heute ist...', 'Morgen...' and 'Ich treffe...'.",
+  "model": "Heute ist Mittwoch. Morgen treffe ich meinen Freund. Wir trinken Kaffee.",
+  "checkpoint": "A1.1 review: Can you introduce yourself? Can you order in a café, buy a ticket, talk about the weather, and make a plan for tomorrow? Then you are ready for A1.2!",
+  "vocabQuiz": [
+    {
+      "word": "morgen",
+      "options": [
+        "today",
+        "tomorrow",
+        "the week"
+      ],
+      "answer": "tomorrow"
+    },
+    {
+      "word": "der Freund",
+      "options": [
+        "the friend",
+        "the teacher",
+        "the brother"
+      ],
+      "answer": "the friend"
+    }
+  ],
+  "comprehension": {
+    "question": "When does Sarah meet her friend Lukas in the reading text?",
+    "options": [
+      "am Montag",
+      "am Mittwoch",
+      "am Freitag"
+    ],
+    "answer": "am Mittwoch"
+  },
+  "trueFalse": [
+    {
+      "statement": "'Die Woche' has seven days.",
+      "answer": true
+    },
+    {
+      "statement": "'Heute' means 'tomorrow'.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "The Big A1.1 Review",
+    "instructions": "Final review of A1.1! Old words from all days: der Kaffee, das Brot, die Jacke.",
+    "quiz": [
+      {
+        "question": "Review: Im Café trinke ich einen ___.",
+        "options": [
+          "Kaffee",
+          "Regen",
+          "Beruf"
+        ],
+        "answer": "Kaffee"
+      },
+      {
+        "question": "Review: Zum Frühstück esse ich ___.",
+        "options": [
+          "Brot",
+          "Hemd",
+          "Bein"
+        ],
+        "answer": "Brot"
+      },
+      {
+        "question": "Review: Es ist kalt. Ich trage eine ___.",
+        "options": [
+          "Jacke",
+          "Milch",
+          "Uhr"
+        ],
+        "answer": "Jacke"
+      }
+    ]
+  },
+  "id": 14
+}

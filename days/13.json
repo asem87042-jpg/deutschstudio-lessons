@@ -1,0 +1,207 @@
+{
+  "level": "A1.1",
+  "title": "Tag 13: Reisen & Fahrkarten",
+  "subtitle": "Travel, the Train Station and Tickets",
+  "description": "Today, we travel by train! You will learn words for the train station and tickets, and the modal verb 'müssen' (must / to have to).",
+  "focus": "travel, train station, tickets, modal verb müssen",
+  "objectives": [
+    "Name things at the train station: der Zug, der Bahnhof, die Fahrkarte",
+    "Buy a ticket at the station",
+    "Conjugate the modal verb 'müssen' in the present tense",
+    "Build sentences with 'müssen': the second verb goes to the end",
+    "Use 'fahren' to talk about travelling"
+  ],
+  "vocabulary": [
+    [
+      "der Zug",
+      "the train (القطار)",
+      "Der Zug ist schnell."
+    ],
+    [
+      "der Bahnhof",
+      "the train station (محطة القطار)",
+      "Der Bahnhof ist groß."
+    ],
+    [
+      "die Fahrkarte",
+      "the ticket (تذكرة السفر)",
+      "Die Fahrkarte kostet zehn Euro."
+    ],
+    [
+      "müssen",
+      "must / to have to (يجب أن)",
+      "Ich muss eine Fahrkarte kaufen."
+    ],
+    [
+      "fahren",
+      "to travel / to go by vehicle (يسافر / يركب)",
+      "Wir fahren mit dem Zug."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Am Bahnhof",
+      "body": "Tim: Guten Tag! Wo ist der Bahnhof?\nFrau Schmidt: Guten Tag! Der Bahnhof ist hier links.\nTim: Danke!"
+    },
+    {
+      "title": "Eine Fahrkarte, bitte",
+      "body": "Lukas: Guten Tag! Eine Fahrkarte nach Berlin, bitte.\nFrau Weber: Guten Tag! Die Fahrkarte kostet zwanzig Euro.\nLukas: Hier, bitte."
+    },
+    {
+      "title": "Wann fährt der Zug?",
+      "body": "Sarah: Wann fährt der Zug?\nTim: Der Zug fährt um neun Uhr.\nSarah: Wir müssen schnell sein!"
+    },
+    {
+      "title": "Mit der U-Bahn",
+      "body": "Anna: Fahren wir mit der U-Bahn?\nLukas: Nein, wir fahren mit dem Zug.\nAnna: Gut, der Zug ist schnell."
+    },
+    {
+      "title": "Zu spät!",
+      "body": "Tim: Oh nein! Der Zug!\nSarah: Wir müssen laufen!\nTim: Ja, schnell! Der Bahnhof ist da."
+    }
+  ],
+  "reading": {
+    "title": "Eine Reise nach München",
+    "text": "Hallo! Ich heiße Tim. Heute fahre ich nach München. Ich bin am Bahnhof. Der Zug ist da. Ich muss eine Fahrkarte kaufen. Die Fahrkarte kostet fünfzehn Euro. Ich trinke einen Kaffee im Zug. Die Reise ist schön. München ist groß."
+  },
+  "culture": {
+    "title": "Reisen mit dem Zug in Deutschland",
+    "body": "Germans love trains. The big train stations are called 'Hauptbahnhof'. You must buy a ticket before the trip. In the train, a person checks the tickets. Be on time: trains in Germany are usually punctual!"
+  },
+  "grammar": {
+    "title": "The Modal Verb 'müssen'",
+    "body": "1. 'müssen' (must / to have to): ich muss, du musst, er/sie/es muss, wir müssen, ihr müsst, sie/Sie müssen. Example: Ich muss gehen.\n2. With 'müssen', the second verb goes to the end: Ich muss eine Fahrkarte kaufen. Wir müssen schnell sein.\n3. 'fahren' (to travel): ich fahre, du fährst, er/sie fährt, wir fahren. Example: Der Zug fährt um neun Uhr.",
+    "quizzes": [
+      {
+        "question": "Ich ___ eine Fahrkarte kaufen.",
+        "options": [
+          "muss",
+          "musst",
+          "müssen"
+        ],
+        "answer": "muss"
+      },
+      {
+        "question": "Wir ___ schnell sein.",
+        "options": [
+          "muss",
+          "müssen",
+          "musst"
+        ],
+        "answer": "müssen"
+      },
+      {
+        "question": "Der Zug ___ um neun Uhr.",
+        "options": [
+          "fahre",
+          "fährt",
+          "fahren"
+        ],
+        "answer": "fährt"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "I must buy a ticket.",
+      "answer": "Ich muss eine Fahrkarte kaufen."
+    },
+    {
+      "question": "The train is fast.",
+      "answer": "Der Zug ist schnell."
+    }
+  ],
+  "listening": {
+    "title": "Listening: At the Station",
+    "steps": [
+      "Listen for the time.",
+      "Listen: Where is the train?"
+    ],
+    "script": "Guten Tag. Der Zug nach Berlin ist da. Er fährt um zehn Uhr. Sie müssen eine Fahrkarte haben.",
+    "quiz": {
+      "question": "When does the train go?",
+      "options": [
+        "um neun Uhr",
+        "um zehn Uhr",
+        "um elf Uhr"
+      ],
+      "answer": "um zehn Uhr"
+    }
+  },
+  "writing": "Write three sentences about a trip. Use 'Ich fahre...', 'Ich muss...' and 'Der Zug...'.",
+  "model": "Ich fahre nach Berlin. Ich muss eine Fahrkarte kaufen. Der Zug ist schnell.",
+  "checkpoint": "Can you buy a ticket? Can you build a sentence with 'müssen' and the second verb at the end?",
+  "vocabQuiz": [
+    {
+      "word": "die Fahrkarte",
+      "options": [
+        "the train",
+        "the ticket",
+        "the station"
+      ],
+      "answer": "the ticket"
+    },
+    {
+      "word": "der Bahnhof",
+      "options": [
+        "the train station",
+        "the coffee",
+        "the ticket"
+      ],
+      "answer": "the train station"
+    }
+  ],
+  "comprehension": {
+    "question": "Where does Tim travel to in the reading text?",
+    "options": [
+      "Berlin",
+      "Hamburg",
+      "München"
+    ],
+    "answer": "München"
+  },
+  "trueFalse": [
+    {
+      "statement": "'Der Zug' means 'the train'.",
+      "answer": true
+    },
+    {
+      "statement": "With 'müssen', the second verb is at the start of the sentence.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Travel Review",
+    "instructions": "Choose the correct word. Old words are here too: die U-Bahn, der Euro, die Uhr.",
+    "quiz": [
+      {
+        "question": "Recycle: Die Fahrkarte kostet zehn ___.",
+        "options": [
+          "Euro",
+          "Uhr",
+          "Musik"
+        ],
+        "answer": "Euro"
+      },
+      {
+        "question": "Ich muss mit der ___ fahren.",
+        "options": [
+          "U-Bahn",
+          "Fahrkarte",
+          "Sonne"
+        ],
+        "answer": "U-Bahn"
+      },
+      {
+        "question": "Wir ___ eine Fahrkarte kaufen.",
+        "options": [
+          "muss",
+          "musst",
+          "müssen"
+        ],
+        "answer": "müssen"
+      }
+    ]
+  },
+  "id": 13
+}
