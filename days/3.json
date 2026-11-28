@@ -74,19 +74,31 @@
     "quizzes": [
       {
         "question": "Which article is used for masculine nouns like 'Apfel'?",
+        "questionAr": "أنو أداة تعريف بتتستخدم مع الأسماء المذكرة زي «Apfel»؟",
         "options": [
           "der",
           "die",
           "das"
         ],
+        "optionsAr": [
+          "der (للمذكر)",
+          "die (للمؤنث)",
+          "das (للمحايد)"
+        ],
         "answer": "der"
       },
       {
         "question": "What is the correct German word for the number 20?",
+        "questionAr": "إيه الكلمة الألمانية الصح لرقم 20؟",
         "options": [
           "zwei",
           "zwölf",
           "zwanzig"
+        ],
+        "optionsAr": [
+          "zwei (اتنين)",
+          "zwölf (اتناشر)",
+          "zwanzig (عشرين)"
         ],
         "answer": "zwanzig"
       }
@@ -95,10 +107,12 @@
   "translations": [
     {
       "question": "Translate to German: 'The supermarket is cheap.'",
+      "questionAr": "ترجم للألمانية: «السوبرماركت رخيص.»",
       "answer": "Der Supermarkt ist günstig."
     },
     {
       "question": "Translate to German: 'How much does the fruit cost?'",
+      "questionAr": "ترجم للألمانية: «الفاكهة بكام؟»",
       "answer": "Wie viel kostet das Obst?"
     }
   ],
@@ -111,10 +125,16 @@
     "script": "Kassierer: Das macht zehn Euro, bitte. Kunde: Mit Karte, bitte. Kassierer: Danke.",
     "quiz": {
       "question": "How much is the total according to the audio?",
+      "questionAr": "الحساب كله كام حسب اللي سمعته؟",
       "options": [
         "5 Euro",
         "10 Euro",
         "20 Euro"
+      ],
+      "optionsAr": [
+        "5 Euro (5 يورو)",
+        "10 Euro (10 يورو)",
+        "20 Euro (20 يورو)"
       ],
       "answer": "10 Euro"
     }
@@ -130,25 +150,38 @@
         "expensive",
         "big"
       ],
+      "optionsAr": [
+        "رخيص",
+        "غالي",
+        "كبير"
+      ],
       "answer": "expensive"
     }
   ],
   "comprehension": {
     "question": "Where is Anna shopping in the reading text?",
+    "questionAr": "آنا بتتسوّق فين في نص القراءة؟",
     "options": [
       "In a cafe",
       "In a supermarket",
       "At home"
+    ],
+    "optionsAr": [
+      "في كافيه",
+      "في سوبرماركت",
+      "في البيت"
     ],
     "answer": "In a supermarket"
   },
   "trueFalse": [
     {
       "statement": "The fruit in Anna's story is fresh.",
+      "statementAr": "الفاكهة في قصة آنا طازة.",
       "answer": true
     },
     {
       "statement": "The German word 'der' is used for feminine nouns.",
+      "statementAr": "الكلمة الألمانية «der» بتتستخدم مع الأسماء المؤنثة.",
       "answer": false
     }
   ],
@@ -158,10 +191,16 @@
     "quiz": [
       {
         "question": "Review from Day 1 & 2: Translate 'Ich wohne in Berlin' into English.",
+        "questionAr": "مراجعة من اليوم 1 و2: ترجم «Ich wohne in Berlin» للإنجليزية.",
         "options": [
           "I live in Berlin.",
           "I am from Berlin.",
           "My name is Berlin."
+        ],
+        "optionsAr": [
+          "أنا ساكن في برلين.",
+          "أنا أصلي من برلين.",
+          "اسمي برلين."
         ],
         "answer": "I live in Berlin."
       }

@@ -74,28 +74,46 @@
     "quizzes": [
       {
         "question": "Ich ___ eine Fahrkarte kaufen.",
+        "questionAr": "كمّل الفراغ: Ich ___ eine Fahrkarte kaufen.",
         "options": [
           "muss",
           "musst",
           "müssen"
         ],
+        "optionsAr": [
+          "muss (لازم — لـ ich)",
+          "musst (لازم — لـ du)",
+          "müssen (لازم — لـ هم)"
+        ],
         "answer": "muss"
       },
       {
         "question": "Wir ___ schnell sein.",
+        "questionAr": "كمّل الفراغ: Wir ___ schnell sein.",
         "options": [
           "muss",
           "müssen",
           "musst"
         ],
+        "optionsAr": [
+          "muss (لازم — لـ ich)",
+          "müssen (لازم — لـ إحنا)",
+          "musst (لازم — لـ du)"
+        ],
         "answer": "müssen"
       },
       {
         "question": "Der Zug ___ um neun Uhr.",
+        "questionAr": "كمّل الفراغ: Der Zug ___ um neun Uhr.",
         "options": [
           "fahre",
           "fährt",
           "fahren"
+        ],
+        "optionsAr": [
+          "fahre (بسافر — لـ ich)",
+          "fährt (بيسافر — لـ هو)",
+          "fahren (بيسافروا — لـ هم)"
         ],
         "answer": "fährt"
       }
@@ -104,10 +122,12 @@
   "translations": [
     {
       "question": "I must buy a ticket.",
+      "questionAr": "لازم أشتري تذكرة.",
       "answer": "Ich muss eine Fahrkarte kaufen."
     },
     {
       "question": "The train is fast.",
+      "questionAr": "القطار سريع.",
       "answer": "Der Zug ist schnell."
     }
   ],
@@ -120,10 +140,16 @@
     "script": "Guten Tag. Der Zug nach Berlin ist da. Er fährt um zehn Uhr. Sie müssen eine Fahrkarte haben.",
     "quiz": {
       "question": "When does the train go?",
+      "questionAr": "القطار هيمشي إمتى؟",
       "options": [
         "um neun Uhr",
         "um zehn Uhr",
         "um elf Uhr"
+      ],
+      "optionsAr": [
+        "um neun Uhr (الساعة تسعة)",
+        "um zehn Uhr (الساعة عشرة)",
+        "um elf Uhr (الساعة حداشر)"
       ],
       "answer": "um zehn Uhr"
     }
@@ -139,6 +165,11 @@
         "the ticket",
         "the station"
       ],
+      "optionsAr": [
+        "القطار",
+        "تذكرة السفر",
+        "محطة القطار"
+      ],
       "answer": "the ticket"
     },
     {
@@ -148,25 +179,38 @@
         "the coffee",
         "the ticket"
       ],
+      "optionsAr": [
+        "محطة القطار",
+        "القهوة",
+        "التذكرة"
+      ],
       "answer": "the train station"
     }
   ],
   "comprehension": {
     "question": "Where does Tim travel to in the reading text?",
+    "questionAr": "تيم مسافر فين في نص القراءة؟",
     "options": [
       "Berlin",
       "Hamburg",
       "München"
+    ],
+    "optionsAr": [
+      "Berlin (برلين)",
+      "Hamburg (هامبورج)",
+      "München (ميونخ)"
     ],
     "answer": "München"
   },
   "trueFalse": [
     {
       "statement": "'Der Zug' means 'the train'.",
+      "statementAr": "«Der Zug» معناها «القطار».",
       "answer": true
     },
     {
       "statement": "With 'müssen', the second verb is at the start of the sentence.",
+      "statementAr": "مع «müssen»، الفعل التاني بييجي في أول الجملة.",
       "answer": false
     }
   ],
@@ -176,28 +220,46 @@
     "quiz": [
       {
         "question": "Recycle: Die Fahrkarte kostet zehn ___.",
+        "questionAr": "مراجعة — كمّل الفراغ: Die Fahrkarte kostet zehn ___.",
         "options": [
           "Euro",
           "Uhr",
           "Musik"
         ],
+        "optionsAr": [
+          "Euro (يورو)",
+          "Uhr (ساعة)",
+          "Musik (موسيقى)"
+        ],
         "answer": "Euro"
       },
       {
         "question": "Ich muss mit der ___ fahren.",
+        "questionAr": "كمّل الفراغ: Ich muss mit der ___ fahren.",
         "options": [
           "U-Bahn",
           "Fahrkarte",
           "Sonne"
         ],
+        "optionsAr": [
+          "U-Bahn (المترو)",
+          "Fahrkarte (تذكرة السفر)",
+          "Sonne (الشمس)"
+        ],
         "answer": "U-Bahn"
       },
       {
         "question": "Wir ___ eine Fahrkarte kaufen.",
+        "questionAr": "كمّل الفراغ: Wir ___ eine Fahrkarte kaufen.",
         "options": [
           "muss",
           "musst",
           "müssen"
+        ],
+        "optionsAr": [
+          "muss (لازم — لـ ich)",
+          "musst (لازم — لـ du)",
+          "müssen (لازم — لـ إحنا)"
         ],
         "answer": "müssen"
       }

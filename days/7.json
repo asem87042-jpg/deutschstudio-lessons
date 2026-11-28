@@ -74,28 +74,46 @@
     "quizzes": [
       {
         "question": "Ich habe ___ Hobby. Ich arbeite nur.",
+        "questionAr": "كمّل الفراغ: Ich habe ___ Hobby. Ich arbeite nur.",
         "options": [
           "kein",
           "nicht",
           "gern"
         ],
+        "optionsAr": [
+          "kein (مفيش — بتنفي الاسم)",
+          "nicht (مش/لا)",
+          "gern (بسرور/بِحب)"
+        ],
         "answer": "kein"
       },
       {
         "question": "Er spielt ___ Fußball. Er liest.",
+        "questionAr": "كمّل الفراغ: Er spielt ___ Fußball. Er liest.",
         "options": [
           "kein",
           "nicht",
           "keine"
         ],
+        "optionsAr": [
+          "kein (مفيش — للمذكر)",
+          "nicht (مش)",
+          "keine (مفيش — للمؤنث)"
+        ],
         "answer": "nicht"
       },
       {
         "question": "Sie ___ ein Buch.",
+        "questionAr": "كمّل الفراغ: Sie ___ ein Buch.",
         "options": [
           "lese",
           "liest",
           "lesen"
+        ],
+        "optionsAr": [
+          "lese (أقرأ — لـ ich)",
+          "liest (تقرأ — لـ هي)",
+          "lesen (يقرأوا — لـ هم)"
         ],
         "answer": "liest"
       }
@@ -104,10 +122,12 @@
   "translations": [
     {
       "question": "I play football on the weekend.",
+      "questionAr": "أنا بلعب كورة في عطلة نهاية الأسبوع.",
       "answer": "Ich spiele am Wochenende Fußball."
     },
     {
       "question": "I have no hobby.",
+      "questionAr": "معنديش هواية.",
       "answer": "Ich habe kein Hobby."
     }
   ],
@@ -120,10 +140,16 @@
     "script": "Hallo! Ich bin Sarah. Am Wochenende spiele ich Tennis. Ich lese auch gern. Aber ich arbeite nicht.",
     "quiz": {
       "question": "What does Sarah play?",
+      "questionAr": "سارة بتلعب إيه؟",
       "options": [
         "Fußball",
         "Tennis",
         "Musik"
+      ],
+      "optionsAr": [
+        "Fußball (كورة قدم)",
+        "Tennis (تنس)",
+        "Musik (موسيقى)"
       ],
       "answer": "Tennis"
     }
@@ -139,6 +165,11 @@
         "the weekend",
         "the week"
       ],
+      "optionsAr": [
+        "اليوم",
+        "عطلة نهاية الأسبوع",
+        "الأسبوع"
+      ],
       "answer": "the weekend"
     },
     {
@@ -148,25 +179,38 @@
         "to work",
         "to play"
       ],
+      "optionsAr": [
+        "ينام",
+        "يشتغل",
+        "يلعب"
+      ],
       "answer": "to play"
     }
   ],
   "comprehension": {
     "question": "What does Tim do in the afternoon in the reading text?",
+    "questionAr": "تيم بيعمل إيه بعد الظهر في نص القراءة؟",
     "options": [
       "Fußball spielen",
       "Musik hören",
       "Arbeiten"
+    ],
+    "optionsAr": [
+      "Fußball spielen (يلعب كورة)",
+      "Musik hören (يسمع موسيقى)",
+      "Arbeiten (يشتغل)"
     ],
     "answer": "Fußball spielen"
   },
   "trueFalse": [
     {
       "statement": "'Kein' negates a noun.",
+      "statementAr": "«kein» بتنفي الاسم.",
       "answer": true
     },
     {
       "statement": "'Ich habe nicht Hobby' means 'I have no hobby'.",
+      "statementAr": "«Ich habe nicht Hobby» معناها «معنديش هواية».",
       "answer": false
     }
   ],
@@ -176,28 +220,46 @@
     "quiz": [
       {
         "question": "Wir ___ am Montag.",
+        "questionAr": "كمّل الفراغ: Wir ___ am Montag.",
         "options": [
           "arbeite",
           "arbeitet",
           "arbeiten"
         ],
+        "optionsAr": [
+          "arbeite (أشتغل — لـ ich)",
+          "arbeitet (يشتغل — لـ هو)",
+          "arbeiten (نشتغل — لـ إحنا)"
+        ],
         "answer": "arbeiten"
       },
       {
         "question": "Ich ___ eine Wohnung in Berlin.",
+        "questionAr": "كمّل الفراغ: Ich ___ eine Wohnung in Berlin.",
         "options": [
           "habe",
           "hast",
           "hat"
         ],
+        "optionsAr": [
+          "habe (عندي)",
+          "hast (عندك)",
+          "hat (عنده)"
+        ],
         "answer": "habe"
       },
       {
         "question": "Er ___ acht Stunden.",
+        "questionAr": "كمّل الفراغ: Er ___ acht Stunden.",
         "options": [
           "spielen",
           "schläft",
           "liest"
+        ],
+        "optionsAr": [
+          "spielen (يلعبوا)",
+          "schläft (بينام)",
+          "liest (بيقرأ)"
         ],
         "answer": "schläft"
       }

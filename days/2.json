@@ -74,19 +74,31 @@
     "quizzes": [
       {
         "question": "Choose the correct form: Ich _____ einen Kaffee.",
+        "questionAr": "اختار الشكل الصح: Ich _____ einen Kaffee.",
         "options": [
           "möchte",
           "möchtest",
           "möchten"
         ],
+        "optionsAr": [
+          "möchte (أنا عايز)",
+          "möchtest (إنت عايز)",
+          "möchten (هم/حضرتك عايزين)"
+        ],
         "answer": "möchte"
       },
       {
         "question": "How do you ask for the bill?",
+        "questionAr": "إزاي تطلب الحساب؟",
         "options": [
           "Zahlen, bitte.",
           "Hallo, bitte.",
           "Kaffee, bitte."
+        ],
+        "optionsAr": [
+          "Zahlen, bitte. (الحساب، من فضلك)",
+          "Hallo, bitte. (أهلًا، من فضلك)",
+          "Kaffee, bitte. (قهوة، من فضلك)"
         ],
         "answer": "Zahlen, bitte."
       }
@@ -95,10 +107,12 @@
   "translations": [
     {
       "question": "Translate to German: I would like a water, please.",
+      "questionAr": "ترجم للألمانية: أنا عايز مياه، من فضلك.",
       "answer": "Ich möchte ein Wasser, bitte."
     },
     {
       "question": "Translate to German: Bill, please!",
+      "questionAr": "ترجم للألمانية: الحساب، من فضلك!",
       "answer": "Zahlen, bitte!"
     }
   ],
@@ -112,10 +126,16 @@
     "script": "Kellner: Guten Tag! Was möchten Sie? Gast: Ich möchte einen Kaffee und einen Kuchen, bitte. Kellner: Gern. Das macht sieben Euro. Gast: Hier, bitte. Tschüss!",
     "quiz": {
       "question": "What does the guest order?",
+      "questionAr": "الضيف طلب إيه؟",
       "options": [
         "Kaffee und Kuchen",
         "Wasser und Tee",
         "Nur Wasser"
+      ],
+      "optionsAr": [
+        "Kaffee und Kuchen (قهوة وكعكة)",
+        "Wasser und Tee (مياه وشاي)",
+        "Nur Wasser (مياه بس)"
       ],
       "answer": "Kaffee und Kuchen"
     }
@@ -131,21 +151,33 @@
         "to come",
         "to live"
       ],
+      "optionsAr": [
+        "يكلّف",
+        "ييجي",
+        "يسكن"
+      ],
       "answer": "to cost"
     }
   ],
   "comprehension": {
     "question": "What does Anna order in the reading text?",
+    "questionAr": "آنا طلبت إيه في نص القراءة؟",
     "options": [
       "Kaffee und Kuchen",
       "Nur Wasser",
       "Tee und Brot"
+    ],
+    "optionsAr": [
+      "Kaffee und Kuchen (قهوة وكعكة)",
+      "Nur Wasser (مياه بس)",
+      "Tee und Brot (شاي وخبز)"
     ],
     "answer": "Kaffee und Kuchen"
   },
   "trueFalse": [
     {
       "statement": "You use 'möchten' to express what you would like to have.",
+      "statementAr": "بنستخدم «möchten» عشان نعبّر عن اللي إحنا عايزينه.",
       "answer": true
     }
   ],
@@ -155,10 +187,16 @@
     "quiz": [
       {
         "question": "Review from Day 1: Fill in the blank - Ich _____ in München.",
+        "questionAr": "مراجعة من اليوم 1 — كمّل الفراغ: Ich _____ in München.",
         "options": [
           "wohne",
           "heiße",
           "bin"
+        ],
+        "optionsAr": [
+          "wohne (أسكن)",
+          "heiße (اسمي)",
+          "bin (أكون)"
         ],
         "answer": "wohne"
       }

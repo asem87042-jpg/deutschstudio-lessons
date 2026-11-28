@@ -78,7 +78,13 @@
           "tust",
           "tun"
         ],
-        "question": "Mein Kopf ___ weh."
+        "optionsAr": [
+          "tut (بيوجع)",
+          "tust (بتوجع — لـ du)",
+          "tun (بيوجعوا — لـ هم)"
+        ],
+        "question": "Mein Kopf ___ weh.",
+        "questionAr": "كمّل الفراغ: Mein Kopf ___ weh."
       },
       {
         "answer": "mir",
@@ -87,7 +93,13 @@
           "ich",
           "mein"
         ],
-        "question": "Der Arzt hilft ___."
+        "optionsAr": [
+          "mir (ليا — أنا)",
+          "ich (أنا)",
+          "mein (بتاعي)"
+        ],
+        "question": "Der Arzt hilft ___.",
+        "questionAr": "كمّل الفراغ: Der Arzt hilft ___."
       },
       {
         "answer": "Mein",
@@ -96,7 +108,13 @@
           "Meine",
           "Meinen"
         ],
-        "question": "___ Bein tut weh."
+        "optionsAr": [
+          "Mein (بتاعي — للمذكر/المحايد)",
+          "Meine (بتاعتي — للمؤنث)",
+          "Meinen (بتاعي — في النصب)"
+        ],
+        "question": "___ Bein tut weh.",
+        "questionAr": "كمّل الفراغ: ___ Bein tut weh."
       }
     ],
     "title": "The Phrase 'weh tun' and the Dative Verb 'helfen'"
@@ -104,11 +122,13 @@
   "translations": [
     {
       "answer": "Mein Kopf tut weh.",
-      "question": "My head hurts."
+      "question": "My head hurts.",
+      "questionAr": "راسي بتوجعني."
     },
     {
       "answer": "Der Arzt hilft mir.",
-      "question": "The doctor helps me."
+      "question": "The doctor helps me.",
+      "questionAr": "الدكتور بيساعدني."
     }
   ],
   "listening": {
@@ -119,7 +139,13 @@
         "der Bauch",
         "das Bein"
       ],
-      "question": "What hurts?"
+      "optionsAr": [
+        "der Kopf (الرأس)",
+        "der Bauch (البطن)",
+        "das Bein (الساق)"
+      ],
+      "question": "What hurts?",
+      "questionAr": "إيه اللي بيوجع؟"
     },
     "script": "Guten Tag. Ich bin Frau Braun. Ich habe einen Termin. Mein Bauch tut weh.",
     "steps": [
@@ -139,6 +165,11 @@
         "the head",
         "the hand"
       ],
+      "optionsAr": [
+        "الساق",
+        "الرأس",
+        "اليد"
+      ],
       "word": "der Kopf"
     },
     {
@@ -147,6 +178,11 @@
         "to sleep",
         "to work",
         "to hurt"
+      ],
+      "optionsAr": [
+        "ينام",
+        "يعمل",
+        "يؤلم"
       ],
       "word": "weh tun"
     }
@@ -158,16 +194,24 @@
       "im Café",
       "im Haus"
     ],
-    "question": "Where does Tim work in the reading text?"
+    "optionsAr": [
+      "im Supermarkt (في السوبرماركت)",
+      "im Café (في الكافيه)",
+      "im Haus (في البيت)"
+    ],
+    "question": "Where does Tim work in the reading text?",
+    "questionAr": "تيم بيشتغل فين في نص القراءة؟"
   },
   "trueFalse": [
     {
       "answer": true,
-      "statement": "'Mein Kopf tut weh' means 'My head hurts'."
+      "statement": "'Mein Kopf tut weh' means 'My head hurts'.",
+      "statementAr": "«Mein Kopf tut weh» معناها «راسي بتوجعني»."
     },
     {
       "answer": false,
-      "statement": "'Das Bein' means 'the hand'."
+      "statement": "'Das Bein' means 'the hand'.",
+      "statementAr": "«Das Bein» معناها «اليد»."
     }
   ],
   "review": {
@@ -180,7 +224,13 @@
           "Uhr",
           "Hand"
         ],
-        "question": "Recycle: Die ___ arbeitet im Supermarkt."
+        "optionsAr": [
+          "Frau (السيدة)",
+          "Uhr (الساعة)",
+          "Hand (اليد)"
+        ],
+        "question": "Recycle: Die ___ arbeitet im Supermarkt.",
+        "questionAr": "مراجعة — كمّل الفراغ: Die ___ arbeitet im Supermarkt."
       },
       {
         "answer": "Kopf",
@@ -189,7 +239,13 @@
           "Kopf",
           "Kaffee"
         ],
-        "question": "Mein ___ tut weh."
+        "optionsAr": [
+          "Haus (بيت)",
+          "Kopf (رأس)",
+          "Kaffee (قهوة)"
+        ],
+        "question": "Mein ___ tut weh.",
+        "questionAr": "كمّل الفراغ: Mein ___ tut weh."
       },
       {
         "answer": "schlafe",
@@ -198,7 +254,13 @@
           "tut",
           "hilft"
         ],
-        "question": "Recycle: Ich ___ zu Hause."
+        "optionsAr": [
+          "schlafe (بنام)",
+          "tut (بيوجع)",
+          "hilft (بيساعد)"
+        ],
+        "question": "Recycle: Ich ___ zu Hause.",
+        "questionAr": "مراجعة — كمّل الفراغ: Ich ___ zu Hause."
       }
     ],
     "title": "Body and Review"

@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "days": [
     {
       "id": 1,
@@ -7,7 +7,7 @@
       "level": "A1.1",
       "title": "Begrüßung & sein",
       "file": "days/1.json",
-      "sha256": "31a5607d69d90466dd8f5b46acf297d839a5e403cfacf39d8a39423c0535fb0d"
+      "sha256": "b21970e82f57eac01c6d000c5a2952d2626593c51b9b6f2333d5fd93f1e336dd"
     },
     {
       "id": 2,
@@ -15,7 +15,7 @@
       "level": "A1.1",
       "title": "Tag 2: Im Café & möchten",
       "file": "days/2.json",
-      "sha256": "857142f6960abf85578fc3a145ba01fdd1783f1f0ee20374f5b5ac6f5e8b5a6e"
+      "sha256": "d758ca5b5f51b4357f817dd449f4953e4155988902a9c035c0b0ad3451bf9a75"
     },
     {
       "id": 3,
@@ -23,7 +23,7 @@
       "level": "A1.1",
       "title": "Tag 3: Zahlen, Preise & Supermarkt",
       "file": "days/3.json",
-      "sha256": "32ef93a6f637741e7038968646eb2f66ee784df5b5e08fc450591bee6eeb27f5"
+      "sha256": "554b1683207c1457401df43113e1d72d0b574e8ef339e75ebd3b246de7825de7"
     },
     {
       "id": 4,
@@ -31,7 +31,7 @@
       "level": "A1.1",
       "title": "Tag 4: Uhrzeit & Tagesablauf",
       "file": "days/4.json",
-      "sha256": "93b3b793e5087ec0750eabb8b1fd510179fd2d4c2ed47d3035bbf9c3a7005697"
+      "sha256": "f61fb4519cd680bca2edc760f190d39cfd91c82e19e2c88fc8804607d2be04f9"
     },
     {
       "id": 5,
@@ -39,7 +39,7 @@
       "level": "A1.1",
       "title": "Tag 5: Wegbeschreibung & U-Bahn",
       "file": "days/5.json",
-      "sha256": "1c91daa9d2017551605fe67e29e8e20257704c2fa65684eb1c847f707ddc16fc"
+      "sha256": "5d868e327930d79b6ca82766259a958ab48f98a2fabada1831617a02f67e81aa"
     },
     {
       "id": 6,
@@ -47,7 +47,7 @@
       "level": "A1.1",
       "title": "Tag 6: Familie & Wohnen",
       "file": "days/6.json",
-      "sha256": "a1adddd9b1844ab2f88ad55acd69b30ba73e2ac52502b3611373729272dc0409"
+      "sha256": "995ab665542b53093dfd1309487e312c8d619b1311c5f78ee7cf5d5e57ec8182"
     },
     {
       "id": 7,
@@ -55,7 +55,7 @@
       "level": "A1.1",
       "title": "Tag 7: Wochenende & Hobbys",
       "file": "days/7.json",
-      "sha256": "6236a0c98e5fb006420dad6ad5a5dfaf6d782e36105e07f154202c9ca1efaa39"
+      "sha256": "41689b36cd7c3a61d50cbc607eb5c0fa70d6baae5f4404f3ce72405cfa426088"
     },
     {
       "id": 8,
@@ -63,7 +63,7 @@
       "level": "A1.1",
       "title": "Tag 8: Büro & Vorstellung",
       "file": "days/8.json",
-      "sha256": "89f3c28f338ed0189eaca37af816a7b792b8afe3fa8c51c053c9b11edcf5c124"
+      "sha256": "fb6c8009c11c5756e5e48bcd865255a0231015f12fd698026744074377415c9b"
     },
     {
       "id": 9,
@@ -71,7 +71,7 @@
       "level": "A1.1",
       "title": "Tag 9: Einkaufen & Farben",
       "file": "days/9.json",
-      "sha256": "0c1dec911c5c53aa802f57589b7cfc9d23ea6649afa79c1bacf305b9dea6406f"
+      "sha256": "e6300fb803303480a993f57b5974225b0087470083054df6480d80e25cc743c3"
     },
     {
       "id": 10,
@@ -79,7 +79,7 @@
       "level": "A1.1",
       "title": "Tag 10: Essen, Trinken & mögen",
       "file": "days/10.json",
-      "sha256": "2100a9507f90184a53743166fb52b07a6cf7fa1131731e6c8d1669b489588765"
+      "sha256": "64bd4948381e12433ac162cab326b436ca743ea6d13445d614513a1186d2bfcf"
     },
     {
       "id": 11,
@@ -87,7 +87,7 @@
       "level": "A1.1",
       "title": "Tag 11: Arzttermin & Körper",
       "file": "days/11.json",
-      "sha256": "150fcaeaa7e68e2945162fd98231c9cf443c1708cddfa3757ff65d2bce6485f2"
+      "sha256": "17ad4591ee430f56ca55b71e2095ceda87cdfec1b6aa81396ed8a0bafe7b57c6"
     },
     {
       "id": 12,
@@ -95,7 +95,7 @@
       "level": "A1.1",
       "title": "Tag 12: Wetter & Kleidung",
       "file": "days/12.json",
-      "sha256": "619f83afc919c1aa0138a8d48c59a9fdba1f280298a25fad94d45427e93a6be8"
+      "sha256": "d9da44ec572efe689b21ca945bed381005940002d135804ffad9cae864747827"
     },
     {
       "id": 13,
@@ -103,7 +103,7 @@
       "level": "A1.1",
       "title": "Tag 13: Reisen & Fahrkarten",
       "file": "days/13.json",
-      "sha256": "608855a1abaeda23590f7f11348e107b41b2e8699da1b1fffc1cb15bd8aca49b"
+      "sha256": "f912977608627126a51f3f3c65e25b0429abb84502b1b59976901418f4560acb"
     },
     {
       "id": 14,
@@ -111,7 +111,7 @@
       "level": "A1.1",
       "title": "Tag 14: Verabredungen & Wiederholung",
       "file": "days/14.json",
-      "sha256": "b448778596f064b60f20046e597093c44c849c7e688fec6a889b813e33cbe343"
+      "sha256": "f31037d2a52a54d3c77527b27b39a949ae484e0b3cf72d93bde3a9c65dbfe013"
     }
   ]
 }

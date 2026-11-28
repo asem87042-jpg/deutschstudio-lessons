@@ -74,19 +74,31 @@
     "quizzes": [
       {
         "question": "Conjugate: Ich ___ ein Haus.",
+        "questionAr": "صرّف الفعل: Ich ___ ein Haus.",
         "options": [
           "hast",
           "haben",
           "habe"
         ],
+        "optionsAr": [
+          "hast (عندك — لـ du)",
+          "haben (عندهم — لـ هم/Sie)",
+          "habe (عندي — لـ ich)"
+        ],
         "answer": "habe"
       },
       {
         "question": "Which is correct for 'my mother'?",
+        "questionAr": "أنو اختيار هو الصح لمعنى «أمي»؟",
         "options": [
           "mein Mutter",
           "meine Mutter",
           "meines Mutter"
+        ],
+        "optionsAr": [
+          "mein Mutter (أمي — بـ mein)",
+          "meine Mutter (أمي — بـ meine)",
+          "meines Mutter (أمي — بـ meines)"
         ],
         "answer": "meine Mutter"
       }
@@ -95,10 +107,12 @@
   "translations": [
     {
       "question": "My father lives in Berlin.",
+      "questionAr": "والدي ساكن في برلين.",
       "answer": "Mein Vater wohnt in Berlin."
     },
     {
       "question": "Do you have an apartment?",
+      "questionAr": "عندك شقة؟",
       "answer": "Hast du eine Wohnung?"
     }
   ],
@@ -112,10 +126,16 @@
     "script": "Lukas: Das ist meine Mutter, Maria. Und das ist mein Vater, Klaus. Wir wohnen in Frankfurt. Ich habe eine Wohnung. Die Wohnung ist schön.",
     "quiz": {
       "question": "Where does Lukas live?",
+      "questionAr": "لوكاس ساكن فين؟",
       "options": [
         "Berlin",
         "Frankfurt",
         "Hamburg"
+      ],
+      "optionsAr": [
+        "Berlin (برلين)",
+        "Frankfurt (فرانكفورت)",
+        "Hamburg (هامبورج)"
       ],
       "answer": "Frankfurt"
     }
@@ -131,6 +151,11 @@
         "der Vater",
         "das Haus"
       ],
+      "optionsAr": [
+        "die Mutter (الأم)",
+        "der Vater (الأب)",
+        "das Haus (البيت)"
+      ],
       "answer": "die Mutter"
     },
     {
@@ -139,6 +164,11 @@
         "die Wohnung",
         "das Haus",
         "haben"
+      ],
+      "optionsAr": [
+        "die Wohnung (الشقة)",
+        "das Haus (البيت)",
+        "haben (يملك)"
       ],
       "answer": "das Haus"
     },
@@ -149,6 +179,11 @@
         "wohnen",
         "haben"
       ],
+      "optionsAr": [
+        "sein (يكون)",
+        "wohnen (يسكن)",
+        "haben (يملك)"
+      ],
       "answer": "haben"
     },
     {
@@ -157,6 +192,11 @@
         "die Wohnung",
         "die Mutter",
         "der Vater"
+      ],
+      "optionsAr": [
+        "die Wohnung (الشقة)",
+        "die Mutter (الأم)",
+        "der Vater (الأب)"
       ],
       "answer": "die Wohnung"
     },
@@ -167,29 +207,43 @@
         "der Vater",
         "die Frau"
       ],
+      "optionsAr": [
+        "der Herr (السيد)",
+        "der Vater (الأب)",
+        "die Frau (السيدة)"
+      ],
       "answer": "der Vater"
     }
   ],
   "comprehension": {
     "question": "In the reading text, where do the parents live?",
+    "questionAr": "في نص القراءة، الأب والأم ساكنين فين؟",
     "options": [
       "Frankfurt",
       "Berlin",
       "München"
+    ],
+    "optionsAr": [
+      "Frankfurt (فرانكفورت)",
+      "Berlin (برلين)",
+      "München (ميونخ)"
     ],
     "answer": "Berlin"
   },
   "trueFalse": [
     {
       "statement": "'Mein Vater' is correct because 'Vater' is masculine.",
+      "statementAr": "«Mein Vater» صح لأن «Vater» اسم مذكر.",
       "answer": true
     },
     {
       "statement": "'Ich hat' is the correct conjugation of 'haben'.",
+      "statementAr": "«Ich hat» هي التصريف الصح لفعل «haben».",
       "answer": false
     },
     {
       "statement": "A 'Wohnung' is usually inside a larger building.",
+      "statementAr": "«Wohnung» (الشقة) بتكون عادةً جوه مبنى أكبر.",
       "answer": true
     }
   ],
@@ -199,46 +253,76 @@
     "quiz": [
       {
         "question": "Recycle: Wie ___ du? (What is your name?)",
+        "questionAr": "مراجعة — كمّل الفراغ: Wie ___ du? (اسمك إيه؟)",
         "options": [
           "bist",
           "heißt",
           "wohne"
         ],
+        "optionsAr": [
+          "bist (تكون — لـ du)",
+          "heißt (اسمك)",
+          "wohne (أسكن — لـ ich)"
+        ],
         "answer": "heißt"
       },
       {
         "question": "Recycle: Ich ___ in Madrid. (I live in Madrid.)",
+        "questionAr": "مراجعة — كمّل الفراغ: Ich ___ in Madrid. (أنا ساكن في مدريد.)",
         "options": [
           "wohne",
           "bin",
           "habe"
         ],
+        "optionsAr": [
+          "wohne (أسكن)",
+          "bin (أكون)",
+          "habe (عندي)"
+        ],
         "answer": "wohne"
       },
       {
         "question": "Recycle: Er ___ Lehrer. (He is a teacher.)",
+        "questionAr": "مراجعة — كمّل الفراغ: Er ___ Lehrer. (هو معلم.)",
         "options": [
           "hat",
           "ist",
           "wohnt"
         ],
+        "optionsAr": [
+          "hat (عنده)",
+          "ist (يكون)",
+          "wohnt (يسكن)"
+        ],
         "answer": "ist"
       },
       {
         "question": "Is Lukas's apartment big or small?",
+        "questionAr": "شقة لوكاس كبيرة ولا صغيرة؟",
         "options": [
           "groß",
           "klein",
           "teuer"
         ],
+        "optionsAr": [
+          "groß (كبير)",
+          "klein (صغير)",
+          "teuer (غالي)"
+        ],
         "answer": "klein"
       },
       {
         "question": "Who is Thomas?",
+        "questionAr": "مين توماس؟",
         "options": [
           "Lukas's brother",
           "Lukas's father",
           "A friend"
+        ],
+        "optionsAr": [
+          "أخو لوكاس",
+          "أبو لوكاس (والده)",
+          "صاحب (صديق)"
         ],
         "answer": "Lukas's father"
       }

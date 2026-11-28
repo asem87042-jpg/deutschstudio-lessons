@@ -74,28 +74,46 @@
     "quizzes": [
       {
         "question": "Ich ___ Deutsch sprechen.",
+        "questionAr": "كمّل الفراغ: Ich ___ Deutsch sprechen.",
         "options": [
           "kann",
           "kannst",
           "können"
+        ],
+        "optionsAr": [
+          "kann (أقدر — لـ ich)",
+          "kannst (تقدر — لـ du)",
+          "können (يقدروا — لـ هم/Sie)"
         ],
         "answer": "kann"
       },
       {
         "question": "Sie (formal) ___ gut arbeiten.",
+        "questionAr": "كمّل الفراغ: Sie (formal) ___ gut arbeiten.",
         "options": [
           "kann",
           "kannst",
           "können"
         ],
+        "optionsAr": [
+          "kann (يقدر — لـ هو)",
+          "kannst (تقدر — لـ du)",
+          "können (لـ حضرتك/هم)"
+        ],
         "answer": "können"
       },
       {
         "question": "Was ___ Sie von Beruf?",
+        "questionAr": "كمّل الفراغ: Was ___ Sie von Beruf?",
         "options": [
           "ist",
           "bist",
           "sind"
+        ],
+        "optionsAr": [
+          "ist (يكون — لـ هو)",
+          "bist (تكون — لـ du)",
+          "sind (لـ حضرتك)"
         ],
         "answer": "sind"
       }
@@ -104,10 +122,12 @@
   "translations": [
     {
       "question": "I am a teacher.",
+      "questionAr": "أنا معلم.",
       "answer": "Ich bin Lehrer."
     },
     {
       "question": "Can you speak German? (formal)",
+      "questionAr": "حضرتك تقدر تتكلم ألماني؟ (بصيغة الاحترام)",
       "answer": "Können Sie Deutsch sprechen?"
     }
   ],
@@ -120,10 +140,16 @@
     "script": "Guten Tag. Ich heiße Frau Weber. Ich bin Ärztin. Ich arbeite in Berlin. Ich kann Deutsch sprechen.",
     "quiz": {
       "question": "What is Frau Weber's job?",
+      "questionAr": "شغل السيدة فيبر إيه؟",
       "options": [
         "Ärztin",
         "Lehrerin",
         "Verkäuferin"
+      ],
+      "optionsAr": [
+        "Ärztin (طبيبة)",
+        "Lehrerin (معلمة)",
+        "Verkäuferin (بائعة)"
       ],
       "answer": "Ärztin"
     }
@@ -139,6 +165,11 @@
         "the office",
         "the café"
       ],
+      "optionsAr": [
+        "البيت",
+        "المكتب",
+        "الكافيه"
+      ],
       "answer": "the office"
     },
     {
@@ -148,25 +179,38 @@
         "to live",
         "can / to be able to"
       ],
+      "optionsAr": [
+        "يملك/عنده",
+        "يسكن",
+        "يستطيع / يقدر"
+      ],
       "answer": "can / to be able to"
     }
   ],
   "comprehension": {
     "question": "Where is Peter's office in the reading text?",
+    "questionAr": "مكتب بيتر فين في نص القراءة؟",
     "options": [
       "Berlin",
       "Hamburg",
       "Köln"
+    ],
+    "optionsAr": [
+      "Berlin (برلين)",
+      "Hamburg (هامبورج)",
+      "Köln (كولونيا)"
     ],
     "answer": "Hamburg"
   },
   "trueFalse": [
     {
       "statement": "With 'Sie', you ask: 'Können Sie...?'",
+      "statementAr": "مع «Sie» (حضرتك) بنسأل: «Können Sie...؟»",
       "answer": true
     },
     {
       "statement": "'Ich kann' means 'I want'.",
+      "statementAr": "«Ich kann» معناها «أنا عايز».",
       "answer": false
     }
   ],
@@ -176,28 +220,46 @@
     "quiz": [
       {
         "question": "Sie ___ in einem Haus.",
+        "questionAr": "كمّل الفراغ: Sie ___ in einem Haus.",
         "options": [
           "wohne",
           "wohnt",
           "wohnen"
         ],
+        "optionsAr": [
+          "wohne (أسكن — لـ ich)",
+          "wohnt (تسكن — لـ هي)",
+          "wohnen (يسكنوا — لـ هم)"
+        ],
         "answer": "wohnt"
       },
       {
         "question": "Ich ___ eine Wohnung.",
+        "questionAr": "كمّل الفراغ: Ich ___ eine Wohnung.",
         "options": [
           "habe",
           "hast",
           "hat"
         ],
+        "optionsAr": [
+          "habe (عندي)",
+          "hast (عندك)",
+          "hat (عنده)"
+        ],
         "answer": "habe"
       },
       {
         "question": "Er ___ um 7 Uhr auf.",
+        "questionAr": "كمّل الفراغ: Er ___ um 7 Uhr auf.",
         "options": [
           "stehe",
           "steht",
           "stehen"
+        ],
+        "optionsAr": [
+          "stehe (أصحى — لـ ich)",
+          "steht (يصحى — لـ هو)",
+          "stehen (يصحوا — لـ هم)"
         ],
         "answer": "steht"
       }

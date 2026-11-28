@@ -74,19 +74,31 @@
     "quizzes": [
       {
         "question": "Ich ___ (sein) Student.",
+        "questionAr": "كمّل الفراغ: Ich ___ (sein) Student.",
         "options": [
           "bin",
           "bist",
           "ist"
         ],
+        "optionsAr": [
+          "bin (لـ أنا)",
+          "bist (لـ إنت)",
+          "ist (لـ هو/هي)"
+        ],
         "answer": "bin"
       },
       {
         "question": "Wie ___ (heißen) Sie?",
+        "questionAr": "كمّل الفراغ: Wie ___ (heißen) Sie?",
         "options": [
           "heißt",
           "heißen",
           "heiße"
+        ],
+        "optionsAr": [
+          "heißt (لـ هو/هي)",
+          "heißen (لـ حضرتك/هم)",
+          "heiße (لـ أنا)"
         ],
         "answer": "heißen"
       }
@@ -95,10 +107,12 @@
   "translations": [
     {
       "question": "I am from Berlin.",
+      "questionAr": "أنا من برلين.",
       "answer": "Ich bin aus Berlin."
     },
     {
       "question": "The man is here.",
+      "questionAr": "الرجل موجود هنا.",
       "answer": "Der Herr ist hier."
     }
   ],
@@ -111,10 +125,16 @@
     "script": "Guten Tag. Ich bin Herr Maier. Ich wohne in Hamburg. Und wer sind Sie?",
     "quiz": {
       "question": "Where does Herr Maier live?",
+      "questionAr": "السيد ماير ساكن فين؟",
       "options": [
         "Berlin",
         "Hamburg",
         "München"
+      ],
+      "optionsAr": [
+        "Berlin (برلين)",
+        "Hamburg (هامبورج)",
+        "München (ميونخ)"
       ],
       "answer": "Hamburg"
     }
@@ -130,6 +150,11 @@
         "Good day",
         "Good night"
       ],
+      "optionsAr": [
+        "صباح الخير",
+        "نهار سعيد",
+        "ليلة سعيدة"
+      ],
       "answer": "Good day"
     },
     {
@@ -139,25 +164,38 @@
         "the man",
         "the child"
       ],
+      "optionsAr": [
+        "المرأة",
+        "الرجل",
+        "الطفل"
+      ],
       "answer": "the man"
     }
   ],
   "comprehension": {
     "question": "Where is Frau Bauer from in the reading text?",
+    "questionAr": "السيدة باور أصلها منين في نص القراءة؟",
     "options": [
       "München",
       "Berlin",
       "Hamburg"
+    ],
+    "optionsAr": [
+      "München (ميونخ)",
+      "Berlin (برلين)",
+      "Hamburg (هامبورج)"
     ],
     "answer": "Berlin"
   },
   "trueFalse": [
     {
       "statement": "'Sie' is for friends.",
+      "statementAr": "«Sie» بتتقال للأصحاب.",
       "answer": false
     },
     {
       "statement": "'Ich bin' means 'I am'.",
+      "statementAr": "«Ich bin» معناها «أنا».",
       "answer": true
     }
   ],
@@ -167,28 +205,46 @@
     "quiz": [
       {
         "question": "Wer ___ du?",
+        "questionAr": "كمّل الفراغ: Wer ___ du?",
         "options": [
           "bist",
           "heißt",
           "wohnst"
         ],
+        "optionsAr": [
+          "bist (تكون — لـ du)",
+          "heißt (اسمك)",
+          "wohnst (تسكن)"
+        ],
         "answer": "bist"
       },
       {
         "question": "Ich ___ in Frankfurt.",
+        "questionAr": "كمّل الفراغ: Ich ___ in Frankfurt.",
         "options": [
           "bin",
           "heiße",
           "wohne"
         ],
+        "optionsAr": [
+          "bin (أكون)",
+          "heiße (اسمي)",
+          "wohne (أسكن)"
+        ],
         "answer": "wohne"
       },
       {
         "question": "Wie ___ er?",
+        "questionAr": "كمّل الفراغ: Wie ___ er?",
         "options": [
           "ist",
           "heißt",
           "wohnt"
+        ],
+        "optionsAr": [
+          "ist (يكون)",
+          "heißt (اسمه)",
+          "wohnt (يسكن)"
         ],
         "answer": "heißt"
       }

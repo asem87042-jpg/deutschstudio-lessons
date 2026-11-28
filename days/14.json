@@ -74,28 +74,46 @@
     "quizzes": [
       {
         "question": "Wir ___ uns morgen.",
+        "questionAr": "كمّل الفراغ: Wir ___ uns morgen.",
         "options": [
           "treffen",
           "trifft",
           "treffe"
         ],
+        "optionsAr": [
+          "treffen (نتقابل — لـ إحنا)",
+          "trifft (يتقابل — لـ هو)",
+          "treffe (أتقابل — لـ ich)"
+        ],
         "answer": "treffen"
       },
       {
         "question": "Heute ist Montag. Morgen ist ___.",
+        "questionAr": "كمّل الفراغ: Heute ist Montag. Morgen ist ___.",
         "options": [
           "Sonntag",
           "Dienstag",
           "Freitag"
         ],
+        "optionsAr": [
+          "Sonntag (الأحد)",
+          "Dienstag (الثلاثاء)",
+          "Freitag (الجمعة)"
+        ],
         "answer": "Dienstag"
       },
       {
         "question": "Review: Ich ___ Deutsch sprechen.",
+        "questionAr": "مراجعة — كمّل الفراغ: Ich ___ Deutsch sprechen.",
         "options": [
           "kann",
           "muss",
           "mag"
+        ],
+        "optionsAr": [
+          "kann (أقدر)",
+          "muss (لازم)",
+          "mag (بحب)"
         ],
         "answer": "kann"
       }
@@ -104,10 +122,12 @@
   "translations": [
     {
       "question": "We meet tomorrow.",
+      "questionAr": "إحنا هنتقابل بكرة.",
       "answer": "Wir treffen uns morgen."
     },
     {
       "question": "Today is Friday.",
+      "questionAr": "النهارده الجمعة.",
       "answer": "Heute ist Freitag."
     }
   ],
@@ -120,10 +140,16 @@
     "script": "Hallo! Heute ist Donnerstag. Morgen treffe ich meinen Freund im Café. Wir trinken Kaffee um vier Uhr.",
     "quiz": {
       "question": "When do they meet the friend?",
+      "questionAr": "هيقابلوا صاحبهم إمتى؟",
       "options": [
         "heute",
         "morgen",
         "am Sonntag"
+      ],
+      "optionsAr": [
+        "heute (النهارده)",
+        "morgen (بكرة)",
+        "am Sonntag (يوم الأحد)"
       ],
       "answer": "morgen"
     }
@@ -139,6 +165,11 @@
         "tomorrow",
         "the week"
       ],
+      "optionsAr": [
+        "اليوم",
+        "غدًا",
+        "الأسبوع"
+      ],
       "answer": "tomorrow"
     },
     {
@@ -148,25 +179,38 @@
         "the teacher",
         "the brother"
       ],
+      "optionsAr": [
+        "الصديق",
+        "المعلم",
+        "الأخ"
+      ],
       "answer": "the friend"
     }
   ],
   "comprehension": {
     "question": "When does Sarah meet her friend Lukas in the reading text?",
+    "questionAr": "سارة هتقابل صاحبها لوكاس إمتى في نص القراءة؟",
     "options": [
       "am Montag",
       "am Mittwoch",
       "am Freitag"
+    ],
+    "optionsAr": [
+      "am Montag (يوم الاثنين)",
+      "am Mittwoch (يوم الأربعاء)",
+      "am Freitag (يوم الجمعة)"
     ],
     "answer": "am Mittwoch"
   },
   "trueFalse": [
     {
       "statement": "'Die Woche' has seven days.",
+      "statementAr": "«Die Woche» (الأسبوع) فيه سبعة أيام.",
       "answer": true
     },
     {
       "statement": "'Heute' means 'tomorrow'.",
+      "statementAr": "«Heute» معناها «بكرة».",
       "answer": false
     }
   ],
@@ -176,28 +220,46 @@
     "quiz": [
       {
         "question": "Review: Im Café trinke ich einen ___.",
+        "questionAr": "مراجعة — كمّل الفراغ: Im Café trinke ich einen ___.",
         "options": [
           "Kaffee",
           "Regen",
           "Beruf"
         ],
+        "optionsAr": [
+          "Kaffee (قهوة)",
+          "Regen (مطر)",
+          "Beruf (مهنة)"
+        ],
         "answer": "Kaffee"
       },
       {
         "question": "Review: Zum Frühstück esse ich ___.",
+        "questionAr": "مراجعة — كمّل الفراغ: Zum Frühstück esse ich ___.",
         "options": [
           "Brot",
           "Hemd",
           "Bein"
         ],
+        "optionsAr": [
+          "Brot (خبز)",
+          "Hemd (قميص)",
+          "Bein (ساق)"
+        ],
         "answer": "Brot"
       },
       {
         "question": "Review: Es ist kalt. Ich trage eine ___.",
+        "questionAr": "مراجعة — كمّل الفراغ: Es ist kalt. Ich trage eine ___.",
         "options": [
           "Jacke",
           "Milch",
           "Uhr"
+        ],
+        "optionsAr": [
+          "Jacke (جاكيت)",
+          "Milch (حليب)",
+          "Uhr (ساعة)"
         ],
         "answer": "Jacke"
       }

@@ -78,7 +78,13 @@
           "trägst",
           "tragen"
         ],
-        "question": "Du ___ eine Jacke."
+        "optionsAr": [
+          "trage (بلبس — لـ ich)",
+          "trägst (تلبس — لـ du)",
+          "tragen (يلبسوا — لـ هم)"
+        ],
+        "question": "Du ___ eine Jacke.",
+        "questionAr": "كمّل الفراغ: Du ___ eine Jacke."
       },
       {
         "answer": "ist",
@@ -87,7 +93,13 @@
           "sind",
           "bin"
         ],
-        "question": "Es ___ heute kalt."
+        "optionsAr": [
+          "ist (يكون)",
+          "sind (يكونوا)",
+          "bin (أكون)"
+        ],
+        "question": "Es ___ heute kalt.",
+        "questionAr": "كمّل الفراغ: Es ___ heute kalt."
       },
       {
         "answer": "tragen",
@@ -96,7 +108,13 @@
           "tragt",
           "tragen"
         ],
-        "question": "Wir ___ T-Shirts."
+        "optionsAr": [
+          "trägt (يلبس — لـ هو)",
+          "tragt (تلبسوا — لـ إنتو)",
+          "tragen (نلبس — لـ إحنا)"
+        ],
+        "question": "Wir ___ T-Shirts.",
+        "questionAr": "كمّل الفراغ: Wir ___ T-Shirts."
       }
     ],
     "title": "The Verb 'tragen' and Weather Phrases"
@@ -104,11 +122,13 @@
   "translations": [
     {
       "answer": "Es ist heute kalt.",
-      "question": "It is cold today."
+      "question": "It is cold today.",
+      "questionAr": "الجو بارد النهارده."
     },
     {
       "answer": "Ich trage eine Jacke.",
-      "question": "I wear a jacket."
+      "question": "I wear a jacket.",
+      "questionAr": "أنا لابس جاكيت."
     }
   ],
   "listening": {
@@ -119,7 +139,13 @@
         "warm and sun",
         "cold and sun"
       ],
-      "question": "How is the weather?"
+      "optionsAr": [
+        "بارد ومطر",
+        "دافئ وشمس",
+        "بارد وشمس"
+      ],
+      "question": "How is the weather?",
+      "questionAr": "الجو عامل إيه؟"
     },
     "script": "Guten Tag. Heute ist die Sonne warm. Es ist ein schöner Tag. Ich trage ein T-Shirt.",
     "steps": [
@@ -139,6 +165,11 @@
         "the sun",
         "the house"
       ],
+      "optionsAr": [
+        "المطر",
+        "الشمس",
+        "البيت"
+      ],
       "word": "die Sonne"
     },
     {
@@ -147,6 +178,11 @@
         "to drink",
         "to sleep",
         "to wear"
+      ],
+      "optionsAr": [
+        "يشرب",
+        "ينام",
+        "يرتدي"
       ],
       "word": "tragen"
     }
@@ -158,16 +194,24 @@
       "Kaffee",
       "Tee"
     ],
-    "question": "What does Anna's mother drink in the reading text?"
+    "optionsAr": [
+      "Wasser (مياه)",
+      "Kaffee (قهوة)",
+      "Tee (شاي)"
+    ],
+    "question": "What does Anna's mother drink in the reading text?",
+    "questionAr": "مامة آنا بتشرب إيه في نص القراءة؟"
   },
   "trueFalse": [
     {
       "answer": true,
-      "statement": "'Es regnet' means 'It is raining'."
+      "statement": "'Es regnet' means 'It is raining'.",
+      "statementAr": "«Es regnet» معناها «الدنيا بتمطر»."
     },
     {
       "answer": false,
-      "statement": "'Der Regen' means 'the sun'."
+      "statement": "'Der Regen' means 'the sun'.",
+      "statementAr": "«Der Regen» معناها «الشمس»."
     }
   ],
   "review": {
@@ -180,7 +224,13 @@
           "Sonne",
           "Uhr"
         ],
-        "question": "Recycle: Meine ___ trägt ein Kleid."
+        "optionsAr": [
+          "Mutter (الأم)",
+          "Sonne (الشمس)",
+          "Uhr (الساعة)"
+        ],
+        "question": "Recycle: Meine ___ trägt ein Kleid.",
+        "questionAr": "مراجعة — كمّل الفراغ: Meine ___ trägt ein Kleid."
       },
       {
         "answer": "Kaffee",
@@ -189,7 +239,13 @@
           "Kaffee",
           "Mantel"
         ],
-        "question": "Recycle: Der ___ ist heiß."
+        "optionsAr": [
+          "Regen (المطر)",
+          "Kaffee (القهوة)",
+          "Mantel (المعطف)"
+        ],
+        "question": "Recycle: Der ___ ist heiß.",
+        "questionAr": "مراجعة — كمّل الفراغ: Der ___ ist heiß."
       },
       {
         "answer": "trage",
@@ -198,7 +254,13 @@
           "trage",
           "schlafe"
         ],
-        "question": "Es ist kalt. Ich ___ eine Jacke."
+        "optionsAr": [
+          "habe (عندي)",
+          "trage (بلبس)",
+          "schlafe (بنام)"
+        ],
+        "question": "Es ist kalt. Ich ___ eine Jacke.",
+        "questionAr": "كمّل الفراغ: Es ist kalt. Ich ___ eine Jacke."
       }
     ],
     "title": "Weather and Present Tense Review"

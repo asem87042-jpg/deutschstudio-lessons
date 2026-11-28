@@ -74,19 +74,31 @@
     "quizzes": [
       {
         "question": "Fill in the gap: Ich _____ um 6 Uhr auf.",
+        "questionAr": "كمّل الفراغ: Ich _____ um 6 Uhr auf.",
         "options": [
           "bin",
           "stehe",
           "uhr"
         ],
+        "optionsAr": [
+          "bin (أكون)",
+          "stehe (بستيقظ/بصحى)",
+          "uhr (ساعة)"
+        ],
         "answer": "stehe"
       },
       {
         "question": "How do you ask for the time?",
+        "questionAr": "إزاي تسأل عن الساعة؟",
         "options": [
           "Wie spät ist es?",
           "Wer ist das?",
           "Wo wohnst du?"
+        ],
+        "optionsAr": [
+          "Wie spät ist es? (الساعة كام؟)",
+          "Wer ist das? (مين ده؟)",
+          "Wo wohnst du? (إنت ساكن فين؟)"
         ],
         "answer": "Wie spät ist es?"
       }
@@ -95,10 +107,12 @@
   "translations": [
     {
       "question": "It is ten o'clock.",
+      "questionAr": "الساعة عشرة.",
       "answer": "Es ist zehn Uhr."
     },
     {
       "question": "I work in Berlin.",
+      "questionAr": "أنا بشتغل في برلين.",
       "answer": "Ich arbeite in Berlin."
     }
   ],
@@ -112,10 +126,16 @@
     "script": "Hallo. Ich bin Lukas. Ich wohne in Berlin. Ich stehe um sieben Uhr auf. Ich arbeite um neun Uhr.",
     "quiz": {
       "question": "When does Lukas get up?",
+      "questionAr": "لوكاس بيصحى إمتى؟",
       "options": [
         "7 Uhr",
         "9 Uhr",
         "10 Uhr"
+      ],
+      "optionsAr": [
+        "7 Uhr (الساعة 7)",
+        "9 Uhr (الساعة 9)",
+        "10 Uhr (الساعة 10)"
       ],
       "answer": "7 Uhr"
     }
@@ -131,6 +151,11 @@
         "to eat",
         "to work"
       ],
+      "optionsAr": [
+        "ينام",
+        "ياكل",
+        "يعمل"
+      ],
       "answer": "to sleep"
     },
     {
@@ -140,29 +165,43 @@
         "the clock",
         "the price"
       ],
+      "optionsAr": [
+        "الباب",
+        "الساعة",
+        "السعر"
+      ],
       "answer": "the clock"
     }
   ],
   "comprehension": {
     "question": "In the reading text, what is Lukas's job?",
+    "questionAr": "في نص القراءة، شغل لوكاس إيه؟",
     "options": [
       "He is a student.",
       "He is a teacher (Lehrer).",
       "He is a waiter."
+    ],
+    "optionsAr": [
+      "هو طالب.",
+      "هو معلم (Lehrer).",
+      "هو نادل (جرسون)."
     ],
     "answer": "He is a teacher (Lehrer)."
   },
   "trueFalse": [
     {
       "statement": "'Aufstehen' is a separable verb.",
+      "statementAr": "«aufstehen» فعل بينفصل لجزئين.",
       "answer": true
     },
     {
       "statement": "In 'Es ist acht Uhr', 'acht' means seven.",
+      "statementAr": "في جملة «Es ist acht Uhr»، كلمة «acht» معناها سبعة.",
       "answer": false
     },
     {
       "statement": "'Wie spät ist es?' means 'What time is it?'.",
+      "statementAr": "«Wie spät ist es?» معناها «الساعة كام؟».",
       "answer": true
     }
   ],
@@ -172,14 +211,17 @@
     "quiz": [
       {
         "question": "Ich ____ Lukas. (My name is...)",
+        "questionAr": "كمّل الفراغ: Ich ____ Lukas. (اسمي...)",
         "answer": "heiße"
       },
       {
         "question": "Ich ____ in München. (I live in...)",
+        "questionAr": "كمّل الفراغ: Ich ____ in München. (أنا ساكن في...)",
         "answer": "wohne"
       },
       {
         "question": "Das ____ ein Kaffee. (That is...)",
+        "questionAr": "كمّل الفراغ: Das ____ ein Kaffee. (ده يكون...)",
         "answer": "ist"
       }
     ]

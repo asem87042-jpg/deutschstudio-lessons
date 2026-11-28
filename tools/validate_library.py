@@ -53,6 +53,27 @@ for p in days:
     if not isinstance(d["listening"]["script"], str): problems.append(f"day {n}: listening.script not a string")
     if not isinstance(d["writing"], str) or not isinstance(d["checkpoint"], str):
         problems.append(f"day {n}: writing/checkpoint not strings")
+    def check_ar(obj, where):
+        # v6: every quiz element must carry Arabic mirrors of its fields.
+        if isinstance(obj, dict):
+            if "question" in obj:
+                q = obj.get("questionAr")
+                if not isinstance(q, str) or not q.strip():
+                    problems.append(f"day {n}: missing/empty questionAr ({where})")
+            if "statement" in obj:
+                s = obj.get("statementAr")
+                if not isinstance(s, str) or not s.strip():
+                    problems.append(f"day {n}: missing/empty statementAr ({where})")
+            if "options" in obj:
+                o, oa = obj["options"], obj.get("optionsAr")
+                if not isinstance(oa, list) or len(oa) != len(o):
+                    problems.append(f"day {n}: optionsAr length != options length ({where})")
+                elif any(not isinstance(x, str) or not x.strip() for x in oa):
+                    problems.append(f"day {n}: empty entry in optionsAr ({where})")
+            for k, v in obj.items(): check_ar(v, f"{where}.{k}")
+        elif isinstance(obj, list):
+            for i, v in enumerate(obj): check_ar(v, f"{where}[{i}]")
+    check_ar(d, "day")
 print(f"checked {len(days)} days, {len(taught)} target words, manifest v{man['version']}")
 if problems:
     print("PROBLEMS:"); [print(" -", x) for x in problems]; sys.exit(1)

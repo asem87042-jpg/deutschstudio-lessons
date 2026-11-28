@@ -74,19 +74,31 @@
     "quizzes": [
       {
         "question": "How do you say 'Go straight' formally?",
+        "questionAr": "إزاي تقول «امشِ على طول» بصيغة الاحترام (الرسمية)؟",
         "options": [
           "Gehen Sie geradeaus",
           "Gehst du geradeaus",
           "Geradeaus gehen"
         ],
+        "optionsAr": [
+          "Gehen Sie geradeaus (امشِ على طول — بصيغة الاحترام)",
+          "Gehst du geradeaus (سؤال لصديق: رايح على طول؟)",
+          "Geradeaus gehen (مصدر الفعل بس)"
+        ],
         "answer": "Gehen Sie geradeaus"
       },
       {
         "question": "Which preposition is correct for 'home'?",
+        "questionAr": "أنو اختيار هو الصح لما تكون رايح البيت؟",
         "options": [
           "zu Hause",
           "nach Hause",
           "in Hause"
+        ],
+        "optionsAr": [
+          "zu Hause (في البيت)",
+          "nach Hause (رايح البيت)",
+          "in Hause (صياغة غلط)"
         ],
         "answer": "nach Hause"
       }
@@ -95,10 +107,12 @@
   "translations": [
     {
       "question": "Gehen Sie links.",
+      "questionAr": "امشِ شمال (لليسار) — بصيغة الاحترام.",
       "answer": "Go left."
     },
     {
       "question": "Wo ist die Haltestelle?",
+      "questionAr": "فين المحطة؟",
       "answer": "Where is the stop?"
     }
   ],
@@ -110,10 +124,16 @@
     "script": "Entschuldigung! Wo ist die U-Bahn? - Gehen Sie bitte rechts. Dort ist die Haltestelle.",
     "quiz": {
       "question": "Which direction did the person say?",
+      "questionAr": "الشخص قال أنو اتجاه؟",
       "options": [
         "Left",
         "Right",
         "Straight"
+      ],
+      "optionsAr": [
+        "يسار",
+        "يمين",
+        "للأمام مباشرة"
       ],
       "answer": "Right"
     }
@@ -129,6 +149,11 @@
         "right",
         "straight"
       ],
+      "optionsAr": [
+        "يسار",
+        "يمين",
+        "للأمام مباشرة"
+      ],
       "answer": "right"
     },
     {
@@ -138,25 +163,38 @@
         "bus",
         "taxi"
       ],
+      "optionsAr": [
+        "المترو",
+        "الأتوبيس",
+        "التاكسي"
+      ],
       "answer": "subway"
     }
   ],
   "comprehension": {
     "question": "Where does Sarah want to go in the reading text?",
+    "questionAr": "سارة عايزة تروح فين في نص القراءة؟",
     "options": [
       "To the supermarket",
       "To the U-Bahn",
       "To a cafe"
+    ],
+    "optionsAr": [
+      "للسوبرماركت",
+      "لمحطة المترو",
+      "لكافيه"
     ],
     "answer": "To the U-Bahn"
   },
   "trueFalse": [
     {
       "statement": "'Gehen Sie' is the formal imperative.",
+      "statementAr": "«Gehen Sie» هي صيغة الأمر بصيغة الاحترام (الرسمية).",
       "answer": true
     },
     {
       "statement": "'Nach' is used for the word 'Bahnhof'.",
+      "statementAr": "«nach» بتتستخدم مع كلمة «Bahnhof».",
       "answer": false
     }
   ],
@@ -166,6 +204,7 @@
     "quiz": [
       {
         "question": "Translate: 'Where is the subway?'",
+        "questionAr": "ترجم للألمانية: «فين المترو؟»",
         "answer": "Wo ist die U-Bahn?"
       }
     ]

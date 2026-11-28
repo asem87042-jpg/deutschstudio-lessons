@@ -74,28 +74,46 @@
     "quizzes": [
       {
         "question": "Ich kaufe ___ Pullover.",
+        "questionAr": "كمّل الفراغ: Ich kaufe ___ Pullover.",
         "options": [
           "den",
           "der",
           "das"
         ],
+        "optionsAr": [
+          "den (صيغة النصب للمذكر)",
+          "der (صيغة الرفع للمذكر)",
+          "das (للمحايد)"
+        ],
         "answer": "den"
       },
       {
         "question": "Ich kaufe ___ Jacke.",
+        "questionAr": "كمّل الفراغ: Ich kaufe ___ Jacke.",
         "options": [
           "den",
           "die",
           "das"
         ],
+        "optionsAr": [
+          "den (للمذكر)",
+          "die (للمؤنث)",
+          "das (للمحايد)"
+        ],
         "answer": "die"
       },
       {
         "question": "Er hat ___ Hemd.",
+        "questionAr": "كمّل الفراغ: Er hat ___ Hemd.",
         "options": [
           "einen",
           "eine",
           "ein"
+        ],
+        "optionsAr": [
+          "einen (واحد — للمذكر)",
+          "eine (واحدة — للمؤنث)",
+          "ein (واحد — للمحايد)"
         ],
         "answer": "ein"
       }
@@ -104,10 +122,12 @@
   "translations": [
     {
       "question": "I buy the sweater.",
+      "questionAr": "أنا بشتري البلوفر.",
       "answer": "Ich kaufe den Pullover."
     },
     {
       "question": "The jacket is red.",
+      "questionAr": "الجاكيت أحمر.",
       "answer": "Die Jacke ist rot."
     }
   ],
@@ -120,10 +140,16 @@
     "script": "Guten Tag! Der Pullover kostet 40 Euro. Die Jacke ist rot und günstig.",
     "quiz": {
       "question": "How much does the pullover cost?",
+      "questionAr": "البلوفر بكام؟",
       "options": [
         "30 Euro",
         "40 Euro",
         "50 Euro"
+      ],
+      "optionsAr": [
+        "30 Euro (30 يورو)",
+        "40 Euro (40 يورو)",
+        "50 Euro (50 يورو)"
       ],
       "answer": "40 Euro"
     }
@@ -139,6 +165,11 @@
         "the sweater",
         "the shirt"
       ],
+      "optionsAr": [
+        "الجاكيت",
+        "البلوفر",
+        "القميص"
+      ],
       "answer": "the sweater"
     },
     {
@@ -148,25 +179,38 @@
         "big",
         "new"
       ],
+      "optionsAr": [
+        "أحمر",
+        "كبير",
+        "جديد"
+      ],
       "answer": "red"
     }
   ],
   "comprehension": {
     "question": "What color is the pullover in the reading text?",
+    "questionAr": "لون البلوفر إيه في نص القراءة؟",
     "options": [
       "rot",
       "blau",
       "weiß"
+    ],
+    "optionsAr": [
+      "rot (أحمر)",
+      "blau (أزرق)",
+      "weiß (أبيض)"
     ],
     "answer": "rot"
   },
   "trueFalse": [
     {
       "statement": "In the accusative, 'der' becomes 'den'.",
+      "statementAr": "في حالة النصب (الأكوزاتيف)، «der» بتبقى «den».",
       "answer": true
     },
     {
       "statement": "In the reading text, the shirt (Hemd) is günstig.",
+      "statementAr": "في نص القراءة، القميص (Hemd) رخيص (günstig).",
       "answer": false
     }
   ],
@@ -176,28 +220,46 @@
     "quiz": [
       {
         "question": "Recycle: Der Pullover kostet 50 ___.",
+        "questionAr": "مراجعة — كمّل الفراغ: Der Pullover kostet 50 ___.",
         "options": [
           "Euro",
           "Jacke",
           "Hemd"
         ],
+        "optionsAr": [
+          "Euro (يورو)",
+          "Jacke (جاكيت)",
+          "Hemd (قميص)"
+        ],
         "answer": "Euro"
       },
       {
         "question": "Recycle: Die Jacke ist nicht teuer. Sie ist ___.",
+        "questionAr": "مراجعة — كمّل الفراغ: Die Jacke ist nicht teuer. Sie ist ___.",
         "options": [
           "günstig",
           "rot",
           "kaufen"
         ],
+        "optionsAr": [
+          "günstig (رخيص)",
+          "rot (أحمر)",
+          "kaufen (يشتري)"
+        ],
         "answer": "günstig"
       },
       {
         "question": "Ich kaufe ___ Hemd.",
+        "questionAr": "كمّل الفراغ: Ich kaufe ___ Hemd.",
         "options": [
           "den",
           "die",
           "das"
+        ],
+        "optionsAr": [
+          "den (للمذكر)",
+          "die (للمؤنث)",
+          "das (للمحايد)"
         ],
         "answer": "das"
       }
