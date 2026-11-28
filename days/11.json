@@ -1,0 +1,207 @@
+{
+  "checkpoint": "Can you name four body parts? Can you say 'Mein Kopf tut weh'?",
+  "comprehension": {
+    "answer": "im Supermarkt",
+    "options": [
+      "im Supermarkt",
+      "im Café",
+      "im Haus"
+    ],
+    "question": "Where does Tim work in the reading text?"
+  },
+  "culture": {
+    "body": "In Germany, you need an appointment (ein Termin) for the doctor. You say 'Guten Tag' and show your health card. Many people say: 'Mir tut der Kopf weh.' It is polite to be on time for your Termin.",
+    "title": "Beim Arzt in Deutschland"
+  },
+  "description": "Today, we learn the parts of the body and how to say what hurts. You will learn the phrase 'weh tun' and how to speak with a doctor.",
+  "dialogues": [
+    {
+      "body": "Arzt: Guten Tag, Herr Weber. Was tut weh?\nHerr Weber: Guten Tag. Mein Kopf tut weh.\nArzt: Und der Bauch?\nHerr Weber: Mein Bauch ist gut.",
+      "title": "Beim Arzt"
+    },
+    {
+      "body": "Frau Schmidt: Guten Tag. Ich habe einen Termin.\nArzt: Guten Tag, Frau Schmidt. Bitte, kommen Sie.\nFrau Schmidt: Danke.",
+      "title": "Ein Termin"
+    },
+    {
+      "body": "Lukas: Hallo, Sarah. Mein Bein tut weh.\nSarah: Oh nein! Kann ich dir helfen?\nLukas: Ja, bitte. Danke.",
+      "title": "Das Bein tut weh"
+    },
+    {
+      "body": "Mutter: Was ist los, Tim?\nTim: Meine Hand tut weh.\nMutter: Der Arzt hilft dir.",
+      "title": "Die Hand"
+    },
+    {
+      "body": "Arzt: So, Herr Weber. Jetzt ist alles gut.\nHerr Weber: Danke, Herr Doktor. Auf Wiedersehen!\nArzt: Auf Wiedersehen!",
+      "title": "Nach dem Termin"
+    }
+  ],
+  "focus": "body parts, dative verbs, weh tun",
+  "grammar": {
+    "body": "1. 'weh tun' (to hurt): Mein Kopf tut weh. Mein Bein tut weh. Meine Hand tut weh.\n2. 'helfen' (to help) is a dative verb: Der Arzt hilft mir. (The doctor helps me.) Kannst du mir helfen? (Can you help me?)",
+    "quizzes": [
+      {
+        "answer": "tut",
+        "options": [
+          "tut",
+          "tust",
+          "tun"
+        ],
+        "question": "Mein Kopf ___ weh."
+      },
+      {
+        "answer": "mir",
+        "options": [
+          "mir",
+          "ich",
+          "mein"
+        ],
+        "question": "Der Arzt hilft ___."
+      },
+      {
+        "answer": "Mein",
+        "options": [
+          "Mein",
+          "Meine",
+          "Meinen"
+        ],
+        "question": "___ Bein tut weh."
+      }
+    ],
+    "title": "The Phrase 'weh tun' and the Dative Verb 'helfen'"
+  },
+  "id": 11,
+  "level": "A1.1",
+  "listening": {
+    "quiz": {
+      "answer": "der Bauch",
+      "options": [
+        "der Kopf",
+        "der Bauch",
+        "das Bein"
+      ],
+      "question": "What hurts?"
+    },
+    "script": "Guten Tag. Ich bin Frau Braun. Ich habe einen Termin. Mein Bauch tut weh.",
+    "steps": [
+      "Listen for the body part.",
+      "Listen for the word 'Termin'."
+    ],
+    "title": "Listening: At the Doctor"
+  },
+  "model": "Mein Kopf tut weh. Mein Bein ist müde. Der Arzt hilft mir.",
+  "objectives": [
+    "Name basic body parts: Kopf, Bauch, Bein and Hand",
+    "Say what hurts using 'weh tun'",
+    "Make an appointment with a doctor",
+    "Use the dative verb 'helfen' with 'mir'",
+    "Describe how you feel at the doctor"
+  ],
+  "reading": {
+    "text": "Hallo! Ich heiße Tim. Ich arbeite im Supermarkt. Heute ist mein Kopf nicht gut. Mein Kopf tut weh. Ich habe einen Termin beim Arzt. Der Arzt ist nett. Er hilft mir. Jetzt ist mein Kopf gut. Ich schlafe zu Hause.",
+    "title": "Tim ist krank"
+  },
+  "review": {
+    "instructions": "Choose the correct word. Old words are here too: arbeiten, Frau, Haus.",
+    "quiz": [
+      {
+        "answer": "Frau",
+        "options": [
+          "Frau",
+          "Uhr",
+          "Hand"
+        ],
+        "question": "Recycle: Die ___ arbeitet im Supermarkt."
+      },
+      {
+        "answer": "Kopf",
+        "options": [
+          "Haus",
+          "Kopf",
+          "Kaffee"
+        ],
+        "question": "Mein ___ tut weh."
+      },
+      {
+        "answer": "schlafe",
+        "options": [
+          "schlafe",
+          "tut",
+          "hilft"
+        ],
+        "question": "Recycle: Ich ___ zu Hause."
+      }
+    ],
+    "title": "Body and Review"
+  },
+  "subtitle": "Doctor's Appointment and the Body",
+  "title": "Tag 11: Arzttermin & Körper",
+  "translations": [
+    {
+      "answer": "Mein Kopf tut weh.",
+      "question": "My head hurts."
+    },
+    {
+      "answer": "Der Arzt hilft mir.",
+      "question": "The doctor helps me."
+    }
+  ],
+  "trueFalse": [
+    {
+      "answer": true,
+      "statement": "'Mein Kopf tut weh' means 'My head hurts'."
+    },
+    {
+      "answer": false,
+      "statement": "'Das Bein' means 'the hand'."
+    }
+  ],
+  "vocabQuiz": [
+    {
+      "answer": "the head",
+      "options": [
+        "the leg",
+        "the head",
+        "the hand"
+      ],
+      "word": "der Kopf"
+    },
+    {
+      "answer": "to hurt",
+      "options": [
+        "to sleep",
+        "to work",
+        "to hurt"
+      ],
+      "word": "weh tun"
+    }
+  ],
+  "vocabulary": [
+    [
+      "der Kopf",
+      "the head (الرأس)",
+      "Mein Kopf tut weh."
+    ],
+    [
+      "der Bauch",
+      "the stomach (البطن)",
+      "Mein Bauch ist leer."
+    ],
+    [
+      "das Bein",
+      "the leg (الساق)",
+      "Mein Bein ist müde."
+    ],
+    [
+      "die Hand",
+      "the hand (اليد)",
+      "Meine Hand ist klein."
+    ],
+    [
+      "weh tun",
+      "to hurt (يؤلم)",
+      "Die Hand tut weh."
+    ]
+  ],
+  "writing": "Write three sentences about your body. Use 'Mein Kopf tut weh', 'Mein Bein...' and 'Der Arzt hilft mir'."
+}

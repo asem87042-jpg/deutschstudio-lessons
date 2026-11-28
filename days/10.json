@@ -1,0 +1,207 @@
+{
+  "level": "A1.1",
+  "title": "Tag 10: Essen, Trinken & mögen",
+  "subtitle": "Food, Drink and 'mögen'",
+  "description": "Today we talk about food and drink! You will learn words for bread, apple, and milk, the verbs 'essen' and 'mögen', and first steps with the dative after 'mit'.",
+  "focus": "food vocabulary, mögen/essen/trinken, dative basics",
+  "objectives": [
+    "Name basic food and drink: Brot, Apfel, and Milch",
+    "Use 'mögen' to say what you like: 'Ich mag...'",
+    "Conjugate 'essen' and 'trinken' in the present tense",
+    "Use first dative forms after 'mit': 'mit der Milch', 'mit dem Kaffee'",
+    "Use the dative pronoun 'mir' in 'Das schmeckt mir'"
+  ],
+  "vocabulary": [
+    [
+      "das Brot",
+      "the bread (الخبز)",
+      "Ich esse das Brot."
+    ],
+    [
+      "der Apfel",
+      "the apple (التفاحة)",
+      "Ich esse einen Apfel."
+    ],
+    [
+      "die Milch",
+      "the milk (الحليب)",
+      "Ich trinke die Milch."
+    ],
+    [
+      "mögen",
+      "to like (يحب)",
+      "Ich mag den Apfel."
+    ],
+    [
+      "essen",
+      "to eat (يأكل)",
+      "Wir essen einen Apfel."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Frühstück zu Hause",
+      "body": "Mutter: Guten Morgen, Tom! Frühstück!\nTom: Guten Morgen! Ich esse Brot und einen Apfel."
+    },
+    {
+      "title": "Im Café",
+      "body": "Kellner: Guten Tag! Was trinken Sie?\nHerr Yilmaz: Einen Kaffee mit Milch, bitte."
+    },
+    {
+      "title": "Was magst du?",
+      "body": "Anna: Magst du Kuchen?\nBen: Ja, ich mag Kuchen. Und du?\nAnna: Ich mag Obst."
+    },
+    {
+      "title": "Im Supermarkt",
+      "body": "Verkäufer: Guten Tag! Was kaufen Sie?\nFrau Klein: Ich kaufe das Brot und die Milch, bitte."
+    },
+    {
+      "title": "Lecker",
+      "body": "Tom: Das Brot schmeckt mir gut.\nMutter: Schön! Trinkst du Wasser?\nTom: Ja, gern."
+    }
+  ],
+  "reading": {
+    "title": "Toms Frühstück",
+    "text": "Tom frühstückt um sieben Uhr. Er isst Brot und einen Apfel. Er trinkt Kaffee mit Milch. Das Wasser ist auch hier. Maria isst Obst. Tom mag Kuchen. Er isst Kuchen."
+  },
+  "culture": {
+    "title": "Breakfast in Germany",
+    "body": "Breakfast ('das Frühstück') is important in Germany. Many people eat bread with cheese or jam and drink coffee. On Sunday, families often eat breakfast together for a long time. Bakeries ('Bäckereien') sell fresh bread every morning, and many people buy bread there on the way to work."
+  },
+  "grammar": {
+    "title": "'mögen', 'essen', 'trinken' and First Dative",
+    "body": "1. 'mögen' (to like): ich mag, du magst, er/sie mag, wir mögen, ihr mögt, sie/Sie mögen. Example: Ich mag Brot.\n2. 'essen' (to eat): ich esse, du isst, er/sie isst, wir essen, ihr esst, sie/Sie essen. Example: Er isst einen Apfel.\n3. 'trinken' (to drink): ich trinke, du trinkst, er/sie trinkt, wir trinken. Example: Wir trinken Wasser.\n4. Dative basics: after 'mit' (with), 'die' becomes 'der' and 'der/das' become 'dem'. Example: Kaffee mit der Milch. Also: Das Brot schmeckt mir (mir = to me).",
+    "quizzes": [
+      {
+        "question": "Ich ___ Brot.",
+        "options": [
+          "mag",
+          "magst",
+          "mögen"
+        ],
+        "answer": "mag"
+      },
+      {
+        "question": "Er ___ einen Apfel.",
+        "options": [
+          "esse",
+          "isst",
+          "essen"
+        ],
+        "answer": "isst"
+      },
+      {
+        "question": "Ich trinke Kaffee mit ___ Milch.",
+        "options": [
+          "die",
+          "der",
+          "das"
+        ],
+        "answer": "der"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "I like bread.",
+      "answer": "Ich mag Brot."
+    },
+    {
+      "question": "We drink water.",
+      "answer": "Wir trinken Wasser."
+    }
+  ],
+  "listening": {
+    "title": "Listening: Sara's Breakfast",
+    "steps": [
+      "Listen for the food words.",
+      "Listen for 'mit Milch'."
+    ],
+    "script": "Sara isst Brot zum Frühstück. Sie trinkt Kaffee mit Milch. Sie mag Kuchen.",
+    "quiz": {
+      "question": "What does Sara drink?",
+      "options": [
+        "Wasser",
+        "Kaffee mit Milch",
+        "Milch"
+      ],
+      "answer": "Kaffee mit Milch"
+    }
+  },
+  "writing": "Write three sentences about your breakfast. Use 'Ich esse...', 'Ich trinke...', and 'Ich mag...'.",
+  "model": "Ich esse Brot. Ich trinke Kaffee mit Milch. Ich mag einen Apfel.",
+  "checkpoint": "Can you name bread, apple, and milk in German? Can you say what you like with 'Ich mag...' and use 'mit der Milch' correctly?",
+  "vocabQuiz": [
+    {
+      "word": "das Brot",
+      "options": [
+        "the bread",
+        "the apple",
+        "the milk"
+      ],
+      "answer": "the bread"
+    },
+    {
+      "word": "mögen",
+      "options": [
+        "to eat",
+        "to drink",
+        "to like"
+      ],
+      "answer": "to like"
+    }
+  ],
+  "comprehension": {
+    "question": "What does Tom drink in the reading text?",
+    "options": [
+      "Kaffee mit Milch",
+      "Wasser",
+      "Tee"
+    ],
+    "answer": "Kaffee mit Milch"
+  },
+  "trueFalse": [
+    {
+      "statement": "In the reading text, Tom eats an apple.",
+      "answer": true
+    },
+    {
+      "statement": "After 'mit', we use the accusative case.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Food Review",
+    "instructions": "Choose the correct word. Some questions recycle words from earlier days: Kaffee, Wasser, and Kuchen.",
+    "quiz": [
+      {
+        "question": "Recycle: Ich trinke ___ zum Frühstück.",
+        "options": [
+          "Kaffee",
+          "Brot",
+          "Apfel"
+        ],
+        "answer": "Kaffee"
+      },
+      {
+        "question": "Recycle: Magst du ___?",
+        "options": [
+          "Kuchen",
+          "Pullover",
+          "Hemd"
+        ],
+        "answer": "Kuchen"
+      },
+      {
+        "question": "Sie ___ die Milch.",
+        "options": [
+          "trinke",
+          "trinkt",
+          "trinken"
+        ],
+        "answer": "trinkt"
+      }
+    ]
+  },
+  "id": 10
+}

@@ -1,0 +1,28 @@
+Day 9 - Tag 9: Einkaufen & Farben
+Level: A1.1 | Focus: clothes, colors, accusative case | Model: Muse
+
+Objectives:
+  - Name basic clothes: Pullover, Jacke, and Hemd
+  - Say the color 'rot' (red)
+  - Conjugate the verb 'kaufen' in the present tense
+  - Use the accusative for masculine nouns: 'der' becomes 'den' and 'ein' becomes 'einen'
+  - Ask about prices with 'kosten' and talk about 'teuer' and 'günstig'
+
+Vocabulary:
+  - der Pullover | the sweater (البلوفر) | Ich kaufe den Pullover.
+  - die Jacke | the jacket (الجاكيت) | Die Jacke ist schön.
+  - das Hemd | the shirt (القميص) | Ich kaufe das Hemd.
+  - rot | red (أحمر) | Die Jacke ist rot.
+  - kaufen | to buy (يشتري) | Wir kaufen einen Pullover.
+
+Dialogues:
+  - Im Geschäft: Verkäufer: Guten Tag! Kann ich helfen?
+Frau Braun: Guten Tag! Ich kaufe einen Pullover....
+  - Die Farbe: Lukas: Ist der Pullover rot?
+Sarah: Ja, der Pullover ist rot. Er ist schön....
+  - Der Preis: Frau Braun: Was kostet die Jacke?
+Verkäufer: Die Jacke kostet 40 Euro....
+  - Zu teuer: Herr Braun: Das Hemd ist teuer.
+Frau Braun: Ja. Wir kaufen das Hemd nicht....
+  - Günstig: Sarah: Die Jacke ist günstig!
+Lukas: Gut. Ich habe 50 Euro. Ich kaufe die Jacke....

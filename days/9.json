@@ -1,0 +1,207 @@
+{
+  "level": "A1.1",
+  "title": "Tag 9: Einkaufen & Farben",
+  "subtitle": "Shopping and Colors",
+  "description": "Today we go shopping for clothes! You will learn words for clothes and the color red, the verb 'kaufen', and how words change after 'kaufen' in the accusative case.",
+  "focus": "clothes, colors, accusative case",
+  "objectives": [
+    "Name basic clothes: Pullover, Jacke, and Hemd",
+    "Say the color 'rot' (red)",
+    "Conjugate the verb 'kaufen' in the present tense",
+    "Use the accusative for masculine nouns: 'der' becomes 'den' and 'ein' becomes 'einen'",
+    "Ask about prices with 'kosten' and talk about 'teuer' and 'günstig'"
+  ],
+  "vocabulary": [
+    [
+      "der Pullover",
+      "the sweater (البلوفر)",
+      "Ich kaufe den Pullover."
+    ],
+    [
+      "die Jacke",
+      "the jacket (الجاكيت)",
+      "Die Jacke ist schön."
+    ],
+    [
+      "das Hemd",
+      "the shirt (القميص)",
+      "Ich kaufe das Hemd."
+    ],
+    [
+      "rot",
+      "red (أحمر)",
+      "Die Jacke ist rot."
+    ],
+    [
+      "kaufen",
+      "to buy (يشتري)",
+      "Wir kaufen einen Pullover."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Im Geschäft",
+      "body": "Verkäufer: Guten Tag! Kann ich helfen?\nFrau Braun: Guten Tag! Ich kaufe einen Pullover."
+    },
+    {
+      "title": "Die Farbe",
+      "body": "Lukas: Ist der Pullover rot?\nSarah: Ja, der Pullover ist rot. Er ist schön."
+    },
+    {
+      "title": "Der Preis",
+      "body": "Frau Braun: Was kostet die Jacke?\nVerkäufer: Die Jacke kostet 40 Euro."
+    },
+    {
+      "title": "Zu teuer",
+      "body": "Herr Braun: Das Hemd ist teuer.\nFrau Braun: Ja. Wir kaufen das Hemd nicht."
+    },
+    {
+      "title": "Günstig",
+      "body": "Sarah: Die Jacke ist günstig!\nLukas: Gut. Ich habe 50 Euro. Ich kaufe die Jacke."
+    }
+  ],
+  "reading": {
+    "title": "Anna kauft Kleidung",
+    "text": "Anna ist in einem Geschäft in Berlin. Sie kauft einen Pullover. Der Pullover ist rot und kostet 30 Euro. Sie kauft auch eine Jacke. Die Jacke ist günstig. Das Hemd ist teuer. Anna kauft das Hemd nicht."
+  },
+  "culture": {
+    "title": "Shopping in Germany",
+    "body": "In Germany, clothes shops are often in the city center. Prices always include tax, so the price on the label is the price you pay. A friendly sentence in a shop is 'Ich schaue nur, danke' (I am just looking, thanks). Clothes sizes use numbers like 38, 40, and 42."
+  },
+  "grammar": {
+    "title": "The Accusative Case with 'kaufen'",
+    "body": "1. After verbs like 'kaufen' and 'haben', the object is in the accusative case.\n2. Only the masculine article changes: 'der' becomes 'den' and 'ein' becomes 'einen'. Example: Ich kaufe den Pullover. Ich kaufe einen Pullover.\n3. Feminine and neuter do not change: Ich kaufe die Jacke. Ich kaufe das Hemd.\n4. 'kaufen' (to buy): ich kaufe, du kaufst, er/sie kauft, wir kaufen, ihr kauft, sie/Sie kaufen.",
+    "quizzes": [
+      {
+        "question": "Ich kaufe ___ Pullover.",
+        "options": [
+          "den",
+          "der",
+          "das"
+        ],
+        "answer": "den"
+      },
+      {
+        "question": "Ich kaufe ___ Jacke.",
+        "options": [
+          "den",
+          "die",
+          "das"
+        ],
+        "answer": "die"
+      },
+      {
+        "question": "Er hat ___ Hemd.",
+        "options": [
+          "einen",
+          "eine",
+          "ein"
+        ],
+        "answer": "ein"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "I buy the sweater.",
+      "answer": "Ich kaufe den Pullover."
+    },
+    {
+      "question": "The jacket is red.",
+      "answer": "Die Jacke ist rot."
+    }
+  ],
+  "listening": {
+    "title": "Listening: In the Shop",
+    "steps": [
+      "Listen for the prices.",
+      "Listen for the word 'rot'."
+    ],
+    "script": "Guten Tag! Der Pullover kostet 40 Euro. Die Jacke ist rot und günstig.",
+    "quiz": {
+      "question": "How much does the pullover cost?",
+      "options": [
+        "30 Euro",
+        "40 Euro",
+        "50 Euro"
+      ],
+      "answer": "40 Euro"
+    }
+  },
+  "writing": "Write three sentences about shopping. Use 'Ich kaufe...' with 'den Pullover', 'die Jacke', and 'das Hemd'.",
+  "model": "Ich kaufe den Pullover. Ich kaufe die Jacke. Ich kaufe das Hemd nicht.",
+  "checkpoint": "Can you name three clothes words? Can you say 'Ich kaufe den Pullover' with the correct accusative?",
+  "vocabQuiz": [
+    {
+      "word": "der Pullover",
+      "options": [
+        "the jacket",
+        "the sweater",
+        "the shirt"
+      ],
+      "answer": "the sweater"
+    },
+    {
+      "word": "rot",
+      "options": [
+        "red",
+        "big",
+        "new"
+      ],
+      "answer": "red"
+    }
+  ],
+  "comprehension": {
+    "question": "What color is the pullover in the reading text?",
+    "options": [
+      "rot",
+      "blau",
+      "weiß"
+    ],
+    "answer": "rot"
+  },
+  "trueFalse": [
+    {
+      "statement": "In the accusative, 'der' becomes 'den'.",
+      "answer": true
+    },
+    {
+      "statement": "In the reading text, the shirt (Hemd) is günstig.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Shopping Review",
+    "instructions": "Choose the correct word. Some questions recycle words from earlier days: kosten, Euro, and günstig.",
+    "quiz": [
+      {
+        "question": "Recycle: Der Pullover kostet 50 ___.",
+        "options": [
+          "Euro",
+          "Jacke",
+          "Hemd"
+        ],
+        "answer": "Euro"
+      },
+      {
+        "question": "Recycle: Die Jacke ist nicht teuer. Sie ist ___.",
+        "options": [
+          "günstig",
+          "rot",
+          "kaufen"
+        ],
+        "answer": "günstig"
+      },
+      {
+        "question": "Ich kaufe ___ Hemd.",
+        "options": [
+          "den",
+          "die",
+          "das"
+        ],
+        "answer": "das"
+      }
+    ]
+  },
+  "id": 9
+}

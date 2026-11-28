@@ -1,0 +1,207 @@
+{
+  "level": "A1.1",
+  "title": "Tag 7: Wochenende & Hobbys",
+  "subtitle": "Weekend and Hobbies",
+  "description": "Learn to talk about your weekend and your hobbies. You will learn how to say what you like doing with 'gern' and 'lieber', and how to say 'not' with 'nicht' and 'kein'.",
+  "focus": "gern/lieber, free-time verbs, negation nicht/kein",
+  "objectives": [
+    "Talk about your plans for the weekend",
+    "Name common hobbies like Sport, Musik and Lesen",
+    "Use 'gern' to say what you like doing",
+    "Use 'lieber' to say what you prefer doing",
+    "Negate sentences with 'nicht' and nouns with 'kein'"
+  ],
+  "vocabulary": [
+    [
+      "das Wochenende",
+      "the weekend (عطلة نهاية الأسبوع)",
+      "Das Wochenende ist schön."
+    ],
+    [
+      "das Hobby",
+      "the hobby (الهواية)",
+      "Mein Hobby ist Fußball."
+    ],
+    [
+      "spielen",
+      "to play (يلعب)",
+      "Wir spielen gern Fußball."
+    ],
+    [
+      "lesen",
+      "to read (يقرأ)",
+      "Ich lese gern."
+    ],
+    [
+      "die Musik",
+      "the music (الموسيقى)",
+      "Musik ist schön."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Weekend Plans",
+      "body": "Lukas: Was machst du am Wochenende?\nSarah: Ich spiele Fußball. Und du?\nLukas: Ich lese ein Buch."
+    },
+    {
+      "title": "Hobbies",
+      "body": "Sarah: Was ist dein Hobby?\nLukas: Mein Hobby ist Sport.\nSarah: Mein Hobby ist Musik."
+    },
+    {
+      "title": "Sport or Reading?",
+      "body": "Lukas: Spielst du gern Fußball?\nSarah: Nein, ich spiele nicht gern Fußball. Ich lese lieber.\nLukas: Ich spiele lieber Fußball."
+    },
+    {
+      "title": "No Hobby",
+      "body": "Sarah: Hast du ein Hobby?\nLukas: Nein, ich habe kein Hobby. Ich arbeite viel.\nSarah: Am Wochenende arbeitest du nicht!"
+    },
+    {
+      "title": "On Sunday",
+      "body": "Lukas: Was machst du am Sonntag?\nSarah: Ich schlafe lange und höre Musik.\nLukas: Schön! Ich frühstücke und lese."
+    }
+  ],
+  "reading": {
+    "title": "Mein Wochenende",
+    "text": "Hallo! Ich heiße Tim. Am Wochenende arbeite ich nicht. Ich schlafe lange. Dann frühstücke ich. Am Nachmittag spiele ich Fußball. Am Abend höre ich Musik und lese ein Buch. Das Wochenende ist schön."
+  },
+  "culture": {
+    "title": "Das Wochenende in Deutschland",
+    "body": "In Germany, the weekend is Saturday and Sunday. On Sunday, most shops are closed and the day is quiet. Many people play sport, read, or hear music with family and friends. Sport clubs (Vereine) are very popular."
+  },
+  "grammar": {
+    "title": "gern / lieber and nicht / kein",
+    "body": "1. 'gern' = like to: Ich spiele gern Fußball. (I like playing football.)\n2. 'lieber' = prefer to: Ich lese lieber. (I prefer reading.)\n3. 'nicht' negates a verb or a whole sentence: Ich arbeite nicht. Er spielt nicht.\n4. 'kein' negates a noun with 'ein': Ich habe ein Hobby. → Ich habe kein Hobby.",
+    "quizzes": [
+      {
+        "question": "Ich habe ___ Hobby. Ich arbeite nur.",
+        "options": [
+          "kein",
+          "nicht",
+          "gern"
+        ],
+        "answer": "kein"
+      },
+      {
+        "question": "Er spielt ___ Fußball. Er liest.",
+        "options": [
+          "kein",
+          "nicht",
+          "keine"
+        ],
+        "answer": "nicht"
+      },
+      {
+        "question": "Sie ___ ein Buch.",
+        "options": [
+          "lese",
+          "liest",
+          "lesen"
+        ],
+        "answer": "liest"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "I play football on the weekend.",
+      "answer": "Ich spiele am Wochenende Fußball."
+    },
+    {
+      "question": "I have no hobby.",
+      "answer": "Ich habe kein Hobby."
+    }
+  ],
+  "listening": {
+    "title": "Listening: Sarah's Weekend",
+    "steps": [
+      "Listen for Sarah's hobby.",
+      "Notice what she does not do."
+    ],
+    "script": "Hallo! Ich bin Sarah. Am Wochenende spiele ich Tennis. Ich lese auch gern. Aber ich arbeite nicht.",
+    "quiz": {
+      "question": "What does Sarah play?",
+      "options": [
+        "Fußball",
+        "Tennis",
+        "Musik"
+      ],
+      "answer": "Tennis"
+    }
+  },
+  "writing": "Write three sentences about your weekend. Use 'Am Wochenende...', 'Ich spiele gern...' and 'Ich lese lieber...'.",
+  "model": "Am Wochenende spiele ich Fußball. Ich höre gern Musik. Ich arbeite nicht.",
+  "checkpoint": "Can you talk about your weekend? Can you use 'gern', 'lieber', 'nicht' and 'kein'?",
+  "vocabQuiz": [
+    {
+      "word": "das Wochenende",
+      "options": [
+        "the day",
+        "the weekend",
+        "the week"
+      ],
+      "answer": "the weekend"
+    },
+    {
+      "word": "spielen",
+      "options": [
+        "to sleep",
+        "to work",
+        "to play"
+      ],
+      "answer": "to play"
+    }
+  ],
+  "comprehension": {
+    "question": "What does Tim do in the afternoon in the reading text?",
+    "options": [
+      "Fußball spielen",
+      "Musik hören",
+      "Arbeiten"
+    ],
+    "answer": "Fußball spielen"
+  },
+  "trueFalse": [
+    {
+      "statement": "'Kein' negates a noun.",
+      "answer": true
+    },
+    {
+      "statement": "'Ich habe nicht Hobby' means 'I have no hobby'.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Review: Your Week",
+    "instructions": "Choose the correct verb form. Think of your normal week, not the weekend.",
+    "quiz": [
+      {
+        "question": "Wir ___ am Montag.",
+        "options": [
+          "arbeite",
+          "arbeitet",
+          "arbeiten"
+        ],
+        "answer": "arbeiten"
+      },
+      {
+        "question": "Ich ___ eine Wohnung in Berlin.",
+        "options": [
+          "habe",
+          "hast",
+          "hat"
+        ],
+        "answer": "habe"
+      },
+      {
+        "question": "Er ___ acht Stunden.",
+        "options": [
+          "spielen",
+          "schläft",
+          "liest"
+        ],
+        "answer": "schläft"
+      }
+    ]
+  },
+  "id": 7
+}

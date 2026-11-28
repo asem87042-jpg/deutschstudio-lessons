@@ -1,0 +1,207 @@
+{
+  "level": "A1.1",
+  "title": "Tag 8: Büro & Vorstellung",
+  "subtitle": "Office and Introductions",
+  "description": "Learn to introduce yourself formally at work and talk about jobs. You will learn the modal verb 'können' and the question 'Was sind Sie von Beruf?'.",
+  "focus": "jobs, formal introductions, modal verb können",
+  "objectives": [
+    "Introduce yourself formally with 'Guten Tag' and your name",
+    "Ask and answer 'Was sind Sie von Beruf?'",
+    "Name common jobs like Lehrer and Ärztin",
+    "Use the modal verb 'können' in simple sentences",
+    "Talk about your work in an office"
+  ],
+  "vocabulary": [
+    [
+      "der Lehrer",
+      "the teacher (المعلم)",
+      "Er ist Lehrer."
+    ],
+    [
+      "die Ärztin",
+      "the doctor (female) (الطبيبة)",
+      "Frau Schmidt ist Ärztin."
+    ],
+    [
+      "das Büro",
+      "the office (المكتب)",
+      "Das Büro ist in Berlin."
+    ],
+    [
+      "können",
+      "can / to be able to (يستطيع)",
+      "Ich kann Deutsch sprechen."
+    ],
+    [
+      "der Beruf",
+      "the job / profession (المهنة)",
+      "Was ist dein Beruf?"
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "In the Office",
+      "body": "Herr Müller: Guten Tag! Ich bin Herr Müller.\nFrau Schmidt: Guten Tag, Herr Müller. Ich heiße Anna Schmidt.\nHerr Müller: Willkommen im Büro!"
+    },
+    {
+      "title": "The Job",
+      "body": "Frau Schmidt: Was sind Sie von Beruf, Herr Müller?\nHerr Müller: Ich bin Lehrer.\nFrau Schmidt: Ich bin Ärztin."
+    },
+    {
+      "title": "Can You Speak German?",
+      "body": "Herr Müller: Können Sie Deutsch sprechen?\nFrau Schmidt: Ja, ich kann Deutsch sprechen.\nHerr Müller: Sehr gut!"
+    },
+    {
+      "title": "Working Here",
+      "body": "Frau Schmidt: Arbeiten Sie hier?\nHerr Müller: Ja, ich arbeite hier im Büro.\nFrau Schmidt: Ich arbeite auch hier."
+    },
+    {
+      "title": "The First Day",
+      "body": "Herr Müller: Können Sie am Montag kommen?\nFrau Schmidt: Ja, ich kann am Montag kommen.\nHerr Müller: Gut. Bis Montag!"
+    }
+  ],
+  "reading": {
+    "title": "Im Büro",
+    "text": "Guten Tag! Mein Name ist Peter. Ich arbeite in einem Büro in Hamburg. Das Büro ist groß. Ich kann Deutsch und Englisch sprechen. Am Morgen trinke ich einen Kaffee im Büro. Herr Müller arbeitet auch hier. Wir sprechen Deutsch."
+  },
+  "culture": {
+    "title": "Formal at Work",
+    "body": "At work in Germany, people are formal. Use 'Sie' and 'Herr' or 'Frau' with the last name. A handshake is normal on the first day. A typical question is: 'Was sind Sie von Beruf?' (What is your job?)."
+  },
+  "grammar": {
+    "title": "The Modal Verb 'können'",
+    "body": "1. 'können' (can / to be able to): ich kann, du kannst, er/sie/es kann, wir können, ihr könnt, sie/Sie können.\n2. With 'können', the second verb is at the end: Ich kann Deutsch sprechen. Können Sie kommen?\n3. Jobs after 'sein' have no article: Ich bin Lehrer. Sie ist Ärztin.",
+    "quizzes": [
+      {
+        "question": "Ich ___ Deutsch sprechen.",
+        "options": [
+          "kann",
+          "kannst",
+          "können"
+        ],
+        "answer": "kann"
+      },
+      {
+        "question": "Sie (formal) ___ gut arbeiten.",
+        "options": [
+          "kann",
+          "kannst",
+          "können"
+        ],
+        "answer": "können"
+      },
+      {
+        "question": "Was ___ Sie von Beruf?",
+        "options": [
+          "ist",
+          "bist",
+          "sind"
+        ],
+        "answer": "sind"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "I am a teacher.",
+      "answer": "Ich bin Lehrer."
+    },
+    {
+      "question": "Can you speak German? (formal)",
+      "answer": "Können Sie Deutsch sprechen?"
+    }
+  ],
+  "listening": {
+    "title": "Listening: Frau Weber at Work",
+    "steps": [
+      "Listen for Frau Weber's job.",
+      "Listen for the city where she works."
+    ],
+    "script": "Guten Tag. Ich heiße Frau Weber. Ich bin Ärztin. Ich arbeite in Berlin. Ich kann Deutsch sprechen.",
+    "quiz": {
+      "question": "What is Frau Weber's job?",
+      "options": [
+        "Ärztin",
+        "Lehrerin",
+        "Verkäuferin"
+      ],
+      "answer": "Ärztin"
+    }
+  },
+  "writing": "Introduce yourself formally in three sentences. Say hello with 'Guten Tag', say your name with 'Ich heiße...', and say your job with 'Ich bin...'.",
+  "model": "Guten Tag. Ich heiße Omar Khalil. Ich bin Lehrer.",
+  "checkpoint": "Can you introduce yourself formally? Can you say your job? Can you use 'können' with 'ich' and 'Sie'?",
+  "vocabQuiz": [
+    {
+      "word": "das Büro",
+      "options": [
+        "the house",
+        "the office",
+        "the café"
+      ],
+      "answer": "the office"
+    },
+    {
+      "word": "können",
+      "options": [
+        "to have",
+        "to live",
+        "can / to be able to"
+      ],
+      "answer": "can / to be able to"
+    }
+  ],
+  "comprehension": {
+    "question": "Where is Peter's office in the reading text?",
+    "options": [
+      "Berlin",
+      "Hamburg",
+      "Köln"
+    ],
+    "answer": "Hamburg"
+  },
+  "trueFalse": [
+    {
+      "statement": "With 'Sie', you ask: 'Können Sie...?'",
+      "answer": true
+    },
+    {
+      "statement": "'Ich kann' means 'I want'.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Review: Home and Work",
+    "instructions": "Choose the correct verb form.",
+    "quiz": [
+      {
+        "question": "Sie ___ in einem Haus.",
+        "options": [
+          "wohne",
+          "wohnt",
+          "wohnen"
+        ],
+        "answer": "wohnt"
+      },
+      {
+        "question": "Ich ___ eine Wohnung.",
+        "options": [
+          "habe",
+          "hast",
+          "hat"
+        ],
+        "answer": "habe"
+      },
+      {
+        "question": "Er ___ um 7 Uhr auf.",
+        "options": [
+          "stehe",
+          "steht",
+          "stehen"
+        ],
+        "answer": "steht"
+      }
+    ]
+  },
+  "id": 8
+}

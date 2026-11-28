@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "days": [
     {
       "id": 1,
@@ -48,6 +48,54 @@
       "title": "Tag 6: Familie & Wohnen",
       "file": "days/6.json",
       "sha256": "ea70a5f6ee6ad2c69663bd362dc2fc81f15c70875b49d2e4ba7e545da77e6e27"
+    },
+    {
+      "id": 7,
+      "date": "",
+      "level": "A1.1",
+      "title": "Tag 7: Wochenende & Hobbys",
+      "file": "days/7.json",
+      "sha256": "6236a0c98e5fb006420dad6ad5a5dfaf6d782e36105e07f154202c9ca1efaa39"
+    },
+    {
+      "id": 8,
+      "date": "",
+      "level": "A1.1",
+      "title": "Tag 8: Büro & Vorstellung",
+      "file": "days/8.json",
+      "sha256": "89f3c28f338ed0189eaca37af816a7b792b8afe3fa8c51c053c9b11edcf5c124"
+    },
+    {
+      "id": 9,
+      "date": "",
+      "level": "A1.1",
+      "title": "Tag 9: Einkaufen & Farben",
+      "file": "days/9.json",
+      "sha256": "0c1dec911c5c53aa802f57589b7cfc9d23ea6649afa79c1bacf305b9dea6406f"
+    },
+    {
+      "id": 10,
+      "date": "",
+      "level": "A1.1",
+      "title": "Tag 10: Essen, Trinken & mögen",
+      "file": "days/10.json",
+      "sha256": "2100a9507f90184a53743166fb52b07a6cf7fa1131731e6c8d1669b489588765"
+    },
+    {
+      "id": 11,
+      "date": "",
+      "level": "A1.1",
+      "title": "Tag 11: Arzttermin & Körper",
+      "file": "days/11.json",
+      "sha256": "86d31261d69a847f432ab2223dd936276ac23b0bf3624d1f4d6f853d8217dd53"
+    },
+    {
+      "id": 12,
+      "date": "",
+      "level": "A1.1",
+      "title": "Tag 12: Wetter & Kleidung",
+      "file": "days/12.json",
+      "sha256": "0121e8ea1e1461c1325459d5ee8a87add633bb6bc03b7c4f334af94c54fb141c"
     }
   ]
 }
