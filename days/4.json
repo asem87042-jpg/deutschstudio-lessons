@@ -120,14 +120,9 @@
       "answer": "7 Uhr"
     }
   },
-  "writing": {
-    "instruction": "Write 3 simple sentences about your day. Use: Ich stehe um... auf, Ich arbeite um..., Ich schlafe um...",
-    "model": "Ich stehe um 8 Uhr auf. Ich arbeite um 9 Uhr. Ich schlafe um 23 Uhr."
-  },
-  "checkpoint": {
-    "summary": "You can now tell the time and describe a basic daily routine in German using 'aufstehen', 'arbeiten', and 'schlafen'.",
-    "nextStep": "In the next lesson, we will look at hobbies and free time."
-  },
+  "writing": "Write 3 simple sentences about your day. Use: Ich stehe um... auf, Ich arbeite um..., Ich schlafe um...",
+  "model": "Ich stehe um 8 Uhr auf. Ich arbeite um 9 Uhr. Ich schlafe um 23 Uhr.",
+  "checkpoint": "You can now tell the time and describe a basic daily routine in German using 'aufstehen', 'arbeiten', and 'schlafen'. In the next lesson, we will look at hobbies and free time.",
   "vocabQuiz": [
     {
       "word": "schlafen",
@@ -173,8 +168,8 @@
   ],
   "review": {
     "title": "Review of Previous Days",
-    "instruction": "Complete the sentences with 'sein', 'heißen', or 'wohnen'.",
-    "quizzes": [
+    "instructions": "Complete the sentences with 'sein', 'heißen', or 'wohnen'.",
+    "quiz": [
       {
         "question": "Ich ____ Lukas. (My name is...)",
         "answer": "heiße"

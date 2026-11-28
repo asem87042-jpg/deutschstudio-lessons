@@ -95,20 +95,10 @@
   "translations": [
     {
       "question": "Translate to German: 'The supermarket is cheap.'",
-      "options": [
-        "Der Supermarkt ist günstig.",
-        "Das Supermarkt ist teuer.",
-        "Die Supermarkt ist groß."
-      ],
       "answer": "Der Supermarkt ist günstig."
     },
     {
       "question": "Translate to German: 'How much does the fruit cost?'",
-      "options": [
-        "Wie heißt das Obst?",
-        "Wie viel kostet das Obst?",
-        "Wo ist der Supermarkt?"
-      ],
       "answer": "Wie viel kostet das Obst?"
     }
   ],
@@ -132,15 +122,17 @@
   "writing": "Write 2 short sentences in German about something you buy at the supermarket and its price.",
   "model": "Der Apfel kostet einen Euro. Die Banane ist günstig.",
   "checkpoint": "Can you count to 20 and ask for a price using 'Wie viel kostet...?'",
-  "vocabQuiz": {
-    "question": "What does 'teuer' mean?",
-    "options": [
-      "cheap",
-      "expensive",
-      "big"
-    ],
-    "answer": "expensive"
-  },
+  "vocabQuiz": [
+    {
+      "word": "What does 'teuer' mean?",
+      "options": [
+        "cheap",
+        "expensive",
+        "big"
+      ],
+      "answer": "expensive"
+    }
+  ],
   "comprehension": {
     "question": "Where is Anna shopping in the reading text?",
     "options": [
@@ -161,13 +153,19 @@
     }
   ],
   "review": {
-    "question": "Review from Day 1 & 2: Translate 'Ich wohne in Berlin' into English.",
-    "options": [
-      "I live in Berlin.",
-      "I am from Berlin.",
-      "My name is Berlin."
-    ],
-    "answer": "I live in Berlin."
+    "title": "Review",
+    "instructions": "",
+    "quiz": [
+      {
+        "question": "Review from Day 1 & 2: Translate 'Ich wohne in Berlin' into English.",
+        "options": [
+          "I live in Berlin.",
+          "I am from Berlin.",
+          "My name is Berlin."
+        ],
+        "answer": "I live in Berlin."
+      }
+    ]
   },
   "id": 3
 }

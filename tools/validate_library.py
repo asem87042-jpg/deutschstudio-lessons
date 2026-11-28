@@ -1,0 +1,59 @@
+#!/usr/bin/env python3
+"""Strict validator for the Deutschstudio lesson library.
+Run from the repo root: python3 tools/validate_library.py
+Exits non-zero on any problem. Keeps bad content from reaching every user:
+the app silently falls back to per-user generated lessons when a library day
+fails its checks, which breaks the unified curriculum."""
+import json, hashlib, re, sys
+from pathlib import Path
+
+root = Path(__file__).resolve().parent.parent
+problems = []
+man = json.loads((root/"manifest.json").read_text(encoding="utf-8"))
+days = sorted((root/"days").glob("*.json"), key=lambda p: int(p.stem))
+entries = {e["id"]: e for e in man["days"]}
+if [int(p.stem) for p in days] != list(range(1, len(days)+1)):
+    problems.append("day ids are not sequential from 1")
+if set(entries) != {int(p.stem) for p in days}:
+    problems.append("manifest ids do not match day files")
+
+def norm_title(t): return re.sub(r"\s+", " ", re.sub(r"^tag\s+\d+\s*:\s*", "", t.strip().lower()))
+
+titles, taught = {}, []
+CANON_KEYS = ["level","title","subtitle","description","focus","objectives","vocabulary","dialogues",
+              "reading","culture","grammar","translations","listening","writing","model","checkpoint",
+              "vocabQuiz","comprehension","trueFalse","review","id"]
+for p in days:
+    raw = p.read_bytes(); d = json.loads(raw.decode("utf-8")); n = int(p.stem)
+    e = entries.get(n)
+    if e:
+        if e["sha256"] != hashlib.sha256(raw).hexdigest(): problems.append(f"day {n}: sha256 mismatch with manifest")
+        if e["title"] != d["title"]: problems.append(f"day {n}: manifest title != file title")
+        if e["level"] != d["level"]: problems.append(f"day {n}: manifest level != file level")
+    if list(d.keys()) != CANON_KEYS: problems.append(f"day {n}: keys differ from canonical shape: {list(d.keys())}")
+    if d["id"] != n: problems.append(f"day {n}: id field mismatch")
+    nt = norm_title(d["title"])
+    if nt in titles: problems.append(f"day {n}: duplicate normalized title with day {titles[nt]}")
+    titles[nt] = n
+    if len(d["vocabulary"]) != 5: problems.append(f"day {n}: vocabulary != 5")
+    if len(d["dialogues"]) != 5: problems.append(f"day {n}: dialogues != 5")
+    ex = {v[2] for v in d["vocabulary"] if isinstance(v, list) and len(v) > 2}
+    if len(ex) < 4: problems.append(f"day {n}: distinct vocab examples < 4")
+    for v in d["vocabulary"]:
+        w = str(v[0]).split(",")[0].strip()
+        if w in taught: problems.append(f"day {n}: target word already taught: {w}")
+        taught.append(w)
+    def check_quiz(q, where):
+        if isinstance(q, dict) and q.get("options") and q.get("answer") not in q["options"]:
+            problems.append(f"day {n}: answer not in options ({where})")
+    for q in d["grammar"]["quizzes"]: check_quiz(q, "grammar")
+    for q in d["vocabQuiz"]: check_quiz(q, "vocabQuiz")
+    for q in d["review"]["quiz"]: check_quiz(q, "review")
+    check_quiz(d["listening"]["quiz"], "listening"); check_quiz(d["comprehension"], "comprehension")
+    if not isinstance(d["listening"]["script"], str): problems.append(f"day {n}: listening.script not a string")
+    if not isinstance(d["writing"], str) or not isinstance(d["checkpoint"], str):
+        problems.append(f"day {n}: writing/checkpoint not strings")
+print(f"checked {len(days)} days, {len(taught)} target words, manifest v{man['version']}")
+if problems:
+    print("PROBLEMS:"); [print(" -", x) for x in problems]; sys.exit(1)
+print("OK - library is valid")

@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "days": [
     {
       "id": 1,
@@ -15,7 +15,7 @@
       "level": "A1.1",
       "title": "Tag 2: Im Café & möchten",
       "file": "days/2.json",
-      "sha256": "d2f1a80021b1f3a9ffb0586eb86e5bbecda347bf4dfd4e6d26e03c16a6d4f203"
+      "sha256": "857142f6960abf85578fc3a145ba01fdd1783f1f0ee20374f5b5ac6f5e8b5a6e"
     },
     {
       "id": 3,
@@ -23,7 +23,7 @@
       "level": "A1.1",
       "title": "Tag 3: Zahlen, Preise & Supermarkt",
       "file": "days/3.json",
-      "sha256": "45e4ee44faf073931586717840ef34e82a6c457507d024322bdff9ccf968b8fb"
+      "sha256": "32ef93a6f637741e7038968646eb2f66ee784df5b5e08fc450591bee6eeb27f5"
     },
     {
       "id": 4,
@@ -31,7 +31,7 @@
       "level": "A1.1",
       "title": "Tag 4: Uhrzeit & Tagesablauf",
       "file": "days/4.json",
-      "sha256": "19ed8e620b81a3a99590a175e668148027defb7325f6595c2ecb56d3d4849c36"
+      "sha256": "93b3b793e5087ec0750eabb8b1fd510179fd2d4c2ed47d3035bbf9c3a7005697"
     },
     {
       "id": 5,
@@ -39,7 +39,7 @@
       "level": "A1.1",
       "title": "Tag 5: Wegbeschreibung & U-Bahn",
       "file": "days/5.json",
-      "sha256": "51e70158b62be36d256cd13dcdb38f6e59a5903b6f4e7873e4b9d291abe6f601"
+      "sha256": "1c91daa9d2017551605fe67e29e8e20257704c2fa65684eb1c847f707ddc16fc"
     },
     {
       "id": 6,
@@ -47,7 +47,7 @@
       "level": "A1.1",
       "title": "Tag 6: Familie & Wohnen",
       "file": "days/6.json",
-      "sha256": "ea70a5f6ee6ad2c69663bd362dc2fc81f15c70875b49d2e4ba7e545da77e6e27"
+      "sha256": "a1adddd9b1844ab2f88ad55acd69b30ba73e2ac52502b3611373729272dc0409"
     },
     {
       "id": 7,
@@ -87,7 +87,7 @@
       "level": "A1.1",
       "title": "Tag 11: Arzttermin & Körper",
       "file": "days/11.json",
-      "sha256": "86d31261d69a847f432ab2223dd936276ac23b0bf3624d1f4d6f853d8217dd53"
+      "sha256": "150fcaeaa7e68e2945162fd98231c9cf443c1708cddfa3757ff65d2bce6485f2"
     },
     {
       "id": 12,
@@ -95,7 +95,7 @@
       "level": "A1.1",
       "title": "Tag 12: Wetter & Kleidung",
       "file": "days/12.json",
-      "sha256": "0121e8ea1e1461c1325459d5ee8a87add633bb6bc03b7c4f334af94c54fb141c"
+      "sha256": "619f83afc919c1aa0138a8d48c59a9fdba1f280298a25fad94d45427e93a6be8"
     },
     {
       "id": 13,

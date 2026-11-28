@@ -94,11 +94,11 @@
   },
   "translations": [
     {
-      "prompt": "Translate to German: I would like a water, please.",
+      "question": "Translate to German: I would like a water, please.",
       "answer": "Ich möchte ein Wasser, bitte."
     },
     {
-      "prompt": "Translate to German: Bill, please!",
+      "question": "Translate to German: Bill, please!",
       "answer": "Zahlen, bitte!"
     }
   ],
@@ -123,15 +123,17 @@
   "writing": "Write 3 short sentences about what you want to order in a German café using 'Ich möchte...'.",
   "model": "Ich möchte einen Kaffee. Ich möchte ein Wasser. Ich möchte einen Kuchen, bitte.",
   "checkpoint": "Can you order a drink and ask for the bill in a German café using 'möchten'?",
-  "vocabQuiz": {
-    "question": "What does 'kosten' mean?",
-    "options": [
-      "to cost",
-      "to come",
-      "to live"
-    ],
-    "answer": "to cost"
-  },
+  "vocabQuiz": [
+    {
+      "word": "What does 'kosten' mean?",
+      "options": [
+        "to cost",
+        "to come",
+        "to live"
+      ],
+      "answer": "to cost"
+    }
+  ],
   "comprehension": {
     "question": "What does Anna order in the reading text?",
     "options": [
@@ -141,18 +143,26 @@
     ],
     "answer": "Kaffee und Kuchen"
   },
-  "trueFalse": {
-    "statement": "You use 'möchten' to express what you would like to have.",
-    "answer": true
-  },
+  "trueFalse": [
+    {
+      "statement": "You use 'möchten' to express what you would like to have.",
+      "answer": true
+    }
+  ],
   "review": {
-    "question": "Review from Day 1: Fill in the blank - Ich _____ in München.",
-    "options": [
-      "wohne",
-      "heiße",
-      "bin"
-    ],
-    "answer": "wohne"
+    "title": "Review",
+    "instructions": "",
+    "quiz": [
+      {
+        "question": "Review from Day 1: Fill in the blank - Ich _____ in München.",
+        "options": [
+          "wohne",
+          "heiße",
+          "bin"
+        ],
+        "answer": "wohne"
+      }
+    ]
   },
   "id": 2
 }

@@ -1,19 +1,43 @@
 {
-  "checkpoint": "Can you talk about the weather? Can you say what you wear with 'tragen'?",
-  "comprehension": {
-    "answer": "Kaffee",
-    "options": [
-      "Wasser",
-      "Kaffee",
-      "Tee"
-    ],
-    "question": "What does Anna's mother drink in the reading text?"
-  },
-  "culture": {
-    "body": "The weather in Germany changes a lot. People often talk about the weather: 'Wie ist das Wetter heute?' In winter it is cold and it rains a lot. In summer the sun is warm. Germans always have a jacket at home.",
-    "title": "Wetter in Deutschland"
-  },
+  "level": "A1.1",
+  "title": "Tag 12: Wetter & Kleidung",
+  "subtitle": "Weather and Clothes",
   "description": "Today, we talk about the weather: sun, rain, warm and cold. You will learn the verb 'tragen' (to wear) and review the present tense.",
+  "focus": "weather phrases, present tense review, tragen",
+  "objectives": [
+    "Talk about the weather: sun, rain, warm and cold",
+    "Use weather phrases like 'Es ist kalt' and 'Es regnet'",
+    "Conjugate the verb 'tragen' in the present tense",
+    "Say what you wear today",
+    "Review the present tense of 'sein' and 'haben'"
+  ],
+  "vocabulary": [
+    [
+      "die Sonne",
+      "the sun (الشمس)",
+      "Die Sonne ist warm."
+    ],
+    [
+      "der Regen",
+      "the rain (المطر)",
+      "Der Regen ist kalt."
+    ],
+    [
+      "kalt",
+      "cold (بارد)",
+      "Es ist heute kalt."
+    ],
+    [
+      "warm",
+      "warm (دافئ)",
+      "Es ist heute warm."
+    ],
+    [
+      "tragen",
+      "to wear (يرتدي)",
+      "Ich trage eine Jacke."
+    ]
+  ],
   "dialogues": [
     {
       "body": "Lukas: Hallo, Sarah! Wie ist das Wetter?\nSarah: Es ist kalt. Der Regen ist da.\nLukas: Oh nein! Ich trage eine Jacke.",
@@ -36,7 +60,14 @@
       "title": "Zu Hause"
     }
   ],
-  "focus": "weather phrases, present tense review, tragen",
+  "reading": {
+    "text": "Hallo! Ich heiße Anna. Heute ist die Sonne warm. Ich bin im Park. Meine Mutter ist auch da. Sie trägt ein Kleid. Mein Vater trägt ein T-Shirt. Wir trinken Wasser. Der Kaffee ist für meine Mutter. Es ist ein schöner Tag.",
+    "title": "Ein Tag im Park"
+  },
+  "culture": {
+    "body": "The weather in Germany changes a lot. People often talk about the weather: 'Wie ist das Wetter heute?' In winter it is cold and it rains a lot. In summer the sun is warm. Germans always have a jacket at home.",
+    "title": "Wetter in Deutschland"
+  },
   "grammar": {
     "body": "1. Weather phrases: Es ist kalt. Es ist warm. Es regnet. Die Sonne scheint.\n2. 'tragen' (to wear): ich trage, du trägst, er/sie trägt, wir tragen, ihr tragt, sie/Sie tragen. Example: Ich trage eine Jacke. Du trägst ein T-Shirt.",
     "quizzes": [
@@ -70,8 +101,16 @@
     ],
     "title": "The Verb 'tragen' and Weather Phrases"
   },
-  "id": 12,
-  "level": "A1.1",
+  "translations": [
+    {
+      "answer": "Es ist heute kalt.",
+      "question": "It is cold today."
+    },
+    {
+      "answer": "Ich trage eine Jacke.",
+      "question": "I wear a jacket."
+    }
+  ],
   "listening": {
     "quiz": {
       "answer": "warm and sun",
@@ -89,18 +128,48 @@
     ],
     "title": "Listening: The Weather"
   },
+  "writing": "Write three sentences about today. Use 'Es ist...', 'Die Sonne...' and 'Ich trage...'.",
   "model": "Es ist heute warm. Die Sonne ist da. Ich trage ein T-Shirt.",
-  "objectives": [
-    "Talk about the weather: sun, rain, warm and cold",
-    "Use weather phrases like 'Es ist kalt' and 'Es regnet'",
-    "Conjugate the verb 'tragen' in the present tense",
-    "Say what you wear today",
-    "Review the present tense of 'sein' and 'haben'"
+  "checkpoint": "Can you talk about the weather? Can you say what you wear with 'tragen'?",
+  "vocabQuiz": [
+    {
+      "answer": "the sun",
+      "options": [
+        "the rain",
+        "the sun",
+        "the house"
+      ],
+      "word": "die Sonne"
+    },
+    {
+      "answer": "to wear",
+      "options": [
+        "to drink",
+        "to sleep",
+        "to wear"
+      ],
+      "word": "tragen"
+    }
   ],
-  "reading": {
-    "text": "Hallo! Ich heiße Anna. Heute ist die Sonne warm. Ich bin im Park. Meine Mutter ist auch da. Sie trägt ein Kleid. Mein Vater trägt ein T-Shirt. Wir trinken Wasser. Der Kaffee ist für meine Mutter. Es ist ein schöner Tag.",
-    "title": "Ein Tag im Park"
+  "comprehension": {
+    "answer": "Kaffee",
+    "options": [
+      "Wasser",
+      "Kaffee",
+      "Tee"
+    ],
+    "question": "What does Anna's mother drink in the reading text?"
   },
+  "trueFalse": [
+    {
+      "answer": true,
+      "statement": "'Es regnet' means 'It is raining'."
+    },
+    {
+      "answer": false,
+      "statement": "'Der Regen' means 'the sun'."
+    }
+  ],
   "review": {
     "instructions": "Choose the correct word. Old words are here too: Mutter, Kaffee, Haus.",
     "quiz": [
@@ -134,74 +203,5 @@
     ],
     "title": "Weather and Present Tense Review"
   },
-  "subtitle": "Weather and Clothes",
-  "title": "Tag 12: Wetter & Kleidung",
-  "translations": [
-    {
-      "answer": "Es ist heute kalt.",
-      "question": "It is cold today."
-    },
-    {
-      "answer": "Ich trage eine Jacke.",
-      "question": "I wear a jacket."
-    }
-  ],
-  "trueFalse": [
-    {
-      "answer": true,
-      "statement": "'Es regnet' means 'It is raining'."
-    },
-    {
-      "answer": false,
-      "statement": "'Der Regen' means 'the sun'."
-    }
-  ],
-  "vocabQuiz": [
-    {
-      "answer": "the sun",
-      "options": [
-        "the rain",
-        "the sun",
-        "the house"
-      ],
-      "word": "die Sonne"
-    },
-    {
-      "answer": "to wear",
-      "options": [
-        "to drink",
-        "to sleep",
-        "to wear"
-      ],
-      "word": "tragen"
-    }
-  ],
-  "vocabulary": [
-    [
-      "die Sonne",
-      "the sun (الشمس)",
-      "Die Sonne ist warm."
-    ],
-    [
-      "der Regen",
-      "the rain (المطر)",
-      "Der Regen ist kalt."
-    ],
-    [
-      "kalt",
-      "cold (بارد)",
-      "Es ist heute kalt."
-    ],
-    [
-      "warm",
-      "warm (دافئ)",
-      "Es ist heute warm."
-    ],
-    [
-      "tragen",
-      "to wear (يرتدي)",
-      "Ich trage eine Jacke."
-    ]
-  ],
-  "writing": "Write three sentences about today. Use 'Es ist...', 'Die Sonne...' and 'Ich trage...'."
+  "id": 12
 }

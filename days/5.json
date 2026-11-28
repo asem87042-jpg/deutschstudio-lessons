@@ -94,17 +94,19 @@
   },
   "translations": [
     {
-      "german": "Gehen Sie links.",
-      "english": "Go left."
+      "question": "Gehen Sie links.",
+      "answer": "Go left."
     },
     {
-      "german": "Wo ist die Haltestelle?",
-      "english": "Where is the stop?"
+      "question": "Wo ist die Haltestelle?",
+      "answer": "Where is the stop?"
     }
   ],
   "listening": {
     "title": "Finding the Train",
-    "steps": "Listen for the direction word (links, rechts, or geradeaus).",
+    "steps": [
+      "Listen for the direction word (links, rechts, or geradeaus)."
+    ],
     "script": "Entschuldigung! Wo ist die U-Bahn? - Gehen Sie bitte rechts. Dort ist die Haltestelle.",
     "quiz": {
       "question": "Which direction did the person say?",
@@ -151,23 +153,22 @@
   "trueFalse": [
     {
       "statement": "'Gehen Sie' is the formal imperative.",
-      "isTrue": true
+      "answer": true
     },
     {
       "statement": "'Nach' is used for the word 'Bahnhof'.",
-      "isTrue": false
+      "answer": false
     }
   ],
   "review": {
-    "points": [
-      "Recycled: 'sein' (Wo ist...?)",
-      "Recycled: 'wohnen' (Ich wohne in...)",
-      "Recycled: 'heißen' (Wie heißen Sie?)"
-    ],
-    "quiz": {
-      "question": "Translate: 'Where is the subway?'",
-      "answer": "Wo ist die U-Bahn?"
-    }
+    "title": "Review",
+    "instructions": "Recycled: 'sein' (Wo ist...?) Recycled: 'wohnen' (Ich wohne in...) Recycled: 'heißen' (Wie heißen Sie?)",
+    "quiz": [
+      {
+        "question": "Translate: 'Where is the subway?'",
+        "answer": "Wo ist die U-Bahn?"
+      }
+    ]
   },
   "id": 5
 }
