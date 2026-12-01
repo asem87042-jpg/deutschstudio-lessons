@@ -5,9 +5,9 @@
       "id": 1,
       "date": "",
       "level": "A1.1",
-      "title": "Begrüßung & sein",
+      "title": "Tag 1: Begrüßung & sein",
       "file": "days/1.json",
-      "sha256": "f59b305649709d96e8694ff26e89b80fa767b0be18ba22a1d9bdc2f9cef62de3"
+      "sha256": "8ec1d444d8fbdeaa4694664546a910428411297e8e00bc7ffa6a42a25cfbaeff"
     },
     {
       "id": 2,
@@ -23,7 +23,7 @@
       "level": "A1.1",
       "title": "Tag 3: Zahlen, Preise & Supermarkt",
       "file": "days/3.json",
-      "sha256": "f6289c3d9b27d0365780270dda36e17ec756437be6afcdb8cdb8aa265bf263ff"
+      "sha256": "bc16540c7730d12a05b315cd80e94e36307862682d9257af28a04d0452cb2a46"
     },
     {
       "id": 4,
@@ -39,7 +39,7 @@
       "level": "A1.1",
       "title": "Tag 5: Wegbeschreibung & U-Bahn",
       "file": "days/5.json",
-      "sha256": "5d868e327930d79b6ca82766259a958ab48f98a2fabada1831617a02f67e81aa"
+      "sha256": "6f34542a732a1b8b9e1022b04afa6a881eed8cdb9182191dd9679a04fc71dff7"
     },
     {
       "id": 6,
@@ -111,7 +111,7 @@
       "level": "A1.1",
       "title": "Tag 14: Verabredungen & Wiederholung",
       "file": "days/14.json",
-      "sha256": "33f27d71d8fea64cb0640ed9be7dfd3f3a4542a020ec45b341e784558e408957"
+      "sha256": "a1b0db952b2fc2e757d982dd5ffb10724a3af7d7c956fc196ca3551c3b84c667"
     }
   ]
 }

@@ -9,11 +9,11 @@ Objectives:
   - Review basic verbs (sein, heißen, wohnen)
 
 Vocabulary:
-  - der Supermarkt | the supermarket / البقالة أو السوبرماركت | Der Supermarkt ist groß.
-  - das Obst | the fruit / الفواكه | Das Obst ist frisch.
-  - der Euro | the Euro (currency) / يورو | Das kostet zwei Euro.
-  - teuer | expensive / غالي | Der Apfel ist teuer.
-  - günstig | cheap / رخيص | Die Banane ist günstig.
+  - der Supermarkt | the supermarket (السوبرماركت) | Der Supermarkt ist groß.
+  - das Obst | the fruit (الفواكه) | Das Obst ist frisch.
+  - der Euro | the Euro (يورو) | Das kostet zwei Euro.
+  - teuer | expensive (غالي) | Der Apfel ist teuer.
+  - günstig | cheap (رخيص) | Die Banane ist günstig.
 
 Dialogues:
   - Im Supermarkt: Kunde: Entschuldigung, was kostet das Obst?

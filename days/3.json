@@ -14,27 +14,27 @@
   "vocabulary": [
     [
       "der Supermarkt",
-      "the supermarket / البقالة أو السوبرماركت",
+      "the supermarket (السوبرماركت)",
       "Der Supermarkt ist groß."
     ],
     [
       "das Obst",
-      "the fruit / الفواكه",
+      "the fruit (الفواكه)",
       "Das Obst ist frisch."
     ],
     [
       "der Euro",
-      "the Euro (currency) / يورو",
+      "the Euro (يورو)",
       "Das kostet zwei Euro."
     ],
     [
       "teuer",
-      "expensive / غالي",
+      "expensive (غالي)",
       "Der Apfel ist teuer."
     ],
     [
       "günstig",
-      "cheap / رخيص",
+      "cheap (رخيص)",
       "Die Banane ist günstig."
     ]
   ],
@@ -62,7 +62,7 @@
   ],
   "reading": {
     "title": "Einkauf in Berlin",
-    "text": "Anna ist in Berlin. Sie wohnt in Mitte und heißt Anna. Sie ist im Supermarkt. Der Supermarkt ist modern. Anna kauft Obst. Das Obst ist frisch und günstig. Ein Apfel kostet null Komma fünfzig Euro. Anna ist glücklich."
+    "text": "Anna ist in Berlin. Sie wohnt in Mitte und heißt Anna. Sie ist im Supermarkt. Der Supermarkt ist modern. Anna kauft Obst. Das Obst ist frisch und günstig. Ein Apfel kostet fünfzig Cent. Anna ist glücklich."
   },
   "culture": {
     "title": "Supermarkets in Germany",

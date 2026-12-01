@@ -61,7 +61,7 @@
     }
   ],
   "reading": {
-    "title": "Ein Tag in Berlin",
+    "title": "Sarah sucht die U-Bahn",
     "text": "Das ist Sarah. Sie wohnt in Berlin. Sarah sucht die U-Bahn. Sie fragt einen Mann: 'Wo ist die Haltestelle?' Der Mann sagt: 'Gehen Sie geradeaus und dann links.' Sarah dankt ihm. Berlin ist groß, aber die U-Bahn ist sehr gut. Sie fährt nach Hause."
   },
   "culture": {
@@ -106,14 +106,14 @@
   },
   "translations": [
     {
-      "question": "Gehen Sie links.",
+      "question": "Go left.",
       "questionAr": "امشِ شمال (لليسار) — بصيغة الاحترام.",
-      "answer": "Go left."
+      "answer": "Gehen Sie links."
     },
     {
-      "question": "Wo ist die Haltestelle?",
+      "question": "Where is the stop?",
       "questionAr": "فين المحطة؟",
-      "answer": "Where is the stop?"
+      "answer": "Wo ist die Haltestelle?"
     }
   ],
   "listening": {

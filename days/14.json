@@ -14,12 +14,12 @@
   "vocabulary": [
     [
       "heute",
-      "today (اليوم)",
+      "today (النهارده)",
       "Heute ist Montag."
     ],
     [
       "morgen",
-      "tomorrow (غدًا)",
+      "tomorrow (بكرة)",
       "Morgen ist Dienstag."
     ],
     [
@@ -166,8 +166,8 @@
         "the week"
       ],
       "optionsAr": [
-        "اليوم",
-        "غدًا",
+        "النهارده",
+        "بكرة",
         "الأسبوع"
       ],
       "answer": "tomorrow"
