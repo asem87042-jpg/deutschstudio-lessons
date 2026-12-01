@@ -19,7 +19,7 @@ if set(entries) != {int(p.stem) for p in days}:
 
 def norm_title(t): return re.sub(r"\s+", " ", re.sub(r"^tag\s+\d+\s*:\s*", "", t.strip().lower()))
 
-titles, taught = {}, []
+titles, taught, reading_titles = {}, [], {}
 CANON_KEYS = ["level","title","subtitle","description","focus","objectives","vocabulary","dialogues",
               "reading","culture","grammar","translations","listening","writing","model","checkpoint",
               "vocabQuiz","comprehension","trueFalse","review","id"]
@@ -74,6 +74,35 @@ for p in days:
         elif isinstance(obj, list):
             for i, v in enumerate(obj): check_ar(v, f"{where}[{i}]")
     check_ar(d, "day")
+    # --- Audit 2026-12-01: extra rules for error classes the checks above miss ---
+    def check_all_quizzes(obj, where):
+        # Any quiz-shaped dict anywhere (not just the sections listed above):
+        # its answer must be one of its options, options unique and non-empty.
+        if isinstance(obj, dict):
+            if isinstance(obj.get("options"), list) and "answer" in obj:
+                opts = obj["options"]
+                if not opts or any(not isinstance(x, str) or not x.strip() for x in opts):
+                    problems.append(f"day {n}: empty option ({where})")
+                if len(set(opts)) != len(opts):
+                    problems.append(f"day {n}: duplicate options ({where})")
+                if obj["answer"] not in opts:
+                    problems.append(f"day {n}: answer not in options ({where})")
+            for k, v in obj.items(): check_all_quizzes(v, f"{where}.{k}")
+        elif isinstance(obj, list):
+            for i, v in enumerate(obj): check_all_quizzes(v, f"{where}[{i}]")
+    check_all_quizzes(d, "day")
+    for i, t in enumerate(d["trueFalse"]):
+        if not isinstance(t, dict) or not isinstance(t.get("answer"), bool):
+            problems.append(f"day {n}: trueFalse[{i}] answer is not a boolean")
+        elif not str(t.get("statement", "")).strip() or not str(t.get("statementAr", "")).strip():
+            problems.append(f"day {n}: trueFalse[{i}] missing statement/statementAr")
+    for i, v in enumerate(d["vocabulary"]):
+        if not re.search(r"\(.+\)\s*$", str(v[1])):
+            problems.append(f"day {n}: vocabulary[{i}] gloss not in 'english (arabic)' format: {v[1]!r}")
+    rt = d["reading"]["title"]
+    if rt in reading_titles:
+        problems.append(f"day {n}: reading title duplicates day {reading_titles[rt]}: {rt!r}")
+    reading_titles[rt] = n
 print(f"checked {len(days)} days, {len(taught)} target words, manifest v{man['version']}")
 if problems:
     print("PROBLEMS:"); [print(" -", x) for x in problems]; sys.exit(1)
