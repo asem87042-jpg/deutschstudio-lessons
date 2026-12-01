@@ -101,6 +101,21 @@
           "heiße (لـ أنا)"
         ],
         "answer": "heißen"
+      },
+      {
+        "question": "Wir ___ (sein) in der Schule.",
+        "questionAr": "كمّل الفراغ: Wir ___ (sein) in der Schule.",
+        "options": [
+          "bin",
+          "seid",
+          "sind"
+        ],
+        "optionsAr": [
+          "bin (لـ أنا)",
+          "seid (لـ أنتم)",
+          "sind (لـ نحن)"
+        ],
+        "answer": "sind"
       }
     ]
   },
@@ -114,6 +129,11 @@
       "question": "The man is here.",
       "questionAr": "الرجل موجود هنا.",
       "answer": "Der Mann ist hier."
+    },
+    {
+      "question": "Who are you? (informal)",
+      "questionAr": "من أنت؟ (بصيغة غير رسمية)",
+      "answer": "Wer bist du?"
     }
   ],
   "listening": {
@@ -123,21 +143,53 @@
       "Identify if they use 'du' or 'Sie'."
     ],
     "script": "Guten Tag. Ich bin Herr Maier. Ich wohne in Hamburg. Und wer sind Sie?",
-    "quiz": {
-      "question": "Where does Herr Maier live?",
-      "questionAr": "السيد ماير ساكن فين؟",
-      "options": [
-        "Berlin",
-        "Hamburg",
-        "München"
-      ],
-      "optionsAr": [
-        "Berlin (برلين)",
-        "Hamburg (هامبورج)",
-        "München (ميونخ)"
-      ],
-      "answer": "Hamburg"
-    }
+    "quiz": [
+      {
+        "question": "Where does Herr Maier live?",
+        "questionAr": "السيد ماير ساكن فين؟",
+        "options": [
+          "Berlin",
+          "Hamburg",
+          "München"
+        ],
+        "optionsAr": [
+          "Berlin (برلين)",
+          "Hamburg (هامبورج)",
+          "München (ميونخ)"
+        ],
+        "answer": "Hamburg"
+      },
+      {
+        "question": "How does Herr Maier greet the listener?",
+        "questionAr": "كيف يُحيّي السيد ماير المستمع؟",
+        "options": [
+          "Hallo",
+          "Guten Tag",
+          "Auf Wiedersehen"
+        ],
+        "optionsAr": [
+          "Hallo (أهلًا)",
+          "Guten Tag (نهار سعيد)",
+          "Auf Wiedersehen (إلى اللقاء)"
+        ],
+        "answer": "Guten Tag"
+      },
+      {
+        "question": "What is the speaker's name in the audio?",
+        "questionAr": "ما اسم المتحدث في المقطع الصوتي؟",
+        "options": [
+          "Herr Maier",
+          "Herr Müller",
+          "Herr Weber"
+        ],
+        "optionsAr": [
+          "Herr Maier (السيد ماير)",
+          "Herr Müller (السيد مولر)",
+          "Herr Weber (السيد فيبر)"
+        ],
+        "answer": "Herr Maier"
+      }
+    ]
   },
   "writing": "Introduce yourself in three sentences. Use 'Ich bin...', 'Ich heiße...', and 'Ich wohne in...'.",
   "model": "Ich bin Ahmed. Ich heiße Ahmed Al-Farsi. Ich wohne in Berlin.",
@@ -206,21 +258,53 @@
       "answer": "die Frau"
     }
   ],
-  "comprehension": {
-    "question": "Where is Frau Bauer from in the reading text?",
-    "questionAr": "السيدة باور أصلها منين في نص القراءة؟",
-    "options": [
-      "München",
-      "Berlin",
-      "Hamburg"
-    ],
-    "optionsAr": [
-      "München (ميونخ)",
-      "Berlin (برلين)",
-      "Hamburg (هامبورج)"
-    ],
-    "answer": "Berlin"
-  },
+  "comprehension": [
+    {
+      "question": "Where is Frau Bauer from in the reading text?",
+      "questionAr": "السيدة باور أصلها منين في نص القراءة؟",
+      "options": [
+        "München",
+        "Berlin",
+        "Hamburg"
+      ],
+      "optionsAr": [
+        "München (ميونخ)",
+        "Berlin (برلين)",
+        "Hamburg (هامبورج)"
+      ],
+      "answer": "Berlin"
+    },
+    {
+      "question": "Where does Tim live in the reading text?",
+      "questionAr": "أين يسكن تيم في نص القراءة؟",
+      "options": [
+        "Berlin",
+        "München",
+        "Hamburg"
+      ],
+      "optionsAr": [
+        "Berlin (برلين)",
+        "München (ميونخ)",
+        "Hamburg (هامبورج)"
+      ],
+      "answer": "München"
+    },
+    {
+      "question": "Who is Frau Bauer in the reading text?",
+      "questionAr": "من هي السيدة باور في نص القراءة؟",
+      "options": [
+        "Tim's teacher",
+        "Tim's mother",
+        "Tim's friend"
+      ],
+      "optionsAr": [
+        "معلمة تيم",
+        "والدة تيم",
+        "صديقة تيم"
+      ],
+      "answer": "Tim's teacher"
+    }
+  ],
   "trueFalse": [
     {
       "statement": "'Sie' is for friends.",
@@ -230,6 +314,11 @@
     {
       "statement": "'Ich bin' means 'I am'.",
       "statementAr": "«Ich bin» معناها «أنا».",
+      "answer": true
+    },
+    {
+      "statement": "In the reading text, Tim is 20 years old and lives in München.",
+      "statementAr": "في نص القراءة، تيم عمره 20 سنة ويسكن في ميونخ.",
       "answer": true
     }
   ],

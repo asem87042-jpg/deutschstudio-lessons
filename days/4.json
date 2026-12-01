@@ -101,6 +101,21 @@
           "Wo wohnst du? (إنت ساكن فين؟)"
         ],
         "answer": "Wie spät ist es?"
+      },
+      {
+        "question": "Where does the prefix 'auf' go in 'Ich stehe um 7 Uhr ___'?",
+        "questionAr": "أين توضع البادئة «auf» في جملة «Ich stehe um 7 Uhr ___»؟",
+        "options": [
+          "At the end of the sentence",
+          "Before 'Ich'",
+          "Between 'um' and '7'"
+        ],
+        "optionsAr": [
+          "في نهاية الجملة",
+          "قبل «Ich»",
+          "بين «um» و«7»"
+        ],
+        "answer": "At the end of the sentence"
       }
     ]
   },
@@ -114,6 +129,11 @@
       "question": "I work in Berlin.",
       "questionAr": "أنا بشتغل في برلين.",
       "answer": "Ich arbeite in Berlin."
+    },
+    {
+      "question": "I get up at 7 o'clock.",
+      "questionAr": "أستيقظ الساعة السابعة.",
+      "answer": "Ich stehe um 7 Uhr auf."
     }
   ],
   "listening": {
@@ -124,21 +144,53 @@
       "Note the city where Lukas lives."
     ],
     "script": "Hallo. Ich bin Lukas. Ich wohne in Berlin. Ich stehe um sieben Uhr auf. Ich arbeite um neun Uhr.",
-    "quiz": {
-      "question": "When does Lukas get up?",
-      "questionAr": "لوكاس بيصحى إمتى؟",
-      "options": [
-        "7 Uhr",
-        "9 Uhr",
-        "10 Uhr"
-      ],
-      "optionsAr": [
-        "7 Uhr (الساعة 7)",
-        "9 Uhr (الساعة 9)",
-        "10 Uhr (الساعة 10)"
-      ],
-      "answer": "7 Uhr"
-    }
+    "quiz": [
+      {
+        "question": "When does Lukas get up?",
+        "questionAr": "لوكاس بيصحى إمتى؟",
+        "options": [
+          "7 Uhr",
+          "9 Uhr",
+          "10 Uhr"
+        ],
+        "optionsAr": [
+          "7 Uhr (الساعة 7)",
+          "9 Uhr (الساعة 9)",
+          "10 Uhr (الساعة 10)"
+        ],
+        "answer": "7 Uhr"
+      },
+      {
+        "question": "When does Lukas start working in the audio?",
+        "questionAr": "متى يعمل لوكاس في المقطع الصوتي؟",
+        "options": [
+          "7 Uhr",
+          "8 Uhr",
+          "9 Uhr"
+        ],
+        "optionsAr": [
+          "7 Uhr (الساعة 7)",
+          "8 Uhr (الساعة 8)",
+          "9 Uhr (الساعة 9)"
+        ],
+        "answer": "9 Uhr"
+      },
+      {
+        "question": "Where does Lukas live according to the audio?",
+        "questionAr": "أين يسكن لوكاس حسب المقطع الصوتي؟",
+        "options": [
+          "Berlin",
+          "Frankfurt",
+          "München"
+        ],
+        "optionsAr": [
+          "Berlin (برلين)",
+          "Frankfurt (فرانكفورت)",
+          "München (ميونخ)"
+        ],
+        "answer": "Berlin"
+      }
+    ]
   },
   "writing": "Write 3 simple sentences about your day. Use: Ich stehe um... auf, Ich arbeite um..., Ich schlafe um...",
   "model": "Ich stehe um 8 Uhr auf. Ich arbeite um 9 Uhr. Ich gehe um 23 Uhr schlafen.",
@@ -190,21 +242,53 @@
       "answer": "to have breakfast"
     }
   ],
-  "comprehension": {
-    "question": "In the reading text, what is Lukas's job?",
-    "questionAr": "في نص القراءة، شغل لوكاس إيه؟",
-    "options": [
-      "He is a student.",
-      "He is a teacher (Lehrer).",
-      "He is a waiter."
-    ],
-    "optionsAr": [
-      "هو طالب.",
-      "هو معلم (Lehrer).",
-      "هو نادل (جرسون)."
-    ],
-    "answer": "He is a teacher (Lehrer)."
-  },
+  "comprehension": [
+    {
+      "question": "In the reading text, what is Lukas's job?",
+      "questionAr": "في نص القراءة، شغل لوكاس إيه؟",
+      "options": [
+        "He is a student.",
+        "He is a teacher (Lehrer).",
+        "He is a waiter."
+      ],
+      "optionsAr": [
+        "هو طالب.",
+        "هو معلم (Lehrer).",
+        "هو نادل (جرسون)."
+      ],
+      "answer": "He is a teacher (Lehrer)."
+    },
+    {
+      "question": "What does Lukas drink at breakfast in the reading text?",
+      "questionAr": "ماذا يشرب لوكاس عند الفطور في نص القراءة؟",
+      "options": [
+        "Wasser",
+        "Kaffee",
+        "Tee"
+      ],
+      "optionsAr": [
+        "Wasser (ماء)",
+        "Kaffee (قهوة)",
+        "Tee (شاي)"
+      ],
+      "answer": "Wasser"
+    },
+    {
+      "question": "When does Lukas go to sleep in the reading text?",
+      "questionAr": "متى يذهب لوكاس للنوم في نص القراءة؟",
+      "options": [
+        "Um 7 Uhr",
+        "Um 9 Uhr",
+        "Um 22 Uhr"
+      ],
+      "optionsAr": [
+        "Um 7 Uhr (الساعة 7)",
+        "Um 9 Uhr (الساعة 9)",
+        "Um 22 Uhr (الساعة 22)"
+      ],
+      "answer": "Um 22 Uhr"
+    }
+  ],
   "trueFalse": [
     {
       "statement": "'Aufstehen' is a separable verb.",

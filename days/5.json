@@ -101,6 +101,21 @@
           "in Hause (صياغة غلط)"
         ],
         "answer": "nach Hause"
+      },
+      {
+        "question": "How do you say 'Go left!' informally to a friend (du)?",
+        "questionAr": "كيف تقول «اذهب يسارًا!» لصديق (بصيغة غير رسمية du)؟",
+        "options": [
+          "Geh links!",
+          "Gehen Sie links!",
+          "Gehst du links!"
+        ],
+        "optionsAr": [
+          "Geh links! (اذهب يسارًا — لصديق)",
+          "Gehen Sie links! (اذهب يسارًا — بصيغة الاحترام)",
+          "Gehst du links! (صياغة سؤال ليست أمرًا)"
+        ],
+        "answer": "Geh links!"
       }
     ]
   },
@@ -114,6 +129,11 @@
       "question": "Where is the stop?",
       "questionAr": "فين المحطة؟",
       "answer": "Wo ist die Haltestelle?"
+    },
+    {
+      "question": "Go straight ahead.",
+      "questionAr": "امشِ للأمام مباشرة — بصيغة الاحترام.",
+      "answer": "Gehen Sie geradeaus."
     }
   ],
   "listening": {
@@ -122,21 +142,53 @@
       "Listen for the direction word (links, rechts, or geradeaus)."
     ],
     "script": "Entschuldigung! Wo ist die U-Bahn? - Gehen Sie bitte rechts. Dort ist die Haltestelle.",
-    "quiz": {
-      "question": "Which direction did the person say?",
-      "questionAr": "الشخص قال أنو اتجاه؟",
-      "options": [
-        "Left",
-        "Right",
-        "Straight"
-      ],
-      "optionsAr": [
-        "يسار",
-        "يمين",
-        "للأمام مباشرة"
-      ],
-      "answer": "Right"
-    }
+    "quiz": [
+      {
+        "question": "Which direction did the person say?",
+        "questionAr": "الشخص قال أنو اتجاه؟",
+        "options": [
+          "Left",
+          "Right",
+          "Straight"
+        ],
+        "optionsAr": [
+          "يسار",
+          "يمين",
+          "للأمام مباشرة"
+        ],
+        "answer": "Right"
+      },
+      {
+        "question": "What is the first speaker looking for in the audio?",
+        "questionAr": "عمّ يبحث المتحدث الأول في المقطع الصوتي؟",
+        "options": [
+          "Die U-Bahn",
+          "Der Supermarkt",
+          "Das Café"
+        ],
+        "optionsAr": [
+          "Die U-Bahn (المترو)",
+          "Der Supermarkt (السوبرماركت)",
+          "Das Café (المقهى)"
+        ],
+        "answer": "Die U-Bahn"
+      },
+      {
+        "question": "What does the second speaker say is over there ('Dort')?",
+        "questionAr": "ماذا يقول المتحدث الثاني إنه موجود هناك («Dort»)؟",
+        "options": [
+          "Die Haltestelle",
+          "Das Haus",
+          "Die Schule"
+        ],
+        "optionsAr": [
+          "Die Haltestelle (المحطة)",
+          "Das Haus (البيت)",
+          "Die Schule (المدرسة)"
+        ],
+        "answer": "Die Haltestelle"
+      }
+    ]
   },
   "writing": "Write two sentences telling a tourist to go straight and then left.",
   "model": "Gehen Sie geradeaus. Dann gehen Sie links.",
@@ -169,25 +221,71 @@
         "التاكسي"
       ],
       "answer": "subway"
+    },
+    {
+      "word": "links",
+      "options": [
+        "left",
+        "right",
+        "straight ahead"
+      ],
+      "optionsAr": [
+        "يسار",
+        "يمين",
+        "للأمام مباشرة"
+      ],
+      "answer": "left"
     }
   ],
-  "comprehension": {
-    "question": "What is Sarah looking for?",
-    "questionAr": "ما الذي تبحث عنه سارة؟",
-    "options": [
-      "The U-Bahn station",
-      "A café",
-      "Her office",
-      "A bookshop"
-    ],
-    "optionsAr": [
-      "محطة المترو",
-      "مقهى",
-      "مكتبها",
-      "مكتبة لبيع الكتب"
-    ],
-    "answer": "The U-Bahn station"
-  },
+  "comprehension": [
+    {
+      "question": "What is Sarah looking for?",
+      "questionAr": "ما الذي تبحث عنه سارة؟",
+      "options": [
+        "The U-Bahn station",
+        "A café",
+        "Her office",
+        "A bookshop"
+      ],
+      "optionsAr": [
+        "محطة المترو",
+        "مقهى",
+        "مكتبها",
+        "مكتبة لبيع الكتب"
+      ],
+      "answer": "The U-Bahn station"
+    },
+    {
+      "question": "What directions does the man give Sarah in the reading text?",
+      "questionAr": "ما الاتجاهات التي يعطيها الرجل لسارة في نص القراءة؟",
+      "options": [
+        "Go straight ahead and then left",
+        "Go right and then left",
+        "Go left and then straight ahead"
+      ],
+      "optionsAr": [
+        "امشِ للأمام مباشرة ثم يسارًا",
+        "امشِ يمينًا ثم يسارًا",
+        "امشِ يسارًا ثم للأمام مباشرة"
+      ],
+      "answer": "Go straight ahead and then left"
+    },
+    {
+      "question": "Where is Sarah going by U-Bahn at the end of the reading text?",
+      "questionAr": "إلى أين تذهب سارة بالمترو في نهاية نص القراءة؟",
+      "options": [
+        "Home",
+        "To the supermarket",
+        "To school"
+      ],
+      "optionsAr": [
+        "إلى البيت",
+        "إلى السوبرماركت",
+        "إلى المدرسة"
+      ],
+      "answer": "Home"
+    }
+  ],
   "trueFalse": [
     {
       "statement": "'Gehen Sie' is the formal imperative.",
@@ -198,6 +296,11 @@
       "statement": "'Nach' is used for the word 'Bahnhof'.",
       "statementAr": "«nach» بتتستخدم مع كلمة «Bahnhof».",
       "answer": false
+    },
+    {
+      "statement": "In the reading text, Sarah lives in Berlin.",
+      "statementAr": "في نص القراءة، سارة تسكن في برلين.",
+      "answer": true
     }
   ],
   "review": {
@@ -208,6 +311,16 @@
         "question": "Translate: 'Where is the subway?'",
         "questionAr": "ترجم للألمانية: «فين المترو؟»",
         "answer": "Wo ist die U-Bahn?"
+      },
+      {
+        "question": "Translate: 'Here is the stop.'",
+        "questionAr": "ترجم للألمانية: «هنا المحطة.»",
+        "answer": "Hier ist die Haltestelle."
+      },
+      {
+        "question": "Translate: 'I am going home.' (by transport)",
+        "questionAr": "ترجم للألمانية: «أنا ذاهب إلى البيت بالمواصلات.»",
+        "answer": "Ich fahre nach Hause."
       }
     ]
   },

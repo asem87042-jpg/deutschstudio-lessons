@@ -101,6 +101,21 @@
           "meines Mutter (أمي — بـ meines)"
         ],
         "answer": "meine Mutter"
+      },
+      {
+        "question": "Conjugate: Du ___ eine Wohnung.",
+        "questionAr": "صرّف الفعل: Du ___ eine Wohnung.",
+        "options": [
+          "habe",
+          "hast",
+          "hat"
+        ],
+        "optionsAr": [
+          "habe (لـ ich)",
+          "hast (لـ du)",
+          "hat (لـ er/sie/es)"
+        ],
+        "answer": "hast"
       }
     ]
   },
@@ -114,6 +129,11 @@
       "question": "Do you have an apartment?",
       "questionAr": "عندك شقة؟",
       "answer": "Hast du eine Wohnung?"
+    },
+    {
+      "question": "I have a house.",
+      "questionAr": "لديّ بيت.",
+      "answer": "Ich habe ein Haus."
     }
   ],
   "listening": {
@@ -124,21 +144,53 @@
       "Notice the use of 'mein' and 'meine'."
     ],
     "script": "Lukas: Das ist meine Mutter, Helga. Und das ist mein Vater, Thomas. Sie wohnen in Berlin. Ich wohne in Frankfurt. Ich habe eine Wohnung. Die Wohnung ist schön.",
-    "quiz": {
-      "question": "Where does Lukas live?",
-      "questionAr": "لوكاس ساكن فين؟",
-      "options": [
-        "Berlin",
-        "Frankfurt",
-        "Hamburg"
-      ],
-      "optionsAr": [
-        "Berlin (برلين)",
-        "Frankfurt (فرانكفورت)",
-        "Hamburg (هامبورج)"
-      ],
-      "answer": "Frankfurt"
-    }
+    "quiz": [
+      {
+        "question": "Where does Lukas live?",
+        "questionAr": "لوكاس ساكن فين؟",
+        "options": [
+          "Berlin",
+          "Frankfurt",
+          "Hamburg"
+        ],
+        "optionsAr": [
+          "Berlin (برلين)",
+          "Frankfurt (فرانكفورت)",
+          "Hamburg (هامبورج)"
+        ],
+        "answer": "Frankfurt"
+      },
+      {
+        "question": "What is Lukas's mother's name in the audio?",
+        "questionAr": "ما اسم والدة لوكاس في المقطع الصوتي؟",
+        "options": [
+          "Helga",
+          "Maria",
+          "Sarah"
+        ],
+        "optionsAr": [
+          "Helga (هيلغا)",
+          "Maria (ماريا)",
+          "Sarah (سارة)"
+        ],
+        "answer": "Helga"
+      },
+      {
+        "question": "Where do Lukas's parents live in the audio?",
+        "questionAr": "أين يسكن والدا لوكاس في المقطع الصوتي؟",
+        "options": [
+          "Frankfurt",
+          "Berlin",
+          "München"
+        ],
+        "optionsAr": [
+          "Frankfurt (فرانكفورت)",
+          "Berlin (برلين)",
+          "München (ميونخ)"
+        ],
+        "answer": "Berlin"
+      }
+    ]
   },
   "writing": "Write 3 sentences about your family and where you live. Use 'mein/meine' and 'wohnen'.",
   "model": "Ich wohne in Dubai. Meine Mutter heißt Mona. Mein Vater heißt Omar. Ich habe eine Wohnung.",
@@ -215,21 +267,53 @@
       "answer": "der Vater"
     }
   ],
-  "comprehension": {
-    "question": "In the reading text, where do the parents live?",
-    "questionAr": "في نص القراءة، الأب والأم ساكنين فين؟",
-    "options": [
-      "Frankfurt",
-      "Berlin",
-      "München"
-    ],
-    "optionsAr": [
-      "Frankfurt (فرانكفورت)",
-      "Berlin (برلين)",
-      "München (ميونخ)"
-    ],
-    "answer": "Berlin"
-  },
+  "comprehension": [
+    {
+      "question": "In the reading text, where do the parents live?",
+      "questionAr": "في نص القراءة، الأب والأم ساكنين فين؟",
+      "options": [
+        "Frankfurt",
+        "Berlin",
+        "München"
+      ],
+      "optionsAr": [
+        "Frankfurt (فرانكفورت)",
+        "Berlin (برلين)",
+        "München (ميونخ)"
+      ],
+      "answer": "Berlin"
+    },
+    {
+      "question": "What kind of home does Lukas have in the reading text?",
+      "questionAr": "ما نوع السكن الذي يملكه لوكاس في نص القراءة؟",
+      "options": [
+        "A small apartment",
+        "A big house",
+        "A big apartment"
+      ],
+      "optionsAr": [
+        "شقة صغيرة",
+        "بيت كبير",
+        "شقة كبيرة"
+      ],
+      "answer": "A small apartment"
+    },
+    {
+      "question": "How is the parents' house described in the reading text?",
+      "questionAr": "كيف يُوصف بيت الوالدين في نص القراءة؟",
+      "options": [
+        "Beautiful (schön)",
+        "Small (klein)",
+        "Expensive (teuer)"
+      ],
+      "optionsAr": [
+        "جميل (schön)",
+        "صغير (klein)",
+        "غالٍ (teuer)"
+      ],
+      "answer": "Beautiful (schön)"
+    }
+  ],
   "trueFalse": [
     {
       "statement": "'Mein Vater' is correct because 'Vater' is masculine.",

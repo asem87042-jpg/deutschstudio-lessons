@@ -101,6 +101,21 @@
           "zwanzig (عشرين)"
         ],
         "answer": "zwanzig"
+      },
+      {
+        "question": "Which article is used for neuter nouns like 'Obst'?",
+        "questionAr": "ما أداة التعريف المستخدمة مع الأسماء المحايدة مثل «Obst»؟",
+        "options": [
+          "der",
+          "die",
+          "das"
+        ],
+        "optionsAr": [
+          "der (للمذكر)",
+          "die (للمؤنث)",
+          "das (للمحايد)"
+        ],
+        "answer": "das"
       }
     ]
   },
@@ -114,6 +129,11 @@
       "question": "Translate to German: 'How much does the fruit cost?'",
       "questionAr": "ترجم للألمانية: «الفاكهة بكام؟»",
       "answer": "Wie viel kostet das Obst?"
+    },
+    {
+      "question": "Translate to German: 'That costs two Euro.'",
+      "questionAr": "ترجم للألمانية: «هذا يكلف اثنين يورو.»",
+      "answer": "Das kostet zwei Euro."
     }
   ],
   "listening": {
@@ -123,21 +143,53 @@
       "Listen to the payment method."
     ],
     "script": "Kassierer: Das macht zehn Euro, bitte. Kunde: Mit Karte, bitte. Kassierer: Danke.",
-    "quiz": {
-      "question": "How much is the total according to the audio?",
-      "questionAr": "الحساب كله كام حسب اللي سمعته؟",
-      "options": [
-        "5 Euro",
-        "10 Euro",
-        "20 Euro"
-      ],
-      "optionsAr": [
-        "5 Euro (5 يورو)",
-        "10 Euro (10 يورو)",
-        "20 Euro (20 يورو)"
-      ],
-      "answer": "10 Euro"
-    }
+    "quiz": [
+      {
+        "question": "How much is the total according to the audio?",
+        "questionAr": "الحساب كله كام حسب اللي سمعته؟",
+        "options": [
+          "5 Euro",
+          "10 Euro",
+          "20 Euro"
+        ],
+        "optionsAr": [
+          "5 Euro (5 يورو)",
+          "10 Euro (10 يورو)",
+          "20 Euro (20 يورو)"
+        ],
+        "answer": "10 Euro"
+      },
+      {
+        "question": "How does the customer pay in the audio?",
+        "questionAr": "كيف يدفع الزبون في المقطع الصوتي؟",
+        "options": [
+          "By card",
+          "With cash",
+          "Not mentioned"
+        ],
+        "optionsAr": [
+          "بالبطاقة",
+          "نقدًا",
+          "غير مذكور"
+        ],
+        "answer": "By card"
+      },
+      {
+        "question": "What does the cashier say at the end of the audio?",
+        "questionAr": "ماذا يقول أمين الصندوق في نهاية المقطع الصوتي؟",
+        "options": [
+          "Danke.",
+          "Tschüss.",
+          "Bitte."
+        ],
+        "optionsAr": [
+          "Danke. (شكرًا.)",
+          "Tschüss. (مع السلامة.)",
+          "Bitte. (من فضلك.)"
+        ],
+        "answer": "Danke."
+      }
+    ]
   },
   "writing": "Write 2 short sentences in German about something you buy at the supermarket and its price.",
   "model": "Der Apfel kostet einen Euro. Die Banane ist günstig.",
@@ -156,23 +208,83 @@
         "كبير"
       ],
       "answer": "expensive"
+    },
+    {
+      "word": "das Obst",
+      "options": [
+        "the fruit",
+        "the supermarket",
+        "the Euro"
+      ],
+      "optionsAr": [
+        "الفواكه",
+        "السوبرماركت",
+        "اليورو"
+      ],
+      "answer": "the fruit"
+    },
+    {
+      "word": "der Supermarkt",
+      "options": [
+        "the fruit",
+        "the supermarket",
+        "expensive"
+      ],
+      "optionsAr": [
+        "الفواكه",
+        "السوبرماركت",
+        "غالي"
+      ],
+      "answer": "the supermarket"
     }
   ],
-  "comprehension": {
-    "question": "Where is Anna shopping in the reading text?",
-    "questionAr": "آنا بتتسوّق فين في نص القراءة؟",
-    "options": [
-      "In a cafe",
-      "In a supermarket",
-      "At home"
-    ],
-    "optionsAr": [
-      "في كافيه",
-      "في سوبرماركت",
-      "في البيت"
-    ],
-    "answer": "In a supermarket"
-  },
+  "comprehension": [
+    {
+      "question": "Where is Anna shopping in the reading text?",
+      "questionAr": "آنا بتتسوّق فين في نص القراءة؟",
+      "options": [
+        "In a cafe",
+        "In a supermarket",
+        "At home"
+      ],
+      "optionsAr": [
+        "في كافيه",
+        "في سوبرماركت",
+        "في البيت"
+      ],
+      "answer": "In a supermarket"
+    },
+    {
+      "question": "What does Anna buy in the reading text?",
+      "questionAr": "ماذا تشتري آنا في نص القراءة؟",
+      "options": [
+        "Obst",
+        "Kaffee",
+        "Kuchen"
+      ],
+      "optionsAr": [
+        "Obst (فواكه)",
+        "Kaffee (قهوة)",
+        "Kuchen (كعكة)"
+      ],
+      "answer": "Obst"
+    },
+    {
+      "question": "How much does one apple cost in the reading text?",
+      "questionAr": "كم ثمن التفاحة الواحدة في نص القراءة؟",
+      "options": [
+        "Fünfzig Cent",
+        "Drei Euro",
+        "Zehn Euro"
+      ],
+      "optionsAr": [
+        "Fünfzig Cent (خمسون سنتًا)",
+        "Drei Euro (ثلاثة يورو)",
+        "Zehn Euro (عشرة يورو)"
+      ],
+      "answer": "Fünfzig Cent"
+    }
+  ],
   "trueFalse": [
     {
       "statement": "The fruit in Anna's story is fresh.",
@@ -183,6 +295,11 @@
       "statement": "The German word 'der' is used for feminine nouns.",
       "statementAr": "الكلمة الألمانية «der» بتتستخدم مع الأسماء المؤنثة.",
       "answer": false
+    },
+    {
+      "statement": "In the reading text, the supermarket is modern.",
+      "statementAr": "في نص القراءة، السوبرماركت حديث.",
+      "answer": true
     }
   ],
   "review": {
@@ -203,6 +320,36 @@
           "اسمي برلين."
         ],
         "answer": "I live in Berlin."
+      },
+      {
+        "question": "Translate 'Das Obst kostet drei Euro.' into English.",
+        "questionAr": "ترجم «Das Obst kostet drei Euro.» للإنجليزية.",
+        "options": [
+          "The fruit costs three Euro.",
+          "The supermarket costs three Euro.",
+          "The fruit is expensive."
+        ],
+        "optionsAr": [
+          "الفواكه تكلف ثلاثة يورو.",
+          "السوبرماركت يكلف ثلاثة يورو.",
+          "الفواكه غالية."
+        ],
+        "answer": "The fruit costs three Euro."
+      },
+      {
+        "question": "Which article is used for feminine nouns like 'Banane'?",
+        "questionAr": "ما أداة التعريف المستخدمة مع الأسماء المؤنثة مثل «Banane»؟",
+        "options": [
+          "der",
+          "die",
+          "das"
+        ],
+        "optionsAr": [
+          "der (للمذكر)",
+          "die (للمؤنث)",
+          "das (للمحايد)"
+        ],
+        "answer": "die"
       }
     ]
   },

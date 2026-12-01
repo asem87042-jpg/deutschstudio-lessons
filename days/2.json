@@ -101,6 +101,21 @@
           "Kaffee, bitte. (قهوة، من فضلك)"
         ],
         "answer": "Zahlen, bitte."
+      },
+      {
+        "question": "Choose the correct form: Was _____ Sie?",
+        "questionAr": "اختار الشكل الصح: Was _____ Sie?",
+        "options": [
+          "möchte",
+          "möchtest",
+          "möchten"
+        ],
+        "optionsAr": [
+          "möchte (لـ أنا/هو/هي)",
+          "möchtest (لـ أنت)",
+          "möchten (لـ حضرتك/هم)"
+        ],
+        "answer": "möchten"
       }
     ]
   },
@@ -114,6 +129,11 @@
       "question": "Translate to German: Bill, please!",
       "questionAr": "ترجم للألمانية: الحساب، من فضلك!",
       "answer": "Zahlen, bitte!"
+    },
+    {
+      "question": "Translate to German: How much does that cost?",
+      "questionAr": "ترجم للألمانية: بكم هذا؟",
+      "answer": "Was kostet das?"
     }
   ],
   "listening": {
@@ -124,21 +144,53 @@
       "Check the total price."
     ],
     "script": "Kellner: Guten Tag! Was möchten Sie? Gast: Ich möchte einen Kaffee und einen Kuchen, bitte. Kellner: Gern. Das macht sieben Euro. Gast: Hier, bitte. Tschüss!",
-    "quiz": {
-      "question": "What does the guest order?",
-      "questionAr": "الضيف طلب إيه؟",
-      "options": [
-        "Kaffee und Kuchen",
-        "Wasser und Tee",
-        "Nur Wasser"
-      ],
-      "optionsAr": [
-        "Kaffee und Kuchen (قهوة وكعكة)",
-        "Wasser und Tee (مياه وشاي)",
-        "Nur Wasser (مياه بس)"
-      ],
-      "answer": "Kaffee und Kuchen"
-    }
+    "quiz": [
+      {
+        "question": "What does the guest order?",
+        "questionAr": "الضيف طلب إيه؟",
+        "options": [
+          "Kaffee und Kuchen",
+          "Wasser und Tee",
+          "Nur Wasser"
+        ],
+        "optionsAr": [
+          "Kaffee und Kuchen (قهوة وكعكة)",
+          "Wasser und Tee (مياه وشاي)",
+          "Nur Wasser (مياه بس)"
+        ],
+        "answer": "Kaffee und Kuchen"
+      },
+      {
+        "question": "How much is the total in the audio?",
+        "questionAr": "كم المجموع في المقطع الصوتي؟",
+        "options": [
+          "Vier Euro",
+          "Sieben Euro",
+          "Drei Euro"
+        ],
+        "optionsAr": [
+          "Vier Euro (أربعة يورو)",
+          "Sieben Euro (سبعة يورو)",
+          "Drei Euro (ثلاثة يورو)"
+        ],
+        "answer": "Sieben Euro"
+      },
+      {
+        "question": "How does the waiter greet the guest?",
+        "questionAr": "كيف يُحيّي النادل الضيف؟",
+        "options": [
+          "Guten Tag!",
+          "Tschüss!",
+          "Zahlen, bitte!"
+        ],
+        "optionsAr": [
+          "Guten Tag! (نهار سعيد!)",
+          "Tschüss! (مع السلامة!)",
+          "Zahlen, bitte! (الحساب، من فضلك!)"
+        ],
+        "answer": "Guten Tag!"
+      }
+    ]
   },
   "writing": "Write 3 short sentences about what you want to order in a German café using 'Ich möchte...'.",
   "model": "Ich möchte einen Kaffee. Ich möchte ein Wasser. Ich möchte einen Kuchen, bitte.",
@@ -157,28 +209,98 @@
         "يسكن"
       ],
       "answer": "to cost"
+    },
+    {
+      "word": "der Kuchen",
+      "options": [
+        "coffee",
+        "water",
+        "cake"
+      ],
+      "optionsAr": [
+        "قهوة",
+        "ماء",
+        "كعكة"
+      ],
+      "answer": "cake"
+    },
+    {
+      "word": "das Wasser",
+      "options": [
+        "water",
+        "coffee",
+        "please"
+      ],
+      "optionsAr": [
+        "ماء",
+        "قهوة",
+        "من فضلك"
+      ],
+      "answer": "water"
     }
   ],
-  "comprehension": {
-    "question": "What does Anna order in the reading text?",
-    "questionAr": "آنا طلبت إيه في نص القراءة؟",
-    "options": [
-      "Kaffee und Kuchen",
-      "Nur Wasser",
-      "Tee und Brot"
-    ],
-    "optionsAr": [
-      "Kaffee und Kuchen (قهوة وكعكة)",
-      "Nur Wasser (مياه بس)",
-      "Tee und Brot (شاي وخبز)"
-    ],
-    "answer": "Kaffee und Kuchen"
-  },
+  "comprehension": [
+    {
+      "question": "What does Anna order in the reading text?",
+      "questionAr": "آنا طلبت إيه في نص القراءة؟",
+      "options": [
+        "Kaffee und Kuchen",
+        "Nur Wasser",
+        "Tee und Brot"
+      ],
+      "optionsAr": [
+        "Kaffee und Kuchen (قهوة وكعكة)",
+        "Nur Wasser (مياه بس)",
+        "Tee und Brot (شاي وخبز)"
+      ],
+      "answer": "Kaffee und Kuchen"
+    },
+    {
+      "question": "How much does the coffee cost in the reading text?",
+      "questionAr": "كم ثمن القهوة في نص القراءة؟",
+      "options": [
+        "Drei Euro",
+        "Vier Euro",
+        "Sieben Euro"
+      ],
+      "optionsAr": [
+        "Drei Euro (ثلاثة يورو)",
+        "Vier Euro (أربعة يورو)",
+        "Sieben Euro (سبعة يورو)"
+      ],
+      "answer": "Drei Euro"
+    },
+    {
+      "question": "How much does the cake cost in the reading text?",
+      "questionAr": "كم ثمن الكعكة في نص القراءة؟",
+      "options": [
+        "Drei Euro",
+        "Vier Euro",
+        "Fünf Euro"
+      ],
+      "optionsAr": [
+        "Drei Euro (ثلاثة يورو)",
+        "Vier Euro (أربعة يورو)",
+        "Fünf Euro (خمسة يورو)"
+      ],
+      "answer": "Vier Euro"
+    }
+  ],
   "trueFalse": [
     {
       "statement": "You use 'möchten' to express what you would like to have.",
       "statementAr": "بنستخدم «möchten» عشان نعبّر عن اللي إحنا عايزينه.",
       "answer": true
+    },
+    {
+      "statement": "In the reading text, Anna is in a café in Berlin.",
+      "statementAr": "في نص القراءة، آنا في مقهى في برلين.",
+      "answer": true
+    },
+    {
+      "statement": "In the listening dialogue, the total bill is four Euro.",
+      "statementAr": "في حوار الاستماع، إجمالي الحساب أربعة يورو.",
+      "answer": false
     }
   ],
   "review": {
@@ -199,6 +321,36 @@
           "bin (أكون)"
         ],
         "answer": "wohne"
+      },
+      {
+        "question": "Fill in the blank: Der Kuchen _____ vier Euro.",
+        "questionAr": "كمّل الفراغ: Der Kuchen _____ vier Euro.",
+        "options": [
+          "kostet",
+          "kosten",
+          "koste"
+        ],
+        "optionsAr": [
+          "kostet (يكلف — لـ هو)",
+          "kosten (يكلفون)",
+          "koste (أكلف)"
+        ],
+        "answer": "kostet"
+      },
+      {
+        "question": "Fill in the blank: _____ du einen Kaffee?",
+        "questionAr": "كمّل الفراغ: _____ du einen Kaffee?",
+        "options": [
+          "Möchte",
+          "Möchtest",
+          "Möchten"
+        ],
+        "optionsAr": [
+          "Möchte (لـ أنا/هو)",
+          "Möchtest (لـ أنت)",
+          "Möchten (لـ حضرتك/هم)"
+        ],
+        "answer": "Möchtest"
       }
     ]
   },
