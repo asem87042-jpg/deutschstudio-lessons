@@ -172,19 +172,21 @@
     }
   ],
   "comprehension": {
-    "question": "Where does Sarah want to go in the reading text?",
-    "questionAr": "سارة عايزة تروح فين في نص القراءة؟",
+    "question": "What is Sarah looking for?",
+    "questionAr": "ما الذي تبحث عنه سارة؟",
     "options": [
-      "To the supermarket",
-      "To the U-Bahn",
-      "To a cafe"
+      "The U-Bahn station",
+      "A café",
+      "Her office",
+      "A bookshop"
     ],
     "optionsAr": [
-      "للسوبرماركت",
-      "لمحطة المترو",
-      "لكافيه"
+      "محطة المترو",
+      "مقهى",
+      "مكتبها",
+      "مكتبة لبيع الكتب"
     ],
-    "answer": "To the U-Bahn"
+    "answer": "The U-Bahn station"
   },
   "trueFalse": [
     {
