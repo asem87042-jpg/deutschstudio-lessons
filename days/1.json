@@ -34,7 +34,7 @@
     ],
     [
       "der Herr",
-      "the man/Mr. (السيد)",
+      "Mr. (السيد)",
       "Wie heißt der Herr?"
     ]
   ],
@@ -113,7 +113,7 @@
     {
       "question": "The man is here.",
       "questionAr": "الرجل موجود هنا.",
-      "answer": "Der Herr ist hier."
+      "answer": "Der Mann ist hier."
     }
   ],
   "listening": {
@@ -161,15 +161,15 @@
       "word": "der Herr",
       "options": [
         "the woman",
-        "the man",
+        "Mr.",
         "the child"
       ],
       "optionsAr": [
         "المرأة",
-        "الرجل",
+        "السيد",
         "الطفل"
       ],
-      "answer": "the man"
+      "answer": "Mr."
     }
   ],
   "comprehension": {

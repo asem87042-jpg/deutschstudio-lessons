@@ -35,7 +35,7 @@
     [
       "schlafen",
       "to sleep (ينام)",
-      "Ich schlafe um 22 Uhr."
+      "Ich gehe um 22 Uhr schlafen."
     ]
   ],
   "dialogues": [
@@ -62,7 +62,7 @@
   ],
   "reading": {
     "title": "Ein Tag in Berlin",
-    "text": "Das ist Lukas. Er wohnt in Berlin. Er heißt Lukas Schmidt. Lukas steht um 7 Uhr auf. Er frühstückt und trinkt Wasser. Um 9 Uhr arbeitet Lukas. Lukas ist Lehrer. Um 22 Uhr schläft er. Das ist sein Tag."
+    "text": "Das ist Lukas. Er wohnt in Berlin. Er heißt Lukas Schmidt. Lukas steht um 7 Uhr auf. Er frühstückt und trinkt Wasser. Um 9 Uhr arbeitet Lukas. Lukas ist Lehrer. Um 22 Uhr geht er schlafen. Das ist sein Tag."
   },
   "culture": {
     "title": "Pünktlichkeit (Punctuality)",
@@ -141,7 +141,7 @@
     }
   },
   "writing": "Write 3 simple sentences about your day. Use: Ich stehe um... auf, Ich arbeite um..., Ich schlafe um...",
-  "model": "Ich stehe um 8 Uhr auf. Ich arbeite um 9 Uhr. Ich schlafe um 23 Uhr.",
+  "model": "Ich stehe um 8 Uhr auf. Ich arbeite um 9 Uhr. Ich gehe um 23 Uhr schlafen.",
   "checkpoint": "You can now tell the time and describe a basic daily routine in German using 'aufstehen', 'arbeiten', and 'schlafen'. In the next lesson, we will look at hobbies and free time.",
   "vocabQuiz": [
     {

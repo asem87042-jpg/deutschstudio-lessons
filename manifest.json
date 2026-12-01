@@ -7,7 +7,7 @@
       "level": "A1.1",
       "title": "Begrüßung & sein",
       "file": "days/1.json",
-      "sha256": "b21970e82f57eac01c6d000c5a2952d2626593c51b9b6f2333d5fd93f1e336dd"
+      "sha256": "f59b305649709d96e8694ff26e89b80fa767b0be18ba22a1d9bdc2f9cef62de3"
     },
     {
       "id": 2,
@@ -23,7 +23,7 @@
       "level": "A1.1",
       "title": "Tag 3: Zahlen, Preise & Supermarkt",
       "file": "days/3.json",
-      "sha256": "554b1683207c1457401df43113e1d72d0b574e8ef339e75ebd3b246de7825de7"
+      "sha256": "f6289c3d9b27d0365780270dda36e17ec756437be6afcdb8cdb8aa265bf263ff"
     },
     {
       "id": 4,
@@ -31,7 +31,7 @@
       "level": "A1.1",
       "title": "Tag 4: Uhrzeit & Tagesablauf",
       "file": "days/4.json",
-      "sha256": "f61fb4519cd680bca2edc760f190d39cfd91c82e19e2c88fc8804607d2be04f9"
+      "sha256": "9e8ce59d916a42f11dcc832e3102450b20ab654d4536e3dc56af8d38a497f711"
     },
     {
       "id": 5,
@@ -87,7 +87,7 @@
       "level": "A1.1",
       "title": "Tag 11: Arzttermin & Körper",
       "file": "days/11.json",
-      "sha256": "17ad4591ee430f56ca55b71e2095ceda87cdfec1b6aa81396ed8a0bafe7b57c6"
+      "sha256": "17accb846f4418db661d7d1c15c29efa49f81a35890fb379d82d98e895039901"
     },
     {
       "id": 12,
@@ -111,7 +111,7 @@
       "level": "A1.1",
       "title": "Tag 14: Verabredungen & Wiederholung",
       "file": "days/14.json",
-      "sha256": "f31037d2a52a54d3c77527b27b39a949ae484e0b3cf72d93bde3a9c65dbfe013"
+      "sha256": "7b24df2bef62b20476f1572da670519f56b6fce83cb304a73601afa9f1f2f78f"
     }
   ]
 }

@@ -40,7 +40,7 @@
   ],
   "dialogues": [
     {
-      "body": "Arzt: Guten Tag, Herr Weber. Was tut weh?\nHerr Weber: Guten Tag. Mein Kopf tut weh.\nArzt: Und der Bauch?\nHerr Weber: Mein Bauch ist gut.",
+      "body": "Arzt: Guten Tag, Herr Weber. Was tut weh?\nHerr Weber: Guten Tag. Mein Kopf tut weh.\nArzt: Und der Bauch?\nHerr Weber: Mein Bauch tut nicht weh.",
       "title": "Beim Arzt"
     },
     {
@@ -61,7 +61,7 @@
     }
   ],
   "reading": {
-    "text": "Hallo! Ich heiße Tim. Ich arbeite im Supermarkt. Heute ist mein Kopf nicht gut. Mein Kopf tut weh. Ich habe einen Termin beim Arzt. Der Arzt ist nett. Er hilft mir. Jetzt ist mein Kopf gut. Ich schlafe zu Hause.",
+    "text": "Hallo! Ich heiße Tim. Ich arbeite im Supermarkt. Mein Kopf tut weh. Ich habe einen Termin beim Arzt. Der Arzt ist nett. Er hilft mir. Jetzt ist alles gut. Ich schlafe zu Hause.",
     "title": "Tim ist krank"
   },
   "culture": {

@@ -70,7 +70,7 @@
   },
   "grammar": {
     "title": "Grammar: Definite Articles (der, die, das) & Numbers",
-    "body": "German nouns have a grammatical gender. Masculine nouns use 'der', feminine nouns use 'der' -> 'die', and neuter nouns use 'das'. Example: der Apfel (masculine), die Banane (feminine), das Obst (neuter). For numbers, 1-12 are unique (eins, zwei...), 13-19 add '-zehn', tens add '-zig' (zwanzig, dreißig), and combined numbers use 'und' (einundzwanzig = 21).",
+    "body": "German nouns have a grammatical gender. Masculine nouns use 'der', feminine nouns use 'die', and neuter nouns use 'das'. Example: der Apfel (masculine), die Banane (feminine), das Obst (neuter). For numbers, 1-12 are unique (eins, zwei...), 13-19 add '-zehn', tens add '-zig' (zwanzig, dreißig), and combined numbers use 'und' (einundzwanzig = 21).",
     "quizzes": [
       {
         "question": "Which article is used for masculine nouns like 'Apfel'?",

@@ -13,7 +13,7 @@ Vocabulary:
   - die Uhr | clock / o'clock (ساعة) | Es ist acht Uhr.
   - frühstücken | to eat breakfast (يتناول الفطور) | Ich frühstücke um 8 Uhr.
   - arbeiten | to work (يعمل) | Ich arbeite in Berlin.
-  - schlafen | to sleep (ينام) | Ich schlafe um 22 Uhr.
+  - schlafen | to sleep (ينام) | Ich gehe um 22 Uhr schlafen.
 
 Dialogues:
   - Wie spät ist es?: A: Entschuldigung, wie spät ist es?
