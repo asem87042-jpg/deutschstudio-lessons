@@ -185,6 +185,23 @@
         "يلعب"
       ],
       "answer": "to play"
+    },
+    {
+      "question": "What is the German word for 'music'?",
+      "questionAr": "ما الكلمة الألمانية بمعنى «الموسيقى»؟",
+      "options": [
+        "das Buch",
+        "die Musik",
+        "der Film",
+        "das Spiel"
+      ],
+      "optionsAr": [
+        "das Buch (الكتاب)",
+        "die Musik (الموسيقى)",
+        "der Film (الفيلم)",
+        "das Spiel (اللعبة)"
+      ],
+      "answer": "die Musik"
     }
   ],
   "comprehension": {

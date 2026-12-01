@@ -170,6 +170,40 @@
         "الطفل"
       ],
       "answer": "Mr."
+    },
+    {
+      "question": "What does 'wer' mean?",
+      "questionAr": "ما معنى 'wer'؟",
+      "options": [
+        "who",
+        "what",
+        "where",
+        "when"
+      ],
+      "optionsAr": [
+        "مَن",
+        "ماذا",
+        "أين",
+        "متى"
+      ],
+      "answer": "who"
+    },
+    {
+      "question": "What is the German word for 'the woman'?",
+      "questionAr": "ما الكلمة الألمانية بمعنى «المرأة»؟",
+      "options": [
+        "der Mann",
+        "die Frau",
+        "das Kind",
+        "der Herr"
+      ],
+      "optionsAr": [
+        "der Mann (الرجل)",
+        "die Frau (المرأة)",
+        "das Kind (الطفل)",
+        "der Herr (السيد)"
+      ],
+      "answer": "die Frau"
     }
   ],
   "comprehension": {

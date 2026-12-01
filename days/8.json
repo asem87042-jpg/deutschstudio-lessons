@@ -185,6 +185,23 @@
         "يستطيع / يقدر"
       ],
       "answer": "can / to be able to"
+    },
+    {
+      "question": "What does 'der Beruf' mean?",
+      "questionAr": "ما معنى 'der Beruf'؟",
+      "options": [
+        "the profession",
+        "the house",
+        "the city",
+        "the friend"
+      ],
+      "optionsAr": [
+        "المهنة",
+        "البيت",
+        "المدينة",
+        "الصديق"
+      ],
+      "answer": "the profession"
     }
   ],
   "comprehension": {

@@ -171,6 +171,23 @@
         "السعر"
       ],
       "answer": "the clock"
+    },
+    {
+      "question": "What does 'frühstücken' mean?",
+      "questionAr": "ما معنى 'frühstücken'؟",
+      "options": [
+        "to have breakfast",
+        "to sleep",
+        "to work",
+        "to read"
+      ],
+      "optionsAr": [
+        "يتناول الفطور",
+        "ينام",
+        "يعمل",
+        "يقرأ"
+      ],
+      "answer": "to have breakfast"
     }
   ],
   "comprehension": {

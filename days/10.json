@@ -185,6 +185,23 @@
         "يحب"
       ],
       "answer": "to like"
+    },
+    {
+      "question": "What is the German word for 'apple'?",
+      "questionAr": "ما الكلمة الألمانية بمعنى «التفاحة»؟",
+      "options": [
+        "die Banane",
+        "der Apfel",
+        "das Brot",
+        "die Milch"
+      ],
+      "optionsAr": [
+        "die Banane (الموزة)",
+        "der Apfel (التفاحة)",
+        "das Brot (الخبز)",
+        "die Milch (الحليب)"
+      ],
+      "answer": "der Apfel"
     }
   ],
   "comprehension": {
