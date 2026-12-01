@@ -15,7 +15,7 @@
       "level": "A1.1",
       "title": "Tag 2: Im Café & möchten",
       "file": "days/2.json",
-      "sha256": "d758ca5b5f51b4357f817dd449f4953e4155988902a9c035c0b0ad3451bf9a75"
+      "sha256": "4ac47a2251a02d964516130dc175805de1513dc7d9f9f0a9a8a1decd1619042f"
     },
     {
       "id": 3,
@@ -47,7 +47,7 @@
       "level": "A1.1",
       "title": "Tag 6: Familie & Wohnen",
       "file": "days/6.json",
-      "sha256": "995ab665542b53093dfd1309487e312c8d619b1311c5f78ee7cf5d5e57ec8182"
+      "sha256": "d9e27f0214d0e868d275b3f8b1f31726a101ec7366940f76cd256141dc14b182"
     },
     {
       "id": 7,
@@ -71,7 +71,7 @@
       "level": "A1.1",
       "title": "Tag 9: Einkaufen & Farben",
       "file": "days/9.json",
-      "sha256": "e6300fb803303480a993f57b5974225b0087470083054df6480d80e25cc743c3"
+      "sha256": "9de57a2c17b28c4f5818ec711e7a625e71ffee80467ad343a158fc8400ce19ee"
     },
     {
       "id": 10,
@@ -95,7 +95,7 @@
       "level": "A1.1",
       "title": "Tag 12: Wetter & Kleidung",
       "file": "days/12.json",
-      "sha256": "d9da44ec572efe689b21ca945bed381005940002d135804ffad9cae864747827"
+      "sha256": "ed0ad744f8c6484b6042861ff2a05fa2d88e20460ae6c398f3a65f0890672fb0"
     },
     {
       "id": 13,

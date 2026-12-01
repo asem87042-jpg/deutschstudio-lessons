@@ -62,7 +62,7 @@
   ],
   "reading": {
     "title": "Meine Familie",
-    "text": "Hallo! Ich heiße Lukas. Ich wohne in Frankfurt. Ich habe eine Wohnung. Meine Wohnung ist klein. Das ist meine Mutter. Sie heißt Helga. Das ist mein Vater. Er heißt Thomas. Sie wohnen in einem Haus in Berlin. Mein Haus ist dein Haus!"
+    "text": "Hallo! Ich heiße Lukas. Ich wohne in Frankfurt. Ich habe eine Wohnung. Meine Wohnung ist klein. Das ist meine Mutter. Sie heißt Helga. Das ist mein Vater. Er heißt Thomas. Sie wohnen in einem Haus in Berlin. Das Haus ist schön."
   },
   "culture": {
     "title": "Wohnen in Deutschland",
@@ -123,7 +123,7 @@
       "Identify if Lukas has a house or an apartment.",
       "Notice the use of 'mein' and 'meine'."
     ],
-    "script": "Lukas: Das ist meine Mutter, Maria. Und das ist mein Vater, Klaus. Wir wohnen in Frankfurt. Ich habe eine Wohnung. Die Wohnung ist schön.",
+    "script": "Lukas: Das ist meine Mutter, Helga. Und das ist mein Vater, Thomas. Sie wohnen in Berlin. Ich wohne in Frankfurt. Ich habe eine Wohnung. Die Wohnung ist schön.",
     "quiz": {
       "question": "Where does Lukas live?",
       "questionAr": "لوكاس ساكن فين؟",

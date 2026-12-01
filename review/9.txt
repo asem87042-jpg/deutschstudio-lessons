@@ -16,7 +16,7 @@ Vocabulary:
   - kaufen | to buy (يشتري) | Wir kaufen einen Pullover.
 
 Dialogues:
-  - Im Geschäft: Verkäufer: Guten Tag! Kann ich helfen?
+  - Im Geschäft: Verkäufer: Guten Tag! Kann ich Ihnen helfen?
 Frau Braun: Guten Tag! Ich kaufe einen Pullover....
   - Die Farbe: Lukas: Ist der Pullover rot?
 Sarah: Ja, der Pullover ist rot. Er ist schön....

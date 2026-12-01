@@ -41,7 +41,7 @@
   "dialogues": [
     {
       "title": "Im Geschäft",
-      "body": "Verkäufer: Guten Tag! Kann ich helfen?\nFrau Braun: Guten Tag! Ich kaufe einen Pullover."
+      "body": "Verkäufer: Guten Tag! Kann ich Ihnen helfen?\nFrau Braun: Guten Tag! Ich kaufe einen Pullover."
     },
     {
       "title": "Die Farbe",
@@ -62,7 +62,7 @@
   ],
   "reading": {
     "title": "Anna kauft Kleidung",
-    "text": "Anna ist in einem Geschäft in Berlin. Sie kauft einen Pullover. Der Pullover ist rot und kostet 30 Euro. Sie kauft auch eine Jacke. Die Jacke ist günstig. Das Hemd ist teuer. Anna kauft das Hemd nicht."
+    "text": "Anna ist in einem Geschäft in Berlin. Sie kauft einen Pullover. Der Pullover ist rot und kostet 40 Euro. Sie kauft auch eine Jacke. Die Jacke ist günstig. Das Hemd ist teuer. Anna kauft das Hemd nicht."
   },
   "culture": {
     "title": "Shopping in Germany",
@@ -137,7 +137,7 @@
       "Listen for the prices.",
       "Listen for the word 'rot'."
     ],
-    "script": "Guten Tag! Der Pullover kostet 40 Euro. Die Jacke ist rot und günstig.",
+    "script": "Guten Tag! Der Pullover kostet 40 Euro. Die Jacke ist günstig.",
     "quiz": {
       "question": "How much does the pullover cost?",
       "questionAr": "البلوفر بكام؟",

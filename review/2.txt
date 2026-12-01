@@ -29,7 +29,7 @@ Anna: Danke schön!...
   - Kaffee und Kuchen: Tom: Möchtest du Kuchen?
 Anna: Ja, einen Kuchen, bitte.
 Tom: Was kostet der Kuchen?
-Kellner: Drei Euro.
+Kellner: Vier Euro.
 Tom: Perfekt!...
   - Bestellung aufnehmen: Kellner: Hallo! Noch ein Kaffee?
 Anna: Nein, danke. Nur die Rechnung.
