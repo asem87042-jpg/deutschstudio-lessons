@@ -155,7 +155,7 @@
     }
   },
   "writing": "Write three sentences about your weekend. Use 'Am Wochenende...', 'Ich spiele gern...' and 'Ich lese lieber...'.",
-  "model": "Am Wochenende spiele ich Fußball. Ich höre gern Musik. Ich arbeite nicht.",
+  "model": "Am Wochenende spiele ich Fußball. Ich spiele gern Tennis. Ich lese lieber ein Buch.",
   "checkpoint": "Can you talk about your weekend? Can you use 'gern', 'lieber', 'nicht' and 'kein'?",
   "vocabQuiz": [
     {

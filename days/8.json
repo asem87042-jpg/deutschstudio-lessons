@@ -219,8 +219,8 @@
     "instructions": "Choose the correct verb form.",
     "quiz": [
       {
-        "question": "Sie ___ in einem Haus.",
-        "questionAr": "كمّل الفراغ: Sie ___ in einem Haus.",
+        "question": "Sie (she) ___ in einem Haus.",
+        "questionAr": "كمّل الفراغ: Sie (she) ___ in einem Haus.",
         "options": [
           "wohne",
           "wohnt",

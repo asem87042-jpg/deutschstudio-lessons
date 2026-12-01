@@ -107,12 +107,12 @@
         "questionAr": "مراجعة — كمّل الفراغ: Ich ___ Deutsch sprechen.",
         "options": [
           "kann",
-          "muss",
+          "kannst",
           "mag"
         ],
         "optionsAr": [
           "kann (أقدر)",
-          "muss (لازم)",
+          "kannst (يقدر — لـ du)",
           "mag (بحب)"
         ],
         "answer": "kann"
