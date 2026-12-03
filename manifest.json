@@ -7,7 +7,33 @@
       "level": "A1.1",
       "title": "Tag 1: Begrüßung & sein",
       "file": "days/1.json",
-      "sha256": "d46093c3ba5651eadd2a58088f0d350ef92c26b4a512459d242e872652836bf9"
+      "sha256": "d46093c3ba5651eadd2a58088f0d350ef92c26b4a512459d242e872652836bf9",
+      "audio": [
+        {
+          "file": "day-01-listening.mp3",
+          "sha256": "abfc8ffeb537e44757f23b4485dcb6b6f511f4b2646e66f98b1922aa877beb7b"
+        },
+        {
+          "file": "day-01-dialogue-1.mp3",
+          "sha256": "97c005a1bb6d4fd4100e6edf79b8742e8ee5d0c1315ee2c5fc91c3a8ed6101a2"
+        },
+        {
+          "file": "day-01-dialogue-2.mp3",
+          "sha256": "f21990d06888c7a74e7c4efc109666ec9670ce4660a9a949a28d2019f1f6418a"
+        },
+        {
+          "file": "day-01-dialogue-3.mp3",
+          "sha256": "ecee4c2d60a4b97588003016822d149502126283dd4552cbde32d5b90db09533"
+        },
+        {
+          "file": "day-01-dialogue-4.mp3",
+          "sha256": "b01f9527d25ce67d7722ef90fab4164bb0f92e81e92bb70bd5069d6717283960"
+        },
+        {
+          "file": "day-01-dialogue-5.mp3",
+          "sha256": "552e0da6fc9c49b4138d165ca5acfa038006a48d9a6941c9bd138f6a709aba3f"
+        }
+      ]
     },
     {
       "id": 2,
@@ -15,7 +41,33 @@
       "level": "A1.1",
       "title": "Tag 2: Im Café & möchten",
       "file": "days/2.json",
-      "sha256": "612f988e0b973c4b51da08550834297740e8963468970481d80c90ac9553e38e"
+      "sha256": "612f988e0b973c4b51da08550834297740e8963468970481d80c90ac9553e38e",
+      "audio": [
+        {
+          "file": "day-02-listening.mp3",
+          "sha256": "023b406c956666e24bd6f65eb4ccebce2589951eb97dde2b73d04b9949bfe98e"
+        },
+        {
+          "file": "day-02-dialogue-1.mp3",
+          "sha256": "bb40dcf3f7aa38b40183d8681720158328ddbbd02f45c6e4e42a8ea7efa1f112"
+        },
+        {
+          "file": "day-02-dialogue-2.mp3",
+          "sha256": "1e60f4ef3f172b7c8005826a3f727d25c830e1b2fd20ae6683cdbcf61c566ded"
+        },
+        {
+          "file": "day-02-dialogue-3.mp3",
+          "sha256": "825b384f3d6b339cc0dae019cc6ecc33a6e97031a177a9c4bb128bbfc75d5d2d"
+        },
+        {
+          "file": "day-02-dialogue-4.mp3",
+          "sha256": "027d606d4c472fe77940d0057da30b2c1ed5f5c380922c734601f3f6e46c7c9c"
+        },
+        {
+          "file": "day-02-dialogue-5.mp3",
+          "sha256": "88ea7398b8610246e3920d2a890548400a69325a4f73611b0fef2bc3701ce8f4"
+        }
+      ]
     },
     {
       "id": 3,
@@ -23,7 +75,33 @@
       "level": "A1.1",
       "title": "Tag 3: Zahlen, Preise & Supermarkt",
       "file": "days/3.json",
-      "sha256": "dac9fd201d5b3eec3b8f2bcc472ce3467424410b5a7a991005d109cd850d667d"
+      "sha256": "dac9fd201d5b3eec3b8f2bcc472ce3467424410b5a7a991005d109cd850d667d",
+      "audio": [
+        {
+          "file": "day-03-listening.mp3",
+          "sha256": "99a0b3839cfb065b1d38857744b302ee0b9faad1bc6dcc6cb73e22aad0369e58"
+        },
+        {
+          "file": "day-03-dialogue-1.mp3",
+          "sha256": "9f8c80fdbb461916bc620a5b643cc7b2e03c04e6b09d957fe586fcdc960e6b9c"
+        },
+        {
+          "file": "day-03-dialogue-2.mp3",
+          "sha256": "76c6fdbf799501586f15425b1ec4f4da339f58243a0df7cf68a813e698c1ed65"
+        },
+        {
+          "file": "day-03-dialogue-3.mp3",
+          "sha256": "93d6df1a2b3b08424d7f4cc5c1ba6d9d70d766da0d358cf3dcb25254896d14c6"
+        },
+        {
+          "file": "day-03-dialogue-4.mp3",
+          "sha256": "b523b7087893fed37dd32fd439c57089f802fa16b262e544b087af18044a1496"
+        },
+        {
+          "file": "day-03-dialogue-5.mp3",
+          "sha256": "b0b4fc7a8061a71fd150369c047eec0483ed9f0ed44a44af652f995aca623820"
+        }
+      ]
     },
     {
       "id": 4,
