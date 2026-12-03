@@ -103,7 +103,46 @@ for p in days:
     if rt in reading_titles:
         problems.append(f"day {n}: reading title duplicates day {reading_titles[rt]}: {rt!r}")
     reading_titles[rt] = n
+    # --- Real audio (v10): manifest "audio" entries, when a day declares them ---
+    # Shape is always validated; when the MP3 files are present locally under
+    # audio/, their bytes must also hash to the declared sha256. File names are
+    # day-NN-listening.mp3 and day-NN-dialogue-K.mp3 (K sequential from 1), and
+    # the dialogue-file count must equal the day's dialogue count, because the
+    # app maps dialogue K to day-NN-dialogue-K.mp3.
+    audio = e.get("audio") if e else None
+    if audio is not None:
+        if not isinstance(audio, list) or not audio:
+            problems.append(f"day {n}: manifest audio is not a non-empty list")
+        else:
+            seen_audio, dialogue_files = set(), 0
+            for a in audio:
+                if not isinstance(a, dict) or set(a.keys()) != {"file", "sha256"}:
+                    problems.append(f"day {n}: audio entry must have exactly file+sha256 keys: {a!r}")
+                    continue
+                fname, fsha = a["file"], a["sha256"]
+                m = re.fullmatch(rf"day-{n:02d}-(listening|dialogue-(\d+))\.mp3", fname) if isinstance(fname, str) else None
+                if not m:
+                    problems.append(f"day {n}: audio file name off-pattern: {fname!r}")
+                    continue
+                if fname in seen_audio:
+                    problems.append(f"day {n}: duplicate audio file declared: {fname}")
+                seen_audio.add(fname)
+                if not isinstance(fsha, str) or not re.fullmatch(r"[0-9a-f]{64}", fsha):
+                    problems.append(f"day {n}: audio sha256 is not 64 lowercase hex for {fname}")
+                if m.group(1).startswith("dialogue"):
+                    dialogue_files += 1
+                    if int(m.group(2)) != dialogue_files:
+                        problems.append(f"day {n}: dialogue audio files not sequential from 1 at {fname}")
+                local = root/"audio"/fname
+                if local.is_file() and isinstance(fsha, str) and re.fullmatch(r"[0-9a-f]{64}", fsha):
+                    if hashlib.sha256(local.read_bytes()).hexdigest() != fsha:
+                        problems.append(f"day {n}: audio sha256 mismatch with audio/{fname}")
+            if f"day-{n:02d}-listening.mp3" not in seen_audio:
+                problems.append(f"day {n}: audio declared but day-{n:02d}-listening.mp3 missing")
+            if dialogue_files != len(d["dialogues"]):
+                problems.append(f"day {n}: audio dialogue files ({dialogue_files}) != dialogues ({len(d['dialogues'])})")
 print(f"checked {len(days)} days, {len(taught)} target words, manifest v{man['version']}")
 if problems:
     print("PROBLEMS:"); [print(" -", x) for x in problems]; sys.exit(1)
 print("OK - library is valid")
+
