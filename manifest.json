@@ -109,7 +109,37 @@
       "level": "A1.1",
       "title": "Tag 4: Uhrzeit & Tagesablauf",
       "file": "days/4.json",
-      "sha256": "56001730e32b625b4d7b2a2480dd8709856116ab673645c434a99833df5699c1"
+      "sha256": "56001730e32b625b4d7b2a2480dd8709856116ab673645c434a99833df5699c1",
+      "audio": [
+        {
+          "file": "day-04-listening.mp3",
+          "sha256": "68a72f428a5cad6de54f08b1c8309c32961abd5061f19033f78bc884aa9c2307"
+        },
+        {
+          "file": "day-04-dialogue-1.mp3",
+          "sha256": "3387cdc3e5c25e809cca020bb9578526a733aafb358e26c4ee44002352430bfe"
+        },
+        {
+          "file": "day-04-dialogue-2.mp3",
+          "sha256": "ed8b9ccb2fbea78d3c944163d6d9ede039b6728fd7f13ad41c44638a37638d57"
+        },
+        {
+          "file": "day-04-dialogue-3.mp3",
+          "sha256": "2b0b03c5a5ac508b764760013daf805352360c08ca8fb91b752b76b8ee691425"
+        },
+        {
+          "file": "day-04-dialogue-4.mp3",
+          "sha256": "ee87d973b93f6a537eadea04c725b25dafe1e292df132625c4aec052d7da2718"
+        },
+        {
+          "file": "day-04-dialogue-5.mp3",
+          "sha256": "f7480580bf4290f123a7a318827e4e5f8461b75aeca15719c1c23cc65bd4e218"
+        },
+        {
+          "file": "day-04-reading.mp3",
+          "sha256": "53c6865fd79c4529d84ec570121fa95176076c211affcb1a01060846c6671989"
+        }
+      ]
     },
     {
       "id": 5,
