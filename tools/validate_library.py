@@ -120,7 +120,7 @@ for p in days:
                     problems.append(f"day {n}: audio entry must have exactly file+sha256 keys: {a!r}")
                     continue
                 fname, fsha = a["file"], a["sha256"]
-                m = re.fullmatch(rf"day-{n:02d}-(listening|dialogue-(\d+))\.mp3", fname) if isinstance(fname, str) else None
+                m = re.fullmatch(rf"day-{n:02d}-(listening|reading|dialogue-(\d+))\.mp3", fname) if isinstance(fname, str) else None
                 if not m:
                     problems.append(f"day {n}: audio file name off-pattern: {fname!r}")
                     continue
