@@ -533,5 +533,13 @@
         }
       ]
     }
-  ]
+  ],
+  "app": {
+    "latestVersionCode": 10,
+    "latestVersionName": "3.3.0",
+    "apkUrl": "https://github.com/asem87042-jpg/deutschstudio-lessons/releases/download/app-v3.3.0/Deutschstudio-RELEASE.apk",
+    "apkSha256": "d7c91ef7f1342280c70a00d527fef723217277c72cbe94ef36b2a401ea801416",
+    "notes": "Version 3.3.0 — recorded audio for Reading, placement test, review forecast, daily minutes goal, offline audio packs, diagnostics, and fixes.",
+    "minSupportedVersionCode": 9
+  }
 }
