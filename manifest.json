@@ -1067,11 +1067,12 @@
     }
   ],
   "app": {
-    "latestVersionCode": 13,
-    "latestVersionName": "3.4.1",
-    "apkUrl": "https://github.com/asem87042-jpg/deutschstudio-lessons/releases/download/app-v3.4.1/Deutschstudio-RELEASE.apk",
-    "apkSha256": "656599eda337420664917f08df7b255f4272fa71ab5f425871500f5c1afaa9c6",
-    "notes": "Version 3.4.1 — library fixes now reach days you already downloaded; diagnostics reliability fix.",
+    "latestVersionCode": 14,
+    "latestVersionName": "3.5.0",
+    "apkUrl": "https://github.com/asem87042-jpg/deutschstudio-lessons/releases/download/app-v3.5.0/Deutschstudio-RELEASE.apk",
+    "apkSha256": "cdabd3a54532d9118bfa11b8b77050ff93481a5d75d9a5f492c02b15a48a4395",
+    "notes": "Version 3.5.0 — sync is now progress-only and much lighter; your downloaded lessons restore automatically on a new device.",
     "minSupportedVersionCode": 9
   }
 }
+
