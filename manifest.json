@@ -1067,11 +1067,11 @@
     }
   ],
   "app": {
-    "latestVersionCode": 15,
-    "latestVersionName": "3.6.0",
-    "apkUrl": "https://github.com/asem87042-jpg/deutschstudio-lessons/releases/download/app-v3.6.0/Deutschstudio-RELEASE.apk",
-    "apkSha256": "6b0344ac4918e189edc041b11348e53f6aa7475a7b53fa899e9695c2b2ec4770",
-    "notes": "New in 3.6.0: a real daily review session — overdue cards first, a daily cap you control, missed cards come back in the same session, and repeat ratings on the same day no longer disturb your schedule.",
+    "latestVersionCode": 16,
+    "latestVersionName": "3.7.0",
+    "apkUrl": "https://github.com/asem87042-jpg/deutschstudio-lessons/releases/download/app-v3.7.0/Deutschstudio-RELEASE.apk",
+    "apkSha256": "3dbc09cd6e0beef556b5fb6a130b93f8b3068f3dc2bf1547ada82d45ede2247e",
+    "notes": "New in 3.7.0: smoother starts and lesson opening, speaking practice scored on the words you actually say (your first attempt counts), a fair 50 XP daily budget in the Practice Arena, and the daily reminder now stays quiet on days you already studied.",
     "minSupportedVersionCode": 9
   }
 }
