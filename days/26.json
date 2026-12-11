@@ -1,0 +1,269 @@
+{
+  "level": "A1.2",
+  "title": "Tag 26: Beim Arzt: Mir ist schlecht",
+  "subtitle": "At the Doctor: I Feel Sick",
+  "description": "Today, we talk about health! You will learn new body words, say how you feel and give advice with 'sollen'.",
+  "focus": "health, body, feelings, advice with sollen",
+  "objectives": [
+    "Name new body parts: der Zahn, das Auge, der Hals",
+    "Say how you feel: Ich bin müde, Ich bin krank, Mir ist schlecht",
+    "Say what hurts with 'weh tun': Mein Kopf tut weh",
+    "Give advice with 'sollen': Du sollst schlafen",
+    "Understand simple advice at the doctor"
+  ],
+  "vocabulary": [
+    [
+      "der Zahn",
+      "the tooth (السن)",
+      "Mein Zahn tut weh."
+    ],
+    [
+      "das Auge",
+      "the eye (العين)",
+      "Mein Auge tut weh."
+    ],
+    [
+      "der Hals",
+      "the throat (الحلق)",
+      "Mein Hals tut weh."
+    ],
+    [
+      "müde",
+      "tired (تعبان)",
+      "Ich bin müde."
+    ],
+    [
+      "krank",
+      "ill / sick (مريض)",
+      "Tim ist krank."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Mir ist schlecht",
+      "body": "Tim: Guten Tag, Frau Schmidt. Mir ist schlecht.\nFrau Schmidt: Guten Tag, Tim. Was tut weh?\nTim: Mein Kopf tut weh und mein Hals auch.\nFrau Schmidt: Du sollst Wasser trinken und schlafen."
+    },
+    {
+      "title": "Der Zahn tut weh",
+      "body": "Sarah: Mein Zahn tut weh!\nHerr Braun: Oh nein! Du sollst wenig Zucker essen.\nSarah: Soll ich Wasser trinken?\nHerr Braun: Ja, du sollst viel Wasser trinken."
+    },
+    {
+      "title": "Müde und krank",
+      "body": "Anna: Bist du krank, Lukas?\nLukas: Ja, ich bin krank und müde.\nAnna: Mein Bauch tut auch weh.\nLukas: Wir sollen zu Hause bleiben."
+    },
+    {
+      "title": "Das Auge tut weh",
+      "body": "Paul: Mein Auge tut weh.\nFrau Weber: Oh! Du sollst schlafen.\nPaul: Und mein Hals tut auch weh.\nFrau Weber: Trink warmes Wasser!"
+    },
+    {
+      "title": "Gute Besserung!",
+      "body": "Frau Schmidt: Wie geht es dir heute, Sarah?\nSarah: Ich bin müde, aber mein Kopf tut nicht weh.\nFrau Schmidt: Gut! Du sollst heute spielen.\nSarah: Danke! Mir geht es besser."
+    }
+  ],
+  "reading": {
+    "title": "Ein Tag zu Hause",
+    "text": "Anna ist heute krank. Sie ist müde. Ihr Kopf tut weh. Ihr Hals tut auch weh. Anna soll Wasser trinken. Sie soll viel schlafen. Am Abend geht es Anna besser. Sie ist nicht mehr krank."
+  },
+  "culture": {
+    "title": "At the Doctor in Germany",
+    "body": "In Germany, you need an appointment at the doctor. You show your health card at the start. People say 'Gute Besserung' when you are ill. It means: get well soon!"
+  },
+  "grammar": {
+    "title": "Saying How You Feel and 'sollen'",
+    "body": "1. Say how you feel: Ich bin müde. Ich bin krank. Mir ist schlecht. Example: Mir ist schlecht und mein Kopf tut weh.\n2. 'weh tun' talks about pain: Mein Zahn tut weh. Mein Hals tut weh. Mein Auge tut weh.\n3. 'sollen' gives advice: ich soll, du sollst, er/sie soll, wir sollen. The second verb goes to the end. Example: Du sollst viel Wasser trinken.",
+    "quizzes": [
+      {
+        "question": "Mein Zahn ___ weh.",
+        "questionAr": "كمّل الفراغ: Mein Zahn ___ weh.",
+        "options": [
+          "tut",
+          "tust",
+          "tun"
+        ],
+        "optionsAr": [
+          "tut (بيوجع)",
+          "tust (بتوجع — لـ du)",
+          "tun (بيوجعوا — لـ هم)"
+        ],
+        "answer": "tut"
+      },
+      {
+        "question": "Du ___ viel schlafen.",
+        "questionAr": "كمّل الفراغ: Du ___ viel schlafen.",
+        "options": [
+          "soll",
+          "sollst",
+          "sollen"
+        ],
+        "optionsAr": [
+          "soll (المفروض — لـ هو)",
+          "sollst (المفروض — لـ du)",
+          "sollen (المفروض — لـ إحنا)"
+        ],
+        "answer": "sollst"
+      },
+      {
+        "question": "How do you say 'I am tired' in German?",
+        "questionAr": "إزاي بنقول «أنا تعبان» بالألماني؟",
+        "options": [
+          "Ich bin müde",
+          "Ich bin krank",
+          "Mir ist schlecht"
+        ],
+        "optionsAr": [
+          "Ich bin müde (أنا تعبان)",
+          "Ich bin krank (أنا مريض)",
+          "Mir ist schlecht (أنا مش كويس)"
+        ],
+        "answer": "Ich bin müde"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "My tooth hurts.",
+      "questionAr": "سنّي بيوجعني.",
+      "answer": "Mein Zahn tut weh."
+    },
+    {
+      "question": "I am tired and ill.",
+      "questionAr": "أنا تعبان ومريض.",
+      "answer": "Ich bin müde und krank."
+    }
+  ],
+  "listening": {
+    "title": "Listening: At the Doctor",
+    "steps": [
+      "Listen: What hurts?",
+      "Listen: What should Tim do?"
+    ],
+    "script": "Hallo, ich bin Tim. Mein Hals tut weh. Ich bin müde. Ich soll Wasser trinken und schlafen.",
+    "quiz": {
+      "question": "What hurts Tim?",
+      "questionAr": "إيه اللي بيوجع تيم؟",
+      "options": [
+        "der Hals",
+        "der Zahn",
+        "das Auge"
+      ],
+      "optionsAr": [
+        "der Hals (الحلق)",
+        "der Zahn (السن)",
+        "das Auge (العين)"
+      ],
+      "answer": "der Hals"
+    }
+  },
+  "writing": "Write three sentences about how you feel. Use 'Ich bin...', 'Mein ... tut weh' and 'Ich soll...'.",
+  "model": "Ich bin müde. Mein Kopf tut weh. Ich soll viel schlafen.",
+  "checkpoint": "Can you say how you feel? Can you give advice with 'sollen' and say what hurts?",
+  "vocabQuiz": [
+    {
+      "word": "das Auge",
+      "options": [
+        "the eye",
+        "the tooth",
+        "the throat"
+      ],
+      "optionsAr": [
+        "العين",
+        "السن",
+        "الحلق"
+      ],
+      "answer": "the eye"
+    },
+    {
+      "word": "krank",
+      "options": [
+        "ill",
+        "happy",
+        "fast"
+      ],
+      "optionsAr": [
+        "مريض",
+        "سعيد",
+        "سريع"
+      ],
+      "answer": "ill"
+    }
+  ],
+  "comprehension": {
+    "question": "What should Anna do in the reading text?",
+    "questionAr": "آنا المفروض تعمل إيه في نص القراءة؟",
+    "options": [
+      "Wasser trinken und schlafen",
+      "schnell laufen",
+      "Kaffee kaufen"
+    ],
+    "optionsAr": [
+      "Wasser trinken und schlafen (تشرب مية وتنام)",
+      "schnell laufen (تجري بسرعة)",
+      "Kaffee kaufen (تشتري قهوة)"
+    ],
+    "answer": "Wasser trinken und schlafen"
+  },
+  "trueFalse": [
+    {
+      "statement": "'Der Hals' means 'the throat'.",
+      "statementAr": "«Der Hals» معناها «الحلق».",
+      "answer": true
+    },
+    {
+      "statement": "Anna is not ill in the reading text.",
+      "statementAr": "آنا مش مريضة في نص القراءة.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Health Review",
+    "instructions": "Choose the correct word. Old words are here too: der Kopf, weh tun, die Ärztin.",
+    "quiz": [
+      {
+        "question": "Recycle: Mein ___ tut weh.",
+        "questionAr": "مراجعة — كمّل الفراغ: Mein ___ tut weh.",
+        "options": [
+          "Kopf",
+          "Salat",
+          "Weg"
+        ],
+        "optionsAr": [
+          "Kopf (الرأس)",
+          "Salat (السلطة)",
+          "Weg (الطريق)"
+        ],
+        "answer": "Kopf"
+      },
+      {
+        "question": "Die ___ hilft kranken Menschen.",
+        "questionAr": "كمّل الفراغ: Die ___ hilft kranken Menschen.",
+        "options": [
+          "Ärztin",
+          "Jacke",
+          "Straße"
+        ],
+        "optionsAr": [
+          "Ärztin (الدكتورة)",
+          "Jacke (الجاكيت)",
+          "Straße (الشارع)"
+        ],
+        "answer": "Ärztin"
+      },
+      {
+        "question": "Ich bin ___ und soll schlafen.",
+        "questionAr": "كمّل الفراغ: Ich bin ___ und soll schlafen.",
+        "options": [
+          "müde",
+          "lecker",
+          "schnell"
+        ],
+        "optionsAr": [
+          "müde (تعبان)",
+          "lecker (لذيذ)",
+          "schnell (سريع)"
+        ],
+        "answer": "müde"
+      }
+    ]
+  },
+  "id": 26
+}

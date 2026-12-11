@@ -1,0 +1,269 @@
+{
+  "level": "A1.2",
+  "title": "Tag 21: Helfen & Schenken",
+  "subtitle": "Dative Verbs: helfen, geben, danken",
+  "description": "Today, we help and give gifts! You will learn the dative verbs 'helfen', 'geben' and 'danken' and the pronouns 'mir', 'dir', 'ihm' and 'ihr'.",
+  "focus": "dative verbs helfen/geben/danken, dative pronouns mir/dir/ihm/ihr",
+  "objectives": [
+    "Use the verbs 'helfen', 'geben' and 'danken'",
+    "Use the dative pronouns 'mir', 'dir', 'ihm' and 'ihr'",
+    "Use the dative articles 'dem' and 'der'",
+    "Give a gift and say thank you",
+    "Talk about helping your family and friends"
+  ],
+  "vocabulary": [
+    [
+      "helfen",
+      "to help (يساعد)",
+      "Ich helfe dir."
+    ],
+    [
+      "geben",
+      "to give (يدي / يعطي)",
+      "Ich gebe dir ein Geschenk."
+    ],
+    [
+      "danken",
+      "to thank (يشكر)",
+      "Ich danke dir!"
+    ],
+    [
+      "das Geschenk",
+      "the gift / the present (الهدية)",
+      "Das Geschenk ist schön."
+    ],
+    [
+      "die Blume",
+      "the flower (الوردة)",
+      "Die Blume ist rot."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Ich helfe dir",
+      "body": "Anna: Kannst du mir helfen?\nTim: Ja, ich helfe dir gern.\nAnna: Danke!"
+    },
+    {
+      "title": "Ein Geschenk für Oma",
+      "body": "Sarah: Was gibst du der Oma?\nLukas: Ich gebe ihr ein Geschenk und eine Blume.\nSarah: Das ist sehr nett!"
+    },
+    {
+      "title": "Danke, Herr Braun",
+      "body": "Herr Braun: Hier ist ein Geschenk für dich, Tim.\nTim: Vielen Dank!\nHerr Braun: Bitte!"
+    },
+    {
+      "title": "Blumen für Frau Schmidt",
+      "body": "Paul: Ich gebe Frau Schmidt eine Blume.\nAnna: Warum?\nPaul: Sie hilft mir immer. Ich danke ihr."
+    },
+    {
+      "title": "Hilfst du mir?",
+      "body": "Frau Weber: Lukas, hilfst du mir?\nLukas: Ja, gern.\nFrau Weber: Danke, Lukas. Du bist sehr nett.\nLukas: Bitte!"
+    }
+  ],
+  "reading": {
+    "title": "Ein Geschenk für Oma",
+    "text": "Ich heiße Anna. Das ist meine Oma. Ich gebe ihr ein Geschenk. Ich gebe ihr auch eine Blume. Die Blume ist rot. Meine Oma dankt mir. Ich helfe ihr in der Küche. Wir trinken Kaffee. Es ist ein schöner Tag."
+  },
+  "culture": {
+    "title": "Giving Gifts in Germany",
+    "body": "Germans often bring flowers when they visit friends. A small gift is normal for a birthday. People say 'Vielen Dank!' and smile. Open the gift and say thank you at once."
+  },
+  "grammar": {
+    "title": "The Dative: helfen, geben, danken",
+    "body": "1. Some verbs take the dative: helfen (to help), danken (to thank), geben (to give). 'helfen': ich helfe, du hilfst, er/sie hilft. Example: Ich helfe dir.\n2. Dative articles: dem (der/das), der (die). Example: Ich gebe dem Kind ein Geschenk. Ich gebe der Oma eine Blume.\n3. Dative pronouns: mir (to me), dir (to you), ihm (to him), ihr (to her). Example: Sie dankt mir. Ich gebe ihm das Buch.",
+    "quizzes": [
+      {
+        "question": "Ich helfe ___.",
+        "questionAr": "كمّل الفراغ: Ich helfe ___.",
+        "options": [
+          "dir",
+          "dich",
+          "du"
+        ],
+        "optionsAr": [
+          "dir (ليك — في الـ Dativ)",
+          "dich (ليك — في الـ Akkusativ)",
+          "du (انت — فاعل)"
+        ],
+        "answer": "dir"
+      },
+      {
+        "question": "Ich gebe ___ Oma eine Blume.",
+        "questionAr": "كمّل الفراغ: Ich gebe ___ Oma eine Blume.",
+        "options": [
+          "der",
+          "dem",
+          "das"
+        ],
+        "optionsAr": [
+          "der (لـ die — في الـ Dativ)",
+          "dem (لـ der و das — في الـ Dativ)",
+          "das (لـ das — في الـ Nominativ)"
+        ],
+        "answer": "der"
+      },
+      {
+        "question": "Sie dankt ___. (to him)",
+        "questionAr": "كمّل الفراغ: Sie dankt ___. (to him)",
+        "options": [
+          "ihm",
+          "ihr",
+          "ihn"
+        ],
+        "optionsAr": [
+          "ihm (ليه — في الـ Dativ)",
+          "ihr (ليها — في الـ Dativ)",
+          "ihn (ليه — في الـ Akkusativ)"
+        ],
+        "answer": "ihm"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "I help you.",
+      "questionAr": "أنا بساعدك.",
+      "answer": "Ich helfe dir."
+    },
+    {
+      "question": "I give her a flower.",
+      "questionAr": "أنا بديها وردة.",
+      "answer": "Ich gebe ihr eine Blume."
+    }
+  ],
+  "listening": {
+    "title": "Listening: A Gift for Grandma",
+    "steps": [
+      "Listen: What does Lukas give?",
+      "Listen: Who says thank you?"
+    ],
+    "script": "Heute ist Lukas bei Oma. Er gibt ihr ein Geschenk und eine Blume. Die Oma dankt ihm und sagt: Vielen Dank!",
+    "quiz": {
+      "question": "What does Lukas give to Oma?",
+      "questionAr": "لوكاس بيدي تيتة إيه؟",
+      "options": [
+        "a gift and a flower",
+        "a book and coffee",
+        "a key"
+      ],
+      "optionsAr": [
+        "هدية ووردة",
+        "كتاب وقهوة",
+        "مفتاح"
+      ],
+      "answer": "a gift and a flower"
+    }
+  },
+  "writing": "Write three sentences. Use 'Ich helfe...', 'Ich gebe...' and 'Ich danke...' with 'mir', 'dir' or 'ihr'.",
+  "model": "Ich helfe dir. Ich gebe ihr eine Blume. Ich danke dir.",
+  "checkpoint": "Can you help and thank someone with 'helfen' and 'danken'? Can you use 'mir', 'dir', 'ihm' and 'ihr'?",
+  "vocabQuiz": [
+    {
+      "word": "helfen",
+      "options": [
+        "to help",
+        "to give",
+        "to thank"
+      ],
+      "optionsAr": [
+        "يساعد",
+        "يدي",
+        "يشكر"
+      ],
+      "answer": "to help"
+    },
+    {
+      "word": "das Geschenk",
+      "options": [
+        "the gift",
+        "the flower",
+        "the kitchen"
+      ],
+      "optionsAr": [
+        "الهدية",
+        "الوردة",
+        "المطبخ"
+      ],
+      "answer": "the gift"
+    }
+  ],
+  "comprehension": {
+    "question": "What does Anna give to her grandmother in the reading text?",
+    "questionAr": "آنا بتدي تيتتها إيه في نص القراءة؟",
+    "options": [
+      "a gift and a flower",
+      "coffee and cake",
+      "a book"
+    ],
+    "optionsAr": [
+      "هدية ووردة",
+      "قهوة وكيكة",
+      "كتاب"
+    ],
+    "answer": "a gift and a flower"
+  },
+  "trueFalse": [
+    {
+      "statement": "'Ich helfe dir' uses the dative pronoun 'dir'.",
+      "statementAr": "«Ich helfe dir» بتستخدم ضمير الـ Dativ «dir».",
+      "answer": true
+    },
+    {
+      "statement": "'Danken' means 'to give'.",
+      "statementAr": "«Danken» معناها «يدي / يعطي».",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Helping Review",
+    "instructions": "Choose the correct word. Old words are here too: die Mutter, der Freund, das Haus.",
+    "quiz": [
+      {
+        "question": "Ich gebe ___ Mutter eine Blume.",
+        "questionAr": "كمّل الفراغ: Ich gebe ___ Mutter eine Blume.",
+        "options": [
+          "der",
+          "dem",
+          "das"
+        ],
+        "optionsAr": [
+          "der (لـ die — في الـ Dativ)",
+          "dem (لـ der و das — في الـ Dativ)",
+          "das (لـ das — في الـ Nominativ)"
+        ],
+        "answer": "der"
+      },
+      {
+        "question": "Mein ___ hilft mir immer.",
+        "questionAr": "كمّل الفراغ: Mein ___ hilft mir immer.",
+        "options": [
+          "Freund",
+          "Mutter",
+          "Blume"
+        ],
+        "optionsAr": [
+          "Freund (الصاحب)",
+          "Mutter (الأم)",
+          "Blume (الوردة)"
+        ],
+        "answer": "Freund"
+      },
+      {
+        "question": "Wir geben ___ Kind ein Geschenk.",
+        "questionAr": "كمّل الفراغ: Wir geben ___ Kind ein Geschenk.",
+        "options": [
+          "dem",
+          "der",
+          "das"
+        ],
+        "optionsAr": [
+          "dem (لـ das — في الـ Dativ)",
+          "der (لـ die — في الـ Dativ)",
+          "das (لـ das — في الـ Nominativ)"
+        ],
+        "answer": "dem"
+      }
+    ]
+  },
+  "id": 21
+}

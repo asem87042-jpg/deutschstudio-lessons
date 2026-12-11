@@ -1,0 +1,269 @@
+{
+  "level": "A1.2",
+  "title": "Tag 19: Meine große Familie",
+  "subtitle": "Possessive Articles: mein, dein, sein, ihr",
+  "description": "Today, we meet the big family! You will learn words for family members and the possessive articles 'mein', 'dein', 'sein' and 'ihr'.",
+  "focus": "family, possessive articles mein/dein/sein/ihr",
+  "objectives": [
+    "Name family members: die Schwester, der Bruder, die Oma, der Opa, das Kind",
+    "Use 'mein' and 'meine' for your own family",
+    "Use 'dein', 'sein' and 'ihr' for other people",
+    "Talk about a big family",
+    "Use the accusative form 'meinen Bruder' in simple sentences"
+  ],
+  "vocabulary": [
+    [
+      "die Schwester",
+      "the sister (الأخت)",
+      "Meine Schwester heißt Anna."
+    ],
+    [
+      "der Bruder",
+      "the brother (الأخ)",
+      "Mein Bruder ist groß."
+    ],
+    [
+      "die Oma",
+      "the grandmother (الجدة)",
+      "Meine Oma kocht gut."
+    ],
+    [
+      "der Opa",
+      "the grandfather (الجد)",
+      "Mein Opa ist alt und nett."
+    ],
+    [
+      "das Kind",
+      "the child (الطفل)",
+      "Das Kind ist klein."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Meine Familie",
+      "body": "Tim: Hallo Anna! Ist das deine Familie?\nAnna: Ja! Das ist meine Mutter und mein Vater.\nTim: Und das ist dein Bruder?\nAnna: Nein, das ist mein Freund Lukas."
+    },
+    {
+      "title": "Meine Schwester",
+      "body": "Sarah: Wer ist das, Tim?\nTim: Das ist meine Schwester. Sie heißt Lisa.\nSarah: Und wer ist das?\nTim: Das ist mein Bruder Paul."
+    },
+    {
+      "title": "Bei Oma",
+      "body": "Anna: Ist das deine Oma, Lukas?\nLukas: Ja, das ist meine Oma. Und das ist mein Opa.\nAnna: Deine Oma ist sehr nett!"
+    },
+    {
+      "title": "Seine Schwester",
+      "body": "Herr Braun: Das ist Lukas und seine Schwester.\nFrau Schmidt: Ist seine Schwester Anna?\nHerr Braun: Ja. Und das ist ihr Bruder Tim.\nFrau Schmidt: Eine große Familie!"
+    },
+    {
+      "title": "Ihr Kind",
+      "body": "Sarah: Anna, wer ist das kleine Kind?\nAnna: Das ist mein Bruder. Er heißt Tom.\nSarah: Und ist das deine Oma?\nAnna: Nein, das ist meine Mutter."
+    }
+  ],
+  "reading": {
+    "title": "Tim und seine Familie",
+    "text": "Ich heiße Tim. Meine Familie ist groß. Das ist meine Mutter und mein Vater. Meine Schwester heißt Anna. Mein Bruder heißt Paul. Meine Oma und mein Opa sind nett. Mein Opa ist alt. Meine Oma kocht gut. Wir sind eine große Familie."
+  },
+  "culture": {
+    "title": "Families in Germany",
+    "body": "Many German families are small. Grandparents often live in their own house or flat. On Sundays, families often visit Oma and Opa. They drink coffee and eat cake together."
+  },
+  "grammar": {
+    "title": "Possessive Articles: mein, dein, sein, ihr",
+    "body": "1. Possessive articles (my): 'mein' for der/das words, 'meine' for die words. Example: mein Bruder, mein Kind, meine Schwester.\n2. 'dein/deine' = your, 'sein/seine' = his, 'ihr/ihre' = her. Example: dein Vater, seine Oma, ihre Schwester.\n3. In the accusative, only der-words change: Ich sehe meinen Bruder. But: Ich sehe mein Kind. Ich sehe meine Schwester.",
+    "quizzes": [
+      {
+        "question": "Tim liebt ___ Schwester.",
+        "questionAr": "كمّل الفراغ: Tim liebt ___ Schwester.",
+        "options": [
+          "seine",
+          "deine",
+          "meine"
+        ],
+        "optionsAr": [
+          "seine (بتاعه — لـ die)",
+          "deine (بتاعتك — لـ die)",
+          "meine (بتاعتي — لـ die)"
+        ],
+        "answer": "seine"
+      },
+      {
+        "question": "Anna, ist das ___ Bruder?",
+        "questionAr": "كمّل الفراغ: Anna, ist das ___ Bruder?",
+        "options": [
+          "dein",
+          "deine",
+          "sein"
+        ],
+        "optionsAr": [
+          "dein (بتاعك — لـ der)",
+          "deine (بتاعتك — لـ die)",
+          "sein (بتاعه — لـ der)"
+        ],
+        "answer": "dein"
+      },
+      {
+        "question": "Sarah ist nett. ___ Opa ist alt.",
+        "questionAr": "كمّل الفراغ: Sarah ist nett. ___ Opa ist alt.",
+        "options": [
+          "ihre",
+          "ihr",
+          "seine"
+        ],
+        "optionsAr": [
+          "ihre (بتاعتها — لـ der)",
+          "ihr (بتاعتها — لـ der/das)",
+          "seine (بتاعه — لـ der)"
+        ],
+        "answer": "ihr"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "This is my sister.",
+      "questionAr": "دي أختي.",
+      "answer": "Das ist meine Schwester."
+    },
+    {
+      "question": "Her brother is big.",
+      "questionAr": "أخوها كبير.",
+      "answer": "Ihr Bruder ist groß."
+    }
+  ],
+  "listening": {
+    "title": "Listening: A Big Family",
+    "steps": [
+      "Listen: How many people are in the family?",
+      "Listen for the names."
+    ],
+    "script": "Hallo! Das ist meine Familie. Meine Schwester heißt Anna und mein Bruder heißt Paul. Meine Oma und mein Opa sind auch da. Wir sind eine große Familie.",
+    "quiz": {
+      "question": "What is the brother's name?",
+      "questionAr": "اسم الأخ إيه؟",
+      "options": [
+        "Paul",
+        "Anna",
+        "Tim"
+      ],
+      "optionsAr": [
+        "Paul (بول)",
+        "Anna (آنا)",
+        "Tim (تيم)"
+      ],
+      "answer": "Paul"
+    }
+  },
+  "writing": "Write three sentences about your family. Use 'Mein...', 'Meine...' and 'Das ist...'.",
+  "model": "Das ist meine Familie. Meine Schwester heißt Anna. Mein Bruder ist klein.",
+  "checkpoint": "Can you name your family with 'mein' and 'meine'? Can you say 'his' with 'sein' and 'her' with 'ihr'?",
+  "vocabQuiz": [
+    {
+      "word": "die Schwester",
+      "options": [
+        "the sister",
+        "the brother",
+        "the child"
+      ],
+      "optionsAr": [
+        "الأخت",
+        "الأخ",
+        "الطفل"
+      ],
+      "answer": "the sister"
+    },
+    {
+      "word": "der Opa",
+      "options": [
+        "the grandfather",
+        "the father",
+        "the child"
+      ],
+      "optionsAr": [
+        "الجد",
+        "الأب",
+        "الطفل"
+      ],
+      "answer": "the grandfather"
+    }
+  ],
+  "comprehension": {
+    "question": "What is the name of Tim's sister in the reading text?",
+    "questionAr": "اسم أخت تيم إيه في نص القراءة؟",
+    "options": [
+      "Anna",
+      "Paul",
+      "Sarah"
+    ],
+    "optionsAr": [
+      "Anna (آنا)",
+      "Paul (بول)",
+      "Sarah (سارة)"
+    ],
+    "answer": "Anna"
+  },
+  "trueFalse": [
+    {
+      "statement": "'Meine' is used with 'die' words like 'die Schwester'.",
+      "statementAr": "«Meine» بتتستخدم مع كلمات «die» زي «die Schwester».",
+      "answer": true
+    },
+    {
+      "statement": "'Sein' means 'her'.",
+      "statementAr": "«Sein» معناها «بتاعتها».",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Family Review",
+    "instructions": "Choose the correct word. Old words are here too: die Mutter, der Vater, die Familie.",
+    "quiz": [
+      {
+        "question": "Sie ist die Frau von meinem Vater. Das ist meine ___.",
+        "questionAr": "كمّل الفراغ: Sie ist die Frau von meinem Vater. Das ist meine ___.",
+        "options": [
+          "Mutter",
+          "Bruder",
+          "Opa"
+        ],
+        "optionsAr": [
+          "Mutter (الأم)",
+          "Bruder (الأخ)",
+          "Opa (الجد)"
+        ],
+        "answer": "Mutter"
+      },
+      {
+        "question": "Das ist meine ___. Wir sind fünf Personen.",
+        "questionAr": "كمّل الفراغ: Das ist meine ___. Wir sind fünf Personen.",
+        "options": [
+          "Familie",
+          "Schwester",
+          "Kind"
+        ],
+        "optionsAr": [
+          "Familie (العيلة)",
+          "Schwester (الأخت)",
+          "Kind (الطفل)"
+        ],
+        "answer": "Familie"
+      },
+      {
+        "question": "Paul ist mein Bruder. Anna ist ___ Schwester.",
+        "questionAr": "كمّل الفراغ: Paul ist mein Bruder. Anna ist ___ Schwester.",
+        "options": [
+          "seine",
+          "deine",
+          "meine"
+        ],
+        "optionsAr": [
+          "seine (بتاعه)",
+          "deine (بتاعتك)",
+          "meine (بتاعتي)"
+        ],
+        "answer": "seine"
+      }
+    ]
+  },
+  "id": 19
+}

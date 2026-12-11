@@ -1,0 +1,269 @@
+{
+  "level": "A1.2",
+  "title": "Tag 27: Größer, Schneller, Besser",
+  "subtitle": "Comparatives: Bigger, Faster, Better",
+  "description": "Today, we compare people, cities and things! You will learn comparatives like 'größer', 'schneller' and 'besser', and how to compare with 'als'.",
+  "focus": "comparatives, comparing people cities and things, als",
+  "objectives": [
+    "Compare people and things with comparatives: größer, schneller, besser",
+    "Use 'als' to say 'than' in a comparison",
+    "Describe size with 'groß' and 'klein'",
+    "Talk about age with 'alt' and 'jung'",
+    "Use the irregular comparative 'besser' from 'gut'"
+  ],
+  "vocabulary": [
+    [
+      "groß",
+      "big / large (كبير)",
+      "Mein Haus ist groß."
+    ],
+    [
+      "klein",
+      "small (صغير)",
+      "Die Katze ist klein."
+    ],
+    [
+      "alt",
+      "old (عجوز / قديم)",
+      "Mein Opa ist alt."
+    ],
+    [
+      "jung",
+      "young (شاب / صغير في السن)",
+      "Meine Schwester ist jung."
+    ],
+    [
+      "besser",
+      "better (أحسن)",
+      "Der Zug ist besser als das Auto."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Berlin oder München?",
+      "body": "Tim: Ist Berlin groß?\nSarah: Ja, Berlin ist größer als München.\nTim: Und Hamburg?\nSarah: Hamburg ist auch groß."
+    },
+    {
+      "title": "Zug oder Auto?",
+      "body": "Lukas: Der Zug ist schnell.\nAnna: Ja, aber das Auto ist schneller.\nLukas: Wirklich? Das ist gut."
+    },
+    {
+      "title": "Wie alt?",
+      "body": "Paul: Wie alt bist du?\nHerr Braun: Ich bin älter als du.\nPaul: Ich bin jung. Ich bin zwanzig Jahre alt.\nHerr Braun: Und ich bin fünfzig Jahre alt."
+    },
+    {
+      "title": "Kaffee oder Tee?",
+      "body": "Sarah: Ist der Kaffee gut?\nFrau Schmidt: Ja, aber der Tee ist besser.\nSarah: Dann trinke ich Tee."
+    },
+    {
+      "title": "Zwei Hunde",
+      "body": "Anna: Dein Hund ist klein.\nTim: Ja, aber dein Hund ist größer.\nAnna: Beide Hunde sind schön!"
+    }
+  ],
+  "reading": {
+    "title": "Groß und Klein",
+    "text": "Hallo! Ich heiße Anna. Ich wohne in Berlin. Berlin ist groß. München ist kleiner als Berlin. Mein Opa ist alt. Meine Schwester ist jung. Sie ist jünger als ich. Der Zug ist schnell, aber das Auto ist schneller. Ich finde Berlin besser als München."
+  },
+  "culture": {
+    "title": "Große Städte in Deutschland",
+    "body": "Berlin is the biggest city in Germany. Hamburg and München are also big cities. Many people travel by train between the cities. The trains are fast and usually punctual."
+  },
+  "grammar": {
+    "title": "Comparatives: größer, schneller, besser",
+    "body": "1. Comparatives: groß → größer, klein → kleiner, schnell → schneller, alt → älter, jung → jünger. Example: Berlin ist größer als München.\n2. We compare with 'als' (than): Der Zug ist schneller als das Auto. Meine Schwester ist jünger als ich.\n3. 'gut' is irregular: gut → besser. Example: Der Tee ist besser als der Kaffee.",
+    "quizzes": [
+      {
+        "question": "Berlin ist ___ als München.",
+        "questionAr": "كمّل الفراغ: Berlin ist ___ als München.",
+        "options": [
+          "größer",
+          "groß",
+          "gut"
+        ],
+        "optionsAr": [
+          "größer (أكبر)",
+          "groß (كبير)",
+          "gut (كويس)"
+        ],
+        "answer": "größer"
+      },
+      {
+        "question": "Der Zug ist ___ als das Auto.",
+        "questionAr": "كمّل الفراغ: Der Zug ist ___ als das Auto.",
+        "options": [
+          "schneller",
+          "langsam",
+          "alt"
+        ],
+        "optionsAr": [
+          "schneller (أسرع)",
+          "langsam (بطيء)",
+          "alt (عجوز)"
+        ],
+        "answer": "schneller"
+      },
+      {
+        "question": "Der Tee ist ___ als der Kaffee.",
+        "questionAr": "كمّل الفراغ: Der Tee ist ___ als der Kaffee.",
+        "options": [
+          "besser",
+          "gut",
+          "größer"
+        ],
+        "optionsAr": [
+          "besser (أحسن)",
+          "gut (كويس)",
+          "größer (أكبر)"
+        ],
+        "answer": "besser"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "Berlin is bigger than Munich.",
+      "questionAr": "برلين أكبر من ميونخ.",
+      "answer": "Berlin ist größer als München."
+    },
+    {
+      "question": "My sister is younger than me.",
+      "questionAr": "أختي أصغر مني.",
+      "answer": "Meine Schwester ist jünger als ich."
+    }
+  ],
+  "listening": {
+    "title": "Listening: Big and Small",
+    "steps": [
+      "Listen for the two cities.",
+      "Listen: Which city is bigger?"
+    ],
+    "script": "Hallo! Ich heiße Tim. Berlin ist groß. Berlin ist größer als Hamburg. Der Zug nach Berlin ist schnell und besser als das Auto.",
+    "quiz": {
+      "question": "Which city is bigger?",
+      "questionAr": "إيه المدينة الأكبر؟",
+      "options": [
+        "Berlin",
+        "Hamburg",
+        "München"
+      ],
+      "optionsAr": [
+        "Berlin (برلين)",
+        "Hamburg (هامبورج)",
+        "München (ميونخ)"
+      ],
+      "answer": "Berlin"
+    }
+  },
+  "writing": "Write three sentences with comparisons. Use 'größer als...', 'schneller als...' and 'besser als...'.",
+  "model": "Berlin ist größer als München. Der Zug ist schneller als das Auto. Der Tee ist besser als der Kaffee.",
+  "checkpoint": "Can you compare two cities with 'als'? Can you say 'größer', 'schneller' and 'besser'?",
+  "vocabQuiz": [
+    {
+      "word": "groß",
+      "options": [
+        "big",
+        "small",
+        "old"
+      ],
+      "optionsAr": [
+        "كبير",
+        "صغير",
+        "عجوز"
+      ],
+      "answer": "big"
+    },
+    {
+      "word": "besser",
+      "options": [
+        "better",
+        "younger",
+        "faster"
+      ],
+      "optionsAr": [
+        "أحسن",
+        "أصغر",
+        "أسرع"
+      ],
+      "answer": "better"
+    }
+  ],
+  "comprehension": {
+    "question": "Which city is bigger in the reading text?",
+    "questionAr": "إيه المدينة الأكبر في نص القراءة؟",
+    "options": [
+      "Berlin",
+      "München",
+      "Hamburg"
+    ],
+    "optionsAr": [
+      "Berlin (برلين)",
+      "München (ميونخ)",
+      "Hamburg (هامبورج)"
+    ],
+    "answer": "Berlin"
+  },
+  "trueFalse": [
+    {
+      "statement": "'Größer' means 'bigger'.",
+      "statementAr": "«Größer» معناها «أكبر».",
+      "answer": true
+    },
+    {
+      "statement": "'Jünger' means 'older'.",
+      "statementAr": "«Jünger» معناها «أكبر في السن».",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Comparison Review",
+    "instructions": "Choose the correct word. Old words are here too: der Zug, die Fahrkarte, das Fahrrad.",
+    "quiz": [
+      {
+        "question": "Recycle: Ich muss eine ___ kaufen.",
+        "questionAr": "مراجعة — كمّل الفراغ: Ich muss eine ___ kaufen.",
+        "options": [
+          "Fahrkarte",
+          "Hund",
+          "Sonne"
+        ],
+        "optionsAr": [
+          "Fahrkarte (تذكرة السفر)",
+          "Hund (كلب)",
+          "Sonne (الشمس)"
+        ],
+        "answer": "Fahrkarte"
+      },
+      {
+        "question": "Der ___ ist schneller als das Fahrrad.",
+        "questionAr": "كمّل الفراغ: Der ___ ist schneller als das Fahrrad.",
+        "options": [
+          "Zug",
+          "Kaffee",
+          "Brot"
+        ],
+        "optionsAr": [
+          "Zug (القطار)",
+          "Kaffee (قهوة)",
+          "Brot (خبز)"
+        ],
+        "answer": "Zug"
+      },
+      {
+        "question": "Mein Bruder ist ___ als ich.",
+        "questionAr": "كمّل الفراغ: Mein Bruder ist ___ als ich.",
+        "options": [
+          "jünger",
+          "alt",
+          "klein"
+        ],
+        "optionsAr": [
+          "jünger (أصغر)",
+          "alt (عجوز)",
+          "klein (صغير)"
+        ],
+        "answer": "jünger"
+      }
+    ]
+  },
+  "id": 27
+}

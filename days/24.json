@@ -1,0 +1,269 @@
+{
+  "level": "A1.2",
+  "title": "Tag 24: Imperativ: Zeig mir den Weg!",
+  "subtitle": "The Imperative: Show Me the Way!",
+  "description": "Today, we ask for the way and give instructions! You will learn the imperative for du, ihr and Sie and words for the street and the way.",
+  "focus": "imperative, asking the way, directions",
+  "objectives": [
+    "Ask for the way politely",
+    "Give instructions with the imperative for du: Komm! Geh! Warte!",
+    "Give instructions for ihr and Sie: Kommt! Kommen Sie!",
+    "Use direction words: links, rechts, geradeaus",
+    "Name words for the way: der Weg, die Straße, die Haltestelle"
+  ],
+  "vocabulary": [
+    [
+      "bringen",
+      "to bring (يحضر / يجيب)",
+      "Bring mir bitte das Buch!"
+    ],
+    [
+      "zeigen",
+      "to show (يورّي)",
+      "Zeig mir bitte den Weg!"
+    ],
+    [
+      "warten",
+      "to wait (يستنى)",
+      "Warte bitte hier!"
+    ],
+    [
+      "der Weg",
+      "the way (الطريق)",
+      "Der Weg ist lang."
+    ],
+    [
+      "die Straße",
+      "the street (الشارع)",
+      "Die Straße ist groß."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Zeig mir den Weg!",
+      "body": "Tim: Entschuldigung! Wo ist der Bahnhof?\nFrau Schmidt: Geh geradeaus und dann links!\nTim: Danke! Ist der Weg lang?\nFrau Schmidt: Nein, warte hier. Der Bus kommt gleich."
+    },
+    {
+      "title": "Komm mit!",
+      "body": "Sarah: Lukas, komm schnell!\nLukas: Warte bitte! Ich komme.\nSarah: Geh rechts! Da ist die Haltestelle.\nLukas: Gut, ich bin da!"
+    },
+    {
+      "title": "Bring das Buch!",
+      "body": "Anna: Paul, bring mir bitte das Buch!\nPaul: Ja, ich bringe das Buch.\nAnna: Und zeig mir die Straße!\nPaul: Die Straße ist hier rechts."
+    },
+    {
+      "title": "Fragen Sie!",
+      "body": "Herr Braun: Entschuldigung, wo ist die Straße?\nTim: Gehen Sie geradeaus!\nHerr Braun: Danke. Und die Haltestelle?\nTim: Warten Sie dort! Der Bus ist da."
+    },
+    {
+      "title": "Kommt, Kinder!",
+      "body": "Frau Weber: Kommt, Kinder! Geht langsam!\nSarah: Ja, Frau Weber!\nFrau Weber: Zeigt mir eure Bücher!\nSarah: Hier sind die Bücher."
+    }
+  ],
+  "reading": {
+    "title": "Tim fragt nach dem Weg",
+    "text": "Tim ist in Berlin. Er sucht den Bahnhof. Er fragt: Wo ist der Weg zum Bahnhof? Die Frau sagt: Geh geradeaus und dann links! Die Straße ist groß. Der Weg ist kurz. Tim geht schnell. Jetzt ist er am Bahnhof."
+  },
+  "culture": {
+    "title": "Asking the Way in Germany",
+    "body": "In Germany, you can ask people for the way. Say 'Entschuldigung' and ask politely. Many streets have clear signs. Bus stops are called 'Haltestelle' and have a green and yellow sign."
+  },
+  "grammar": {
+    "title": "The Imperative",
+    "body": "1. For 'du', use the verb stem: Komm! Geh! Warte! Example: Zeig mir den Weg! Bring mir das Buch!\n2. For 'ihr', add -t to the stem: Kommt! Geht! Wartet! Example: Kommt schnell!\n3. For 'Sie', use the infinitive + Sie: Kommen Sie! Gehen Sie! Warten Sie! Example: Zeigen Sie mir bitte die Straße!",
+    "quizzes": [
+      {
+        "question": "___ mir bitte den Weg!",
+        "questionAr": "كمّل الفراغ: ___ mir bitte den Weg!",
+        "options": [
+          "Zeig",
+          "Zeigt",
+          "Zeigen Sie"
+        ],
+        "optionsAr": [
+          "Zeig (ورّيني — لـ du)",
+          "Zeigt (ورّوني — لـ ihr)",
+          "Zeigen Sie (ورّيني — بـ Sie)"
+        ],
+        "answer": "Zeig"
+      },
+      {
+        "question": "Kinder, ___ bitte hier!",
+        "questionAr": "كمّل الفراغ: Kinder, ___ bitte hier!",
+        "options": [
+          "Warte",
+          "Wartet",
+          "Warten Sie"
+        ],
+        "optionsAr": [
+          "Warte (استنى — لـ du)",
+          "Wartet (استنوا — لـ ihr)",
+          "Warten Sie (استنى — بـ Sie)"
+        ],
+        "answer": "Wartet"
+      },
+      {
+        "question": "___ Sie bitte geradeaus!",
+        "questionAr": "كمّل الفراغ: ___ Sie bitte geradeaus!",
+        "options": [
+          "Geh",
+          "Geht",
+          "Gehen"
+        ],
+        "optionsAr": [
+          "Geh (امشِ — لـ du)",
+          "Geht (امشوا — لـ ihr)",
+          "Gehen (امشوا — بـ Sie)"
+        ],
+        "answer": "Gehen"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "Show me the way, please!",
+      "questionAr": "ورّيني الطريق لو سمحت!",
+      "answer": "Zeig mir bitte den Weg!"
+    },
+    {
+      "question": "Wait here, please!",
+      "questionAr": "استنى هنا لو سمحت!",
+      "answer": "Warte bitte hier!"
+    }
+  ],
+  "listening": {
+    "title": "Listening: The Way to the Station",
+    "steps": [
+      "Listen for the directions.",
+      "Listen: Where does Tim wait?"
+    ],
+    "script": "Entschuldigung! Geh geradeaus und dann rechts. Die Haltestelle ist dort. Warte bitte auf den Bus.",
+    "quiz": {
+      "question": "Where does Tim wait?",
+      "questionAr": "تيم هيستنى فين؟",
+      "options": [
+        "an der Haltestelle",
+        "im Café",
+        "am Bahnhof"
+      ],
+      "optionsAr": [
+        "an der Haltestelle (عند موقف الأتوبيس)",
+        "im Café (في الكافيه)",
+        "am Bahnhof (في محطة القطار)"
+      ],
+      "answer": "an der Haltestelle"
+    }
+  },
+  "writing": "Write three instructions. Use 'Geh ...!', 'Warte ...!' and 'Zeig mir ...!'.",
+  "model": "Geh geradeaus! Warte hier! Zeig mir den Weg!",
+  "checkpoint": "Can you ask for the way? Can you give instructions with du, ihr and Sie?",
+  "vocabQuiz": [
+    {
+      "word": "der Weg",
+      "options": [
+        "the way",
+        "the street",
+        "the bus"
+      ],
+      "optionsAr": [
+        "الطريق",
+        "الشارع",
+        "الأتوبيس"
+      ],
+      "answer": "the way"
+    },
+    {
+      "word": "die Straße",
+      "options": [
+        "the street",
+        "the way",
+        "the station"
+      ],
+      "optionsAr": [
+        "الشارع",
+        "الطريق",
+        "المحطة"
+      ],
+      "answer": "the street"
+    }
+  ],
+  "comprehension": {
+    "question": "What does the woman tell Tim in the reading text?",
+    "questionAr": "الست قالت لتيم إيه في نص القراءة؟",
+    "options": [
+      "Geh geradeaus und dann links!",
+      "Geh nur rechts!",
+      "Warte einen Tag!"
+    ],
+    "optionsAr": [
+      "Geh geradeaus und dann links! (امشِ على طول وبعدين شمال)",
+      "Geh nur rechts! (امشِ يمين بس)",
+      "Warte einen Tag! (استنى يوم)"
+    ],
+    "answer": "Geh geradeaus und dann links!"
+  },
+  "trueFalse": [
+    {
+      "statement": "'Die Straße' means 'the street'.",
+      "statementAr": "«Die Straße» معناها «الشارع».",
+      "answer": true
+    },
+    {
+      "statement": "For 'Sie', the imperative is just 'Komm!'.",
+      "statementAr": "بصيغة «Sie»، الأمر هو «Komm!» بس.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Directions Review",
+    "instructions": "Choose the correct word. Old words are here too: links, rechts, geradeaus, die Haltestelle.",
+    "quiz": [
+      {
+        "question": "Recycle: Geh ___! Da ist der Bahnhof.",
+        "questionAr": "مراجعة — كمّل الفراغ: Geh ___! Da ist der Bahnhof.",
+        "options": [
+          "links",
+          "Weg",
+          "Buch"
+        ],
+        "optionsAr": [
+          "links (شمال)",
+          "Weg (الطريق)",
+          "Buch (الكتاب)"
+        ],
+        "answer": "links"
+      },
+      {
+        "question": "Die ___ ist hier. Der Bus kommt.",
+        "questionAr": "كمّل الفراغ: Die ___ ist hier. Der Bus kommt.",
+        "options": [
+          "Haltestelle",
+          "Urlaub",
+          "Suppe"
+        ],
+        "optionsAr": [
+          "Haltestelle (موقف الأتوبيس)",
+          "Urlaub (الإجازة)",
+          "Suppe (الشوربة)"
+        ],
+        "answer": "Haltestelle"
+      },
+      {
+        "question": "___ mir bitte den Weg!",
+        "questionAr": "كمّل الفراغ: ___ mir bitte den Weg!",
+        "options": [
+          "Zeig",
+          "Bring",
+          "Warte"
+        ],
+        "optionsAr": [
+          "Zeig (ورّيني)",
+          "Bring (هات)",
+          "Warte (استنى)"
+        ],
+        "answer": "Zeig"
+      }
+    ]
+  },
+  "id": 24
+}

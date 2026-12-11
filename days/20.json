@@ -1,0 +1,269 @@
+{
+  "level": "A1.2",
+  "title": "Tag 20: Wo ist der Schlüssel?",
+  "subtitle": "Place Prepositions with the Dative",
+  "description": "Today, we look for the key! You will learn words for the home and the place prepositions 'in', 'auf', 'unter' and 'neben' with the dative.",
+  "focus": "rooms, the home, prepositions of place, dative dem/der",
+  "objectives": [
+    "Name things at home: die Küche, das Zimmer, der Schlüssel",
+    "Say where things are with 'in', 'auf', 'unter' and 'neben'",
+    "Use the dative: 'dem' for der/das and 'der' for die",
+    "Ask 'Wo ist...?' and answer",
+    "Describe your room"
+  ],
+  "vocabulary": [
+    [
+      "die Küche",
+      "the kitchen (المطبخ)",
+      "Die Küche ist groß."
+    ],
+    [
+      "das Zimmer",
+      "the room (الأوضة)",
+      "Mein Zimmer ist klein."
+    ],
+    [
+      "der Schlüssel",
+      "the key (المفتاح)",
+      "Der Schlüssel ist auf dem Tisch."
+    ],
+    [
+      "unter",
+      "under (تحت)",
+      "Das Buch ist unter dem Tisch."
+    ],
+    [
+      "neben",
+      "next to (جنب)",
+      "Die Küche ist neben dem Zimmer."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Wo ist der Schlüssel?",
+      "body": "Tim: Anna, wo ist der Schlüssel?\nAnna: Der Schlüssel ist auf dem Tisch.\nTim: Danke!"
+    },
+    {
+      "title": "In der Küche",
+      "body": "Sarah: Wo ist der Kaffee?\nFrau Schmidt: Der Kaffee ist in der Küche.\nSarah: Auf dem Tisch?\nFrau Schmidt: Ja, auf dem Tisch in der Küche."
+    },
+    {
+      "title": "Unter dem Tisch",
+      "body": "Paul: Wo ist mein Buch?\nTim: Dein Buch ist unter dem Tisch.\nPaul: Ah, da ist es! Danke!"
+    },
+    {
+      "title": "Neben dem Zimmer",
+      "body": "Anna: Wo ist die Küche, Herr Braun?\nHerr Braun: Die Küche ist neben dem Zimmer.\nAnna: Danke!"
+    },
+    {
+      "title": "Im Zimmer",
+      "body": "Lukas: Wo ist mein Schlüssel?\nSarah: Er ist in dem Zimmer, neben dem Buch.\nLukas: Gut! Da ist er."
+    }
+  ],
+  "reading": {
+    "title": "Tims Zimmer",
+    "text": "Ich heiße Tim. Das ist mein Zimmer. Mein Zimmer ist klein. Der Tisch ist in dem Zimmer. Mein Buch ist auf dem Tisch. Der Schlüssel ist neben dem Buch. Die Küche ist neben dem Zimmer. Alles ist gut."
+  },
+  "culture": {
+    "title": "Homes in Germany",
+    "body": "Many people in Germany live in a flat. The kitchen is often small. Germans like order: everything has its place. Shoes often stay at the door."
+  },
+  "grammar": {
+    "title": "Place Prepositions with the Dative",
+    "body": "1. Place prepositions: in (in), auf (on), unter (under), neben (next to). For position (Wo?), they take the dative.\n2. Dative articles: der → dem, das → dem, die → der. Example: auf dem Tisch, in dem Zimmer, in der Küche.\n3. Ask with 'Wo ist...?': Wo ist der Schlüssel? — Der Schlüssel ist unter dem Tisch.",
+    "quizzes": [
+      {
+        "question": "Der Schlüssel ist auf ___ Tisch.",
+        "questionAr": "كمّل الفراغ: Der Schlüssel ist auf ___ Tisch.",
+        "options": [
+          "dem",
+          "der",
+          "den"
+        ],
+        "optionsAr": [
+          "dem (لـ der و das — في الـ Dativ)",
+          "der (لـ die — في الـ Dativ)",
+          "den (لـ der — في الـ Akkusativ)"
+        ],
+        "answer": "dem"
+      },
+      {
+        "question": "Anna ist in ___ Küche.",
+        "questionAr": "كمّل الفراغ: Anna ist in ___ Küche.",
+        "options": [
+          "der",
+          "dem",
+          "den"
+        ],
+        "optionsAr": [
+          "der (لـ die — في الـ Dativ)",
+          "dem (لـ der و das — في الـ Dativ)",
+          "den (لـ der — في الـ Akkusativ)"
+        ],
+        "answer": "der"
+      },
+      {
+        "question": "What does 'unter' mean?",
+        "questionAr": "يعني إيه «unter»؟",
+        "options": [
+          "under",
+          "next to",
+          "on"
+        ],
+        "optionsAr": [
+          "تحت",
+          "جنب",
+          "على"
+        ],
+        "answer": "under"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "The key is on the table.",
+      "questionAr": "المفتاح على الترابيزة.",
+      "answer": "Der Schlüssel ist auf dem Tisch."
+    },
+    {
+      "question": "The kitchen is next to the room.",
+      "questionAr": "المطبخ جنب الأوضة.",
+      "answer": "Die Küche ist neben dem Zimmer."
+    }
+  ],
+  "listening": {
+    "title": "Listening: Where Is the Key?",
+    "steps": [
+      "Listen: Where is the key?",
+      "Listen for the room."
+    ],
+    "script": "Wo ist der Schlüssel? Der Schlüssel ist in der Küche. Er ist auf dem Tisch, neben dem Buch.",
+    "quiz": {
+      "question": "Where is the key?",
+      "questionAr": "المفتاح فين؟",
+      "options": [
+        "in der Küche",
+        "unter dem Tisch",
+        "in dem Zimmer"
+      ],
+      "optionsAr": [
+        "in der Küche (في المطبخ)",
+        "unter dem Tisch (تحت الترابيزة)",
+        "in dem Zimmer (في الأوضة)"
+      ],
+      "answer": "in der Küche"
+    }
+  },
+  "writing": "Write three sentences about your room. Use 'in', 'auf' and 'unter' with 'dem' or 'der'.",
+  "model": "Mein Zimmer ist klein. Mein Buch ist auf dem Tisch. Der Schlüssel ist in der Küche.",
+  "checkpoint": "Can you say where things are with 'in', 'auf', 'unter' and 'neben'? Can you use 'dem' and 'der' after them?",
+  "vocabQuiz": [
+    {
+      "word": "der Schlüssel",
+      "options": [
+        "the key",
+        "the room",
+        "the kitchen"
+      ],
+      "optionsAr": [
+        "المفتاح",
+        "الأوضة",
+        "المطبخ"
+      ],
+      "answer": "the key"
+    },
+    {
+      "word": "unter",
+      "options": [
+        "under",
+        "next to",
+        "on"
+      ],
+      "optionsAr": [
+        "تحت",
+        "جنب",
+        "على"
+      ],
+      "answer": "under"
+    }
+  ],
+  "comprehension": {
+    "question": "Where is the book in the reading text?",
+    "questionAr": "الكتاب فين في نص القراءة؟",
+    "options": [
+      "auf dem Tisch",
+      "unter dem Tisch",
+      "in der Küche"
+    ],
+    "optionsAr": [
+      "auf dem Tisch (على الترابيزة)",
+      "unter dem Tisch (تحت الترابيزة)",
+      "in der Küche (في المطبخ)"
+    ],
+    "answer": "auf dem Tisch"
+  },
+  "trueFalse": [
+    {
+      "statement": "'Neben' means 'under'.",
+      "statementAr": "«Neben» معناها «تحت».",
+      "answer": false
+    },
+    {
+      "statement": "After 'in' for position, 'die Küche' becomes 'in der Küche'.",
+      "statementAr": "بعد «in» للمكان، «die Küche» بتبقى «in der Küche».",
+      "answer": true
+    }
+  ],
+  "review": {
+    "title": "At Home Review",
+    "instructions": "Choose the correct word. Old words are here too: das Haus, die Wohnung, der Kaffee.",
+    "quiz": [
+      {
+        "question": "Der Kaffee ist in ___ Küche.",
+        "questionAr": "كمّل الفراغ: Der Kaffee ist in ___ Küche.",
+        "options": [
+          "der",
+          "dem",
+          "den"
+        ],
+        "optionsAr": [
+          "der (لـ die — في الـ Dativ)",
+          "dem (لـ der و das — في الـ Dativ)",
+          "den (لـ der — في الـ Akkusativ)"
+        ],
+        "answer": "der"
+      },
+      {
+        "question": "Unsere ___ hat eine Küche und ein Zimmer.",
+        "questionAr": "كمّل الفراغ: Unsere ___ hat eine Küche und ein Zimmer.",
+        "options": [
+          "Wohnung",
+          "Schlüssel",
+          "Bruder"
+        ],
+        "optionsAr": [
+          "Wohnung (الشقة)",
+          "Schlüssel (المفتاح)",
+          "Bruder (الأخ)"
+        ],
+        "answer": "Wohnung"
+      },
+      {
+        "question": "Mein Freund Tim ist in ___ Zimmer.",
+        "questionAr": "كمّل الفراغ: Mein Freund Tim ist in ___ Zimmer.",
+        "options": [
+          "dem",
+          "der",
+          "den"
+        ],
+        "optionsAr": [
+          "dem (لـ das — في الـ Dativ)",
+          "der (لـ die — في الـ Dativ)",
+          "den (لـ der — في الـ Akkusativ)"
+        ],
+        "answer": "dem"
+      }
+    ]
+  },
+  "id": 20
+}

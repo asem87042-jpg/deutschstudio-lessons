@@ -1,0 +1,269 @@
+{
+  "level": "A1.2",
+  "title": "Tag 25: Im Restaurant",
+  "subtitle": "In the Restaurant",
+  "description": "Today, we go to a restaurant! You will learn food words and how to order politely with 'ich möchte'.",
+  "focus": "restaurant, food, ordering politely with möchte",
+  "objectives": [
+    "Name foods in a restaurant: der Salat, das Fleisch, die Suppe",
+    "Order food politely with 'ich möchte...'",
+    "Say that food is delicious: lecker",
+    "Ask for the bill in a restaurant",
+    "Use einen, eine and ein when you order"
+  ],
+  "vocabulary": [
+    [
+      "das Restaurant",
+      "the restaurant (المطعم)",
+      "Das Restaurant ist groß."
+    ],
+    [
+      "der Salat",
+      "the salad (السلطة)",
+      "Der Salat ist frisch."
+    ],
+    [
+      "das Fleisch",
+      "the meat (اللحم)",
+      "Das Fleisch ist lecker."
+    ],
+    [
+      "die Suppe",
+      "the soup (الشوربة)",
+      "Die Suppe ist warm."
+    ],
+    [
+      "lecker",
+      "delicious / tasty (لذيذ)",
+      "Die Suppe ist lecker."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Im Restaurant",
+      "body": "Sarah: Guten Tag! Ich möchte einen Salat, bitte.\nHerr Braun: Guten Tag! Gerne. Und zu trinken?\nSarah: Ich möchte ein Wasser, bitte.\nHerr Braun: Kommt sofort!"
+    },
+    {
+      "title": "Die Suppe ist lecker",
+      "body": "Tim: Guten Tag! Ich möchte die Suppe, bitte.\nFrau Weber: Die Suppe ist heute sehr lecker.\nTim: Gut! Und ein Brot, bitte.\nFrau Weber: Ja, gerne."
+    },
+    {
+      "title": "Fleisch oder Salat?",
+      "body": "Lukas: Ich möchte Fleisch. Und du?\nAnna: Ich möchte einen Salat.\nLukas: Der Salat hier ist lecker.\nAnna: Und die Suppe auch!"
+    },
+    {
+      "title": "Bitte zahlen!",
+      "body": "Paul: Entschuldigung! Die Rechnung, bitte.\nHerr Braun: Das macht zwanzig Euro.\nPaul: Hier, bitte. Das Essen war lecker!\nHerr Braun: Vielen Dank!"
+    },
+    {
+      "title": "Ein Tisch für zwei",
+      "body": "Frau Schmidt: Guten Tag! Ein Tisch für zwei, bitte.\nTim: Guten Tag! Hier ist ein Tisch.\nFrau Schmidt: Ich möchte das Fleisch, bitte.\nTim: Sehr gerne!"
+    }
+  ],
+  "reading": {
+    "title": "Sarah isst im Restaurant",
+    "text": "Sarah ist im Restaurant. Sie hat Hunger. Sie möchte einen Salat. Tim möchte eine Suppe. Die Suppe ist warm und lecker. Sarah trinkt ein Wasser. Das Essen ist gut. Sarah ist glücklich."
+  },
+  "culture": {
+    "title": "Eating Out in Germany",
+    "body": "In Germany, people say 'Guten Appetit' before a meal. You often pay at the table. Many restaurants give you the menu at the table. A small tip is normal and friendly."
+  },
+  "grammar": {
+    "title": "Ordering Politely with 'ich möchte'",
+    "body": "1. 'möchte' means 'would like': ich möchte, du möchtest, er/sie möchte, wir möchten. Example: Ich möchte einen Salat.\n2. Use 'möchte' for polite orders: Ich möchte die Suppe, bitte. Ich möchte ein Wasser, bitte.\n3. Articles when you order: einen Salat (der → einen), eine Suppe (die → eine), ein Wasser (das → ein). Example: Ich möchte ein Brot.",
+    "quizzes": [
+      {
+        "question": "Ich ___ einen Salat, bitte.",
+        "questionAr": "كمّل الفراغ: Ich ___ einen Salat, bitte.",
+        "options": [
+          "möchte",
+          "möchtest",
+          "möchten"
+        ],
+        "optionsAr": [
+          "möchte (عايز — لـ ich)",
+          "möchtest (عايز — لـ du)",
+          "möchten (عايزين — لـ إحنا)"
+        ],
+        "answer": "möchte"
+      },
+      {
+        "question": "Ich möchte ___ Suppe, bitte.",
+        "questionAr": "كمّل الفراغ: Ich möchte ___ Suppe, bitte.",
+        "options": [
+          "einen",
+          "eine",
+          "ein"
+        ],
+        "optionsAr": [
+          "einen (واحد — للمذكر)",
+          "eine (واحدة — للمؤنث)",
+          "ein (واحد — للمحايد)"
+        ],
+        "answer": "eine"
+      },
+      {
+        "question": "Du ___ das Fleisch.",
+        "questionAr": "كمّل الفراغ: Du ___ das Fleisch.",
+        "options": [
+          "möchte",
+          "möchtest",
+          "möchten"
+        ],
+        "optionsAr": [
+          "möchte (عايز — لـ ich)",
+          "möchtest (عايز — لـ du)",
+          "möchten (عايزين — لـ هم)"
+        ],
+        "answer": "möchtest"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "I would like a salad, please.",
+      "questionAr": "أنا عايز سلطة لو سمحت.",
+      "answer": "Ich möchte einen Salat, bitte."
+    },
+    {
+      "question": "The soup is delicious.",
+      "questionAr": "الشوربة لذيذة.",
+      "answer": "Die Suppe ist lecker."
+    }
+  ],
+  "listening": {
+    "title": "Listening: In the Restaurant",
+    "steps": [
+      "Listen: What does Anna order?",
+      "Listen for the food words."
+    ],
+    "script": "Guten Tag! Ich bin Anna. Ich möchte eine Suppe und einen Salat. Die Suppe ist lecker.",
+    "quiz": {
+      "question": "What does Anna order?",
+      "questionAr": "آنا طلبت إيه؟",
+      "options": [
+        "eine Suppe und einen Salat",
+        "nur Fleisch",
+        "einen Kaffee"
+      ],
+      "optionsAr": [
+        "eine Suppe und einen Salat (شوربة وسلطة)",
+        "nur Fleisch (لحم بس)",
+        "einen Kaffee (قهوة)"
+      ],
+      "answer": "eine Suppe und einen Salat"
+    }
+  },
+  "writing": "Write three sentences about food in a restaurant. Use 'Ich möchte...', 'Der Salat...' and '... ist lecker'.",
+  "model": "Ich möchte eine Suppe. Der Salat ist frisch. Das Fleisch ist lecker.",
+  "checkpoint": "Can you order food politely with 'ich möchte'? Can you name foods in a restaurant?",
+  "vocabQuiz": [
+    {
+      "word": "die Suppe",
+      "options": [
+        "the soup",
+        "the salad",
+        "the meat"
+      ],
+      "optionsAr": [
+        "الشوربة",
+        "السلطة",
+        "اللحم"
+      ],
+      "answer": "the soup"
+    },
+    {
+      "word": "lecker",
+      "options": [
+        "delicious",
+        "warm",
+        "big"
+      ],
+      "optionsAr": [
+        "لذيذ",
+        "دافئ",
+        "كبير"
+      ],
+      "answer": "delicious"
+    }
+  ],
+  "comprehension": {
+    "question": "What does Sarah want in the reading text?",
+    "questionAr": "سارة عايزة إيه في نص القراءة؟",
+    "options": [
+      "einen Salat",
+      "eine Suppe",
+      "ein Fleisch"
+    ],
+    "optionsAr": [
+      "einen Salat (سلطة)",
+      "eine Suppe (شوربة)",
+      "ein Fleisch (لحم)"
+    ],
+    "answer": "einen Salat"
+  },
+  "trueFalse": [
+    {
+      "statement": "'Das Fleisch' means 'the meat'.",
+      "statementAr": "«Das Fleisch» معناها «اللحم».",
+      "answer": true
+    },
+    {
+      "statement": "In the reading text, Tim wants a salad.",
+      "statementAr": "في نص القراءة، تيم عايز سلطة.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Restaurant Review",
+    "instructions": "Choose the correct word. Old words are here too: essen, mögen, der Kaffee.",
+    "quiz": [
+      {
+        "question": "Recycle: Wir ___ im Restaurant.",
+        "questionAr": "مراجعة — كمّل الفراغ: Wir ___ im Restaurant.",
+        "options": [
+          "essen",
+          "schlafen",
+          "fahren"
+        ],
+        "optionsAr": [
+          "essen (بناكل)",
+          "schlafen (بننام)",
+          "fahren (بنسافر)"
+        ],
+        "answer": "essen"
+      },
+      {
+        "question": "Sarah ___ Kaffee.",
+        "questionAr": "كمّل الفراغ: Sarah ___ Kaffee.",
+        "options": [
+          "mag",
+          "ist",
+          "hat"
+        ],
+        "optionsAr": [
+          "mag (بتحب)",
+          "ist (هي)",
+          "hat (عندها)"
+        ],
+        "answer": "mag"
+      },
+      {
+        "question": "Ich möchte eine ___.",
+        "questionAr": "كمّل الفراغ: Ich möchte eine ___.",
+        "options": [
+          "Suppe",
+          "Jacke",
+          "Uhr"
+        ],
+        "optionsAr": [
+          "Suppe (الشوربة)",
+          "Jacke (الجاكيت)",
+          "Uhr (الساعة)"
+        ],
+        "answer": "Suppe"
+      }
+    ]
+  },
+  "id": 25
+}

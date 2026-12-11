@@ -1,0 +1,269 @@
+{
+  "level": "A1.2",
+  "title": "Tag 18: Akkusativ zu Hause",
+  "subtitle": "The Accusative at Home",
+  "description": "Today, we are at home! You will learn the accusative with 'den', 'das' and 'die': you buy, see, need and have things for the home.",
+  "focus": "accusative den/das/die, home objects, verbs kaufen, sehen, brauchen, haben",
+  "objectives": [
+    "Use the accusative: der becomes den, das and die stay the same",
+    "Name home objects: der Tisch, der Stuhl, die Lampe, das Bett, die Tür",
+    "Build sentences with 'kaufen', 'sehen', 'brauchen' and 'haben' plus accusative",
+    "Say what you need for your home",
+    "Ask: 'Siehst du den Tisch?'"
+  ],
+  "vocabulary": [
+    [
+      "der Tisch",
+      "the table (الترابيزة)",
+      "Ich kaufe den Tisch."
+    ],
+    [
+      "der Stuhl",
+      "the chair (الكرسي)",
+      "Paul sieht den Stuhl."
+    ],
+    [
+      "die Lampe",
+      "the lamp (اللمبة)",
+      "Ich sehe die Lampe."
+    ],
+    [
+      "das Bett",
+      "the bed (السرير)",
+      "Wir brauchen das Bett."
+    ],
+    [
+      "die Tür",
+      "the door (الباب)",
+      "Anna öffnet die Tür."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Ein neuer Tisch",
+      "body": "Tim: Ich kaufe den Tisch.\nFrau Schmidt: Der Tisch ist schön.\nTim: Ich brauche auch einen Stuhl."
+    },
+    {
+      "title": "Der Stuhl",
+      "body": "Lukas: Siehst du den Stuhl?\nSarah: Ja, ich sehe den Stuhl.\nLukas: Er ist neu."
+    },
+    {
+      "title": "Die Lampe",
+      "body": "Anna: Ich brauche eine Lampe.\nPaul: Ich sehe die Lampe da.\nAnna: Ich kaufe die Lampe."
+    },
+    {
+      "title": "Das Bett",
+      "body": "Herr Braun: Brauchst du das Bett?\nTim: Ja, ich brauche das Bett.\nHerr Braun: Das Bett kostet fünfzig Euro."
+    },
+    {
+      "title": "Die Tür ist offen",
+      "body": "Sarah: Siehst du die Tür?\nLukas: Ja, die Tür ist offen.\nSarah: Gut!"
+    }
+  ],
+  "reading": {
+    "title": "Zu Hause bei Anna",
+    "text": "Hallo! Ich heiße Anna. Ich bin zu Hause. Ich sehe den Tisch. Der Stuhl ist neu. Ich brauche die Lampe. Das Bett ist klein. Ich öffne die Tür. Mein Zimmer ist schön."
+  },
+  "culture": {
+    "title": "Homes in Germany",
+    "body": "Many Germans live in flats in the city. A home has a kitchen, a bathroom and a bedroom. People buy tables, chairs and lamps in big shops. On Sunday, the shops are closed, so people shop on Saturday."
+  },
+  "grammar": {
+    "title": "The Accusative: den, das, die",
+    "body": "1. The accusative is for the direct object. 'der' becomes 'den', 'das' stays 'das', 'die' stays 'die'. Example: Ich sehe den Tisch. Ich sehe das Bett. Ich sehe die Lampe.\n2. These verbs take the accusative: kaufen, sehen, brauchen, haben. Example: Wir kaufen den Stuhl. Ich brauche die Lampe.\n3. Questions: Siehst du den Tisch? Brauchst du das Bett? Example: Ja, ich brauche das Bett.",
+    "quizzes": [
+      {
+        "question": "Ich sehe ___ Tisch.",
+        "questionAr": "كمّل الفراغ: Ich sehe ___ Tisch.",
+        "options": [
+          "den",
+          "das",
+          "die"
+        ],
+        "optionsAr": [
+          "den (للمذكر — النصب)",
+          "das (للمحايد)",
+          "die (للمؤنث)"
+        ],
+        "answer": "den"
+      },
+      {
+        "question": "Ich kaufe ___ Lampe.",
+        "questionAr": "كمّل الفراغ: Ich kaufe ___ Lampe.",
+        "options": [
+          "den",
+          "das",
+          "die"
+        ],
+        "optionsAr": [
+          "den (للمذكر — النصب)",
+          "das (للمحايد)",
+          "die (للمؤنث)"
+        ],
+        "answer": "die"
+      },
+      {
+        "question": "Wir brauchen ___ Bett.",
+        "questionAr": "كمّل الفراغ: Wir brauchen ___ Bett.",
+        "options": [
+          "den",
+          "das",
+          "die"
+        ],
+        "optionsAr": [
+          "den (للمذكر — النصب)",
+          "das (للمحايد)",
+          "die (للمؤنث)"
+        ],
+        "answer": "das"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "I see the table.",
+      "questionAr": "أنا شايف الترابيزة.",
+      "answer": "Ich sehe den Tisch."
+    },
+    {
+      "question": "I need the chair.",
+      "questionAr": "أنا محتاج الكرسي.",
+      "answer": "Ich brauche den Stuhl."
+    }
+  ],
+  "listening": {
+    "title": "Listening: At Home",
+    "steps": [
+      "Listen: What does she see?",
+      "Listen: What does she need?"
+    ],
+    "script": "Guten Tag. Ich bin zu Hause. Ich sehe den Tisch und die Lampe. Ich brauche einen Stuhl.",
+    "quiz": {
+      "question": "What does she need?",
+      "questionAr": "هي محتاجة إيه؟",
+      "options": [
+        "den Tisch",
+        "die Lampe",
+        "einen Stuhl"
+      ],
+      "optionsAr": [
+        "den Tisch (الترابيزة)",
+        "die Lampe (اللمبة)",
+        "einen Stuhl (كرسي)"
+      ],
+      "answer": "einen Stuhl"
+    }
+  },
+  "writing": "Write three sentences about your home. Use 'Ich sehe den...', 'Ich brauche die...' and 'Ich habe das...'.",
+  "model": "Ich sehe den Tisch. Ich brauche die Lampe. Ich habe das Bett.",
+  "checkpoint": "Can you use 'den', 'das' and 'die' in the accusative? Can you say what you see and need at home?",
+  "vocabQuiz": [
+    {
+      "word": "der Tisch",
+      "options": [
+        "the table",
+        "the chair",
+        "the bed"
+      ],
+      "optionsAr": [
+        "الترابيزة",
+        "الكرسي",
+        "السرير"
+      ],
+      "answer": "the table"
+    },
+    {
+      "word": "die Tür",
+      "options": [
+        "the lamp",
+        "the door",
+        "the table"
+      ],
+      "optionsAr": [
+        "اللمبة",
+        "الباب",
+        "الترابيزة"
+      ],
+      "answer": "the door"
+    }
+  ],
+  "comprehension": {
+    "question": "What is new in the reading text?",
+    "questionAr": "إيه الجديد في نص القراءة؟",
+    "options": [
+      "der Tisch",
+      "der Stuhl",
+      "das Bett"
+    ],
+    "optionsAr": [
+      "der Tisch (الترابيزة)",
+      "der Stuhl (الكرسي)",
+      "das Bett (السرير)"
+    ],
+    "answer": "der Stuhl"
+  },
+  "trueFalse": [
+    {
+      "statement": "In the accusative, 'der' becomes 'den'.",
+      "statementAr": "في حالة النصب، «der» بتبقى «den».",
+      "answer": true
+    },
+    {
+      "statement": "In the accusative, 'das' becomes 'den'.",
+      "statementAr": "في حالة النصب، «das» بتبقى «den».",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Home Review",
+    "instructions": "Choose the correct word. Old words are here too: das Brot, der Kaffee, haben.",
+    "quiz": [
+      {
+        "question": "Recycle: Ich esse das ___.",
+        "questionAr": "مراجعة — كمّل الفراغ: Ich esse das ___.",
+        "options": [
+          "Brot",
+          "Bett",
+          "Bein"
+        ],
+        "optionsAr": [
+          "Brot (خبز)",
+          "Bett (سرير)",
+          "Bein (ساق)"
+        ],
+        "answer": "Brot"
+      },
+      {
+        "question": "Recycle: Ich ___ einen Tisch.",
+        "questionAr": "مراجعة — كمّل الفراغ: Ich ___ einen Tisch.",
+        "options": [
+          "habe",
+          "hat",
+          "haben"
+        ],
+        "optionsAr": [
+          "habe (عندي — لـ ich)",
+          "hat (عنده — لـ هو)",
+          "haben (عندهم)"
+        ],
+        "answer": "habe"
+      },
+      {
+        "question": "Ich sehe die ___.",
+        "questionAr": "كمّل الفراغ: Ich sehe die ___.",
+        "options": [
+          "Lampe",
+          "Tisch",
+          "Bett"
+        ],
+        "optionsAr": [
+          "Lampe (لمبة)",
+          "Tisch (ترابيزة)",
+          "Bett (سرير)"
+        ],
+        "answer": "Lampe"
+      }
+    ]
+  },
+  "id": 18
+}

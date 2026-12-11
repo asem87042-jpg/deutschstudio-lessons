@@ -1,0 +1,269 @@
+{
+  "level": "A1.2",
+  "title": "Tag 22: Gestern: Perfekt mit haben",
+  "subtitle": "Talking about Yesterday: Perfekt with haben",
+  "description": "Today, we talk about yesterday! You will learn the Perfekt with 'haben' and participles like 'gemacht', 'gekauft' and 'gekocht'.",
+  "focus": "past tense, Perfekt with haben, participles ge-...-t",
+  "objectives": [
+    "Talk about yesterday with 'gestern'",
+    "Build the Perfekt: 'haben' + participle at the end",
+    "Make participles: gemacht, gekauft, gespielt, gehört, gelernt, gekocht",
+    "Say what you cooked, bought and visited yesterday",
+    "Tell a short story about your day"
+  ],
+  "vocabulary": [
+    [
+      "gestern",
+      "yesterday (امبارح)",
+      "Gestern habe ich gekocht."
+    ],
+    [
+      "kochen",
+      "to cook (يطبخ)",
+      "Ich habe das Abendessen gekocht."
+    ],
+    [
+      "besuchen",
+      "to visit (يزور)",
+      "Wir haben Oma besucht."
+    ],
+    [
+      "das Abendessen",
+      "the dinner (العشا)",
+      "Das Abendessen ist um sieben Uhr."
+    ],
+    [
+      "der Film",
+      "the film (الفيلم)",
+      "Der Film ist lang."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Was hast du gemacht?",
+      "body": "Tim: Was hast du gestern gemacht, Anna?\nAnna: Ich habe meine Oma besucht.\nTim: Schön!"
+    },
+    {
+      "title": "Gestern gekocht",
+      "body": "Sarah: Hast du gestern gekocht?\nLukas: Ja, ich habe das Abendessen gekocht.\nSarah: Lecker!"
+    },
+    {
+      "title": "Musik gehört",
+      "body": "Paul: Was hast du gestern gemacht?\nAnna: Ich habe Musik gehört und Deutsch gelernt.\nPaul: Gut!"
+    },
+    {
+      "title": "Gestern im Supermarkt",
+      "body": "Frau Schmidt: Was haben Sie gestern gekauft, Herr Braun?\nHerr Braun: Ich habe Brot und Käse gekauft.\nFrau Schmidt: Ich habe Kaffee gekauft."
+    },
+    {
+      "title": "Fußball gespielt",
+      "body": "Lukas: Hast du gestern Fußball gespielt?\nTim: Ja, ich habe mit Paul Fußball gespielt.\nLukas: Und ich habe zu Hause gelernt."
+    }
+  ],
+  "reading": {
+    "title": "Mein Tag gestern",
+    "text": "Ich heiße Tim. Gestern habe ich meine Oma besucht. Wir haben Musik gehört und gespielt. Oma hat das Abendessen gekocht. Das Abendessen ist lecker. Am Abend habe ich Deutsch gelernt. Dann habe ich ein Buch gekauft. Gestern war ein guter Tag."
+  },
+  "culture": {
+    "title": "Evenings in Germany",
+    "body": "Many Germans eat their big meal at midday. In the evening, they often eat bread with cheese: the 'Abendbrot'. Families often watch a film together at home. On Sunday evening, many people watch a famous crime film on TV."
+  },
+  "grammar": {
+    "title": "The Perfekt with 'haben'",
+    "body": "1. The Perfekt talks about yesterday and the past. Build it with 'haben' + the participle at the end: Ich habe gekocht.\n2. 'haben': ich habe, du hast, er/sie hat, wir haben, ihr habt, sie/Sie haben. Example: Du hast gelernt. Wir haben gespielt.\n3. Regular participles are ge-...-t: machen → gemacht, kaufen → gekauft, spielen → gespielt, hören → gehört, lernen → gelernt, kochen → gekocht. Note: besuchen → besucht (no ge-).",
+    "quizzes": [
+      {
+        "question": "Ich ___ gestern gekocht.",
+        "questionAr": "كمّل الفراغ: Ich ___ gestern gekocht.",
+        "options": [
+          "habe",
+          "hast",
+          "hat"
+        ],
+        "optionsAr": [
+          "habe (لـ ich)",
+          "hast (لـ du)",
+          "hat (لـ هو / هي)"
+        ],
+        "answer": "habe"
+      },
+      {
+        "question": "Sie hat Musik ___.",
+        "questionAr": "كمّل الفراغ: Sie hat Musik ___.",
+        "options": [
+          "gehört",
+          "hören",
+          "hört"
+        ],
+        "optionsAr": [
+          "gehört (سمعت — Partizip)",
+          "hören (يسمع — Infinitiv)",
+          "hört (بيسمع — Präsens)"
+        ],
+        "answer": "gehört"
+      },
+      {
+        "question": "Du ___ gestern viel gelernt.",
+        "questionAr": "كمّل الفراغ: Du ___ gestern viel gelernt.",
+        "options": [
+          "hast",
+          "habe",
+          "hat"
+        ],
+        "optionsAr": [
+          "hast (لـ du)",
+          "habe (لـ ich)",
+          "hat (لـ هو / هي)"
+        ],
+        "answer": "hast"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "Yesterday I cooked dinner.",
+      "questionAr": "امبارح طبخت العشا.",
+      "answer": "Gestern habe ich das Abendessen gekocht."
+    },
+    {
+      "question": "We visited Grandma yesterday.",
+      "questionAr": "إحنا زورنا تيتة امبارح.",
+      "answer": "Gestern haben wir Oma besucht."
+    }
+  ],
+  "listening": {
+    "title": "Listening: Yesterday",
+    "steps": [
+      "Listen: What did she do yesterday?",
+      "Listen: Who did she visit?"
+    ],
+    "script": "Gestern habe ich meine Freundin besucht. Wir haben zusammen gekocht. Das Abendessen war lecker.",
+    "quiz": {
+      "question": "Who did she visit yesterday?",
+      "questionAr": "هي زارت مين امبارح؟",
+      "options": [
+        "her friend",
+        "her brother",
+        "her teacher"
+      ],
+      "optionsAr": [
+        "صاحبتها",
+        "أخوها",
+        "مدرسها"
+      ],
+      "answer": "her friend"
+    }
+  },
+  "writing": "Write three sentences about yesterday. Use 'Gestern habe ich...' with 'gemacht', 'gekauft' and 'gespielt'.",
+  "model": "Gestern habe ich meine Oma besucht. Ich habe das Abendessen gekocht. Wir haben Musik gehört.",
+  "checkpoint": "Can you talk about yesterday in the Perfekt? Can you build participles with ge-...-t?",
+  "vocabQuiz": [
+    {
+      "word": "gestern",
+      "options": [
+        "yesterday",
+        "today",
+        "tomorrow"
+      ],
+      "optionsAr": [
+        "امبارح",
+        "النهارده",
+        "بكرة"
+      ],
+      "answer": "yesterday"
+    },
+    {
+      "word": "besuchen",
+      "options": [
+        "to visit",
+        "to cook",
+        "to give"
+      ],
+      "optionsAr": [
+        "يزور",
+        "يطبخ",
+        "يدي"
+      ],
+      "answer": "to visit"
+    }
+  ],
+  "comprehension": {
+    "question": "Who cooked the dinner in the reading text?",
+    "questionAr": "مين طبخ العشا في نص القراءة؟",
+    "options": [
+      "Oma",
+      "Tim",
+      "Paul"
+    ],
+    "optionsAr": [
+      "Oma (تيتة)",
+      "Tim (تيم)",
+      "Paul (بول)"
+    ],
+    "answer": "Oma"
+  },
+  "trueFalse": [
+    {
+      "statement": "In the Perfekt, the participle is at the end of the sentence.",
+      "statementAr": "في الـ Perfekt، الـ Partizip بييجي في آخر الجملة.",
+      "answer": true
+    },
+    {
+      "statement": "'Gekauft' is the participle of 'lernen'.",
+      "statementAr": "«Gekauft» هي الـ Partizip بتاعة «lernen».",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Yesterday Review",
+    "instructions": "Choose the correct word. Old words are here too: der Kaffee, die Woche, der Freund.",
+    "quiz": [
+      {
+        "question": "Ich habe gestern einen ___ gekauft.",
+        "questionAr": "كمّل الفراغ: Ich habe gestern einen ___ gekauft.",
+        "options": [
+          "Kaffee",
+          "Freund",
+          "Woche"
+        ],
+        "optionsAr": [
+          "Kaffee (القهوة)",
+          "Freund (الصاحب)",
+          "Woche (الأسبوع)"
+        ],
+        "answer": "Kaffee"
+      },
+      {
+        "question": "Die ___ hat sieben Tage.",
+        "questionAr": "كمّل الفراغ: Die ___ hat sieben Tage.",
+        "options": [
+          "Woche",
+          "Kaffee",
+          "Film"
+        ],
+        "optionsAr": [
+          "Woche (الأسبوع)",
+          "Kaffee (القهوة)",
+          "Film (الفيلم)"
+        ],
+        "answer": "Woche"
+      },
+      {
+        "question": "Mein ___ hat gestern Fußball gespielt.",
+        "questionAr": "كمّل الفراغ: Mein ___ hat gestern Fußball gespielt.",
+        "options": [
+          "Freund",
+          "Kaffee",
+          "Woche"
+        ],
+        "optionsAr": [
+          "Freund (الصاحب)",
+          "Kaffee (القهوة)",
+          "Woche (الأسبوع)"
+        ],
+        "answer": "Freund"
+      }
+    ]
+  },
+  "id": 22
+}

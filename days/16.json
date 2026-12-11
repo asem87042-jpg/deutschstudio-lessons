@@ -1,0 +1,269 @@
+{
+  "level": "A1.2",
+  "title": "Tag 16: Wollen & Pläne",
+  "subtitle": "Wanting and Plans",
+  "description": "Today, we make plans! You will learn the modal verb 'wollen' (to want) and words for free time: the bicycle, swimming, dancing and learning.",
+  "focus": "modal verb wollen, plans, hobbies, free time",
+  "objectives": [
+    "Conjugate the modal verb 'wollen' in the present tense",
+    "Build sentences with 'wollen': the second verb goes to the end",
+    "Talk about plans with 'das Fahrrad', 'schwimmen' and 'tanzen'",
+    "Ask a friend: 'Was willst du machen?'",
+    "Use 'lernen' to talk about learning German"
+  ],
+  "vocabulary": [
+    [
+      "wollen",
+      "to want (عايز / يريد)",
+      "Ich will schwimmen."
+    ],
+    [
+      "das Fahrrad",
+      "the bicycle (العجلة / الدراجة)",
+      "Das Fahrrad ist neu."
+    ],
+    [
+      "schwimmen",
+      "to swim (يعوم / يسبح)",
+      "Wir schwimmen im See."
+    ],
+    [
+      "tanzen",
+      "to dance (يرقص)",
+      "Sarah tanzt gern."
+    ],
+    [
+      "lernen",
+      "to learn / to study (يتعلم / يذاكر)",
+      "Ich lerne Deutsch."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Pläne für heute",
+      "body": "Sarah: Hallo, Lukas! Was willst du heute machen?\nLukas: Ich will mit dem Fahrrad fahren.\nSarah: Gut! Ich will auch fahren."
+    },
+    {
+      "title": "Schwimmen gehen",
+      "body": "Tim: Willst du schwimmen?\nAnna: Ja, ich will schwimmen.\nTim: Wir schwimmen um zwei Uhr."
+    },
+    {
+      "title": "Tanzen am Abend",
+      "body": "Anna: Willst du tanzen?\nSarah: Ja, ich tanze gern.\nAnna: Wir tanzen am Abend."
+    },
+    {
+      "title": "Deutsch lernen",
+      "body": "Herr Braun: Paul, willst du Deutsch lernen?\nPaul: Ja, ich will Deutsch lernen.\nHerr Braun: Sehr gut! Wir lernen heute."
+    },
+    {
+      "title": "Was wollen wir?",
+      "body": "Lukas: Was wollen wir am Wochenende machen?\nTim: Wir wollen schwimmen und tanzen.\nLukas: Das ist ein guter Plan!"
+    }
+  ],
+  "reading": {
+    "title": "Ein Plan für den Samstag",
+    "text": "Hallo! Ich heiße Lukas. Heute ist Samstag. Ich will mit dem Fahrrad fahren. Sarah will schwimmen. Tim will tanzen. Wir wollen auch Deutsch lernen. Der Plan ist gut. Wir haben Spaß."
+  },
+  "culture": {
+    "title": "Free Time in Germany",
+    "body": "Many Germans ride a bicycle every day. In summer, people swim in lakes. Many towns have clubs for sport, music and dancing. Friends often make plans for the weekend together."
+  },
+  "grammar": {
+    "title": "The Modal Verb 'wollen'",
+    "body": "1. 'wollen' (to want): ich will, du willst, er/sie/es will, wir wollen, ihr wollt, sie/Sie wollen. Example: Ich will schwimmen.\n2. With 'wollen', the second verb goes to the end in the infinitive: Sarah will tanzen. Wir wollen Deutsch lernen.\n3. Questions: Willst du mitkommen? Was wollt ihr machen? Example: Was willst du heute machen?",
+    "quizzes": [
+      {
+        "question": "Ich ___ schwimmen.",
+        "questionAr": "كمّل الفراغ: Ich ___ schwimmen.",
+        "options": [
+          "will",
+          "willst",
+          "wollen"
+        ],
+        "optionsAr": [
+          "will (عايز — لـ ich)",
+          "willst (عايز — لـ du)",
+          "wollen (عايزين — لـ إحنا)"
+        ],
+        "answer": "will"
+      },
+      {
+        "question": "Du ___ tanzen.",
+        "questionAr": "كمّل الفراغ: Du ___ tanzen.",
+        "options": [
+          "will",
+          "willst",
+          "wollen"
+        ],
+        "optionsAr": [
+          "will (عايز — لـ ich)",
+          "willst (عايز — لـ du)",
+          "wollen (عايزين — لـ هم)"
+        ],
+        "answer": "willst"
+      },
+      {
+        "question": "Wir ___ Deutsch lernen.",
+        "questionAr": "كمّل الفراغ: Wir ___ Deutsch lernen.",
+        "options": [
+          "will",
+          "willst",
+          "wollen"
+        ],
+        "optionsAr": [
+          "will (عايز — لـ ich)",
+          "willst (عايز — لـ du)",
+          "wollen (عايزين — لـ إحنا)"
+        ],
+        "answer": "wollen"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "I want to swim.",
+      "questionAr": "أنا عايز أعوم.",
+      "answer": "Ich will schwimmen."
+    },
+    {
+      "question": "The bicycle is new.",
+      "questionAr": "العجلة جديدة.",
+      "answer": "Das Fahrrad ist neu."
+    }
+  ],
+  "listening": {
+    "title": "Listening: Plans for Today",
+    "steps": [
+      "Listen: What does he want to do?",
+      "Listen: What does Sarah want to do?"
+    ],
+    "script": "Hallo! Ich will heute schwimmen. Sarah will tanzen. Wir wollen um drei Uhr anfangen.",
+    "quiz": {
+      "question": "What does Sarah want to do?",
+      "questionAr": "سارة عايزة تعمل إيه؟",
+      "options": [
+        "schwimmen",
+        "tanzen",
+        "lernen"
+      ],
+      "optionsAr": [
+        "schwimmen (تعوم)",
+        "tanzen (ترقص)",
+        "lernen (تتعلم)"
+      ],
+      "answer": "tanzen"
+    }
+  },
+  "writing": "Write three sentences about your plans. Use 'Ich will...', 'Wir wollen...' and 'das Fahrrad'.",
+  "model": "Ich will schwimmen. Wir wollen Deutsch lernen. Das Fahrrad ist neu.",
+  "checkpoint": "Can you say what you want to do? Can you build a sentence with 'wollen' and the second verb at the end?",
+  "vocabQuiz": [
+    {
+      "word": "wollen",
+      "options": [
+        "to want",
+        "to must",
+        "to can"
+      ],
+      "optionsAr": [
+        "عايز / يريد",
+        "لازم",
+        "يقدر"
+      ],
+      "answer": "to want"
+    },
+    {
+      "word": "das Fahrrad",
+      "options": [
+        "the car",
+        "the bicycle",
+        "the train"
+      ],
+      "optionsAr": [
+        "العربية",
+        "العجلة / الدراجة",
+        "القطار"
+      ],
+      "answer": "the bicycle"
+    }
+  ],
+  "comprehension": {
+    "question": "What does Sarah want to do in the reading text?",
+    "questionAr": "سارة عايزة تعمل إيه في نص القراءة؟",
+    "options": [
+      "schwimmen",
+      "tanzen",
+      "lernen"
+    ],
+    "optionsAr": [
+      "schwimmen (تعوم)",
+      "tanzen (ترقص)",
+      "lernen (تتعلم)"
+    ],
+    "answer": "schwimmen"
+  },
+  "trueFalse": [
+    {
+      "statement": "'Wollen' means 'to want'.",
+      "statementAr": "«Wollen» معناها «عايز / يريد».",
+      "answer": true
+    },
+    {
+      "statement": "'Das Fahrrad' means 'the car'.",
+      "statementAr": "«Das Fahrrad» معناها «العربية».",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Plans Review",
+    "instructions": "Choose the correct word. Old words are here too: der Freund, die Woche, können.",
+    "quiz": [
+      {
+        "question": "Recycle: Mein ___ heißt Tim.",
+        "questionAr": "مراجعة — كمّل الفراغ: Mein ___ heißt Tim.",
+        "options": [
+          "Freund",
+          "Fahrrad",
+          "Plan"
+        ],
+        "optionsAr": [
+          "Freund (صديق)",
+          "Fahrrad (عجلة)",
+          "Plan (خطة)"
+        ],
+        "answer": "Freund"
+      },
+      {
+        "question": "Recycle: Ich ___ Deutsch sprechen.",
+        "questionAr": "مراجعة — كمّل الفراغ: Ich ___ Deutsch sprechen.",
+        "options": [
+          "kann",
+          "kannst",
+          "will"
+        ],
+        "optionsAr": [
+          "kann (أقدر — لـ ich)",
+          "kannst (تقدر — لـ du)",
+          "will (عايز)"
+        ],
+        "answer": "kann"
+      },
+      {
+        "question": "Wir ___ schwimmen.",
+        "questionAr": "كمّل الفراغ: Wir ___ schwimmen.",
+        "options": [
+          "wollen",
+          "will",
+          "willst"
+        ],
+        "optionsAr": [
+          "wollen (عايزين — لـ إحنا)",
+          "will (عايز — لـ ich)",
+          "willst (عايز — لـ du)"
+        ],
+        "answer": "wollen"
+      }
+    ]
+  },
+  "id": 16
+}

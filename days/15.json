@@ -1,0 +1,269 @@
+{
+  "level": "A1.2",
+  "title": "Tag 15: Trennbare Verben am Morgen",
+  "subtitle": "Separable Verbs in the Morning",
+  "description": "Today, we talk about the morning! You will learn separable verbs like 'anrufen' and 'einkaufen': the prefix goes to the end of the sentence.",
+  "focus": "separable verbs, morning routine, daily activities",
+  "objectives": [
+    "Split separable verbs: the prefix goes to the end of the sentence",
+    "Use 'anrufen', 'einkaufen' and 'fernsehen' in short sentences",
+    "Ask a friend to come along with 'Kommst du mit?'",
+    "Say when something begins with 'anfangen'",
+    "Review 'aufstehen' for the morning routine"
+  ],
+  "vocabulary": [
+    [
+      "anrufen",
+      "to call (يتصل / يكلّم)",
+      "Ich rufe meine Mutter an."
+    ],
+    [
+      "einkaufen",
+      "to shop / to buy groceries (يتسوق / يشتري)",
+      "Wir kaufen heute ein."
+    ],
+    [
+      "fernsehen",
+      "to watch TV (يتفرج على التلفزيون)",
+      "Am Abend sehe ich fern."
+    ],
+    [
+      "mitkommen",
+      "to come along (ييجي معانا)",
+      "Kommst du mit?"
+    ],
+    [
+      "anfangen",
+      "to begin / to start (يبدأ)",
+      "Der Kurs fängt um neun Uhr an."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Anrufen am Morgen",
+      "body": "Tim: Guten Morgen! Rufst du Sarah an?\nAnna: Ja, ich rufe sie gleich an.\nTim: Gut, danke!"
+    },
+    {
+      "title": "Einkaufen gehen",
+      "body": "Lukas: Kaufst du heute ein?\nSarah: Ja, ich kaufe Brot und Milch ein.\nLukas: Ich komme mit.\nSarah: Schön!"
+    },
+    {
+      "title": "Fernsehen am Abend",
+      "body": "Anna: Siehst du heute fern?\nTim: Ja, am Abend sehe ich fern.\nAnna: Ich sehe auch fern."
+    },
+    {
+      "title": "Kommst du mit?",
+      "body": "Paul: Ich gehe in den Park. Kommst du mit?\nLukas: Ja, ich komme gern mit.\nPaul: Das Spiel fängt um drei Uhr an.\nLukas: Gut, bis dann!"
+    },
+    {
+      "title": "Der Kurs fängt an",
+      "body": "Frau Schmidt: Der Deutschkurs fängt um neun Uhr an.\nSarah: Ich stehe um acht Uhr auf.\nFrau Schmidt: Sehr gut!"
+    }
+  ],
+  "reading": {
+    "title": "Tims Morgen",
+    "text": "Hallo! Ich heiße Tim. Ich stehe um sieben Uhr auf. Ich rufe Anna an. Wir kaufen Brot ein. Am Nachmittag fängt der Kurs an. Anna kommt mit. Am Abend sehe ich fern. Der Tag ist schön."
+  },
+  "culture": {
+    "title": "Mornings in Germany",
+    "body": "Many Germans start the day early. Bakers open very early and sell fresh bread. Many people drink coffee at home. In the evening, families often watch TV together."
+  },
+  "grammar": {
+    "title": "Separable Verbs",
+    "body": "1. Separable verbs split in two: the prefix goes to the end of the sentence. Example: anrufen — Ich rufe Anna an.\n2. More verbs: einkaufen — Wir kaufen ein. fernsehen — Ich sehe fern. mitkommen — Kommst du mit? anfangen — Der Kurs fängt um neun Uhr an.\n3. Review: aufstehen is also separable: ich stehe auf, du stehst auf. Example: Ich stehe um sieben Uhr auf.",
+    "quizzes": [
+      {
+        "question": "Ich rufe meine Mutter ___.",
+        "questionAr": "كمّل الفراغ: Ich rufe meine Mutter ___.",
+        "options": [
+          "an",
+          "auf",
+          "mit"
+        ],
+        "optionsAr": [
+          "an (بكلّم — آخر الجملة)",
+          "auf (بقوم — آخر الجملة)",
+          "mit (مع — آخر الجملة)"
+        ],
+        "answer": "an"
+      },
+      {
+        "question": "Wir kaufen heute ___.",
+        "questionAr": "كمّل الفراغ: Wir kaufen heute ___.",
+        "options": [
+          "ein",
+          "an",
+          "fern"
+        ],
+        "optionsAr": [
+          "ein (بنشتري — آخر الجملة)",
+          "an (بكلّم — آخر الجملة)",
+          "fern (بتفرج — آخر الجملة)"
+        ],
+        "answer": "ein"
+      },
+      {
+        "question": "Der Kurs fängt um neun Uhr ___.",
+        "questionAr": "كمّل الفراغ: Der Kurs fängt um neun Uhr ___.",
+        "options": [
+          "an",
+          "mit",
+          "ein"
+        ],
+        "optionsAr": [
+          "an (بيبدأ — آخر الجملة)",
+          "mit (مع — آخر الجملة)",
+          "ein (بنشتري — آخر الجملة)"
+        ],
+        "answer": "an"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "I call my mother.",
+      "questionAr": "أنا بكلّم أمي.",
+      "answer": "Ich rufe meine Mutter an."
+    },
+    {
+      "question": "The course starts at nine o'clock.",
+      "questionAr": "الكورس بيبدأ الساعة تسعة.",
+      "answer": "Der Kurs fängt um neun Uhr an."
+    }
+  ],
+  "listening": {
+    "title": "Listening: A Morning Call",
+    "steps": [
+      "Listen for the time.",
+      "Listen: Who does he call?"
+    ],
+    "script": "Guten Morgen. Ich stehe um sieben Uhr auf. Ich rufe Lukas an. Wir kaufen um neun Uhr ein.",
+    "quiz": {
+      "question": "When do they go shopping?",
+      "questionAr": "هيتسوقوا إمتى؟",
+      "options": [
+        "um sieben Uhr",
+        "um neun Uhr",
+        "um zehn Uhr"
+      ],
+      "optionsAr": [
+        "um sieben Uhr (الساعة سبعة)",
+        "um neun Uhr (الساعة تسعة)",
+        "um zehn Uhr (الساعة عشرة)"
+      ],
+      "answer": "um neun Uhr"
+    }
+  },
+  "writing": "Write three sentences about your morning. Use 'Ich stehe ... auf', 'Ich rufe ... an' and 'Ich kaufe ... ein'.",
+  "model": "Ich stehe um sieben Uhr auf. Ich rufe Anna an. Ich kaufe Brot ein.",
+  "checkpoint": "Can you split a separable verb and put the prefix at the end? Can you talk about your morning?",
+  "vocabQuiz": [
+    {
+      "word": "anrufen",
+      "options": [
+        "to call",
+        "to shop",
+        "to watch TV"
+      ],
+      "optionsAr": [
+        "يتصل / يكلّم",
+        "يتسوق",
+        "يتفرج على التلفزيون"
+      ],
+      "answer": "to call"
+    },
+    {
+      "word": "fernsehen",
+      "options": [
+        "to begin",
+        "to watch TV",
+        "to come along"
+      ],
+      "optionsAr": [
+        "يبدأ",
+        "يتفرج على التلفزيون",
+        "ييجي معانا"
+      ],
+      "answer": "to watch TV"
+    }
+  ],
+  "comprehension": {
+    "question": "When does Tim get up in the reading text?",
+    "questionAr": "تيم بيقوم إمتى في نص القراءة؟",
+    "options": [
+      "um sieben Uhr",
+      "um neun Uhr",
+      "um drei Uhr"
+    ],
+    "optionsAr": [
+      "um sieben Uhr (الساعة سبعة)",
+      "um neun Uhr (الساعة تسعة)",
+      "um drei Uhr (الساعة تلاتة)"
+    ],
+    "answer": "um sieben Uhr"
+  },
+  "trueFalse": [
+    {
+      "statement": "'Anrufen' means 'to call'.",
+      "statementAr": "«Anrufen» معناها «يتصل / يكلّم».",
+      "answer": true
+    },
+    {
+      "statement": "With separable verbs, the prefix stays with the verb at the start.",
+      "statementAr": "مع الأفعال المنفصلة، البادئة بتفضل مع الفعل في الأول.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Morning Review",
+    "instructions": "Choose the correct word. Old words are here too: der Kaffee, das Brot, müssen.",
+    "quiz": [
+      {
+        "question": "Recycle: Ich trinke einen ___.",
+        "questionAr": "مراجعة — كمّل الفراغ: Ich trinke einen ___.",
+        "options": [
+          "Kaffee",
+          "Regen",
+          "Kurs"
+        ],
+        "optionsAr": [
+          "Kaffee (قهوة)",
+          "Regen (مطر)",
+          "Kurs (كورس)"
+        ],
+        "answer": "Kaffee"
+      },
+      {
+        "question": "Ich ___ eine Fahrkarte kaufen.",
+        "questionAr": "كمّل الفراغ: Ich ___ eine Fahrkarte kaufen.",
+        "options": [
+          "muss",
+          "musst",
+          "müssen"
+        ],
+        "optionsAr": [
+          "muss (لازم — لـ ich)",
+          "musst (لازم — لـ du)",
+          "müssen (لازم — لـ إحنا)"
+        ],
+        "answer": "muss"
+      },
+      {
+        "question": "Ich sehe am Abend ___.",
+        "questionAr": "كمّل الفراغ: Ich sehe am Abend ___.",
+        "options": [
+          "fern",
+          "ein",
+          "an"
+        ],
+        "optionsAr": [
+          "fern (بتفرج — آخر الجملة)",
+          "ein (بنشتري — آخر الجملة)",
+          "an (بكلّم — آخر الجملة)"
+        ],
+        "answer": "fern"
+      }
+    ]
+  },
+  "id": 15
+}

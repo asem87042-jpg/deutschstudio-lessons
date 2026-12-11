@@ -1,0 +1,269 @@
+{
+  "level": "A1.2",
+  "title": "Tag 17: Dürfen, Sollen & Regeln",
+  "subtitle": "May, Should and Rules",
+  "description": "Today, we learn the rules! You will learn the modal verbs 'dürfen' (may / to be allowed to) and 'sollen' (should) for the park and for home.",
+  "focus": "modal verbs dürfen and sollen, rules, the park, at home",
+  "objectives": [
+    "Conjugate the modal verbs 'dürfen' and 'sollen' in the present tense",
+    "Ask for permission: 'Darf ich hier spielen?'",
+    "Talk about rules with 'der Hund', 'der Park' and 'laut'",
+    "Build sentences with 'dürfen' and 'sollen': the second verb goes to the end",
+    "Say what you should do at home"
+  ],
+  "vocabulary": [
+    [
+      "dürfen",
+      "may / to be allowed to (مسموح له أن)",
+      "Ich darf hier spielen."
+    ],
+    [
+      "sollen",
+      "should / to be supposed to (المفروض أن)",
+      "Du sollst leise sein."
+    ],
+    [
+      "der Hund",
+      "the dog (الكلب)",
+      "Der Hund ist klein."
+    ],
+    [
+      "der Park",
+      "the park (الجنينة)",
+      "Der Park ist grün."
+    ],
+    [
+      "laut",
+      "loud (بصوت عالي)",
+      "Die Musik ist laut."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Im Park",
+      "body": "Tim: Darf ich hier spielen?\nFrau Weber: Ja, du darfst hier spielen.\nTim: Danke!"
+    },
+    {
+      "title": "Der Hund im Park",
+      "body": "Anna: Ist das dein Hund?\nLukas: Ja, er heißt Max. Er darf im Park spielen.\nAnna: Der Hund ist süß!"
+    },
+    {
+      "title": "Leise, bitte",
+      "body": "Herr Braun: Paul, du sollst nicht laut sein.\nPaul: Entschuldigung! Ich bin leise.\nHerr Braun: Danke, Paul."
+    },
+    {
+      "title": "Zu Hause",
+      "body": "Frau Schmidt: Sarah, du sollst früh schlafen.\nSarah: Ja, ich soll früh schlafen.\nFrau Schmidt: Du darfst noch fernsehen.\nSarah: Ja, ein bisschen."
+    },
+    {
+      "title": "Regeln im Park",
+      "body": "Lukas: Darf ich hier Fußball spielen?\nAnna: Nein, du darfst hier nicht spielen.\nLukas: Okay. Wir gehen nach Hause."
+    }
+  ],
+  "reading": {
+    "title": "Max der Hund im Park",
+    "text": "Hallo! Ich heiße Anna. Heute bin ich im Park. Mein Hund Max ist hier. Max darf im Park spielen. Er darf nicht laut sein. Kinder dürfen hier spielen. Die Musik darf nicht laut sein. Der Park ist schön."
+  },
+  "culture": {
+    "title": "Rules in German Parks",
+    "body": "German parks have clear rules. Dogs are welcome in many parks, but they must be quiet and clean. Loud music is not allowed in the evening. People keep the parks clean and green."
+  },
+  "grammar": {
+    "title": "The Modal Verbs 'dürfen' and 'sollen'",
+    "body": "1. 'dürfen' (may / to be allowed to): ich darf, du darfst, er/sie/es darf, wir dürfen, ihr dürft, sie/Sie dürfen. Example: Ich darf hier spielen.\n2. 'sollen' (should): ich soll, du sollst, er/sie/es soll, wir sollen, ihr sollt, sie/Sie sollen. Example: Du sollst leise sein.\n3. With 'dürfen' and 'sollen', the second verb goes to the end: Der Hund darf im Park spielen. Wir sollen nach Hause gehen.",
+    "quizzes": [
+      {
+        "question": "Ich ___ hier spielen.",
+        "questionAr": "كمّل الفراغ: Ich ___ hier spielen.",
+        "options": [
+          "darf",
+          "darfst",
+          "dürfen"
+        ],
+        "optionsAr": [
+          "darf (مسموح لي — لـ ich)",
+          "darfst (مسموح لك — لـ du)",
+          "dürfen (مسموح لهم)"
+        ],
+        "answer": "darf"
+      },
+      {
+        "question": "Du ___ leise sein.",
+        "questionAr": "كمّل الفراغ: Du ___ leise sein.",
+        "options": [
+          "soll",
+          "sollst",
+          "sollen"
+        ],
+        "optionsAr": [
+          "soll (المفروض — لـ هو)",
+          "sollst (المفروض — لـ du)",
+          "sollen (المفروض — لـ إحنا)"
+        ],
+        "answer": "sollst"
+      },
+      {
+        "question": "Der Hund ___ im Park spielen.",
+        "questionAr": "كمّل الفراغ: Der Hund ___ im Park spielen.",
+        "options": [
+          "darf",
+          "darfst",
+          "sollst"
+        ],
+        "optionsAr": [
+          "darf (مسموح له)",
+          "darfst (مسموح لك — لـ du)",
+          "sollst (المفروض — لـ du)"
+        ],
+        "answer": "darf"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "I may play here.",
+      "questionAr": "مسموح لي ألعب هنا.",
+      "answer": "Ich darf hier spielen."
+    },
+    {
+      "question": "We should go home.",
+      "questionAr": "المفروض نروح البيت.",
+      "answer": "Wir sollen nach Hause gehen."
+    }
+  ],
+  "listening": {
+    "title": "Listening: In the Park",
+    "steps": [
+      "Listen: What may you do?",
+      "Listen: What should you not be?"
+    ],
+    "script": "Guten Tag. Du darfst im Park spielen. Der Hund darf auch hier sein. Aber du sollst nicht laut sein.",
+    "quiz": {
+      "question": "What should you not be in the park?",
+      "questionAr": "المفروض ما تكونش إيه في الجنينة؟",
+      "options": [
+        "laut",
+        "klein",
+        "grün"
+      ],
+      "optionsAr": [
+        "laut (بصوت عالي)",
+        "klein (صغير)",
+        "grün (أخضر)"
+      ],
+      "answer": "laut"
+    }
+  },
+  "writing": "Write three sentences about rules. Use 'Ich darf...', 'Ich soll...' and 'der Park'.",
+  "model": "Ich darf im Park spielen. Ich soll leise sein. Der Park ist grün.",
+  "checkpoint": "Can you ask for permission with 'dürfen'? Can you say a rule with 'sollen'?",
+  "vocabQuiz": [
+    {
+      "word": "dürfen",
+      "options": [
+        "may / to be allowed to",
+        "to want",
+        "to swim"
+      ],
+      "optionsAr": [
+        "مسموح له أن",
+        "عايز",
+        "يعوم"
+      ],
+      "answer": "may / to be allowed to"
+    },
+    {
+      "word": "der Hund",
+      "options": [
+        "the cat",
+        "the dog",
+        "the park"
+      ],
+      "optionsAr": [
+        "القطة",
+        "الكلب",
+        "الجنينة"
+      ],
+      "answer": "the dog"
+    }
+  ],
+  "comprehension": {
+    "question": "Who may play in the park in the reading text?",
+    "questionAr": "مين مسموح له يلعب في الجنينة في نص القراءة؟",
+    "options": [
+      "Max",
+      "der Lehrer",
+      "Frau Weber"
+    ],
+    "optionsAr": [
+      "Max (ماكس الكلب)",
+      "der Lehrer (المعلم)",
+      "Frau Weber (السيدة فيبر)"
+    ],
+    "answer": "Max"
+  },
+  "trueFalse": [
+    {
+      "statement": "'Dürfen' means 'may / to be allowed to'.",
+      "statementAr": "«Dürfen» معناها «مسموح له أن».",
+      "answer": true
+    },
+    {
+      "statement": "'Laut' means 'quiet'.",
+      "statementAr": "«Laut» معناها «هادي».",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Rules Review",
+    "instructions": "Choose the correct word. Old words are here too: die U-Bahn, der Kaffee, haben.",
+    "quiz": [
+      {
+        "question": "Recycle: Ich fahre mit der ___.",
+        "questionAr": "مراجعة — كمّل الفراغ: Ich fahre mit der ___.",
+        "options": [
+          "U-Bahn",
+          "Lampe",
+          "Musik"
+        ],
+        "optionsAr": [
+          "U-Bahn (المترو)",
+          "Lampe (لمبة)",
+          "Musik (موسيقى)"
+        ],
+        "answer": "U-Bahn"
+      },
+      {
+        "question": "Recycle: Wir ___ einen Hund.",
+        "questionAr": "مراجعة — كمّل الفراغ: Wir ___ einen Hund.",
+        "options": [
+          "haben",
+          "hat",
+          "habe"
+        ],
+        "optionsAr": [
+          "haben (عندنا — لـ إحنا)",
+          "hat (عنده — لـ هو)",
+          "habe (عندي — لـ ich)"
+        ],
+        "answer": "haben"
+      },
+      {
+        "question": "Du ___ hier spielen.",
+        "questionAr": "كمّل الفراغ: Du ___ hier spielen.",
+        "options": [
+          "darfst",
+          "darf",
+          "soll"
+        ],
+        "optionsAr": [
+          "darfst (مسموح لك — لـ du)",
+          "darf (مسموح لي — لـ ich)",
+          "soll (المفروض — لـ هو)"
+        ],
+        "answer": "darfst"
+      }
+    ]
+  },
+  "id": 17
+}

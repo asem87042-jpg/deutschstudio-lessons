@@ -1,0 +1,269 @@
+{
+  "level": "A1.2",
+  "title": "Tag 23: Perfekt mit sein: Mein Urlaub",
+  "subtitle": "The Perfekt with 'sein': My Holiday",
+  "description": "Today, we talk about holidays in the past! You will learn the Perfekt with 'sein' for movement verbs like gehen, kommen and fliegen.",
+  "focus": "Perfekt with sein, movement verbs, holidays",
+  "objectives": [
+    "Talk about a holiday in the past with the Perfekt",
+    "Use 'sein' with movement verbs: gehen, kommen, laufen, fliegen",
+    "Use the Partizip II: gegangen, gekommen, gefahren, geflogen, gelaufen",
+    "Name holiday words: der Urlaub",
+    "Tell where you travelled to"
+  ],
+  "vocabulary": [
+    [
+      "gehen",
+      "to go / to walk (يذهب / يمشي)",
+      "Wir sind in den Park gegangen."
+    ],
+    [
+      "kommen",
+      "to come (يأتي)",
+      "Er ist gestern gekommen."
+    ],
+    [
+      "laufen",
+      "to run (يجري)",
+      "Wir sind schnell gelaufen."
+    ],
+    [
+      "fliegen",
+      "to fly (يطير)",
+      "Ich bin nach Berlin geflogen."
+    ],
+    [
+      "der Urlaub",
+      "the holiday / vacation (الإجازة)",
+      "Mein Urlaub ist schön."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Endlich Urlaub!",
+      "body": "Tim: Endlich Urlaub! Ich bin nach München geflogen.\nSarah: Toll! Und Lukas?\nTim: Lukas ist mit dem Zug gefahren.\nSarah: Schön!"
+    },
+    {
+      "title": "Am Flughafen",
+      "body": "Anna: Wann bist du gekommen?\nLukas: Ich bin um neun Uhr gekommen.\nAnna: Bist du geflogen?\nLukas: Nein, ich bin gefahren."
+    },
+    {
+      "title": "Im Park gelaufen",
+      "body": "Paul: Wo bist du gelaufen?\nTim: Ich bin im Park gelaufen.\nPaul: Und Sarah?\nTim: Sie ist auch gelaufen."
+    },
+    {
+      "title": "Zu Fuß gegangen",
+      "body": "Frau Schmidt: Seid ihr gegangen?\nAnna: Ja, wir sind zu Fuß gegangen.\nFrau Schmidt: Wohin?\nAnna: Wir sind ins Café gegangen."
+    },
+    {
+      "title": "Zurück zu Hause",
+      "body": "Sarah: Der Urlaub ist vorbei.\nPaul: Ja, ich bin gestern gekommen.\nSarah: Bist du müde?\nPaul: Nein, der Urlaub war schön."
+    }
+  ],
+  "reading": {
+    "title": "Mein Urlaub am Meer",
+    "text": "Ich heiße Tim. Im Urlaub bin ich ans Meer gefahren. Ich bin mit dem Flugzeug geflogen. Am Morgen bin ich am Strand gelaufen. Am Abend bin ich ins Dorf gegangen. Meine Freundin Sarah ist auch gekommen. Wir sind viel gelaufen. Der Urlaub war schön."
+  },
+  "culture": {
+    "title": "Holidays in Germany",
+    "body": "People in Germany have many holidays. Many families travel by train or by plane. In summer, many people go to the sea. They walk and run in nature and enjoy their free time."
+  },
+  "grammar": {
+    "title": "Perfekt with 'sein'",
+    "body": "1. The Perfekt talks about the past: the verb 'sein' + the Partizip II at the end. Example: Ich bin gegangen.\n2. Movement verbs use 'sein': gehen → gegangen, kommen → gekommen, fahren → gefahren, fliegen → geflogen, laufen → gelaufen. Example: Wir sind nach Berlin gefahren.\n3. Conjugation of 'sein': ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. Example: Du bist schnell gelaufen.",
+    "quizzes": [
+      {
+        "question": "Ich ___ nach Berlin geflogen.",
+        "questionAr": "كمّل الفراغ: Ich ___ nach Berlin geflogen.",
+        "options": [
+          "bin",
+          "bist",
+          "ist"
+        ],
+        "optionsAr": [
+          "bin (أكون — لـ ich)",
+          "bist (تكون — لـ du)",
+          "ist (يكون — لـ هو)"
+        ],
+        "answer": "bin"
+      },
+      {
+        "question": "Wir ___ ans Meer gefahren.",
+        "questionAr": "كمّل الفراغ: Wir ___ ans Meer gefahren.",
+        "options": [
+          "ist",
+          "sind",
+          "seid"
+        ],
+        "optionsAr": [
+          "ist (يكون — لـ هو)",
+          "sind (نكون — لـ إحنا)",
+          "seid (تكونوا — لـ ihr)"
+        ],
+        "answer": "sind"
+      },
+      {
+        "question": "Er ist schnell ___.",
+        "questionAr": "كمّل الفراغ: Er ist schnell ___.",
+        "options": [
+          "gegangen",
+          "gelaufen",
+          "geflogen"
+        ],
+        "optionsAr": [
+          "gegangen (مشى)",
+          "gelaufen (جرى)",
+          "geflogen (طار)"
+        ],
+        "answer": "gelaufen"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "I flew to Berlin.",
+      "questionAr": "أنا سافرت بالطائرة لبرلين.",
+      "answer": "Ich bin nach Berlin geflogen."
+    },
+    {
+      "question": "We walked to the park.",
+      "questionAr": "إحنا مشينا للحديقة.",
+      "answer": "Wir sind in den Park gegangen."
+    }
+  ],
+  "listening": {
+    "title": "Listening: Tim's Holiday",
+    "steps": [
+      "Listen for the place.",
+      "Listen: How did Tim travel?"
+    ],
+    "script": "Ich bin Tim. Im Urlaub bin ich ans Meer geflogen. Ich bin am Strand gelaufen. Der Urlaub war schön.",
+    "quiz": {
+      "question": "Where did Tim fly to?",
+      "questionAr": "تيم سافر بالطائرة لفين؟",
+      "options": [
+        "ans Meer",
+        "nach Berlin",
+        "in den Park"
+      ],
+      "optionsAr": [
+        "ans Meer (للبحر)",
+        "nach Berlin (لبرلين)",
+        "in den Park (للحديقة)"
+      ],
+      "answer": "ans Meer"
+    }
+  },
+  "writing": "Write three sentences about your holiday. Use 'Ich bin ... gefahren', 'Ich bin ... geflogen' and 'Ich bin ... gegangen'.",
+  "model": "Ich bin ans Meer gefahren. Ich bin nach Berlin geflogen. Ich bin in den Park gegangen.",
+  "checkpoint": "Can you talk about a trip in the Perfekt? Can you use 'sein' with gehen, kommen, fahren, fliegen and laufen?",
+  "vocabQuiz": [
+    {
+      "word": "der Urlaub",
+      "options": [
+        "the holiday",
+        "the train",
+        "the ticket"
+      ],
+      "optionsAr": [
+        "الإجازة",
+        "القطار",
+        "تذكرة السفر"
+      ],
+      "answer": "the holiday"
+    },
+    {
+      "word": "fliegen",
+      "options": [
+        "to fly",
+        "to run",
+        "to come"
+      ],
+      "optionsAr": [
+        "يطير",
+        "يجري",
+        "يأتي"
+      ],
+      "answer": "to fly"
+    }
+  ],
+  "comprehension": {
+    "question": "Where does Tim travel to in the reading text?",
+    "questionAr": "تيم مسافر فين في نص القراءة؟",
+    "options": [
+      "ans Meer",
+      "nach Berlin",
+      "ins Dorf"
+    ],
+    "optionsAr": [
+      "ans Meer (للبحر)",
+      "nach Berlin (لبرلين)",
+      "ins Dorf (للقرية)"
+    ],
+    "answer": "ans Meer"
+  },
+  "trueFalse": [
+    {
+      "statement": "'Fliegen' means 'to fly'.",
+      "statementAr": "«Fliegen» معناها «يطير».",
+      "answer": true
+    },
+    {
+      "statement": "In the Perfekt, movement verbs use 'haben'.",
+      "statementAr": "في الـ Perfekt، أفعال الحركة بتاخد «haben».",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Holiday Review",
+    "instructions": "Choose the correct word. Old words are here too: der Zug, fahren, der Bahnhof.",
+    "quiz": [
+      {
+        "question": "Recycle: Ich fahre mit dem ___ nach Berlin.",
+        "questionAr": "مراجعة — كمّل الفراغ: Ich fahre mit dem ___ nach Berlin.",
+        "options": [
+          "Zug",
+          "Bahnhof",
+          "Urlaub"
+        ],
+        "optionsAr": [
+          "Zug (القطار)",
+          "Bahnhof (محطة القطار)",
+          "Urlaub (الإجازة)"
+        ],
+        "answer": "Zug"
+      },
+      {
+        "question": "Der Zug fährt vom ___.",
+        "questionAr": "كمّل الفراغ: Der Zug fährt vom ___.",
+        "options": [
+          "Bahnhof",
+          "Meer",
+          "Strand"
+        ],
+        "optionsAr": [
+          "Bahnhof (محطة القطار)",
+          "Meer (البحر)",
+          "Strand (الشاطئ)"
+        ],
+        "answer": "Bahnhof"
+      },
+      {
+        "question": "Wir ___ mit dem Zug gefahren.",
+        "questionAr": "كمّل الفراغ: Wir ___ mit dem Zug gefahren.",
+        "options": [
+          "ist",
+          "sind",
+          "bin"
+        ],
+        "optionsAr": [
+          "ist (يكون — لـ هو)",
+          "sind (نكون — لـ إحنا)",
+          "bin (أكون — لـ ich)"
+        ],
+        "answer": "sind"
+      }
+    ]
+  },
+  "id": 23
+}

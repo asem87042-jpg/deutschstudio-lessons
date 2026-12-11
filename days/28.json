@@ -1,0 +1,269 @@
+{
+  "level": "A1.2",
+  "title": "Tag 28: Meine Reise nach Berlin",
+  "subtitle": "My Trip to Berlin — The Big A1.2 Review",
+  "description": "Today is our grand A1.2 review day! We travel to Berlin and tell the trip in the Perfekt with 'haben' and 'sein', and we repeat modals, separable verbs, the dative and comparatives.",
+  "focus": "Berlin trip, Perfekt review, A1.2 review: modals, separable verbs, dative, comparatives",
+  "objectives": [
+    "Tell a trip in the Perfekt with 'haben': Ich habe ein Foto gemacht",
+    "Tell a trip in the Perfekt with 'sein': Ich bin nach Berlin gefahren",
+    "Name places in the city: die Stadt, das Hotel, der Markt",
+    "Say 'capital city': Berlin ist die Hauptstadt von Deutschland",
+    "Review A1.2: modals, separable verbs, the dative and comparatives"
+  ],
+  "vocabulary": [
+    [
+      "die Stadt",
+      "the city (المدينة)",
+      "Berlin ist eine große Stadt."
+    ],
+    [
+      "das Hotel",
+      "the hotel (الفندق)",
+      "Das Hotel ist klein und schön."
+    ],
+    [
+      "das Foto",
+      "the photo (الصورة)",
+      "Ich mache ein Foto."
+    ],
+    [
+      "der Markt",
+      "the market (السوق)",
+      "Auf dem Markt kaufe ich Brot."
+    ],
+    [
+      "die Hauptstadt",
+      "the capital city (العاصمة)",
+      "Berlin ist die Hauptstadt von Deutschland."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Ankunft in Berlin",
+      "body": "Tim: Hallo, Sarah! Ich bin gestern nach Berlin gefahren.\nSarah: Schön! Wie war die Reise?\nTim: Die Reise war gut. Ich habe im Zug geschlafen."
+    },
+    {
+      "title": "Im Hotel",
+      "body": "Lukas: Ist das Hotel groß?\nAnna: Nein, es ist klein, aber schön.\nLukas: Gut! Ich habe gut geschlafen."
+    },
+    {
+      "title": "Auf dem Markt",
+      "body": "Paul: Guten Tag! Was haben Sie gekauft?\nFrau Weber: Ich habe Brot und Käse auf dem Markt gekauft.\nPaul: Der Markt ist groß!"
+    },
+    {
+      "title": "Fotos von Berlin",
+      "body": "Sarah: Schau! Ich habe ein Foto gemacht.\nHerr Braun: Das Foto ist sehr schön.\nSarah: Berlin ist eine tolle Stadt."
+    },
+    {
+      "title": "Die Reise war schön",
+      "body": "Anna: Was hast du gestern gemacht?\nTim: Ich bin in die Stadt gefahren und habe den Markt gesehen.\nAnna: Ich habe auch Fotos gemacht.\nTim: Die Reise war sehr schön!"
+    }
+  ],
+  "reading": {
+    "title": "Tim in Berlin",
+    "text": "Hallo! Ich heiße Tim. Gestern bin ich nach Berlin gefahren. Berlin ist die Hauptstadt von Deutschland. Ich habe in einem Hotel geschlafen. Am Morgen habe ich die Stadt gesehen. Ich bin zum Markt gegangen. Dort habe ich Brot gekauft. Ich habe viele Fotos gemacht. Die Reise war schön!"
+  },
+  "culture": {
+    "title": "Berlin, die Hauptstadt",
+    "body": "Berlin is the capital city of Germany. The city is big and famous. Many people visit the markets and take photos. Berlin has a big train station, the Hauptbahnhof."
+  },
+  "grammar": {
+    "title": "Review: Perfekt, Modals and More",
+    "body": "1. Perfekt with 'haben': ich habe gekauft, gemacht, geschlafen. The participle goes to the end: Ich habe ein Foto gemacht.\n2. Perfekt with 'sein' for movement: ich bin gefahren, gegangen, gekommen. Example: Ich bin nach Berlin gefahren.\n3. Review: modals (ich muss, ich kann), separable verbs (ich stehe um sieben Uhr auf), the dative (mit dem Zug, auf dem Markt) and comparatives (größer als, besser als).",
+    "quizzes": [
+      {
+        "question": "Ich ___ nach Berlin gefahren.",
+        "questionAr": "كمّل الفراغ: Ich ___ nach Berlin gefahren.",
+        "options": [
+          "bin",
+          "habe",
+          "muss"
+        ],
+        "optionsAr": [
+          "bin (فعل sein — للحركة)",
+          "habe (فعل haben)",
+          "muss (لازم)"
+        ],
+        "answer": "bin"
+      },
+      {
+        "question": "Ich habe ein Foto ___.",
+        "questionAr": "كمّل الفراغ: Ich habe ein Foto ___.",
+        "options": [
+          "gemacht",
+          "machen",
+          "macht"
+        ],
+        "optionsAr": [
+          "gemacht (عملت / صوّرت)",
+          "machen (يعمل)",
+          "macht (بيعمل — لـ هو)"
+        ],
+        "answer": "gemacht"
+      },
+      {
+        "question": "Berlin ist ___ als München.",
+        "questionAr": "كمّل الفراغ: Berlin ist ___ als München.",
+        "options": [
+          "größer",
+          "groß",
+          "gut"
+        ],
+        "optionsAr": [
+          "größer (أكبر)",
+          "groß (كبير)",
+          "gut (كويس)"
+        ],
+        "answer": "größer"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "I traveled to Berlin yesterday.",
+      "questionAr": "أنا سافرت برلين إمبارح.",
+      "answer": "Ich bin gestern nach Berlin gefahren."
+    },
+    {
+      "question": "I took many photos.",
+      "questionAr": "أنا عملت صور كتير.",
+      "answer": "Ich habe viele Fotos gemacht."
+    }
+  ],
+  "listening": {
+    "title": "Listening: A Trip to Berlin",
+    "steps": [
+      "Listen for the city.",
+      "Listen: What did the speaker buy?"
+    ],
+    "script": "Hallo! Gestern bin ich in die Hauptstadt gefahren. Ich habe in einem Hotel geschlafen. Auf dem Markt habe ich Käse gekauft. Die Stadt war schön.",
+    "quiz": {
+      "question": "What did the speaker buy at the market?",
+      "questionAr": "المُتحدث اشترى إيه في السوق؟",
+      "options": [
+        "cheese",
+        "bread",
+        "coffee"
+      ],
+      "optionsAr": [
+        "الجبنة",
+        "الخبز",
+        "القهوة"
+      ],
+      "answer": "cheese"
+    }
+  },
+  "writing": "Write three sentences about a trip in the Perfekt. Use 'Ich bin... gefahren', 'Ich habe... gekauft' and 'Ich habe... gemacht'.",
+  "model": "Ich bin nach Berlin gefahren. Ich habe Brot gekauft. Ich habe Fotos gemacht.",
+  "checkpoint": "A1.2 review: Can you tell a trip in the Perfekt with 'haben' and 'sein'? Can you use modals, separable verbs, the dative and comparatives? Then A1.2 is complete!",
+  "vocabQuiz": [
+    {
+      "word": "die Hauptstadt",
+      "options": [
+        "the capital city",
+        "the market",
+        "the hotel"
+      ],
+      "optionsAr": [
+        "العاصمة",
+        "السوق",
+        "الفندق"
+      ],
+      "answer": "the capital city"
+    },
+    {
+      "word": "das Foto",
+      "options": [
+        "the photo",
+        "the city",
+        "the ticket"
+      ],
+      "optionsAr": [
+        "الصورة",
+        "المدينة",
+        "التذكرة"
+      ],
+      "answer": "the photo"
+    }
+  ],
+  "comprehension": {
+    "question": "Where did Tim sleep in the reading text?",
+    "questionAr": "تيم نام فين في نص القراءة؟",
+    "options": [
+      "in a hotel",
+      "at the market",
+      "in the train"
+    ],
+    "optionsAr": [
+      "في فندق",
+      "في السوق",
+      "في القطار"
+    ],
+    "answer": "in a hotel"
+  },
+  "trueFalse": [
+    {
+      "statement": "Berlin is the capital city of Germany.",
+      "statementAr": "برلين هي عاصمة ألمانيا.",
+      "answer": true
+    },
+    {
+      "statement": "In the Perfekt with movement verbs, we use 'haben'.",
+      "statementAr": "في زمن الـ Perfekt مع أفعال الحركة، بنستخدم «haben».",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "The Big A1.2 Review",
+    "instructions": "Choose the correct word. Old words are here too: der Zug, müssen, die Fahrkarte, das Fahrrad, gestern.",
+    "quiz": [
+      {
+        "question": "Recycle: Ich ___ eine Fahrkarte kaufen.",
+        "questionAr": "مراجعة — كمّل الفراغ: Ich ___ eine Fahrkarte kaufen.",
+        "options": [
+          "muss",
+          "musst",
+          "müssen"
+        ],
+        "optionsAr": [
+          "muss (لازم — لـ ich)",
+          "musst (لازم — لـ du)",
+          "müssen (لازم — لـ إحنا)"
+        ],
+        "answer": "muss"
+      },
+      {
+        "question": "Der ___ ist schneller als das Fahrrad.",
+        "questionAr": "كمّل الفراغ: Der ___ ist schneller als das Fahrrad.",
+        "options": [
+          "Zug",
+          "Markt",
+          "Foto"
+        ],
+        "optionsAr": [
+          "Zug (القطار)",
+          "Markt (السوق)",
+          "Foto (الصورة)"
+        ],
+        "answer": "Zug"
+      },
+      {
+        "question": "___ bin ich nach Berlin gefahren.",
+        "questionAr": "كمّل الفراغ: ___ bin ich nach Berlin gefahren.",
+        "options": [
+          "Gestern",
+          "Morgen",
+          "Heute"
+        ],
+        "optionsAr": [
+          "Gestern (إمبارح)",
+          "Morgen (بكرة)",
+          "Heute (النهارده)"
+        ],
+        "answer": "Gestern"
+      }
+    ]
+  },
+  "id": 28
+}
