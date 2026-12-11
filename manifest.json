@@ -1067,11 +1067,11 @@
     }
   ],
   "app": {
-    "latestVersionCode": 14,
-    "latestVersionName": "3.5.0",
-    "apkUrl": "https://github.com/asem87042-jpg/deutschstudio-lessons/releases/download/app-v3.5.0/Deutschstudio-RELEASE.apk",
-    "apkSha256": "cdabd3a54532d9118bfa11b8b77050ff93481a5d75d9a5f492c02b15a48a4395",
-    "notes": "Version 3.5.0 — sync is now progress-only and much lighter; your downloaded lessons restore automatically on a new device.",
+    "latestVersionCode": 15,
+    "latestVersionName": "3.6.0",
+    "apkUrl": "https://github.com/asem87042-jpg/deutschstudio-lessons/releases/download/app-v3.6.0/Deutschstudio-RELEASE.apk",
+    "apkSha256": "6b0344ac4918e189edc041b11348e53f6aa7475a7b53fa899e9695c2b2ec4770",
+    "notes": "New in 3.6.0: a real daily review session — overdue cards first, a daily cap you control, missed cards come back in the same session, and repeat ratings on the same day no longer disturb your schedule.",
     "minSupportedVersionCode": 9
   }
 }
