@@ -1067,11 +1067,11 @@
     }
   ],
   "app": {
-    "latestVersionCode": 11,
-    "latestVersionName": "3.3.1",
-    "apkUrl": "https://github.com/asem87042-jpg/deutschstudio-lessons/releases/download/app-v3.3.1/Deutschstudio-RELEASE.apk",
-    "apkSha256": "f9c38e955d4dc085bd4293946a33b346b320b30fa6439de07168acdb4940611d",
-    "notes": "Version 3.3.1 — fixes: speech-recognition start guard, correct study-time counting, speech engine recovery, clearer first-sync error message.",
+    "latestVersionCode": 12,
+    "latestVersionName": "3.4.0",
+    "apkUrl": "https://github.com/asem87042-jpg/deutschstudio-lessons/releases/download/app-v3.4.0/Deutschstudio-RELEASE.apk",
+    "apkSha256": "b2db1682bb2da16dc29728681bbe182295f5e08dc3901f579f471723962b98ba",
+    "notes": "Version 3.4.0 — new conversation mode: dialogue role-play and listening shadowing with pronunciation scoring.",
     "minSupportedVersionCode": 9
   }
 }
