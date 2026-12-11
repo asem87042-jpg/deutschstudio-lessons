@@ -1067,11 +1067,11 @@
     }
   ],
   "app": {
-    "latestVersionCode": 12,
-    "latestVersionName": "3.4.0",
-    "apkUrl": "https://github.com/asem87042-jpg/deutschstudio-lessons/releases/download/app-v3.4.0/Deutschstudio-RELEASE.apk",
-    "apkSha256": "b2db1682bb2da16dc29728681bbe182295f5e08dc3901f579f471723962b98ba",
-    "notes": "Version 3.4.0 — new conversation mode: dialogue role-play and listening shadowing with pronunciation scoring.",
+    "latestVersionCode": 13,
+    "latestVersionName": "3.4.1",
+    "apkUrl": "https://github.com/asem87042-jpg/deutschstudio-lessons/releases/download/app-v3.4.1/Deutschstudio-RELEASE.apk",
+    "apkSha256": "656599eda337420664917f08df7b255f4272fa71ab5f425871500f5c1afaa9c6",
+    "notes": "Version 3.4.1 — library fixes now reach days you already downloaded; diagnostics reliability fix.",
     "minSupportedVersionCode": 9
   }
 }
