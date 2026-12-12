@@ -1067,11 +1067,11 @@
     }
   ],
   "app": {
-    "latestVersionCode": 17,
-    "latestVersionName": "3.8.0",
-    "apkUrl": "https://github.com/asem87042-jpg/deutschstudio-lessons/releases/download/app-v3.8.0/Deutschstudio-RELEASE.apk",
-    "apkSha256": "10179d114326c24ad7f839abfce5491e9af9c3a5a2be39ca9602a8cd66486512",
-    "notes": "New in 3.8.0: your review schedule now uses genuine FSRS-5 — smarter intervals based on real memory research (your cards keep their history). Writing practice awards correctness XP only when you confirm your answer matches, a noun without its article counts as a partial answer with a hint, and words you keep missing are marked as difficult so you can spot them.",
+    "latestVersionCode": 18,
+    "latestVersionName": "3.9.0",
+    "apkUrl": "https://github.com/asem87042-jpg/deutschstudio-lessons/releases/download/app-v3.9.0/Deutschstudio-RELEASE.apk",
+    "apkSha256": "5993b0b2bb257fc67b08a55783ebbd9caf63d682cc71a71d433d5390317a39e6",
+    "notes": "New in 3.9.0: under-the-hood performance work — every rating and edit now costs a fraction of the work it used to, and screens refresh only when their own data changes, so the app stays fast as your library grows toward A2 and B1. No visible changes; everything works exactly as before, just lighter.",
     "minSupportedVersionCode": 9
   }
 }
