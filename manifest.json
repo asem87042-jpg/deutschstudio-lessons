@@ -1067,11 +1067,11 @@
     }
   ],
   "app": {
-    "latestVersionCode": 16,
-    "latestVersionName": "3.7.0",
-    "apkUrl": "https://github.com/asem87042-jpg/deutschstudio-lessons/releases/download/app-v3.7.0/Deutschstudio-RELEASE.apk",
-    "apkSha256": "3dbc09cd6e0beef556b5fb6a130b93f8b3068f3dc2bf1547ada82d45ede2247e",
-    "notes": "New in 3.7.0: smoother starts and lesson opening, speaking practice scored on the words you actually say (your first attempt counts), a fair 50 XP daily budget in the Practice Arena, and the daily reminder now stays quiet on days you already studied.",
+    "latestVersionCode": 17,
+    "latestVersionName": "3.8.0",
+    "apkUrl": "https://github.com/asem87042-jpg/deutschstudio-lessons/releases/download/app-v3.8.0/Deutschstudio-RELEASE.apk",
+    "apkSha256": "10179d114326c24ad7f839abfce5491e9af9c3a5a2be39ca9602a8cd66486512",
+    "notes": "New in 3.8.0: your review schedule now uses genuine FSRS-5 — smarter intervals based on real memory research (your cards keep their history). Writing practice awards correctness XP only when you confirm your answer matches, a noun without its article counts as a partial answer with a hint, and words you keep missing are marked as difficult so you can spot them.",
     "minSupportedVersionCode": 9
   }
 }
