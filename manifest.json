@@ -1067,12 +1067,12 @@
     }
   ],
   "app": {
-    "latestVersionCode": 19,
-    "latestVersionName": "3.10.0",
-    "apkUrl": "https://github.com/asem87042-jpg/deutschstudio-lessons/releases/download/app-v3.10.0/Deutschstudio-RELEASE.apk",
-    "apkSha256": "60dc976425b29d53aa42d5387f2c701793e5a33bf098ffca54d9a06dc8341681",
-    "notes": "New in 3.10.0: a real audio player — pause and resume, a seek bar, and 0.75x / 1x / 1.25x speeds that are remembered. Your reading position inside each section is now kept when you come back. Pick any reminder time you like, not just the presets. Bigger, easier tap targets everywhere, a Learning Library card right on the home screen, the update check moved up in Settings, and Arabic chapter titles for every unit.",
+    "latestVersionCode": 20,
+    "latestVersionName": "3.11.0",
+    "apkUrl": "https://github.com/asem87042-jpg/deutschstudio-lessons/releases/download/app-v3.11.0/Deutschstudio-RELEASE.apk",
+    "apkSha256": "cdef0df9611b5a2d78469e85cc6eb62e508a1bb60ed955808e5451a5087ce5d6",
+    "notes": "Stability update: lessons now load after an offline restart, library navigation remembers where you came from, and several sync and speech fixes.",
     "minSupportedVersionCode": 9
-  }
+}
 }
 
