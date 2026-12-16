@@ -1067,11 +1067,11 @@
     }
   ],
   "app": {
-    "latestVersionCode": 20,
-    "latestVersionName": "3.11.0",
-    "apkUrl": "https://github.com/asem87042-jpg/deutschstudio-lessons/releases/download/app-v3.11.0/Deutschstudio-RELEASE.apk",
-    "apkSha256": "cdef0df9611b5a2d78469e85cc6eb62e508a1bb60ed955808e5451a5087ce5d6",
-    "notes": "Stability update: lessons now load after an offline restart, library navigation remembers where you came from, and several sync and speech fixes.",
+    "latestVersionCode": 21,
+    "latestVersionName": "3.12.0",
+    "apkUrl": "https://github.com/asem87042-jpg/deutschstudio-lessons/releases/download/app-v3.12.0/Deutschstudio-RELEASE.apk",
+    "apkSha256": "843178c4a1081a582a20d05e0d665e2a1cad044a28ff6874dda7fdeb1499ea8f",
+    "notes": "Performance update: faster startup and smoother scrolling, plus the placement-test footer fix.",
     "minSupportedVersionCode": 9
 }
 }
