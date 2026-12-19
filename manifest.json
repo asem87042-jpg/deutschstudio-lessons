@@ -1,5 +1,5 @@
 {
- "version": 17,
+ "version": 18,
  "days": [
   {
    "id": 1,
@@ -1071,7 +1071,7 @@
    "level": "A1.3",
    "title": "Tag 29: Das Alphabet & buchstabieren",
    "file": "days/29.json",
-   "sha256": "d843cb829e66de49e9a062313acfc5f5314a0fefc8f8dbd5cceb23f1a9790393",
+   "sha256": "6e490ea74875ab0c80a30317ecf1b13d0388559f83d6f0daacdbaf53501ac05d",
    "audio": [
     {
      "file": "day-29-listening.mp3",
@@ -1109,7 +1109,7 @@
    "level": "A1.3",
    "title": "Tag 30: Länder, Sprachen & Nationalitäten",
    "file": "days/30.json",
-   "sha256": "014b762b90380d32291512c7fee6f454a254d93500bf2aeb82915215cb9806fb",
+   "sha256": "881c9f73d62d1bbea6b7c217faa2e5b3e9927c6f39d608f6df126d40d4bb9f68",
    "audio": [
     {
      "file": "day-30-listening.mp3",
@@ -1147,7 +1147,7 @@
    "level": "A1.3",
    "title": "Tag 31: Monate, Jahreszeiten & das Datum",
    "file": "days/31.json",
-   "sha256": "65ccb2130425e83c369b4b3ba04b58c8023f9b7312746060d217b4e95eeaf0b9",
+   "sha256": "5fda49a292400f6b2eb99ea35a51e79bbcdb61b5977bbe354048d49e83c61084",
    "audio": [
     {
      "file": "day-31-listening.mp3",
@@ -1185,7 +1185,7 @@
    "level": "A1.3",
    "title": "Tag 32: Große Zahlen & Preise",
    "file": "days/32.json",
-   "sha256": "deffd5c5a9f892d94c6b3c06a951e1c016debb4e0b988599b59a6233e4d1bd22",
+   "sha256": "89d6e6d4f3cea099e7efe0da0c2eaa7835525babb03d0ca076b761ca67d0ad5d",
    "audio": [
     {
      "file": "day-32-listening.mp3",
@@ -1223,11 +1223,11 @@
    "level": "A1.3",
    "title": "Tag 33: Es gibt & ein- im Akkusativ",
    "file": "days/33.json",
-   "sha256": "37b15f47cd028ec48914ddc654eb0551e441a107ef994a9dff2aa3e67d735131",
+   "sha256": "0e42b30f48f28ab469377fd73c6bf5cff3d7eafe73475351d557266479625a29",
    "audio": [
     {
      "file": "day-33-listening.mp3",
-     "sha256": "eed99ad76bb4adc4943a7e9452626427cfac604978b65017a894991fdddac597"
+     "sha256": "1557a4820d93f13534f234771d1901449720c82a1c55478e8605b1763c8046fa"
     },
     {
      "file": "day-33-dialogue-1.mp3",
@@ -1261,7 +1261,7 @@
    "level": "A1.3",
    "title": "Tag 34: Mich, dich, ihn: Pronomen im Akkusativ",
    "file": "days/34.json",
-   "sha256": "a196bf4feba49410843b9314027d6b0febbb51aefd0e6bce774c2cbfdb20a255",
+   "sha256": "fe21599d91b58e29e07b1ef2850a8fc8d57957cd42b50de9342c258ec87a24fc",
    "audio": [
     {
      "file": "day-34-listening.mp3",
@@ -1299,7 +1299,7 @@
    "level": "A1.3",
    "title": "Tag 35: Wiederholung & Test: Fundamente",
    "file": "days/35.json",
-   "sha256": "9cba99b4074e18d07535228f8e7e57098e8bdc512c9059923ed42addb1c927b9",
+   "sha256": "fad7a4df52964f6f46046f90479f08bee0d53bfa696384e619a191ab50a47b1e",
    "audio": [
     {
      "file": "day-35-listening.mp3",
@@ -1337,7 +1337,7 @@
    "level": "A1.3",
    "title": "Tag 36: Sich freuen & sich vorstellen",
    "file": "days/36.json",
-   "sha256": "9240b9a48db9eb72907e774d625603b78f7fe2824d21caf8c204eb02422b18e0",
+   "sha256": "6aa71f882868637d07da738b3767ffb0fc98e3be1cc47c4ce4620db47476b3b6",
    "audio": [
     {
      "file": "day-36-listening.mp3",
@@ -1353,7 +1353,7 @@
     },
     {
      "file": "day-36-dialogue-3.mp3",
-     "sha256": "3cab93bbfe31ff8b4c0397a02f21fd4f299a658afd9966080a0d05b3ec9642fb"
+     "sha256": "84e07186648518c2fd6b1b25306821ac4e21a57ede0fcdd7200592f5160472f7"
     },
     {
      "file": "day-36-dialogue-4.mp3",
@@ -1375,11 +1375,11 @@
    "level": "A1.3",
    "title": "Tag 37: Die ganze Familie & alle Possessivartikel",
    "file": "days/37.json",
-   "sha256": "5108f0141c9d282593d940b8ec4cea5eba71fc63a6237d7e5f58718aabb28a8c",
+   "sha256": "27dfb92beedb3309f742afc50b7e00e69891a9c16cf04379c09b4814475f617f",
    "audio": [
     {
      "file": "day-37-listening.mp3",
-     "sha256": "19dc7eedd3162ed98034740d52c553d7b3bd8d8c3cdc4b5f51916e2c0b3b8773"
+     "sha256": "cb75972e45e0ab3b459afd7b50d1094a8d4f1bee1d6bf5f9bd4d045914ccec45"
     },
     {
      "file": "day-37-dialogue-1.mp3",
@@ -1403,7 +1403,7 @@
     },
     {
      "file": "day-37-reading.mp3",
-     "sha256": "46db45bf1811e4449bf9e33678ba3a00e55cb7c55eae46d79158e35c70c3926c"
+     "sha256": "c22e51fe5c521147d929f2181700b906be51cbc6cd98188d247dbbf1003dcc91"
     }
    ]
   },
@@ -1413,11 +1413,11 @@
    "level": "A1.3",
    "title": "Tag 38: Wie siehst du aus?",
    "file": "days/38.json",
-   "sha256": "691ea7df5308f245d4a45ef7cc2a840e1a0e3ba27eab97e2e8df834c8663e199",
+   "sha256": "c50cefe85c013733c63f96a467662f73427636a7435a7f0d8faf1856f3b93f0b",
    "audio": [
     {
      "file": "day-38-listening.mp3",
-     "sha256": "6fc670c9aa452e41c4856287d0032b970d83a7ea35f6a785c08248ee132644c9"
+     "sha256": "115c2f4ee5c172012ec1eeabff118123274ec88f0271e386d123d0ea426a0113"
     },
     {
      "file": "day-38-dialogue-1.mp3",
@@ -1451,7 +1451,7 @@
    "level": "A1.3",
    "title": "Tag 39: Dieser, welcher & beide",
    "file": "days/39.json",
-   "sha256": "7c9b2cc76072f19c53034eb28e08920b212196c7467bcba352471c6fef77d813",
+   "sha256": "c86dc804382c08ce57aab722a8bbfb5aca8f4d3bed91967d27f8eff5d7ef7167",
    "audio": [
     {
      "file": "day-39-listening.mp3",
@@ -1489,7 +1489,7 @@
    "level": "A1.3",
    "title": "Tag 40: Etwas, nichts & niemand",
    "file": "days/40.json",
-   "sha256": "96c52833f7bf74d5456906b3ca19984861bc975db4b866e62f251fc8facf2220",
+   "sha256": "5fcdfdf9f0bf918be8157fa82aec7a7d231cc8b61c202cf697ec15982ccdc123",
    "audio": [
     {
      "file": "day-40-listening.mp3",
@@ -1527,7 +1527,7 @@
    "level": "A1.3",
    "title": "Tag 41: Der große Mann: Adjektive nach dem Artikel",
    "file": "days/41.json",
-   "sha256": "4247b9107192dc6bef0006f59988638f8b18617af2f597bd51597420b62002c7",
+   "sha256": "28a06cab3837cbc2fda70ed22b339f6b1cfbb7e4276c1154392a8288b97368bc",
    "audio": [
     {
      "file": "day-41-listening.mp3",
@@ -1565,7 +1565,7 @@
    "level": "A1.3",
    "title": "Tag 42: Wiederholung & Test: Menschen",
    "file": "days/42.json",
-   "sha256": "d5c2ac19c3f2b74f294b4aedf8cf5d2b9bda62acb26dc233641dfb404f470f01",
+   "sha256": "c2bd6cf163a1089b6a8d43b0db53082a34511be0eb40beefc7eaf98936baff77",
    "audio": [
     {
      "file": "day-42-listening.mp3",
