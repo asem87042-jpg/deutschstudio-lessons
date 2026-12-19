@@ -1067,11 +1067,11 @@
     }
   ],
   "app": {
-    "latestVersionCode": 22,
-    "latestVersionName": "3.13.0",
-    "apkUrl": "https://github.com/asem87042-jpg/deutschstudio-lessons/releases/download/app-v3.13.0/Deutschstudio-RELEASE.apk",
-    "apkSha256": "5a758ce5c1469929fcd41696b40f428ac2c7701568039541cbe95034bede6c00",
-    "notes": "External-review fixes: safer backup import & reset with rollback, honest sync status messages, and a startup failure screen with retry.\nWriting drafts save immediately; search shows correct chapter progress, next steps, and lesson goals; review sessions stay in sync.\nBetter contrast and lesson header layout, faster library and audio downloads, and backup files are size-checked while reading.",
+    "latestVersionCode": 23,
+    "latestVersionName": "3.14.0",
+    "apkUrl": "https://github.com/asem87042-jpg/deutschstudio-lessons/releases/download/app-v3.14.0/Deutschstudio-RELEASE.apk",
+    "apkSha256": "1c91bd604df122aebed807307d83ea0bbcb9365e415f908352a2adc8f8b2f174",
+    "notes": "Play 2.0 is here: a brand-new Word Match Race against the clock, a truly timed Blitz Sprint with lives, and Article Blitz with a countdown that adapts to your level.\nEvery game now keeps your personal bests and levels, a daily quest ties the arena together, and your answers in Blitz and Ear Training now train your SRS cards too.\nAlso includes two fixes: correct remaining-time labels on the home hero card and a placement-suggestion display fix.",
     "minSupportedVersionCode": 9
 }
 }
