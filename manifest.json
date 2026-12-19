@@ -1,5 +1,5 @@
 {
- "version": 12,
+ "version": 13,
  "days": [
   {
    "id": 1,
@@ -1860,6 +1860,272 @@
     {
      "file": "day-49-reading.mp3",
      "sha256": "bafb48de6a558d341b8023e767276926c1d8c375dcf29eb3c4a0fbd3252639fe"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "date": "",
+   "level": "A1.3",
+   "title": "Tag 50: War & hatte: Präteritum",
+   "file": "days/50.json",
+   "sha256": "69efe52a0c4d048980afa6465a5680f135118ef79c48fb75942ef3a905efaa4d",
+   "audio": [
+    {
+     "file": "day-50-listening.mp3",
+     "sha256": "f3eced3cc8017a1fe8f22db7a3734e215f26147210a96f8725be36f4ce8e5b50"
+    },
+    {
+     "file": "day-50-dialogue-1.mp3",
+     "sha256": "b44386866e485aef2242c33567c12d1fe197fa41a568d400352cd52756c4fbd1"
+    },
+    {
+     "file": "day-50-dialogue-2.mp3",
+     "sha256": "ecd0b6cb175dc8c4ec59730452857cef5643121b1676772af0bc83b81ba5c924"
+    },
+    {
+     "file": "day-50-dialogue-3.mp3",
+     "sha256": "740093558d73d0eac848df2177e2d8d002bab68d8757b43fc5ccd01badac93b6"
+    },
+    {
+     "file": "day-50-dialogue-4.mp3",
+     "sha256": "8eb91879a9887061eec01ccde7f33a95d3b266091b4617c4fcbf58aed11794b9"
+    },
+    {
+     "file": "day-50-dialogue-5.mp3",
+     "sha256": "b3bef1f187f6862bf9e9b74fe14441ad0a82507bd47ae4f271291b8df7ae2f91"
+    },
+    {
+     "file": "day-50-reading.mp3",
+     "sha256": "c1d295da6e360e227a252e355e1a4029057537eb4d0994214b946c488772384c"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "date": "",
+   "level": "A1.3",
+   "title": "Tag 51: Seit wann? Zeitpräpositionen komplett",
+   "file": "days/51.json",
+   "sha256": "132a51895cd335a5cb4e4ed7630cf62936b248e7e8bae28930348feb7c622be7",
+   "audio": [
+    {
+     "file": "day-51-listening.mp3",
+     "sha256": "e9929319c334319fa2d9ebaf93624aae9ffd6c971b0055529291e48066b58e62"
+    },
+    {
+     "file": "day-51-dialogue-1.mp3",
+     "sha256": "99f09f7035d11a795accf45000fce7b382d51b056873838103d1e8ec3ea2d521"
+    },
+    {
+     "file": "day-51-dialogue-2.mp3",
+     "sha256": "cf3065a135f45e421742174f554f61fd8d03094b17d5edcf8058eb400ddd31c7"
+    },
+    {
+     "file": "day-51-dialogue-3.mp3",
+     "sha256": "4a2e8fbe45eda6780f2d63e68ab81b6ad5b63996fbaa8cf2957e8f342898231c"
+    },
+    {
+     "file": "day-51-dialogue-4.mp3",
+     "sha256": "571c395d021fd3ce0e87fae94f7ca9ffae45571fe25306f745d759c11936f676"
+    },
+    {
+     "file": "day-51-dialogue-5.mp3",
+     "sha256": "82dfdf1cc1f54ea91b882e1a1f07ec5215efcd992c0a89a2954ebb86c35dcff2"
+    },
+    {
+     "file": "day-51-reading.mp3",
+     "sha256": "3917cca1b665e9320ac46fddebe42f078d14888740284dfd23a88679ed94b2de"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "date": "",
+   "level": "A1.3",
+   "title": "Tag 52: Schule & Ausbildung",
+   "file": "days/52.json",
+   "sha256": "b83b55fc67c9bd387b0d3dad20d1887ed7669d393493a21235d28d76cf415fde",
+   "audio": [
+    {
+     "file": "day-52-listening.mp3",
+     "sha256": "5bcfc45b5e3e01f369f41dc2ac13d1bf514e35c0c1b0b8c512b6d92b6209d19f"
+    },
+    {
+     "file": "day-52-dialogue-1.mp3",
+     "sha256": "12e500d6b8365e0612eaa8e625e2dc671e5756cc64a273cb702a3da4ce55da4c"
+    },
+    {
+     "file": "day-52-dialogue-2.mp3",
+     "sha256": "66465fc57260cb969e3d2be23108906aaa1e1eb74014be297c2fccc38f204155"
+    },
+    {
+     "file": "day-52-dialogue-3.mp3",
+     "sha256": "6b154324bc5dd40b3fe15468e0b93333c5340fef7c78c9eeb392bc740958c17a"
+    },
+    {
+     "file": "day-52-dialogue-4.mp3",
+     "sha256": "7a331182fbe5f32c9d87466f8f976e7b5c6695f426c4ef9018f38d7494278d14"
+    },
+    {
+     "file": "day-52-dialogue-5.mp3",
+     "sha256": "e33ae382c2b1e70b1c9a663a266d7b956dbe2a26aaf1a74e6fc8ea6babcf2e08"
+    },
+    {
+     "file": "day-52-reading.mp3",
+     "sha256": "d3dc8e4cf106a2dc9df1be92237dc533c0b2d74d0183548b581aab2f63298b2f"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "date": "",
+   "level": "A1.3",
+   "title": "Tag 53: Berufe & Arbeitsalltag",
+   "file": "days/53.json",
+   "sha256": "78d8124446f49f8afc6d22d0876c80f8ebfe5e9ea0697c8e6bc6c1173c1f91a8",
+   "audio": [
+    {
+     "file": "day-53-listening.mp3",
+     "sha256": "85fad68cb1901dae79fc21300845327a1adf1a0c7908124d93a54715cbdc057e"
+    },
+    {
+     "file": "day-53-dialogue-1.mp3",
+     "sha256": "aaef0e6f141e45a66a95135b3712cdb1ffa799a1c3802a54ee5a5e8c05fe4a85"
+    },
+    {
+     "file": "day-53-dialogue-2.mp3",
+     "sha256": "6b8cbd86a17da3169b75be800ca3cd52795cc6ca16b7673781388fba48f71310"
+    },
+    {
+     "file": "day-53-dialogue-3.mp3",
+     "sha256": "a1e716b938642f567bd864f334ab62015e105d449a465b5839657fb56a47d95a"
+    },
+    {
+     "file": "day-53-dialogue-4.mp3",
+     "sha256": "d37b9988bc3f993116fe77b5fc6cb509263ab4c10a81c85a3bde83bea217cc9d"
+    },
+    {
+     "file": "day-53-dialogue-5.mp3",
+     "sha256": "27a01c82636cab254ae16e4f57449ad48df24880abdbbfbee81d649873f355df"
+    },
+    {
+     "file": "day-53-reading.mp3",
+     "sha256": "06371542be5f0eead282f9329c520b48a79def25b796afe3cae736fb0decc610"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "date": "",
+   "level": "A1.3",
+   "title": "Tag 54: Termine & Telefonieren",
+   "file": "days/54.json",
+   "sha256": "606a2af9831359608b980a22f62dd9a44348ab64601043c09c781a608c746734",
+   "audio": [
+    {
+     "file": "day-54-listening.mp3",
+     "sha256": "3fcf2c4ec36dbcd56c7bca8e0826792d15e612c6ae75e49d4d9ec5b9932ce89e"
+    },
+    {
+     "file": "day-54-dialogue-1.mp3",
+     "sha256": "b54519a17c5865aac37b3c9961f8014f9eb33f1b848690754d96c9e4111e4373"
+    },
+    {
+     "file": "day-54-dialogue-2.mp3",
+     "sha256": "803e485e6d7e21bc1cb596f66e14c2ab903ee517a034d27d6f1c23d66b3d5b84"
+    },
+    {
+     "file": "day-54-dialogue-3.mp3",
+     "sha256": "610ff842c136e3288268c2b171089b04c6b3ff128746a6e5cd02fc7c873e8305"
+    },
+    {
+     "file": "day-54-dialogue-4.mp3",
+     "sha256": "a829b238bc044b3fa66eeb961c1bee426008188cc8c5f172f5a2409e7fe46249"
+    },
+    {
+     "file": "day-54-dialogue-5.mp3",
+     "sha256": "353a85e115782b335064d9d59369d320dc9ed8af97221608198db1a0033ee22a"
+    },
+    {
+     "file": "day-54-reading.mp3",
+     "sha256": "7206fbb75ab9d13d5e63789fb585d9ec199fb2daf249a154f822665068b88a04"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "date": "",
+   "level": "A1.3",
+   "title": "Tag 55: Formulare & Ämter",
+   "file": "days/55.json",
+   "sha256": "c335550832e7b95686e7cc099b47bec2b0b2a02791029969f41c435c93f9fb82",
+   "audio": [
+    {
+     "file": "day-55-listening.mp3",
+     "sha256": "4b22f291d859c24fd43db466128d737622b40229ec689f4e3136bf9800d65cfb"
+    },
+    {
+     "file": "day-55-dialogue-1.mp3",
+     "sha256": "4839e5bde47e097e3304aaf918c7c7d352168f458ca01d3216e231b75f20abe4"
+    },
+    {
+     "file": "day-55-dialogue-2.mp3",
+     "sha256": "9701ea780325a52e583398137a2b50641986dbd0623edbe1ce19e143824dd641"
+    },
+    {
+     "file": "day-55-dialogue-3.mp3",
+     "sha256": "6af3d159da37db1c67ef46b1cd28c6f46ce217f7f3bee29293150b81a7b2aca7"
+    },
+    {
+     "file": "day-55-dialogue-4.mp3",
+     "sha256": "05bce205480d4318d7142c312678a8435c2a232899fe8b4cfe5a37eabbc07c09"
+    },
+    {
+     "file": "day-55-dialogue-5.mp3",
+     "sha256": "57585db3f8ecacb5afa129b1401701476e809255443891beaf4f884b51a9a660"
+    },
+    {
+     "file": "day-55-reading.mp3",
+     "sha256": "3d44f357d863fde0648a212d0d5a8c05d0b8d4d3418173189db99ef4f4d1e32c"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "date": "",
+   "level": "A1.3",
+   "title": "Tag 56: Wiederholung & Test: Zeit & Arbeit",
+   "file": "days/56.json",
+   "sha256": "307eb76e02edd082c78763ec307adaf5a19f7eecafb3350262c9fc3832aaf218",
+   "audio": [
+    {
+     "file": "day-56-listening.mp3",
+     "sha256": "3f644494604fa8fcf966ebbfcd08a538d40a89998c891c1c57240b7b07327c6e"
+    },
+    {
+     "file": "day-56-dialogue-1.mp3",
+     "sha256": "c4fe6ad9e02b308197ec604c1808c6057949e714d1bf6d8b6676e713546788b9"
+    },
+    {
+     "file": "day-56-dialogue-2.mp3",
+     "sha256": "1e1ce857b2b605c8d3aa84c320c18a2f7a8d8a44853b321ea06bfae4c7970f8c"
+    },
+    {
+     "file": "day-56-dialogue-3.mp3",
+     "sha256": "2a36c96e0684bf0143c198ab8c9a68a1bc7597f8e34723954698808ac68f8fc1"
+    },
+    {
+     "file": "day-56-dialogue-4.mp3",
+     "sha256": "db672686c9a38b5b1c56c90986466de40b7d3650b444d9a5814ec510e9d78aab"
+    },
+    {
+     "file": "day-56-dialogue-5.mp3",
+     "sha256": "1414d3bbf3a31b7ffee6b02376d0cc776b9398a01d52d6ec89c7caf02198d09a"
+    },
+    {
+     "file": "day-56-reading.mp3",
+     "sha256": "323b0634cd6f9684a7172d62a7d5005df1365090210ea1f65ac1ca0e86c8b0e2"
     }
    ]
   }
