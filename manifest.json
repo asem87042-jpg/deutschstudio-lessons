@@ -1,1078 +1,1343 @@
 {
-  "version": 9,
-  "days": [
+ "version": 10,
+ "days": [
+  {
+   "id": 1,
+   "date": "",
+   "level": "A1.1",
+   "title": "Tag 1: Begrüßung & sein",
+   "file": "days/1.json",
+   "sha256": "d46093c3ba5651eadd2a58088f0d350ef92c26b4a512459d242e872652836bf9",
+   "audio": [
     {
-      "id": 1,
-      "date": "",
-      "level": "A1.1",
-      "title": "Tag 1: Begrüßung & sein",
-      "file": "days/1.json",
-      "sha256": "d46093c3ba5651eadd2a58088f0d350ef92c26b4a512459d242e872652836bf9",
-      "audio": [
-        {
-          "file": "day-01-listening.mp3",
-          "sha256": "abfc8ffeb537e44757f23b4485dcb6b6f511f4b2646e66f98b1922aa877beb7b"
-        },
-        {
-          "file": "day-01-dialogue-1.mp3",
-          "sha256": "97c005a1bb6d4fd4100e6edf79b8742e8ee5d0c1315ee2c5fc91c3a8ed6101a2"
-        },
-        {
-          "file": "day-01-dialogue-2.mp3",
-          "sha256": "f21990d06888c7a74e7c4efc109666ec9670ce4660a9a949a28d2019f1f6418a"
-        },
-        {
-          "file": "day-01-dialogue-3.mp3",
-          "sha256": "ecee4c2d60a4b97588003016822d149502126283dd4552cbde32d5b90db09533"
-        },
-        {
-          "file": "day-01-dialogue-4.mp3",
-          "sha256": "b01f9527d25ce67d7722ef90fab4164bb0f92e81e92bb70bd5069d6717283960"
-        },
-        {
-          "file": "day-01-dialogue-5.mp3",
-          "sha256": "552e0da6fc9c49b4138d165ca5acfa038006a48d9a6941c9bd138f6a709aba3f"
-        },
-        {
-          "file": "day-01-reading.mp3",
-          "sha256": "9748d37530fcbc38e1b58e316b4d2b56e2c490eec09ae10f20d0dda98cc30f03"
-        }
-      ]
+     "file": "day-01-listening.mp3",
+     "sha256": "abfc8ffeb537e44757f23b4485dcb6b6f511f4b2646e66f98b1922aa877beb7b"
     },
     {
-      "id": 2,
-      "date": "",
-      "level": "A1.1",
-      "title": "Tag 2: Im Café & möchten",
-      "file": "days/2.json",
-      "sha256": "612f988e0b973c4b51da08550834297740e8963468970481d80c90ac9553e38e",
-      "audio": [
-        {
-          "file": "day-02-listening.mp3",
-          "sha256": "023b406c956666e24bd6f65eb4ccebce2589951eb97dde2b73d04b9949bfe98e"
-        },
-        {
-          "file": "day-02-dialogue-1.mp3",
-          "sha256": "bb40dcf3f7aa38b40183d8681720158328ddbbd02f45c6e4e42a8ea7efa1f112"
-        },
-        {
-          "file": "day-02-dialogue-2.mp3",
-          "sha256": "1e60f4ef3f172b7c8005826a3f727d25c830e1b2fd20ae6683cdbcf61c566ded"
-        },
-        {
-          "file": "day-02-dialogue-3.mp3",
-          "sha256": "825b384f3d6b339cc0dae019cc6ecc33a6e97031a177a9c4bb128bbfc75d5d2d"
-        },
-        {
-          "file": "day-02-dialogue-4.mp3",
-          "sha256": "027d606d4c472fe77940d0057da30b2c1ed5f5c380922c734601f3f6e46c7c9c"
-        },
-        {
-          "file": "day-02-dialogue-5.mp3",
-          "sha256": "88ea7398b8610246e3920d2a890548400a69325a4f73611b0fef2bc3701ce8f4"
-        },
-        {
-          "file": "day-02-reading.mp3",
-          "sha256": "f2ec9960e4bc588814082d2fc20fd6eefdbf7a5c9725820c4dcd3e637ae5c268"
-        }
-      ]
+     "file": "day-01-dialogue-1.mp3",
+     "sha256": "97c005a1bb6d4fd4100e6edf79b8742e8ee5d0c1315ee2c5fc91c3a8ed6101a2"
     },
     {
-      "id": 3,
-      "date": "",
-      "level": "A1.1",
-      "title": "Tag 3: Zahlen, Preise & Supermarkt",
-      "file": "days/3.json",
-      "sha256": "dac9fd201d5b3eec3b8f2bcc472ce3467424410b5a7a991005d109cd850d667d",
-      "audio": [
-        {
-          "file": "day-03-listening.mp3",
-          "sha256": "99a0b3839cfb065b1d38857744b302ee0b9faad1bc6dcc6cb73e22aad0369e58"
-        },
-        {
-          "file": "day-03-dialogue-1.mp3",
-          "sha256": "9f8c80fdbb461916bc620a5b643cc7b2e03c04e6b09d957fe586fcdc960e6b9c"
-        },
-        {
-          "file": "day-03-dialogue-2.mp3",
-          "sha256": "76c6fdbf799501586f15425b1ec4f4da339f58243a0df7cf68a813e698c1ed65"
-        },
-        {
-          "file": "day-03-dialogue-3.mp3",
-          "sha256": "93d6df1a2b3b08424d7f4cc5c1ba6d9d70d766da0d358cf3dcb25254896d14c6"
-        },
-        {
-          "file": "day-03-dialogue-4.mp3",
-          "sha256": "b523b7087893fed37dd32fd439c57089f802fa16b262e544b087af18044a1496"
-        },
-        {
-          "file": "day-03-dialogue-5.mp3",
-          "sha256": "b0b4fc7a8061a71fd150369c047eec0483ed9f0ed44a44af652f995aca623820"
-        },
-        {
-          "file": "day-03-reading.mp3",
-          "sha256": "bd9c924c19254a86ba4c7b3bef54787c94372be5e2d48b151b8209782949a668"
-        }
-      ]
+     "file": "day-01-dialogue-2.mp3",
+     "sha256": "f21990d06888c7a74e7c4efc109666ec9670ce4660a9a949a28d2019f1f6418a"
     },
     {
-      "id": 4,
-      "date": "",
-      "level": "A1.1",
-      "title": "Tag 4: Uhrzeit & Tagesablauf",
-      "file": "days/4.json",
-      "sha256": "56001730e32b625b4d7b2a2480dd8709856116ab673645c434a99833df5699c1",
-      "audio": [
-        {
-          "file": "day-04-listening.mp3",
-          "sha256": "68a72f428a5cad6de54f08b1c8309c32961abd5061f19033f78bc884aa9c2307"
-        },
-        {
-          "file": "day-04-dialogue-1.mp3",
-          "sha256": "3387cdc3e5c25e809cca020bb9578526a733aafb358e26c4ee44002352430bfe"
-        },
-        {
-          "file": "day-04-dialogue-2.mp3",
-          "sha256": "ed8b9ccb2fbea78d3c944163d6d9ede039b6728fd7f13ad41c44638a37638d57"
-        },
-        {
-          "file": "day-04-dialogue-3.mp3",
-          "sha256": "2b0b03c5a5ac508b764760013daf805352360c08ca8fb91b752b76b8ee691425"
-        },
-        {
-          "file": "day-04-dialogue-4.mp3",
-          "sha256": "ee87d973b93f6a537eadea04c725b25dafe1e292df132625c4aec052d7da2718"
-        },
-        {
-          "file": "day-04-dialogue-5.mp3",
-          "sha256": "f7480580bf4290f123a7a318827e4e5f8461b75aeca15719c1c23cc65bd4e218"
-        },
-        {
-          "file": "day-04-reading.mp3",
-          "sha256": "53c6865fd79c4529d84ec570121fa95176076c211affcb1a01060846c6671989"
-        }
-      ]
+     "file": "day-01-dialogue-3.mp3",
+     "sha256": "ecee4c2d60a4b97588003016822d149502126283dd4552cbde32d5b90db09533"
     },
     {
-      "id": 5,
-      "date": "",
-      "level": "A1.1",
-      "title": "Tag 5: Wegbeschreibung & U-Bahn",
-      "file": "days/5.json",
-      "sha256": "f1e2b85377cb5dcb31d6d4853ca12463a2a452a2661db6698bb05a03b25ffba0",
-      "audio": [
-        {
-          "file": "day-05-listening.mp3",
-          "sha256": "d959a7b14d7a9d6e941fc6780d8a1f00f1cb33d9b9cbc59c31139c877041dd27"
-        },
-        {
-          "file": "day-05-dialogue-1.mp3",
-          "sha256": "a3c852b422792031fd4670f93d13d49ee2e9048123f4fa80d57bea99945d329a"
-        },
-        {
-          "file": "day-05-dialogue-2.mp3",
-          "sha256": "ef9541e59faa6f76f28293a0f3d0e9fe4333039997b45094f05915a42c0aefa2"
-        },
-        {
-          "file": "day-05-dialogue-3.mp3",
-          "sha256": "048af2db4687c5da9b972128b64390100d25ad441fbbbade01bace95258e0c32"
-        },
-        {
-          "file": "day-05-dialogue-4.mp3",
-          "sha256": "039853a7ba68204795dc043cd1d6e14cea704175dda20494ddc7ac287150d80d"
-        },
-        {
-          "file": "day-05-dialogue-5.mp3",
-          "sha256": "31b0ccf929e1c3c243f367ab62b3732bd329581c8b67a39354188746269d48c5"
-        },
-        {
-          "file": "day-05-reading.mp3",
-          "sha256": "3553ea5a8856f2273d690479fa95a375a0fe42e7d64e6c03b0a53182b794c60f"
-        }
-      ]
+     "file": "day-01-dialogue-4.mp3",
+     "sha256": "b01f9527d25ce67d7722ef90fab4164bb0f92e81e92bb70bd5069d6717283960"
     },
     {
-      "id": 6,
-      "date": "",
-      "level": "A1.1",
-      "title": "Tag 6: Familie & Wohnen",
-      "file": "days/6.json",
-      "sha256": "b1ce4e2d655bb9162982309976ca9e5e301dc03644bc88f4621bc539949791e8",
-      "audio": [
-        {
-          "file": "day-06-listening.mp3",
-          "sha256": "08c167c40029ebe7749baf0ef218758f175cb0533afe6b7bb729fc796dc240fe"
-        },
-        {
-          "file": "day-06-dialogue-1.mp3",
-          "sha256": "c5e813b4608dfa9131b10ae5e6a1034423cf4d3da663d9e1fc285b05615ca192"
-        },
-        {
-          "file": "day-06-dialogue-2.mp3",
-          "sha256": "21b5d080e7157e40293bc68504c4326087dcee17561475b1e7e22a5196538d4c"
-        },
-        {
-          "file": "day-06-dialogue-3.mp3",
-          "sha256": "242ca7c50157a2fe73f239c121391b747fb39b6ef0fd40f0a3275f7f718f2554"
-        },
-        {
-          "file": "day-06-dialogue-4.mp3",
-          "sha256": "26a8bfb88a08b730bc10f3688dbdfa92997c192c4c439b4f8c305f04304950a4"
-        },
-        {
-          "file": "day-06-dialogue-5.mp3",
-          "sha256": "0347b2a10b42d2ebee699d5aad9756163acc9d4bc3e22568da0005544f3a1ddb"
-        },
-        {
-          "file": "day-06-reading.mp3",
-          "sha256": "950bbb894a61b799e9245b70f4c7d383bb0ec7a74137d9e044218e493bf02cda"
-        }
-      ]
+     "file": "day-01-dialogue-5.mp3",
+     "sha256": "552e0da6fc9c49b4138d165ca5acfa038006a48d9a6941c9bd138f6a709aba3f"
     },
     {
-      "id": 7,
-      "date": "",
-      "level": "A1.1",
-      "title": "Tag 7: Wochenende & Hobbys",
-      "file": "days/7.json",
-      "sha256": "707c86d59b2acd45abc0a50cb4014bf95973ba44e455bcbbe8c12210a505f463",
-      "audio": [
-        {
-          "file": "day-07-listening.mp3",
-          "sha256": "f1db1b91defd1fb34b4a33d7f61c03bb55bbfc4fbc1c5574a2aefe134a9d6d17"
-        },
-        {
-          "file": "day-07-dialogue-1.mp3",
-          "sha256": "72c7be8412c56f93e559e349cf07fca1d653d99c0fd6a7a1855a545e0d0826ec"
-        },
-        {
-          "file": "day-07-dialogue-2.mp3",
-          "sha256": "3cafed135d526fd1ac00d14bde535672565576826de31d01bd05413620fcb187"
-        },
-        {
-          "file": "day-07-dialogue-3.mp3",
-          "sha256": "2b8e1be9d6ffc8c9ff6334e020076a423eff87121eb978b4649b7d3dfd0993dc"
-        },
-        {
-          "file": "day-07-dialogue-4.mp3",
-          "sha256": "35e8ddaa03efea0dbb880a98f18f39074cb0d53fed978df99a2b1f47387b2aa5"
-        },
-        {
-          "file": "day-07-dialogue-5.mp3",
-          "sha256": "906d7d38eb54ad30b69caa5e100923555d9b29410ce542a9a0a7ccafbb060bb9"
-        },
-        {
-          "file": "day-07-reading.mp3",
-          "sha256": "52b028c61b3931334bd5beca08b453e52b17956a9d0692ea99f498b48178d81e"
-        }
-      ]
-    },
-    {
-      "id": 8,
-      "date": "",
-      "level": "A1.1",
-      "title": "Tag 8: Büro & Vorstellung",
-      "file": "days/8.json",
-      "sha256": "2941e6d90879983b5a52b5f6a92d5f3af383fd0afbfc507d8ea7a58eb77f8be2",
-      "audio": [
-        {
-          "file": "day-08-listening.mp3",
-          "sha256": "4badc350011538c4585fdad9a18d089bbf5498d8d059dc02b4f90e7861263000"
-        },
-        {
-          "file": "day-08-dialogue-1.mp3",
-          "sha256": "01fe0ce9526d70a75171422cb484f4fd7b9f733669ac08fac619de4ae60f2748"
-        },
-        {
-          "file": "day-08-dialogue-2.mp3",
-          "sha256": "153e2baadb3c93551b0f16ebf3253268640071d0dc19023e1fac4f59151dbb1a"
-        },
-        {
-          "file": "day-08-dialogue-3.mp3",
-          "sha256": "dbe323a359fc94fa2dc64cb6b53ed6e8fc65d7a274eba104a3233707ea14a8d4"
-        },
-        {
-          "file": "day-08-dialogue-4.mp3",
-          "sha256": "f0a163a6eec1915b8b06404513e3fdbf68850ee25216464f7e8ced183d4a4494"
-        },
-        {
-          "file": "day-08-dialogue-5.mp3",
-          "sha256": "c9b5f38521e5d272b680ed52a2adf6337d15afb1851ffcda1b40ae6d6062edfe"
-        },
-        {
-          "file": "day-08-reading.mp3",
-          "sha256": "d1144db1966e1d6965866abcfb05e44f4a3af42c87a319ed99e8141d95ba4365"
-        }
-      ]
-    },
-    {
-      "id": 9,
-      "date": "",
-      "level": "A1.1",
-      "title": "Tag 9: Einkaufen & Farben",
-      "file": "days/9.json",
-      "sha256": "9de57a2c17b28c4f5818ec711e7a625e71ffee80467ad343a158fc8400ce19ee",
-      "audio": [
-        {
-          "file": "day-09-listening.mp3",
-          "sha256": "96314490885019a10bac8ebf60630472c1ffc37fcc423d6f95a3131492c8e0f8"
-        },
-        {
-          "file": "day-09-dialogue-1.mp3",
-          "sha256": "6a6c3d15c072d5773fbc8c53a0b66f46d473cb9816a65a1696140845a9455768"
-        },
-        {
-          "file": "day-09-dialogue-2.mp3",
-          "sha256": "b4dee755fe69d03d3393c5e145b1bde7d7d46eef224c56d313d8ff0268cf274c"
-        },
-        {
-          "file": "day-09-dialogue-3.mp3",
-          "sha256": "79e31986c1e1b52c27d27caf268b2675be643917b3f4431981d3aa147b34797f"
-        },
-        {
-          "file": "day-09-dialogue-4.mp3",
-          "sha256": "80e04e3a7f88254fb1df379f19c48cc4d684f114f28b3770099fa39d36c0344e"
-        },
-        {
-          "file": "day-09-dialogue-5.mp3",
-          "sha256": "aae979fb03a035b17ea37837f8c4e04702e55d6ed627d21d3ff039be7656c1d6"
-        },
-        {
-          "file": "day-09-reading.mp3",
-          "sha256": "2688c8eef9959ab6e7d1ab23c872b2ad8089a6d485955d4c3b2b6eab4896128e"
-        }
-      ]
-    },
-    {
-      "id": 10,
-      "date": "",
-      "level": "A1.1",
-      "title": "Tag 10: Essen, Trinken & mögen",
-      "file": "days/10.json",
-      "sha256": "72a4c97362cf6ec35ce6735b44b251ec46075663506fc47d7db3850011916dc3",
-      "audio": [
-        {
-          "file": "day-10-listening.mp3",
-          "sha256": "a235d86861d6c945b4af20915088b75818e7956f30f5ae956e902f41535b65a3"
-        },
-        {
-          "file": "day-10-dialogue-1.mp3",
-          "sha256": "79cea30407bcbeaf17ec7b3a3c119ab20a2d4ed53cd497fd67c0b7b170791a82"
-        },
-        {
-          "file": "day-10-dialogue-2.mp3",
-          "sha256": "3e3c10bb72f92f22e6ea9078623a00a78e71926554ef91f1a9b377677a16e169"
-        },
-        {
-          "file": "day-10-dialogue-3.mp3",
-          "sha256": "fc12234f709aacc30e6936a2203ed1e678f0fbf54dd22c638520f5230a145b2d"
-        },
-        {
-          "file": "day-10-dialogue-4.mp3",
-          "sha256": "1e17567ca8cd6b9cc3c0ff6b478583803dc02edd35145d6e715ed433a144feb2"
-        },
-        {
-          "file": "day-10-dialogue-5.mp3",
-          "sha256": "407540ca7a567652dd5e2053938c743924921bb75f89a4b4ba4503be6f3db174"
-        },
-        {
-          "file": "day-10-reading.mp3",
-          "sha256": "afd28a1f408bac1307fb0fffcae21433a323935ca7d4a97a637cd28e5fd0bb88"
-        }
-      ]
-    },
-    {
-      "id": 11,
-      "date": "",
-      "level": "A1.1",
-      "title": "Tag 11: Arzttermin & Körper",
-      "file": "days/11.json",
-      "sha256": "17accb846f4418db661d7d1c15c29efa49f81a35890fb379d82d98e895039901",
-      "audio": [
-        {
-          "file": "day-11-listening.mp3",
-          "sha256": "6c97164d0c5db46014eefce37b150e1bdd9da1e6378d3d3c5a8c90d4b2647128"
-        },
-        {
-          "file": "day-11-dialogue-1.mp3",
-          "sha256": "124d7331cbce168f500c2ced3df42542df8294124e3010574552252c6f4cc46d"
-        },
-        {
-          "file": "day-11-dialogue-2.mp3",
-          "sha256": "d4a5db759201a726f7a67beead997b77536b86677460d7cab7200a4944026df5"
-        },
-        {
-          "file": "day-11-dialogue-3.mp3",
-          "sha256": "a25d7b9d9894693a0981fb499bd0165edc1675295bc6c5dd5923a78280073275"
-        },
-        {
-          "file": "day-11-dialogue-4.mp3",
-          "sha256": "a19b3dd8c6633b8dba387eceea31f535b620582e78eb2e52e865b3681e1fe26c"
-        },
-        {
-          "file": "day-11-dialogue-5.mp3",
-          "sha256": "2b36bfc6d50bbfc3e4099640ba049d44372c72dc497f557399eb2d873f6b9aa5"
-        },
-        {
-          "file": "day-11-reading.mp3",
-          "sha256": "d22189992179ca70ccd34bd29d75effdb7dcccb36ec18e30234e08929b414579"
-        }
-      ]
-    },
-    {
-      "id": 12,
-      "date": "",
-      "level": "A1.1",
-      "title": "Tag 12: Wetter & Kleidung",
-      "file": "days/12.json",
-      "sha256": "ed0ad744f8c6484b6042861ff2a05fa2d88e20460ae6c398f3a65f0890672fb0",
-      "audio": [
-        {
-          "file": "day-12-listening.mp3",
-          "sha256": "c6a95fc172667dbfb00bf028e9f3704487228d880fcb191d499893e7d7153e67"
-        },
-        {
-          "file": "day-12-dialogue-1.mp3",
-          "sha256": "425c317bed50a5812f5fc9efa0d3d563e1859c5786d2afb586483d834b953125"
-        },
-        {
-          "file": "day-12-dialogue-2.mp3",
-          "sha256": "f4f07b604d40d9753733209b2b43387a01e0e9a2d8c19041deffc51d4a7b481d"
-        },
-        {
-          "file": "day-12-dialogue-3.mp3",
-          "sha256": "26ffd051a78f856956198c8fe92cb6424055c3df38da96d085e6156afff0308f"
-        },
-        {
-          "file": "day-12-dialogue-4.mp3",
-          "sha256": "d1fbe88b2fda23dcb62b657475a82198d4e57ad78d2df253905faee27f33b12f"
-        },
-        {
-          "file": "day-12-dialogue-5.mp3",
-          "sha256": "46a39e61681c6b7b229413d6f20c256cfc13b6a720a3991e77c4e2e04f929767"
-        },
-        {
-          "file": "day-12-reading.mp3",
-          "sha256": "c0c4f893fb1d47fbd668658f3bec811bec1bb3c00291560e5acf54e6f4075bf3"
-        }
-      ]
-    },
-    {
-      "id": 13,
-      "date": "",
-      "level": "A1.1",
-      "title": "Tag 13: Reisen & Fahrkarten",
-      "file": "days/13.json",
-      "sha256": "f912977608627126a51f3f3c65e25b0429abb84502b1b59976901418f4560acb",
-      "audio": [
-        {
-          "file": "day-13-listening.mp3",
-          "sha256": "477d79f3a7b202aa84321698b10cc2128fdc4c3c2ed07e0a3876ff18696410f1"
-        },
-        {
-          "file": "day-13-dialogue-1.mp3",
-          "sha256": "2ebf50301327dc027a152f6a3b71c93efb924eec09128bedfe0cfff2cbaa2f22"
-        },
-        {
-          "file": "day-13-dialogue-2.mp3",
-          "sha256": "ccc1386da05a7d8cda9d5c9706118eecec0aecb9aed2ef158c2f310f527e3bc9"
-        },
-        {
-          "file": "day-13-dialogue-3.mp3",
-          "sha256": "bdebf946d11f8febaa67b84ebdd093e2a96d130f7afeed58b42fe53da8cd72b3"
-        },
-        {
-          "file": "day-13-dialogue-4.mp3",
-          "sha256": "754c4b32f7e8b7f590872bcfc4cb2779f6f8e801a6b4c349b90543a07c9a8d49"
-        },
-        {
-          "file": "day-13-dialogue-5.mp3",
-          "sha256": "ab8ac4b0d543c5d844ffbb8b4d41dd46342668ca670de339ae28256a5f8c35c2"
-        },
-        {
-          "file": "day-13-reading.mp3",
-          "sha256": "2a5175a73a96c11270235397b275b66fcfa4cecf2cffbe6132c55695c076d449"
-        }
-      ]
-    },
-    {
-      "id": 14,
-      "date": "",
-      "level": "A1.1",
-      "title": "Tag 14: Verabredungen & Wiederholung",
-      "file": "days/14.json",
-      "sha256": "a1b0db952b2fc2e757d982dd5ffb10724a3af7d7c956fc196ca3551c3b84c667",
-      "audio": [
-        {
-          "file": "day-14-listening.mp3",
-          "sha256": "231e809df0a295c4c2144c38c008b251b5220ec665be6cd31322baa476c01a27"
-        },
-        {
-          "file": "day-14-dialogue-1.mp3",
-          "sha256": "ea9c3db8ce4a7c3b36dded2b87f7f520bd4902b6ec0989bcd8f62fb96a801846"
-        },
-        {
-          "file": "day-14-dialogue-2.mp3",
-          "sha256": "3c1601fc40526478512dedb44b53af2e20c1d503557b6e616666974175049cfb"
-        },
-        {
-          "file": "day-14-dialogue-3.mp3",
-          "sha256": "d386795e9f2b8b7cca175639f788afa3410c6c1299bc584dd58149bf32e2290f"
-        },
-        {
-          "file": "day-14-dialogue-4.mp3",
-          "sha256": "2e036aca4393178d888e09ed0db3e4621df1725e9232645f35100f11aedde3ba"
-        },
-        {
-          "file": "day-14-dialogue-5.mp3",
-          "sha256": "07bbbaad5ec07bf6e25afebc2b3ac9a76c9bf1a3f29798b1833b342b1e238570"
-        },
-        {
-          "file": "day-14-reading.mp3",
-          "sha256": "90415ae1ab9bd4286535aa37fca54ff7fa71a5a1c967575fc39960237cd26c3c"
-        }
-      ]
-    },
-    {
-      "id": 15,
-      "date": "",
-      "level": "A1.2",
-      "title": "Tag 15: Trennbare Verben am Morgen",
-      "file": "days/15.json",
-      "sha256": "3eb1ac12c62452cb5f530fdcf56b1e3edff93167f4b4c96fef9e87361bf82f8a",
-      "audio": [
-        {
-          "file": "day-15-listening.mp3",
-          "sha256": "f5e7ae0ae5b3e2bccdb3521a90d8c6b507778ee966e415cfa1e8c63169188403"
-        },
-        {
-          "file": "day-15-dialogue-1.mp3",
-          "sha256": "c3a17e644df03c5022861e4b607535a6aafc615e750929be2513ab1c4a043cf6"
-        },
-        {
-          "file": "day-15-dialogue-2.mp3",
-          "sha256": "67e317a4b146f5b6263f401dff37e9caa541628a3d419b1aabafaa757beadfbb"
-        },
-        {
-          "file": "day-15-dialogue-3.mp3",
-          "sha256": "f9154003db316879baf61f5c46aa803d88138ab1280076198f1b37869cb67557"
-        },
-        {
-          "file": "day-15-dialogue-4.mp3",
-          "sha256": "fe529606e6e9ba2d0806e4d4b5babfdb4944dc657ea2e99c727d976b1376afc9"
-        },
-        {
-          "file": "day-15-dialogue-5.mp3",
-          "sha256": "b408d8014201acdb72db332384a11ecbfe8c15d980f7869ab1c0a93c47b21e76"
-        },
-        {
-          "file": "day-15-reading.mp3",
-          "sha256": "334ea441a10182327d35d1a9e318c805026b15ce9c4e5898179316666077693e"
-        }
-      ]
-    },
-    {
-      "id": 16,
-      "date": "",
-      "level": "A1.2",
-      "title": "Tag 16: Wollen & Pläne",
-      "file": "days/16.json",
-      "sha256": "0605b0d6190c0c9184df508a461c42e33152c47bc5555a14e9a3cd5356b40a76",
-      "audio": [
-        {
-          "file": "day-16-listening.mp3",
-          "sha256": "90a5e686dbdb72e464c7496cfa2eb0d5828d688ad6c9ad6df8e41fc37f031e00"
-        },
-        {
-          "file": "day-16-dialogue-1.mp3",
-          "sha256": "ffca07bae2a811f1d04e486ea9b96fce45179c7d43b77832f53f84e0def4c573"
-        },
-        {
-          "file": "day-16-dialogue-2.mp3",
-          "sha256": "80a4901a64efa5bc0ff71ad9e4f59d1ad9e9a5550eabf85f69a5b0d15e6999c6"
-        },
-        {
-          "file": "day-16-dialogue-3.mp3",
-          "sha256": "6873c6869f7b562824df07b6c181270961f96b425beec23fae169a1fb52ac453"
-        },
-        {
-          "file": "day-16-dialogue-4.mp3",
-          "sha256": "dead87a75e37e7c745b297ee37290a993233de1ef06fd43ecb5902e399352345"
-        },
-        {
-          "file": "day-16-dialogue-5.mp3",
-          "sha256": "47ce262caff9e5c29704561722cb21338f8f521c39ecbca691f11a092e519d17"
-        },
-        {
-          "file": "day-16-reading.mp3",
-          "sha256": "4dfd625bd094fea57500e33079395071552f1caed61eafef29fbee25d794d264"
-        }
-      ]
-    },
-    {
-      "id": 17,
-      "date": "",
-      "level": "A1.2",
-      "title": "Tag 17: Dürfen, Sollen & Regeln",
-      "file": "days/17.json",
-      "sha256": "a5f2447dd7fbe3aeb6ddfdcd4b7356cda35f2f07cc69fa398d5193e5f51c2348",
-      "audio": [
-        {
-          "file": "day-17-listening.mp3",
-          "sha256": "2086c62eb4a926a27bbb24d8afd231b55b881df1f04c770092cb3a5dff0efc04"
-        },
-        {
-          "file": "day-17-dialogue-1.mp3",
-          "sha256": "106c8242f20f1f7195099ce66075d389f1b20932126411c4868b096166c173d5"
-        },
-        {
-          "file": "day-17-dialogue-2.mp3",
-          "sha256": "f317e2687331296f8c5f7405eb49f40ef4319a9247cdc3eb8ce8ef2f6ba2ea00"
-        },
-        {
-          "file": "day-17-dialogue-3.mp3",
-          "sha256": "7d0c5ab160836b19870925d8fa6a3a0a2ab1a25e40707dae54f843879fdf11a8"
-        },
-        {
-          "file": "day-17-dialogue-4.mp3",
-          "sha256": "9ce8bdf21abc0850d13061a24a898851e077b403f56d5ed077b9d87ff0f31956"
-        },
-        {
-          "file": "day-17-dialogue-5.mp3",
-          "sha256": "e041f8aefc28599569a6b778d480d321b8989a0df746bf34d163a2ef4d977f91"
-        },
-        {
-          "file": "day-17-reading.mp3",
-          "sha256": "76235f0eb35b0ce9a5f2436585bb91957c54f902d3ca27f71a299c84533ed683"
-        }
-      ]
-    },
-    {
-      "id": 18,
-      "date": "",
-      "level": "A1.2",
-      "title": "Tag 18: Akkusativ zu Hause",
-      "file": "days/18.json",
-      "sha256": "1a4699cd5ad5bcb12a1abde91f9aad23de92296f71ca16be68c41f2fd4086b65",
-      "audio": [
-        {
-          "file": "day-18-listening.mp3",
-          "sha256": "cdea7cf13b14d9a58db8cbd20607e94b7aca1448be26d3665bb4c440c50d91b8"
-        },
-        {
-          "file": "day-18-dialogue-1.mp3",
-          "sha256": "0f5b409ed6e71100b304569103f4fa6024c00b1f6adc9fe13db58e6a2b1f5f3c"
-        },
-        {
-          "file": "day-18-dialogue-2.mp3",
-          "sha256": "384c46f709c15722a9476493096b15b1242adb37d75195ce9d437d3c2dd61795"
-        },
-        {
-          "file": "day-18-dialogue-3.mp3",
-          "sha256": "1428d0f2eef1e7f84c6ab5e0fa9baf62738f3aea32a24e7d4b92573a84550c7a"
-        },
-        {
-          "file": "day-18-dialogue-4.mp3",
-          "sha256": "b6793b4e85727b753c063cfa05fbf51d20b9e45eec78d857262fada6340eb7ac"
-        },
-        {
-          "file": "day-18-dialogue-5.mp3",
-          "sha256": "6d9e841dd8b402a39bafcfdd2734c06b3fb8c60f6449fc95da36fe6a0c777a20"
-        },
-        {
-          "file": "day-18-reading.mp3",
-          "sha256": "30c668af5daec5279d4f854249d46375d43837c6fe98b36a44b890f546e0569f"
-        }
-      ]
-    },
-    {
-      "id": 19,
-      "date": "",
-      "level": "A1.2",
-      "title": "Tag 19: Meine große Familie",
-      "file": "days/19.json",
-      "sha256": "42ce45ddc9bb08df807d0e1b0861a135c8e72348d13a4544717b8cb0842526b1",
-      "audio": [
-        {
-          "file": "day-19-listening.mp3",
-          "sha256": "1f3d049daf79920a3879a465134b542525edc9bd6c1d99046dfc84771ed91dd3"
-        },
-        {
-          "file": "day-19-dialogue-1.mp3",
-          "sha256": "e07b272b0125015b7bce7da6cfbc0e07c0fa80d276b195a374d2066337a4f41c"
-        },
-        {
-          "file": "day-19-dialogue-2.mp3",
-          "sha256": "e96990061ef4ccd1e1d1f8851a1fd6ae3b9051722b654a39ffc141714e4f8e84"
-        },
-        {
-          "file": "day-19-dialogue-3.mp3",
-          "sha256": "0da36efb182a5dc2b30bfaa1a8527f7115d8e0041a26d310d0dc4bcd6431c1f2"
-        },
-        {
-          "file": "day-19-dialogue-4.mp3",
-          "sha256": "469bd95d43b4c339fefba0b9cb404250c15de53699ad95b13bf0c0684cee04ee"
-        },
-        {
-          "file": "day-19-dialogue-5.mp3",
-          "sha256": "a3622a5fa66844237fe5ee98e25e175221d1efb9c1234d42527f829c313c911e"
-        },
-        {
-          "file": "day-19-reading.mp3",
-          "sha256": "675cab0b6b8ff640cdca82a5d6f5e4101920ea40d50cec41a36a257d0721c492"
-        }
-      ]
-    },
-    {
-      "id": 20,
-      "date": "",
-      "level": "A1.2",
-      "title": "Tag 20: Wo ist der Schlüssel?",
-      "file": "days/20.json",
-      "sha256": "ea8fc57ccde5ecfb91398dfec42e7d4ebaa1c4f97d41d032e10b2458df327d61",
-      "audio": [
-        {
-          "file": "day-20-listening.mp3",
-          "sha256": "4df434dcbd4032ad517683183a13acafbcd6560b1b557897427ff3ed09c13a9a"
-        },
-        {
-          "file": "day-20-dialogue-1.mp3",
-          "sha256": "9992a76f9bc12941e10dbe1aecf26f68680db9584c0838729e0d70b6a7ad3034"
-        },
-        {
-          "file": "day-20-dialogue-2.mp3",
-          "sha256": "19367d6b856a66ff23de3e5bf49fdcda3d1b9ed4ad65906af77dfcdf28604c2c"
-        },
-        {
-          "file": "day-20-dialogue-3.mp3",
-          "sha256": "974f21a55f44d7b3a3ed013bdf63758967f9dd89a72d69cdc157147a68ec0b97"
-        },
-        {
-          "file": "day-20-dialogue-4.mp3",
-          "sha256": "df6bf2c7e49f4d6af8e4cdd7741b4580b4cdc10f71631d46c8b4633b47920946"
-        },
-        {
-          "file": "day-20-dialogue-5.mp3",
-          "sha256": "2addbbc72937a567acda450ee201400ddb85a00053e5624acb8fcedc56248955"
-        },
-        {
-          "file": "day-20-reading.mp3",
-          "sha256": "bdd3b67ff7d50f901dbf85357b06e775c5a4973f4404013121a55253c8a9a787"
-        }
-      ]
-    },
-    {
-      "id": 21,
-      "date": "",
-      "level": "A1.2",
-      "title": "Tag 21: Helfen & Schenken",
-      "file": "days/21.json",
-      "sha256": "2cb5be19e1ec4d1cac4dbde0416c81a7f3f8964cbe3fe9d245c61db9f1be44a1",
-      "audio": [
-        {
-          "file": "day-21-listening.mp3",
-          "sha256": "5de8b291d3a9b4d8a2751e94da53956328cc55d99de3cc8a9c71b42ce64b4d7c"
-        },
-        {
-          "file": "day-21-dialogue-1.mp3",
-          "sha256": "d8e05863b8b8a4ec6d97b979db7382bf809f943bb5346e67e11d2ed27d7f8ec5"
-        },
-        {
-          "file": "day-21-dialogue-2.mp3",
-          "sha256": "8cbd142156b2491f725a97be41bc83df7c41c08b022dbb37655b4532b70a7ce5"
-        },
-        {
-          "file": "day-21-dialogue-3.mp3",
-          "sha256": "3546a6b38417d1c695a51acac159bbed1e1f1759aa4e55078fdf23eeead7c08b"
-        },
-        {
-          "file": "day-21-dialogue-4.mp3",
-          "sha256": "9a2461720cbb49cac7ce9c46f976ff0011f997599901e55024e4f934fd3cf5f3"
-        },
-        {
-          "file": "day-21-dialogue-5.mp3",
-          "sha256": "84f11fd3c129a07e49b0ec7d3a745bfffc2db5a4544a827fb4d5e2f16c8916e8"
-        },
-        {
-          "file": "day-21-reading.mp3",
-          "sha256": "56ad08c5f4f17e153ba3b5e37eddde2fe4f54baf5790f2f5a8ba5830fe3e708f"
-        }
-      ]
-    },
-    {
-      "id": 22,
-      "date": "",
-      "level": "A1.2",
-      "title": "Tag 22: Gestern: Perfekt mit haben",
-      "file": "days/22.json",
-      "sha256": "30c7cd48190c1f5ad45ab5ce898a924d0cdf65c884562bfb4cf237c1701c92cd",
-      "audio": [
-        {
-          "file": "day-22-listening.mp3",
-          "sha256": "63b56aca70edef1e81b839ffaddfc7bd994951dc74950501d3038a2efb36c856"
-        },
-        {
-          "file": "day-22-dialogue-1.mp3",
-          "sha256": "53a556aba1e33bc4ea01fc01fade8dcfc7f3295372f040434cc16bad4e68ff8a"
-        },
-        {
-          "file": "day-22-dialogue-2.mp3",
-          "sha256": "8f197439d5aa9966f50cb262433841a018ebadd19839dcabc07a111b752f2013"
-        },
-        {
-          "file": "day-22-dialogue-3.mp3",
-          "sha256": "3f262e8a28b8ffa21deabc76ba4dd2b67ab2fd1bc9e4b26e4443f80047901b5d"
-        },
-        {
-          "file": "day-22-dialogue-4.mp3",
-          "sha256": "d0c805c3789348ffd3228271e09291606e6917fad91a104122dae8214c281859"
-        },
-        {
-          "file": "day-22-dialogue-5.mp3",
-          "sha256": "c56bc1280f463c5d9a9cd4604b473842dc5c5a54628228c86584a12568e8ba48"
-        },
-        {
-          "file": "day-22-reading.mp3",
-          "sha256": "5851a9aa1e5ed2b7ba4caf2db7a7f6697bea4ed858b43a83223d8ec1ed6a33c9"
-        }
-      ]
-    },
-    {
-      "id": 23,
-      "date": "",
-      "level": "A1.2",
-      "title": "Tag 23: Perfekt mit sein: Mein Urlaub",
-      "file": "days/23.json",
-      "sha256": "b371f0fcc47197304efabe32f720566f46772f9301cce85f738f24cee0704183",
-      "audio": [
-        {
-          "file": "day-23-listening.mp3",
-          "sha256": "10266a67d69ae354e4943f9ca685a7f77e7f5a4d1c72f33094ab6ab94c6d870e"
-        },
-        {
-          "file": "day-23-dialogue-1.mp3",
-          "sha256": "3851b64073aa8bba2217793ffcd78fcd9bae2ae282c1055a236d2c7af7af5c17"
-        },
-        {
-          "file": "day-23-dialogue-2.mp3",
-          "sha256": "ac7a8557c820985a304e3e106f86eef8869df031c97a9d32abb3bae1cddc7987"
-        },
-        {
-          "file": "day-23-dialogue-3.mp3",
-          "sha256": "7d832ff6c956bd936945c40394c7b3591f456318a4ae4d654cdd4dfa150613b9"
-        },
-        {
-          "file": "day-23-dialogue-4.mp3",
-          "sha256": "4b166a27e61b350853b88b7cc9584acb8546eb4ed11365e0ae613fdf1c2356f8"
-        },
-        {
-          "file": "day-23-dialogue-5.mp3",
-          "sha256": "3b0a195e2df78dd1747188715c004b416e0d26e7e900861ecaf8cb787d78b530"
-        },
-        {
-          "file": "day-23-reading.mp3",
-          "sha256": "e290f15e79a8ab9e71e0c604e12dc1f804e946e8e5f56be6da4fe9e6bd7bb17b"
-        }
-      ]
-    },
-    {
-      "id": 24,
-      "date": "",
-      "level": "A1.2",
-      "title": "Tag 24: Imperativ: Zeig mir den Weg!",
-      "file": "days/24.json",
-      "sha256": "a9ebe39d2e88123a256f2da1eb0dd14b6513dc8c36c7750769a43d5622ef925e",
-      "audio": [
-        {
-          "file": "day-24-listening.mp3",
-          "sha256": "a7fc01a24e663de79e3337adbb868ffed8113d2b0c9a576ce2e99e0b666a61f9"
-        },
-        {
-          "file": "day-24-dialogue-1.mp3",
-          "sha256": "6eaf5feae0298febe14f62e135717636868932f5de4390e5bf7bed79f6d6d7c1"
-        },
-        {
-          "file": "day-24-dialogue-2.mp3",
-          "sha256": "c2057f4fccd25a4713f221e1b8958d0ca95cd82e19c52d9536c081cfdef713c8"
-        },
-        {
-          "file": "day-24-dialogue-3.mp3",
-          "sha256": "91992290e3bb8cf27fe7d5b6285c1a5bfa7d452fb340aef88bbf49b1648c17ea"
-        },
-        {
-          "file": "day-24-dialogue-4.mp3",
-          "sha256": "c05d7922a0aa2dd87d28589a5487a8aa3f3e24e2659654c74d1ad3891a883353"
-        },
-        {
-          "file": "day-24-dialogue-5.mp3",
-          "sha256": "fd574dd38884667dc5d5c4344966fda157b0b471ed1bf92fd8121913fc99c3ec"
-        },
-        {
-          "file": "day-24-reading.mp3",
-          "sha256": "e37c68c43e3b9b31f71ec68e320e0ff516ff466c28276e20323f907757ce25e9"
-        }
-      ]
-    },
-    {
-      "id": 25,
-      "date": "",
-      "level": "A1.2",
-      "title": "Tag 25: Im Restaurant",
-      "file": "days/25.json",
-      "sha256": "d25502a55e477ad215601c7f615861e402cd6c94572007cfe326e62e1dfadd6b",
-      "audio": [
-        {
-          "file": "day-25-listening.mp3",
-          "sha256": "2d397ec95aed0bcc274a9d26080c9d635c7f3c542be1a773107738ed7c902b60"
-        },
-        {
-          "file": "day-25-dialogue-1.mp3",
-          "sha256": "502a00c3a350b5ff422f7311e2b75c94e4bb7de350079a0c7f2eef29f15c3028"
-        },
-        {
-          "file": "day-25-dialogue-2.mp3",
-          "sha256": "4011ad3b0d5890085bd12ab19d2d3a2ff3558fc8bb7b1ed4bbdb613e78ec93ac"
-        },
-        {
-          "file": "day-25-dialogue-3.mp3",
-          "sha256": "1d1933ea04b1660887f21179ce2ea89cf5b7b2a808bff9eb0110dea54911a60b"
-        },
-        {
-          "file": "day-25-dialogue-4.mp3",
-          "sha256": "9c234be22f96c67d79db2ec974c40700c42ca7f8c230f487cf0886399aad4734"
-        },
-        {
-          "file": "day-25-dialogue-5.mp3",
-          "sha256": "479f319523c09f59912f1ac8fde02e0ede4686dea3188cb57e260427d88a367b"
-        },
-        {
-          "file": "day-25-reading.mp3",
-          "sha256": "d751ff9026661b11394fb99b9955f560453b4e58eae516d209674aa7b19ef0f6"
-        }
-      ]
-    },
-    {
-      "id": 26,
-      "date": "",
-      "level": "A1.2",
-      "title": "Tag 26: Beim Arzt: Mir ist schlecht",
-      "file": "days/26.json",
-      "sha256": "8a6beaea2db87eb1ac53bdbe8812b4dc8390af75a1410e2d06fadd2d50be2e65",
-      "audio": [
-        {
-          "file": "day-26-listening.mp3",
-          "sha256": "28b5529cc221434d0533faffb6144d2d8adfdb3ebbcc887925ab6f42fb901df4"
-        },
-        {
-          "file": "day-26-dialogue-1.mp3",
-          "sha256": "e4f8215150865a45798cece55b5b1f6557e9772e589d1f110deb72fc49496cb2"
-        },
-        {
-          "file": "day-26-dialogue-2.mp3",
-          "sha256": "927339d7d6cdaacb665b038ff8dcda72ad62835bea83d75aa0cd236326409f98"
-        },
-        {
-          "file": "day-26-dialogue-3.mp3",
-          "sha256": "1b021c24370aa510f1e6d2aa1e5f680c9d4ec7fca806592fc3a82a27c172f6c7"
-        },
-        {
-          "file": "day-26-dialogue-4.mp3",
-          "sha256": "21546f33f449015cb98f21c15f544e09fe292f40ef6132e586d61093c475f173"
-        },
-        {
-          "file": "day-26-dialogue-5.mp3",
-          "sha256": "97348f6cf6ceb6efd6c623ad00c78d5be5da8f101e3c9f2d23f449a8e09e1502"
-        },
-        {
-          "file": "day-26-reading.mp3",
-          "sha256": "6077cddb203ade84c2212b6c60cbe102a4f0eccb13919d7d97623342062fc6df"
-        }
-      ]
-    },
-    {
-      "id": 27,
-      "date": "",
-      "level": "A1.2",
-      "title": "Tag 27: Größer, Schneller, Besser",
-      "file": "days/27.json",
-      "sha256": "41c5fb0e3c9d1425263adf96d8d9c5cafe3ec0b93d5873fb3496bfd487597eb1",
-      "audio": [
-        {
-          "file": "day-27-listening.mp3",
-          "sha256": "b79d125e38102c28febe64a95ad057a82336314581b8a7ae6e59958ec00ae2e8"
-        },
-        {
-          "file": "day-27-dialogue-1.mp3",
-          "sha256": "d14d342990f1bca0deec7765331d24ff23632ccd6855f482d862a8d599d027af"
-        },
-        {
-          "file": "day-27-dialogue-2.mp3",
-          "sha256": "9aa98f9b74be5242e7f1988ec4a1f26a0c80d19271a78e4fec16e85a628d3c33"
-        },
-        {
-          "file": "day-27-dialogue-3.mp3",
-          "sha256": "f18458c48b58895af82dfd925b78178a4eed5cdc29a6bf36deb125ca777006ef"
-        },
-        {
-          "file": "day-27-dialogue-4.mp3",
-          "sha256": "33ce0c076c99b000c3ab9440fa4d55aa1eee6781a2b840bb0e7fde769750ad20"
-        },
-        {
-          "file": "day-27-dialogue-5.mp3",
-          "sha256": "e7caf473615f3a6bf331cb676d84aa3f0f4b9c90416e38571b729e8d47ddb880"
-        },
-        {
-          "file": "day-27-reading.mp3",
-          "sha256": "6fd66ffc9418e7b4cb68b15c3f58689a06cb6768e28df4e990c012e64494a7a3"
-        }
-      ]
-    },
-    {
-      "id": 28,
-      "date": "",
-      "level": "A1.2",
-      "title": "Tag 28: Meine Reise nach Berlin",
-      "file": "days/28.json",
-      "sha256": "5e4abf66000974d4140fe6fca568e71dd940cc55aad93bbea5dd8e5aad834c66",
-      "audio": [
-        {
-          "file": "day-28-listening.mp3",
-          "sha256": "de512b40eb1803f307275ca01acf901d1552d0c0039d734c87d8f13bdda37f1e"
-        },
-        {
-          "file": "day-28-dialogue-1.mp3",
-          "sha256": "122627bda2dd81b0be933386b77f7fca0e6aaaae8a73c26907ab274f111c6f76"
-        },
-        {
-          "file": "day-28-dialogue-2.mp3",
-          "sha256": "0c1094b93e69fa079677026ce5602e458d0f26d8730eaaf999e0dfbc818fd558"
-        },
-        {
-          "file": "day-28-dialogue-3.mp3",
-          "sha256": "0fac8f2d1ecd639ed9c8a461f07798cf13649e795a6e397b0620f01e63c567d2"
-        },
-        {
-          "file": "day-28-dialogue-4.mp3",
-          "sha256": "f9ec440296a830d084245d2e890000762546c5cca2ef8fe09c1a7e8eedc882be"
-        },
-        {
-          "file": "day-28-dialogue-5.mp3",
-          "sha256": "8cd3e3f3bd2515f6ac7e05ab8657ffb78aee5e7399aaf27e08b68cbc08650b80"
-        },
-        {
-          "file": "day-28-reading.mp3",
-          "sha256": "b42fcf9c5149964ce57bf9c4d15e008a1b513f26681a94a8c222ea742892b4fe"
-        }
-      ]
+     "file": "day-01-reading.mp3",
+     "sha256": "9748d37530fcbc38e1b58e316b4d2b56e2c490eec09ae10f20d0dda98cc30f03"
     }
-  ],
-  "app": {
-    "latestVersionCode": 23,
-    "latestVersionName": "3.14.0",
-    "apkUrl": "https://github.com/asem87042-jpg/deutschstudio-lessons/releases/download/app-v3.14.0/Deutschstudio-RELEASE.apk",
-    "apkSha256": "1c91bd604df122aebed807307d83ea0bbcb9365e415f908352a2adc8f8b2f174",
-    "notes": "Play 2.0 is here: a brand-new Word Match Race against the clock, a truly timed Blitz Sprint with lives, and Article Blitz with a countdown that adapts to your level.\nEvery game now keeps your personal bests and levels, a daily quest ties the arena together, and your answers in Blitz and Ear Training now train your SRS cards too.\nAlso includes two fixes: correct remaining-time labels on the home hero card and a placement-suggestion display fix.",
-    "minSupportedVersionCode": 9
+   ]
+  },
+  {
+   "id": 2,
+   "date": "",
+   "level": "A1.1",
+   "title": "Tag 2: Im Café & möchten",
+   "file": "days/2.json",
+   "sha256": "612f988e0b973c4b51da08550834297740e8963468970481d80c90ac9553e38e",
+   "audio": [
+    {
+     "file": "day-02-listening.mp3",
+     "sha256": "023b406c956666e24bd6f65eb4ccebce2589951eb97dde2b73d04b9949bfe98e"
+    },
+    {
+     "file": "day-02-dialogue-1.mp3",
+     "sha256": "bb40dcf3f7aa38b40183d8681720158328ddbbd02f45c6e4e42a8ea7efa1f112"
+    },
+    {
+     "file": "day-02-dialogue-2.mp3",
+     "sha256": "1e60f4ef3f172b7c8005826a3f727d25c830e1b2fd20ae6683cdbcf61c566ded"
+    },
+    {
+     "file": "day-02-dialogue-3.mp3",
+     "sha256": "825b384f3d6b339cc0dae019cc6ecc33a6e97031a177a9c4bb128bbfc75d5d2d"
+    },
+    {
+     "file": "day-02-dialogue-4.mp3",
+     "sha256": "027d606d4c472fe77940d0057da30b2c1ed5f5c380922c734601f3f6e46c7c9c"
+    },
+    {
+     "file": "day-02-dialogue-5.mp3",
+     "sha256": "88ea7398b8610246e3920d2a890548400a69325a4f73611b0fef2bc3701ce8f4"
+    },
+    {
+     "file": "day-02-reading.mp3",
+     "sha256": "f2ec9960e4bc588814082d2fc20fd6eefdbf7a5c9725820c4dcd3e637ae5c268"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "date": "",
+   "level": "A1.1",
+   "title": "Tag 3: Zahlen, Preise & Supermarkt",
+   "file": "days/3.json",
+   "sha256": "dac9fd201d5b3eec3b8f2bcc472ce3467424410b5a7a991005d109cd850d667d",
+   "audio": [
+    {
+     "file": "day-03-listening.mp3",
+     "sha256": "99a0b3839cfb065b1d38857744b302ee0b9faad1bc6dcc6cb73e22aad0369e58"
+    },
+    {
+     "file": "day-03-dialogue-1.mp3",
+     "sha256": "9f8c80fdbb461916bc620a5b643cc7b2e03c04e6b09d957fe586fcdc960e6b9c"
+    },
+    {
+     "file": "day-03-dialogue-2.mp3",
+     "sha256": "76c6fdbf799501586f15425b1ec4f4da339f58243a0df7cf68a813e698c1ed65"
+    },
+    {
+     "file": "day-03-dialogue-3.mp3",
+     "sha256": "93d6df1a2b3b08424d7f4cc5c1ba6d9d70d766da0d358cf3dcb25254896d14c6"
+    },
+    {
+     "file": "day-03-dialogue-4.mp3",
+     "sha256": "b523b7087893fed37dd32fd439c57089f802fa16b262e544b087af18044a1496"
+    },
+    {
+     "file": "day-03-dialogue-5.mp3",
+     "sha256": "b0b4fc7a8061a71fd150369c047eec0483ed9f0ed44a44af652f995aca623820"
+    },
+    {
+     "file": "day-03-reading.mp3",
+     "sha256": "bd9c924c19254a86ba4c7b3bef54787c94372be5e2d48b151b8209782949a668"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "date": "",
+   "level": "A1.1",
+   "title": "Tag 4: Uhrzeit & Tagesablauf",
+   "file": "days/4.json",
+   "sha256": "56001730e32b625b4d7b2a2480dd8709856116ab673645c434a99833df5699c1",
+   "audio": [
+    {
+     "file": "day-04-listening.mp3",
+     "sha256": "68a72f428a5cad6de54f08b1c8309c32961abd5061f19033f78bc884aa9c2307"
+    },
+    {
+     "file": "day-04-dialogue-1.mp3",
+     "sha256": "3387cdc3e5c25e809cca020bb9578526a733aafb358e26c4ee44002352430bfe"
+    },
+    {
+     "file": "day-04-dialogue-2.mp3",
+     "sha256": "ed8b9ccb2fbea78d3c944163d6d9ede039b6728fd7f13ad41c44638a37638d57"
+    },
+    {
+     "file": "day-04-dialogue-3.mp3",
+     "sha256": "2b0b03c5a5ac508b764760013daf805352360c08ca8fb91b752b76b8ee691425"
+    },
+    {
+     "file": "day-04-dialogue-4.mp3",
+     "sha256": "ee87d973b93f6a537eadea04c725b25dafe1e292df132625c4aec052d7da2718"
+    },
+    {
+     "file": "day-04-dialogue-5.mp3",
+     "sha256": "f7480580bf4290f123a7a318827e4e5f8461b75aeca15719c1c23cc65bd4e218"
+    },
+    {
+     "file": "day-04-reading.mp3",
+     "sha256": "53c6865fd79c4529d84ec570121fa95176076c211affcb1a01060846c6671989"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "date": "",
+   "level": "A1.1",
+   "title": "Tag 5: Wegbeschreibung & U-Bahn",
+   "file": "days/5.json",
+   "sha256": "f1e2b85377cb5dcb31d6d4853ca12463a2a452a2661db6698bb05a03b25ffba0",
+   "audio": [
+    {
+     "file": "day-05-listening.mp3",
+     "sha256": "d959a7b14d7a9d6e941fc6780d8a1f00f1cb33d9b9cbc59c31139c877041dd27"
+    },
+    {
+     "file": "day-05-dialogue-1.mp3",
+     "sha256": "a3c852b422792031fd4670f93d13d49ee2e9048123f4fa80d57bea99945d329a"
+    },
+    {
+     "file": "day-05-dialogue-2.mp3",
+     "sha256": "ef9541e59faa6f76f28293a0f3d0e9fe4333039997b45094f05915a42c0aefa2"
+    },
+    {
+     "file": "day-05-dialogue-3.mp3",
+     "sha256": "048af2db4687c5da9b972128b64390100d25ad441fbbbade01bace95258e0c32"
+    },
+    {
+     "file": "day-05-dialogue-4.mp3",
+     "sha256": "039853a7ba68204795dc043cd1d6e14cea704175dda20494ddc7ac287150d80d"
+    },
+    {
+     "file": "day-05-dialogue-5.mp3",
+     "sha256": "31b0ccf929e1c3c243f367ab62b3732bd329581c8b67a39354188746269d48c5"
+    },
+    {
+     "file": "day-05-reading.mp3",
+     "sha256": "3553ea5a8856f2273d690479fa95a375a0fe42e7d64e6c03b0a53182b794c60f"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "date": "",
+   "level": "A1.1",
+   "title": "Tag 6: Familie & Wohnen",
+   "file": "days/6.json",
+   "sha256": "b1ce4e2d655bb9162982309976ca9e5e301dc03644bc88f4621bc539949791e8",
+   "audio": [
+    {
+     "file": "day-06-listening.mp3",
+     "sha256": "08c167c40029ebe7749baf0ef218758f175cb0533afe6b7bb729fc796dc240fe"
+    },
+    {
+     "file": "day-06-dialogue-1.mp3",
+     "sha256": "c5e813b4608dfa9131b10ae5e6a1034423cf4d3da663d9e1fc285b05615ca192"
+    },
+    {
+     "file": "day-06-dialogue-2.mp3",
+     "sha256": "21b5d080e7157e40293bc68504c4326087dcee17561475b1e7e22a5196538d4c"
+    },
+    {
+     "file": "day-06-dialogue-3.mp3",
+     "sha256": "242ca7c50157a2fe73f239c121391b747fb39b6ef0fd40f0a3275f7f718f2554"
+    },
+    {
+     "file": "day-06-dialogue-4.mp3",
+     "sha256": "26a8bfb88a08b730bc10f3688dbdfa92997c192c4c439b4f8c305f04304950a4"
+    },
+    {
+     "file": "day-06-dialogue-5.mp3",
+     "sha256": "0347b2a10b42d2ebee699d5aad9756163acc9d4bc3e22568da0005544f3a1ddb"
+    },
+    {
+     "file": "day-06-reading.mp3",
+     "sha256": "950bbb894a61b799e9245b70f4c7d383bb0ec7a74137d9e044218e493bf02cda"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "date": "",
+   "level": "A1.1",
+   "title": "Tag 7: Wochenende & Hobbys",
+   "file": "days/7.json",
+   "sha256": "707c86d59b2acd45abc0a50cb4014bf95973ba44e455bcbbe8c12210a505f463",
+   "audio": [
+    {
+     "file": "day-07-listening.mp3",
+     "sha256": "f1db1b91defd1fb34b4a33d7f61c03bb55bbfc4fbc1c5574a2aefe134a9d6d17"
+    },
+    {
+     "file": "day-07-dialogue-1.mp3",
+     "sha256": "72c7be8412c56f93e559e349cf07fca1d653d99c0fd6a7a1855a545e0d0826ec"
+    },
+    {
+     "file": "day-07-dialogue-2.mp3",
+     "sha256": "3cafed135d526fd1ac00d14bde535672565576826de31d01bd05413620fcb187"
+    },
+    {
+     "file": "day-07-dialogue-3.mp3",
+     "sha256": "2b8e1be9d6ffc8c9ff6334e020076a423eff87121eb978b4649b7d3dfd0993dc"
+    },
+    {
+     "file": "day-07-dialogue-4.mp3",
+     "sha256": "35e8ddaa03efea0dbb880a98f18f39074cb0d53fed978df99a2b1f47387b2aa5"
+    },
+    {
+     "file": "day-07-dialogue-5.mp3",
+     "sha256": "906d7d38eb54ad30b69caa5e100923555d9b29410ce542a9a0a7ccafbb060bb9"
+    },
+    {
+     "file": "day-07-reading.mp3",
+     "sha256": "52b028c61b3931334bd5beca08b453e52b17956a9d0692ea99f498b48178d81e"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "date": "",
+   "level": "A1.1",
+   "title": "Tag 8: Büro & Vorstellung",
+   "file": "days/8.json",
+   "sha256": "2941e6d90879983b5a52b5f6a92d5f3af383fd0afbfc507d8ea7a58eb77f8be2",
+   "audio": [
+    {
+     "file": "day-08-listening.mp3",
+     "sha256": "4badc350011538c4585fdad9a18d089bbf5498d8d059dc02b4f90e7861263000"
+    },
+    {
+     "file": "day-08-dialogue-1.mp3",
+     "sha256": "01fe0ce9526d70a75171422cb484f4fd7b9f733669ac08fac619de4ae60f2748"
+    },
+    {
+     "file": "day-08-dialogue-2.mp3",
+     "sha256": "153e2baadb3c93551b0f16ebf3253268640071d0dc19023e1fac4f59151dbb1a"
+    },
+    {
+     "file": "day-08-dialogue-3.mp3",
+     "sha256": "dbe323a359fc94fa2dc64cb6b53ed6e8fc65d7a274eba104a3233707ea14a8d4"
+    },
+    {
+     "file": "day-08-dialogue-4.mp3",
+     "sha256": "f0a163a6eec1915b8b06404513e3fdbf68850ee25216464f7e8ced183d4a4494"
+    },
+    {
+     "file": "day-08-dialogue-5.mp3",
+     "sha256": "c9b5f38521e5d272b680ed52a2adf6337d15afb1851ffcda1b40ae6d6062edfe"
+    },
+    {
+     "file": "day-08-reading.mp3",
+     "sha256": "d1144db1966e1d6965866abcfb05e44f4a3af42c87a319ed99e8141d95ba4365"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "date": "",
+   "level": "A1.1",
+   "title": "Tag 9: Einkaufen & Farben",
+   "file": "days/9.json",
+   "sha256": "9de57a2c17b28c4f5818ec711e7a625e71ffee80467ad343a158fc8400ce19ee",
+   "audio": [
+    {
+     "file": "day-09-listening.mp3",
+     "sha256": "96314490885019a10bac8ebf60630472c1ffc37fcc423d6f95a3131492c8e0f8"
+    },
+    {
+     "file": "day-09-dialogue-1.mp3",
+     "sha256": "6a6c3d15c072d5773fbc8c53a0b66f46d473cb9816a65a1696140845a9455768"
+    },
+    {
+     "file": "day-09-dialogue-2.mp3",
+     "sha256": "b4dee755fe69d03d3393c5e145b1bde7d7d46eef224c56d313d8ff0268cf274c"
+    },
+    {
+     "file": "day-09-dialogue-3.mp3",
+     "sha256": "79e31986c1e1b52c27d27caf268b2675be643917b3f4431981d3aa147b34797f"
+    },
+    {
+     "file": "day-09-dialogue-4.mp3",
+     "sha256": "80e04e3a7f88254fb1df379f19c48cc4d684f114f28b3770099fa39d36c0344e"
+    },
+    {
+     "file": "day-09-dialogue-5.mp3",
+     "sha256": "aae979fb03a035b17ea37837f8c4e04702e55d6ed627d21d3ff039be7656c1d6"
+    },
+    {
+     "file": "day-09-reading.mp3",
+     "sha256": "2688c8eef9959ab6e7d1ab23c872b2ad8089a6d485955d4c3b2b6eab4896128e"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "date": "",
+   "level": "A1.1",
+   "title": "Tag 10: Essen, Trinken & mögen",
+   "file": "days/10.json",
+   "sha256": "72a4c97362cf6ec35ce6735b44b251ec46075663506fc47d7db3850011916dc3",
+   "audio": [
+    {
+     "file": "day-10-listening.mp3",
+     "sha256": "a235d86861d6c945b4af20915088b75818e7956f30f5ae956e902f41535b65a3"
+    },
+    {
+     "file": "day-10-dialogue-1.mp3",
+     "sha256": "79cea30407bcbeaf17ec7b3a3c119ab20a2d4ed53cd497fd67c0b7b170791a82"
+    },
+    {
+     "file": "day-10-dialogue-2.mp3",
+     "sha256": "3e3c10bb72f92f22e6ea9078623a00a78e71926554ef91f1a9b377677a16e169"
+    },
+    {
+     "file": "day-10-dialogue-3.mp3",
+     "sha256": "fc12234f709aacc30e6936a2203ed1e678f0fbf54dd22c638520f5230a145b2d"
+    },
+    {
+     "file": "day-10-dialogue-4.mp3",
+     "sha256": "1e17567ca8cd6b9cc3c0ff6b478583803dc02edd35145d6e715ed433a144feb2"
+    },
+    {
+     "file": "day-10-dialogue-5.mp3",
+     "sha256": "407540ca7a567652dd5e2053938c743924921bb75f89a4b4ba4503be6f3db174"
+    },
+    {
+     "file": "day-10-reading.mp3",
+     "sha256": "afd28a1f408bac1307fb0fffcae21433a323935ca7d4a97a637cd28e5fd0bb88"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "date": "",
+   "level": "A1.1",
+   "title": "Tag 11: Arzttermin & Körper",
+   "file": "days/11.json",
+   "sha256": "17accb846f4418db661d7d1c15c29efa49f81a35890fb379d82d98e895039901",
+   "audio": [
+    {
+     "file": "day-11-listening.mp3",
+     "sha256": "6c97164d0c5db46014eefce37b150e1bdd9da1e6378d3d3c5a8c90d4b2647128"
+    },
+    {
+     "file": "day-11-dialogue-1.mp3",
+     "sha256": "124d7331cbce168f500c2ced3df42542df8294124e3010574552252c6f4cc46d"
+    },
+    {
+     "file": "day-11-dialogue-2.mp3",
+     "sha256": "d4a5db759201a726f7a67beead997b77536b86677460d7cab7200a4944026df5"
+    },
+    {
+     "file": "day-11-dialogue-3.mp3",
+     "sha256": "a25d7b9d9894693a0981fb499bd0165edc1675295bc6c5dd5923a78280073275"
+    },
+    {
+     "file": "day-11-dialogue-4.mp3",
+     "sha256": "a19b3dd8c6633b8dba387eceea31f535b620582e78eb2e52e865b3681e1fe26c"
+    },
+    {
+     "file": "day-11-dialogue-5.mp3",
+     "sha256": "2b36bfc6d50bbfc3e4099640ba049d44372c72dc497f557399eb2d873f6b9aa5"
+    },
+    {
+     "file": "day-11-reading.mp3",
+     "sha256": "d22189992179ca70ccd34bd29d75effdb7dcccb36ec18e30234e08929b414579"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "date": "",
+   "level": "A1.1",
+   "title": "Tag 12: Wetter & Kleidung",
+   "file": "days/12.json",
+   "sha256": "ed0ad744f8c6484b6042861ff2a05fa2d88e20460ae6c398f3a65f0890672fb0",
+   "audio": [
+    {
+     "file": "day-12-listening.mp3",
+     "sha256": "c6a95fc172667dbfb00bf028e9f3704487228d880fcb191d499893e7d7153e67"
+    },
+    {
+     "file": "day-12-dialogue-1.mp3",
+     "sha256": "425c317bed50a5812f5fc9efa0d3d563e1859c5786d2afb586483d834b953125"
+    },
+    {
+     "file": "day-12-dialogue-2.mp3",
+     "sha256": "f4f07b604d40d9753733209b2b43387a01e0e9a2d8c19041deffc51d4a7b481d"
+    },
+    {
+     "file": "day-12-dialogue-3.mp3",
+     "sha256": "26ffd051a78f856956198c8fe92cb6424055c3df38da96d085e6156afff0308f"
+    },
+    {
+     "file": "day-12-dialogue-4.mp3",
+     "sha256": "d1fbe88b2fda23dcb62b657475a82198d4e57ad78d2df253905faee27f33b12f"
+    },
+    {
+     "file": "day-12-dialogue-5.mp3",
+     "sha256": "46a39e61681c6b7b229413d6f20c256cfc13b6a720a3991e77c4e2e04f929767"
+    },
+    {
+     "file": "day-12-reading.mp3",
+     "sha256": "c0c4f893fb1d47fbd668658f3bec811bec1bb3c00291560e5acf54e6f4075bf3"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "date": "",
+   "level": "A1.1",
+   "title": "Tag 13: Reisen & Fahrkarten",
+   "file": "days/13.json",
+   "sha256": "f912977608627126a51f3f3c65e25b0429abb84502b1b59976901418f4560acb",
+   "audio": [
+    {
+     "file": "day-13-listening.mp3",
+     "sha256": "477d79f3a7b202aa84321698b10cc2128fdc4c3c2ed07e0a3876ff18696410f1"
+    },
+    {
+     "file": "day-13-dialogue-1.mp3",
+     "sha256": "2ebf50301327dc027a152f6a3b71c93efb924eec09128bedfe0cfff2cbaa2f22"
+    },
+    {
+     "file": "day-13-dialogue-2.mp3",
+     "sha256": "ccc1386da05a7d8cda9d5c9706118eecec0aecb9aed2ef158c2f310f527e3bc9"
+    },
+    {
+     "file": "day-13-dialogue-3.mp3",
+     "sha256": "bdebf946d11f8febaa67b84ebdd093e2a96d130f7afeed58b42fe53da8cd72b3"
+    },
+    {
+     "file": "day-13-dialogue-4.mp3",
+     "sha256": "754c4b32f7e8b7f590872bcfc4cb2779f6f8e801a6b4c349b90543a07c9a8d49"
+    },
+    {
+     "file": "day-13-dialogue-5.mp3",
+     "sha256": "ab8ac4b0d543c5d844ffbb8b4d41dd46342668ca670de339ae28256a5f8c35c2"
+    },
+    {
+     "file": "day-13-reading.mp3",
+     "sha256": "2a5175a73a96c11270235397b275b66fcfa4cecf2cffbe6132c55695c076d449"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "date": "",
+   "level": "A1.1",
+   "title": "Tag 14: Verabredungen & Wiederholung",
+   "file": "days/14.json",
+   "sha256": "a1b0db952b2fc2e757d982dd5ffb10724a3af7d7c956fc196ca3551c3b84c667",
+   "audio": [
+    {
+     "file": "day-14-listening.mp3",
+     "sha256": "231e809df0a295c4c2144c38c008b251b5220ec665be6cd31322baa476c01a27"
+    },
+    {
+     "file": "day-14-dialogue-1.mp3",
+     "sha256": "ea9c3db8ce4a7c3b36dded2b87f7f520bd4902b6ec0989bcd8f62fb96a801846"
+    },
+    {
+     "file": "day-14-dialogue-2.mp3",
+     "sha256": "3c1601fc40526478512dedb44b53af2e20c1d503557b6e616666974175049cfb"
+    },
+    {
+     "file": "day-14-dialogue-3.mp3",
+     "sha256": "d386795e9f2b8b7cca175639f788afa3410c6c1299bc584dd58149bf32e2290f"
+    },
+    {
+     "file": "day-14-dialogue-4.mp3",
+     "sha256": "2e036aca4393178d888e09ed0db3e4621df1725e9232645f35100f11aedde3ba"
+    },
+    {
+     "file": "day-14-dialogue-5.mp3",
+     "sha256": "07bbbaad5ec07bf6e25afebc2b3ac9a76c9bf1a3f29798b1833b342b1e238570"
+    },
+    {
+     "file": "day-14-reading.mp3",
+     "sha256": "90415ae1ab9bd4286535aa37fca54ff7fa71a5a1c967575fc39960237cd26c3c"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "date": "",
+   "level": "A1.2",
+   "title": "Tag 15: Trennbare Verben am Morgen",
+   "file": "days/15.json",
+   "sha256": "3eb1ac12c62452cb5f530fdcf56b1e3edff93167f4b4c96fef9e87361bf82f8a",
+   "audio": [
+    {
+     "file": "day-15-listening.mp3",
+     "sha256": "f5e7ae0ae5b3e2bccdb3521a90d8c6b507778ee966e415cfa1e8c63169188403"
+    },
+    {
+     "file": "day-15-dialogue-1.mp3",
+     "sha256": "c3a17e644df03c5022861e4b607535a6aafc615e750929be2513ab1c4a043cf6"
+    },
+    {
+     "file": "day-15-dialogue-2.mp3",
+     "sha256": "67e317a4b146f5b6263f401dff37e9caa541628a3d419b1aabafaa757beadfbb"
+    },
+    {
+     "file": "day-15-dialogue-3.mp3",
+     "sha256": "f9154003db316879baf61f5c46aa803d88138ab1280076198f1b37869cb67557"
+    },
+    {
+     "file": "day-15-dialogue-4.mp3",
+     "sha256": "fe529606e6e9ba2d0806e4d4b5babfdb4944dc657ea2e99c727d976b1376afc9"
+    },
+    {
+     "file": "day-15-dialogue-5.mp3",
+     "sha256": "b408d8014201acdb72db332384a11ecbfe8c15d980f7869ab1c0a93c47b21e76"
+    },
+    {
+     "file": "day-15-reading.mp3",
+     "sha256": "334ea441a10182327d35d1a9e318c805026b15ce9c4e5898179316666077693e"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "date": "",
+   "level": "A1.2",
+   "title": "Tag 16: Wollen & Pläne",
+   "file": "days/16.json",
+   "sha256": "0605b0d6190c0c9184df508a461c42e33152c47bc5555a14e9a3cd5356b40a76",
+   "audio": [
+    {
+     "file": "day-16-listening.mp3",
+     "sha256": "90a5e686dbdb72e464c7496cfa2eb0d5828d688ad6c9ad6df8e41fc37f031e00"
+    },
+    {
+     "file": "day-16-dialogue-1.mp3",
+     "sha256": "ffca07bae2a811f1d04e486ea9b96fce45179c7d43b77832f53f84e0def4c573"
+    },
+    {
+     "file": "day-16-dialogue-2.mp3",
+     "sha256": "80a4901a64efa5bc0ff71ad9e4f59d1ad9e9a5550eabf85f69a5b0d15e6999c6"
+    },
+    {
+     "file": "day-16-dialogue-3.mp3",
+     "sha256": "6873c6869f7b562824df07b6c181270961f96b425beec23fae169a1fb52ac453"
+    },
+    {
+     "file": "day-16-dialogue-4.mp3",
+     "sha256": "dead87a75e37e7c745b297ee37290a993233de1ef06fd43ecb5902e399352345"
+    },
+    {
+     "file": "day-16-dialogue-5.mp3",
+     "sha256": "47ce262caff9e5c29704561722cb21338f8f521c39ecbca691f11a092e519d17"
+    },
+    {
+     "file": "day-16-reading.mp3",
+     "sha256": "4dfd625bd094fea57500e33079395071552f1caed61eafef29fbee25d794d264"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "date": "",
+   "level": "A1.2",
+   "title": "Tag 17: Dürfen, Sollen & Regeln",
+   "file": "days/17.json",
+   "sha256": "a5f2447dd7fbe3aeb6ddfdcd4b7356cda35f2f07cc69fa398d5193e5f51c2348",
+   "audio": [
+    {
+     "file": "day-17-listening.mp3",
+     "sha256": "2086c62eb4a926a27bbb24d8afd231b55b881df1f04c770092cb3a5dff0efc04"
+    },
+    {
+     "file": "day-17-dialogue-1.mp3",
+     "sha256": "106c8242f20f1f7195099ce66075d389f1b20932126411c4868b096166c173d5"
+    },
+    {
+     "file": "day-17-dialogue-2.mp3",
+     "sha256": "f317e2687331296f8c5f7405eb49f40ef4319a9247cdc3eb8ce8ef2f6ba2ea00"
+    },
+    {
+     "file": "day-17-dialogue-3.mp3",
+     "sha256": "7d0c5ab160836b19870925d8fa6a3a0a2ab1a25e40707dae54f843879fdf11a8"
+    },
+    {
+     "file": "day-17-dialogue-4.mp3",
+     "sha256": "9ce8bdf21abc0850d13061a24a898851e077b403f56d5ed077b9d87ff0f31956"
+    },
+    {
+     "file": "day-17-dialogue-5.mp3",
+     "sha256": "e041f8aefc28599569a6b778d480d321b8989a0df746bf34d163a2ef4d977f91"
+    },
+    {
+     "file": "day-17-reading.mp3",
+     "sha256": "76235f0eb35b0ce9a5f2436585bb91957c54f902d3ca27f71a299c84533ed683"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "date": "",
+   "level": "A1.2",
+   "title": "Tag 18: Akkusativ zu Hause",
+   "file": "days/18.json",
+   "sha256": "1a4699cd5ad5bcb12a1abde91f9aad23de92296f71ca16be68c41f2fd4086b65",
+   "audio": [
+    {
+     "file": "day-18-listening.mp3",
+     "sha256": "cdea7cf13b14d9a58db8cbd20607e94b7aca1448be26d3665bb4c440c50d91b8"
+    },
+    {
+     "file": "day-18-dialogue-1.mp3",
+     "sha256": "0f5b409ed6e71100b304569103f4fa6024c00b1f6adc9fe13db58e6a2b1f5f3c"
+    },
+    {
+     "file": "day-18-dialogue-2.mp3",
+     "sha256": "384c46f709c15722a9476493096b15b1242adb37d75195ce9d437d3c2dd61795"
+    },
+    {
+     "file": "day-18-dialogue-3.mp3",
+     "sha256": "1428d0f2eef1e7f84c6ab5e0fa9baf62738f3aea32a24e7d4b92573a84550c7a"
+    },
+    {
+     "file": "day-18-dialogue-4.mp3",
+     "sha256": "b6793b4e85727b753c063cfa05fbf51d20b9e45eec78d857262fada6340eb7ac"
+    },
+    {
+     "file": "day-18-dialogue-5.mp3",
+     "sha256": "6d9e841dd8b402a39bafcfdd2734c06b3fb8c60f6449fc95da36fe6a0c777a20"
+    },
+    {
+     "file": "day-18-reading.mp3",
+     "sha256": "30c668af5daec5279d4f854249d46375d43837c6fe98b36a44b890f546e0569f"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "date": "",
+   "level": "A1.2",
+   "title": "Tag 19: Meine große Familie",
+   "file": "days/19.json",
+   "sha256": "42ce45ddc9bb08df807d0e1b0861a135c8e72348d13a4544717b8cb0842526b1",
+   "audio": [
+    {
+     "file": "day-19-listening.mp3",
+     "sha256": "1f3d049daf79920a3879a465134b542525edc9bd6c1d99046dfc84771ed91dd3"
+    },
+    {
+     "file": "day-19-dialogue-1.mp3",
+     "sha256": "e07b272b0125015b7bce7da6cfbc0e07c0fa80d276b195a374d2066337a4f41c"
+    },
+    {
+     "file": "day-19-dialogue-2.mp3",
+     "sha256": "e96990061ef4ccd1e1d1f8851a1fd6ae3b9051722b654a39ffc141714e4f8e84"
+    },
+    {
+     "file": "day-19-dialogue-3.mp3",
+     "sha256": "0da36efb182a5dc2b30bfaa1a8527f7115d8e0041a26d310d0dc4bcd6431c1f2"
+    },
+    {
+     "file": "day-19-dialogue-4.mp3",
+     "sha256": "469bd95d43b4c339fefba0b9cb404250c15de53699ad95b13bf0c0684cee04ee"
+    },
+    {
+     "file": "day-19-dialogue-5.mp3",
+     "sha256": "a3622a5fa66844237fe5ee98e25e175221d1efb9c1234d42527f829c313c911e"
+    },
+    {
+     "file": "day-19-reading.mp3",
+     "sha256": "675cab0b6b8ff640cdca82a5d6f5e4101920ea40d50cec41a36a257d0721c492"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "date": "",
+   "level": "A1.2",
+   "title": "Tag 20: Wo ist der Schlüssel?",
+   "file": "days/20.json",
+   "sha256": "ea8fc57ccde5ecfb91398dfec42e7d4ebaa1c4f97d41d032e10b2458df327d61",
+   "audio": [
+    {
+     "file": "day-20-listening.mp3",
+     "sha256": "4df434dcbd4032ad517683183a13acafbcd6560b1b557897427ff3ed09c13a9a"
+    },
+    {
+     "file": "day-20-dialogue-1.mp3",
+     "sha256": "9992a76f9bc12941e10dbe1aecf26f68680db9584c0838729e0d70b6a7ad3034"
+    },
+    {
+     "file": "day-20-dialogue-2.mp3",
+     "sha256": "19367d6b856a66ff23de3e5bf49fdcda3d1b9ed4ad65906af77dfcdf28604c2c"
+    },
+    {
+     "file": "day-20-dialogue-3.mp3",
+     "sha256": "974f21a55f44d7b3a3ed013bdf63758967f9dd89a72d69cdc157147a68ec0b97"
+    },
+    {
+     "file": "day-20-dialogue-4.mp3",
+     "sha256": "df6bf2c7e49f4d6af8e4cdd7741b4580b4cdc10f71631d46c8b4633b47920946"
+    },
+    {
+     "file": "day-20-dialogue-5.mp3",
+     "sha256": "2addbbc72937a567acda450ee201400ddb85a00053e5624acb8fcedc56248955"
+    },
+    {
+     "file": "day-20-reading.mp3",
+     "sha256": "bdd3b67ff7d50f901dbf85357b06e775c5a4973f4404013121a55253c8a9a787"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "date": "",
+   "level": "A1.2",
+   "title": "Tag 21: Helfen & Schenken",
+   "file": "days/21.json",
+   "sha256": "2cb5be19e1ec4d1cac4dbde0416c81a7f3f8964cbe3fe9d245c61db9f1be44a1",
+   "audio": [
+    {
+     "file": "day-21-listening.mp3",
+     "sha256": "5de8b291d3a9b4d8a2751e94da53956328cc55d99de3cc8a9c71b42ce64b4d7c"
+    },
+    {
+     "file": "day-21-dialogue-1.mp3",
+     "sha256": "d8e05863b8b8a4ec6d97b979db7382bf809f943bb5346e67e11d2ed27d7f8ec5"
+    },
+    {
+     "file": "day-21-dialogue-2.mp3",
+     "sha256": "8cbd142156b2491f725a97be41bc83df7c41c08b022dbb37655b4532b70a7ce5"
+    },
+    {
+     "file": "day-21-dialogue-3.mp3",
+     "sha256": "3546a6b38417d1c695a51acac159bbed1e1f1759aa4e55078fdf23eeead7c08b"
+    },
+    {
+     "file": "day-21-dialogue-4.mp3",
+     "sha256": "9a2461720cbb49cac7ce9c46f976ff0011f997599901e55024e4f934fd3cf5f3"
+    },
+    {
+     "file": "day-21-dialogue-5.mp3",
+     "sha256": "84f11fd3c129a07e49b0ec7d3a745bfffc2db5a4544a827fb4d5e2f16c8916e8"
+    },
+    {
+     "file": "day-21-reading.mp3",
+     "sha256": "56ad08c5f4f17e153ba3b5e37eddde2fe4f54baf5790f2f5a8ba5830fe3e708f"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "date": "",
+   "level": "A1.2",
+   "title": "Tag 22: Gestern: Perfekt mit haben",
+   "file": "days/22.json",
+   "sha256": "30c7cd48190c1f5ad45ab5ce898a924d0cdf65c884562bfb4cf237c1701c92cd",
+   "audio": [
+    {
+     "file": "day-22-listening.mp3",
+     "sha256": "63b56aca70edef1e81b839ffaddfc7bd994951dc74950501d3038a2efb36c856"
+    },
+    {
+     "file": "day-22-dialogue-1.mp3",
+     "sha256": "53a556aba1e33bc4ea01fc01fade8dcfc7f3295372f040434cc16bad4e68ff8a"
+    },
+    {
+     "file": "day-22-dialogue-2.mp3",
+     "sha256": "8f197439d5aa9966f50cb262433841a018ebadd19839dcabc07a111b752f2013"
+    },
+    {
+     "file": "day-22-dialogue-3.mp3",
+     "sha256": "3f262e8a28b8ffa21deabc76ba4dd2b67ab2fd1bc9e4b26e4443f80047901b5d"
+    },
+    {
+     "file": "day-22-dialogue-4.mp3",
+     "sha256": "d0c805c3789348ffd3228271e09291606e6917fad91a104122dae8214c281859"
+    },
+    {
+     "file": "day-22-dialogue-5.mp3",
+     "sha256": "c56bc1280f463c5d9a9cd4604b473842dc5c5a54628228c86584a12568e8ba48"
+    },
+    {
+     "file": "day-22-reading.mp3",
+     "sha256": "5851a9aa1e5ed2b7ba4caf2db7a7f6697bea4ed858b43a83223d8ec1ed6a33c9"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "date": "",
+   "level": "A1.2",
+   "title": "Tag 23: Perfekt mit sein: Mein Urlaub",
+   "file": "days/23.json",
+   "sha256": "b371f0fcc47197304efabe32f720566f46772f9301cce85f738f24cee0704183",
+   "audio": [
+    {
+     "file": "day-23-listening.mp3",
+     "sha256": "10266a67d69ae354e4943f9ca685a7f77e7f5a4d1c72f33094ab6ab94c6d870e"
+    },
+    {
+     "file": "day-23-dialogue-1.mp3",
+     "sha256": "3851b64073aa8bba2217793ffcd78fcd9bae2ae282c1055a236d2c7af7af5c17"
+    },
+    {
+     "file": "day-23-dialogue-2.mp3",
+     "sha256": "ac7a8557c820985a304e3e106f86eef8869df031c97a9d32abb3bae1cddc7987"
+    },
+    {
+     "file": "day-23-dialogue-3.mp3",
+     "sha256": "7d832ff6c956bd936945c40394c7b3591f456318a4ae4d654cdd4dfa150613b9"
+    },
+    {
+     "file": "day-23-dialogue-4.mp3",
+     "sha256": "4b166a27e61b350853b88b7cc9584acb8546eb4ed11365e0ae613fdf1c2356f8"
+    },
+    {
+     "file": "day-23-dialogue-5.mp3",
+     "sha256": "3b0a195e2df78dd1747188715c004b416e0d26e7e900861ecaf8cb787d78b530"
+    },
+    {
+     "file": "day-23-reading.mp3",
+     "sha256": "e290f15e79a8ab9e71e0c604e12dc1f804e946e8e5f56be6da4fe9e6bd7bb17b"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "date": "",
+   "level": "A1.2",
+   "title": "Tag 24: Imperativ: Zeig mir den Weg!",
+   "file": "days/24.json",
+   "sha256": "a9ebe39d2e88123a256f2da1eb0dd14b6513dc8c36c7750769a43d5622ef925e",
+   "audio": [
+    {
+     "file": "day-24-listening.mp3",
+     "sha256": "a7fc01a24e663de79e3337adbb868ffed8113d2b0c9a576ce2e99e0b666a61f9"
+    },
+    {
+     "file": "day-24-dialogue-1.mp3",
+     "sha256": "6eaf5feae0298febe14f62e135717636868932f5de4390e5bf7bed79f6d6d7c1"
+    },
+    {
+     "file": "day-24-dialogue-2.mp3",
+     "sha256": "c2057f4fccd25a4713f221e1b8958d0ca95cd82e19c52d9536c081cfdef713c8"
+    },
+    {
+     "file": "day-24-dialogue-3.mp3",
+     "sha256": "91992290e3bb8cf27fe7d5b6285c1a5bfa7d452fb340aef88bbf49b1648c17ea"
+    },
+    {
+     "file": "day-24-dialogue-4.mp3",
+     "sha256": "c05d7922a0aa2dd87d28589a5487a8aa3f3e24e2659654c74d1ad3891a883353"
+    },
+    {
+     "file": "day-24-dialogue-5.mp3",
+     "sha256": "fd574dd38884667dc5d5c4344966fda157b0b471ed1bf92fd8121913fc99c3ec"
+    },
+    {
+     "file": "day-24-reading.mp3",
+     "sha256": "e37c68c43e3b9b31f71ec68e320e0ff516ff466c28276e20323f907757ce25e9"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "date": "",
+   "level": "A1.2",
+   "title": "Tag 25: Im Restaurant",
+   "file": "days/25.json",
+   "sha256": "d25502a55e477ad215601c7f615861e402cd6c94572007cfe326e62e1dfadd6b",
+   "audio": [
+    {
+     "file": "day-25-listening.mp3",
+     "sha256": "2d397ec95aed0bcc274a9d26080c9d635c7f3c542be1a773107738ed7c902b60"
+    },
+    {
+     "file": "day-25-dialogue-1.mp3",
+     "sha256": "502a00c3a350b5ff422f7311e2b75c94e4bb7de350079a0c7f2eef29f15c3028"
+    },
+    {
+     "file": "day-25-dialogue-2.mp3",
+     "sha256": "4011ad3b0d5890085bd12ab19d2d3a2ff3558fc8bb7b1ed4bbdb613e78ec93ac"
+    },
+    {
+     "file": "day-25-dialogue-3.mp3",
+     "sha256": "1d1933ea04b1660887f21179ce2ea89cf5b7b2a808bff9eb0110dea54911a60b"
+    },
+    {
+     "file": "day-25-dialogue-4.mp3",
+     "sha256": "9c234be22f96c67d79db2ec974c40700c42ca7f8c230f487cf0886399aad4734"
+    },
+    {
+     "file": "day-25-dialogue-5.mp3",
+     "sha256": "479f319523c09f59912f1ac8fde02e0ede4686dea3188cb57e260427d88a367b"
+    },
+    {
+     "file": "day-25-reading.mp3",
+     "sha256": "d751ff9026661b11394fb99b9955f560453b4e58eae516d209674aa7b19ef0f6"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "date": "",
+   "level": "A1.2",
+   "title": "Tag 26: Beim Arzt: Mir ist schlecht",
+   "file": "days/26.json",
+   "sha256": "8a6beaea2db87eb1ac53bdbe8812b4dc8390af75a1410e2d06fadd2d50be2e65",
+   "audio": [
+    {
+     "file": "day-26-listening.mp3",
+     "sha256": "28b5529cc221434d0533faffb6144d2d8adfdb3ebbcc887925ab6f42fb901df4"
+    },
+    {
+     "file": "day-26-dialogue-1.mp3",
+     "sha256": "e4f8215150865a45798cece55b5b1f6557e9772e589d1f110deb72fc49496cb2"
+    },
+    {
+     "file": "day-26-dialogue-2.mp3",
+     "sha256": "927339d7d6cdaacb665b038ff8dcda72ad62835bea83d75aa0cd236326409f98"
+    },
+    {
+     "file": "day-26-dialogue-3.mp3",
+     "sha256": "1b021c24370aa510f1e6d2aa1e5f680c9d4ec7fca806592fc3a82a27c172f6c7"
+    },
+    {
+     "file": "day-26-dialogue-4.mp3",
+     "sha256": "21546f33f449015cb98f21c15f544e09fe292f40ef6132e586d61093c475f173"
+    },
+    {
+     "file": "day-26-dialogue-5.mp3",
+     "sha256": "97348f6cf6ceb6efd6c623ad00c78d5be5da8f101e3c9f2d23f449a8e09e1502"
+    },
+    {
+     "file": "day-26-reading.mp3",
+     "sha256": "6077cddb203ade84c2212b6c60cbe102a4f0eccb13919d7d97623342062fc6df"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "date": "",
+   "level": "A1.2",
+   "title": "Tag 27: Größer, Schneller, Besser",
+   "file": "days/27.json",
+   "sha256": "41c5fb0e3c9d1425263adf96d8d9c5cafe3ec0b93d5873fb3496bfd487597eb1",
+   "audio": [
+    {
+     "file": "day-27-listening.mp3",
+     "sha256": "b79d125e38102c28febe64a95ad057a82336314581b8a7ae6e59958ec00ae2e8"
+    },
+    {
+     "file": "day-27-dialogue-1.mp3",
+     "sha256": "d14d342990f1bca0deec7765331d24ff23632ccd6855f482d862a8d599d027af"
+    },
+    {
+     "file": "day-27-dialogue-2.mp3",
+     "sha256": "9aa98f9b74be5242e7f1988ec4a1f26a0c80d19271a78e4fec16e85a628d3c33"
+    },
+    {
+     "file": "day-27-dialogue-3.mp3",
+     "sha256": "f18458c48b58895af82dfd925b78178a4eed5cdc29a6bf36deb125ca777006ef"
+    },
+    {
+     "file": "day-27-dialogue-4.mp3",
+     "sha256": "33ce0c076c99b000c3ab9440fa4d55aa1eee6781a2b840bb0e7fde769750ad20"
+    },
+    {
+     "file": "day-27-dialogue-5.mp3",
+     "sha256": "e7caf473615f3a6bf331cb676d84aa3f0f4b9c90416e38571b729e8d47ddb880"
+    },
+    {
+     "file": "day-27-reading.mp3",
+     "sha256": "6fd66ffc9418e7b4cb68b15c3f58689a06cb6768e28df4e990c012e64494a7a3"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "date": "",
+   "level": "A1.2",
+   "title": "Tag 28: Meine Reise nach Berlin",
+   "file": "days/28.json",
+   "sha256": "5e4abf66000974d4140fe6fca568e71dd940cc55aad93bbea5dd8e5aad834c66",
+   "audio": [
+    {
+     "file": "day-28-listening.mp3",
+     "sha256": "de512b40eb1803f307275ca01acf901d1552d0c0039d734c87d8f13bdda37f1e"
+    },
+    {
+     "file": "day-28-dialogue-1.mp3",
+     "sha256": "122627bda2dd81b0be933386b77f7fca0e6aaaae8a73c26907ab274f111c6f76"
+    },
+    {
+     "file": "day-28-dialogue-2.mp3",
+     "sha256": "0c1094b93e69fa079677026ce5602e458d0f26d8730eaaf999e0dfbc818fd558"
+    },
+    {
+     "file": "day-28-dialogue-3.mp3",
+     "sha256": "0fac8f2d1ecd639ed9c8a461f07798cf13649e795a6e397b0620f01e63c567d2"
+    },
+    {
+     "file": "day-28-dialogue-4.mp3",
+     "sha256": "f9ec440296a830d084245d2e890000762546c5cca2ef8fe09c1a7e8eedc882be"
+    },
+    {
+     "file": "day-28-dialogue-5.mp3",
+     "sha256": "8cd3e3f3bd2515f6ac7e05ab8657ffb78aee5e7399aaf27e08b68cbc08650b80"
+    },
+    {
+     "file": "day-28-reading.mp3",
+     "sha256": "b42fcf9c5149964ce57bf9c4d15e008a1b513f26681a94a8c222ea742892b4fe"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "date": "",
+   "level": "A1.3",
+   "title": "Tag 29: Das Alphabet & buchstabieren",
+   "file": "days/29.json",
+   "sha256": "d843cb829e66de49e9a062313acfc5f5314a0fefc8f8dbd5cceb23f1a9790393",
+   "audio": [
+    {
+     "file": "day-29-listening.mp3",
+     "sha256": "1148bdde1bcfa04141225da2a921024773d9b869b5e4ffb9a5c286939fbebb5c"
+    },
+    {
+     "file": "day-29-dialogue-1.mp3",
+     "sha256": "ec66112acfe2ced5b8d07c283aae5c83f616919d8da937d046333f43a10cfdb1"
+    },
+    {
+     "file": "day-29-dialogue-2.mp3",
+     "sha256": "bca09204d7ab1c6f3e6c5725debe49bba87c52c807f7223095bf142a6ca43d3b"
+    },
+    {
+     "file": "day-29-dialogue-3.mp3",
+     "sha256": "5534d4351ec9e4be01027223580acbc07b3ea9ca1ef327a5494f3c1961e67a4c"
+    },
+    {
+     "file": "day-29-dialogue-4.mp3",
+     "sha256": "41497e69e6dcfa1377d60e934dca6d43912e5ea27179087178088732765be760"
+    },
+    {
+     "file": "day-29-dialogue-5.mp3",
+     "sha256": "059bc1df87c77dc4c5a9adac8aa5d928fa675247fa5088d812fdcbdb84e463e6"
+    },
+    {
+     "file": "day-29-reading.mp3",
+     "sha256": "6c9073e18bb4431d6c74cff64ee347645fef547fb0b47b82e3507c16da55f689"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "date": "",
+   "level": "A1.3",
+   "title": "Tag 30: Länder, Sprachen & Nationalitäten",
+   "file": "days/30.json",
+   "sha256": "014b762b90380d32291512c7fee6f454a254d93500bf2aeb82915215cb9806fb",
+   "audio": [
+    {
+     "file": "day-30-listening.mp3",
+     "sha256": "87d695edb12fd7ab740c8b2402f5db7eaadbdda4af7742daeb1771465f557713"
+    },
+    {
+     "file": "day-30-dialogue-1.mp3",
+     "sha256": "c1a81fbfb7c789f912b9b05591e92375b72c02abae514b7375ac20dd9b89b845"
+    },
+    {
+     "file": "day-30-dialogue-2.mp3",
+     "sha256": "366bcb331b6719ada817780f891b789feb2fd3bb1599efd816eeb8d5595bf963"
+    },
+    {
+     "file": "day-30-dialogue-3.mp3",
+     "sha256": "894c128f57fe5a58caa90ca02bed8f6017eb6ee7b62445ca435d5390f4fea39c"
+    },
+    {
+     "file": "day-30-dialogue-4.mp3",
+     "sha256": "ad7fed0fbfc3ce7454c119b219beb85b74f7da0bdf4bfea33c43ea45b70e80e6"
+    },
+    {
+     "file": "day-30-dialogue-5.mp3",
+     "sha256": "d7a7f6787c29cb1105a306cdea594e7af0148fe7904d0632f1bb31e1b3b6cddb"
+    },
+    {
+     "file": "day-30-reading.mp3",
+     "sha256": "df94c4258278e4a4054d28be6cb2a3a0e2874820b25b2dba4a57293572c339dd"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "date": "",
+   "level": "A1.3",
+   "title": "Tag 31: Monate, Jahreszeiten & das Datum",
+   "file": "days/31.json",
+   "sha256": "65ccb2130425e83c369b4b3ba04b58c8023f9b7312746060d217b4e95eeaf0b9",
+   "audio": [
+    {
+     "file": "day-31-listening.mp3",
+     "sha256": "fd9e895bc3593e0922d1cf9242f96d10bc0502702349885e6284d9b40062b23e"
+    },
+    {
+     "file": "day-31-dialogue-1.mp3",
+     "sha256": "9c14f3c3b1ad2adc3a857995415e1bff7507f89833c43974a070b2c476be84a8"
+    },
+    {
+     "file": "day-31-dialogue-2.mp3",
+     "sha256": "fb8c744d98f4cbe8ed1924b8f119f92be901bbb18a069ad1bbaa90886fd529c1"
+    },
+    {
+     "file": "day-31-dialogue-3.mp3",
+     "sha256": "155a1e387e00afc0596335788b732a61d8bf955766864bc0bbb90ce567ab7a19"
+    },
+    {
+     "file": "day-31-dialogue-4.mp3",
+     "sha256": "bc45a2e78bbcc767487f24d555705144b66a8a33b262a2fa55f619a3a0190515"
+    },
+    {
+     "file": "day-31-dialogue-5.mp3",
+     "sha256": "fab04bf6916c16c6e912e14c8a252b1a5978244642254e910671857a45fd137e"
+    },
+    {
+     "file": "day-31-reading.mp3",
+     "sha256": "007525283aded8fa3f3a3f24a685ee98d5760966f27cde865247f538afcd53c2"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "date": "",
+   "level": "A1.3",
+   "title": "Tag 32: Große Zahlen & Preise",
+   "file": "days/32.json",
+   "sha256": "deffd5c5a9f892d94c6b3c06a951e1c016debb4e0b988599b59a6233e4d1bd22",
+   "audio": [
+    {
+     "file": "day-32-listening.mp3",
+     "sha256": "21a8b362df534a95eb3631e76f0098b09dd431783420b51958bd64084dcb492b"
+    },
+    {
+     "file": "day-32-dialogue-1.mp3",
+     "sha256": "bf8998b726e8a5fef5fbc9480362e7cd11f8e9c1436b150f82e66476c5527ae0"
+    },
+    {
+     "file": "day-32-dialogue-2.mp3",
+     "sha256": "bbf3f76b60b388d52b6d3674e10d82632fab8ebc673d89815b5c3df0af639bd3"
+    },
+    {
+     "file": "day-32-dialogue-3.mp3",
+     "sha256": "1d284dd54f791c6184af3509cf3485015a54c541274c5e144a58a619918db71c"
+    },
+    {
+     "file": "day-32-dialogue-4.mp3",
+     "sha256": "28e274a33220fc3cebd0b69bb0591b26694e741ba7820e0d8b94b611488b7520"
+    },
+    {
+     "file": "day-32-dialogue-5.mp3",
+     "sha256": "e36394cf85765c0ba5082d93cd8178792e17f54a033637583ef79b544b8120c4"
+    },
+    {
+     "file": "day-32-reading.mp3",
+     "sha256": "0e406853f2032342dee3afd2e5a178ffd819ce9324d58d382a4a85232a8f79d9"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "date": "",
+   "level": "A1.3",
+   "title": "Tag 33: Es gibt & ein- im Akkusativ",
+   "file": "days/33.json",
+   "sha256": "37b15f47cd028ec48914ddc654eb0551e441a107ef994a9dff2aa3e67d735131",
+   "audio": [
+    {
+     "file": "day-33-listening.mp3",
+     "sha256": "eed99ad76bb4adc4943a7e9452626427cfac604978b65017a894991fdddac597"
+    },
+    {
+     "file": "day-33-dialogue-1.mp3",
+     "sha256": "e0f06a4886576838b41848222aa783a0bfbb5b92a341060c3a4b2a90bef1a6d3"
+    },
+    {
+     "file": "day-33-dialogue-2.mp3",
+     "sha256": "c913201c13a0cb8a2c9b1839a62d4e849988c5220bce5a07e7d721bae1e9dff7"
+    },
+    {
+     "file": "day-33-dialogue-3.mp3",
+     "sha256": "28564cb3cbf7b8025ff90b2fb3807912489dba25217f328a54233b66023b97f4"
+    },
+    {
+     "file": "day-33-dialogue-4.mp3",
+     "sha256": "94ff144cef3b52f535162ff95152058f1146fc343fd073d3023f1c6fa2ddb81a"
+    },
+    {
+     "file": "day-33-dialogue-5.mp3",
+     "sha256": "a763c322982d4a206de2d722641feab53634c47a2064d3f5930671f34105baa0"
+    },
+    {
+     "file": "day-33-reading.mp3",
+     "sha256": "226249559a4b2d72d323663e97fd464badf41f3a88bdf85fbbea9442732e978b"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "date": "",
+   "level": "A1.3",
+   "title": "Tag 34: Mich, dich, ihn: Pronomen im Akkusativ",
+   "file": "days/34.json",
+   "sha256": "a196bf4feba49410843b9314027d6b0febbb51aefd0e6bce774c2cbfdb20a255",
+   "audio": [
+    {
+     "file": "day-34-listening.mp3",
+     "sha256": "26fca485ba260ef561a485a485fc92c21faff25aa2145630f26092b60beb3dd3"
+    },
+    {
+     "file": "day-34-dialogue-1.mp3",
+     "sha256": "3098a7a57dc80e592c402bf18bf0cb00ead3cd88fe6c5f83df131fb4742ffba8"
+    },
+    {
+     "file": "day-34-dialogue-2.mp3",
+     "sha256": "57e5d618c00e3459845a275ff663aafae55ab669badf89e04d6694f64fc35c6f"
+    },
+    {
+     "file": "day-34-dialogue-3.mp3",
+     "sha256": "d194b9a3888c3d2c80baa2b33397404ba2b4e43141825c742487ea6cc881d2a3"
+    },
+    {
+     "file": "day-34-dialogue-4.mp3",
+     "sha256": "d2be4f245d1e7e461f58b3d9c1676d55051d270d8d22e94f4af14f05543d5217"
+    },
+    {
+     "file": "day-34-dialogue-5.mp3",
+     "sha256": "361dc26236b8436decda7b6309dddd5de487a138d08530f9df63c9377f53a244"
+    },
+    {
+     "file": "day-34-reading.mp3",
+     "sha256": "0506041663b33ad1fbba9579a968b29e167113a4a0f1f6281ffd29801d63ef3c"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "date": "",
+   "level": "A1.3",
+   "title": "Tag 35: Wiederholung & Test: Fundamente",
+   "file": "days/35.json",
+   "sha256": "9cba99b4074e18d07535228f8e7e57098e8bdc512c9059923ed42addb1c927b9",
+   "audio": [
+    {
+     "file": "day-35-listening.mp3",
+     "sha256": "387b8827cc3f45badf531d60a18b243d50f4db6abef7cdcfc4e137074e5e672b"
+    },
+    {
+     "file": "day-35-dialogue-1.mp3",
+     "sha256": "e81396f7fa25a49d44fdc30b7cf88482227c97c573e6080928306177f25dddff"
+    },
+    {
+     "file": "day-35-dialogue-2.mp3",
+     "sha256": "6fc87f4f894b65f48e889c4b745b2af320241bf6f85d08f505fb01e866cbaf23"
+    },
+    {
+     "file": "day-35-dialogue-3.mp3",
+     "sha256": "77e03b33128aaaf017bcb8b7011bf23833b1bd3b3ebbb5b03fb1b035e9d79cdf"
+    },
+    {
+     "file": "day-35-dialogue-4.mp3",
+     "sha256": "8c6785e00c3ea30c0d07f881cbdf0ed5d37182166d5eec470056372fc68a7b9e"
+    },
+    {
+     "file": "day-35-dialogue-5.mp3",
+     "sha256": "bef154b5e1665cef471c90972554b6b45a208b9fdc5f1fc70a6565f558f073a3"
+    },
+    {
+     "file": "day-35-reading.mp3",
+     "sha256": "22f90d4dc96278451ebf722308b4fe9095c35a74e42a2bec2873aac5e669e391"
+    }
+   ]
+  }
+ ],
+ "app": {
+  "latestVersionCode": 23,
+  "latestVersionName": "3.14.0",
+  "apkUrl": "https://github.com/asem87042-jpg/deutschstudio-lessons/releases/download/app-v3.14.0/Deutschstudio-RELEASE.apk",
+  "apkSha256": "1c91bd604df122aebed807307d83ea0bbcb9365e415f908352a2adc8f8b2f174",
+  "notes": "Play 2.0 is here: a brand-new Word Match Race against the clock, a truly timed Blitz Sprint with lives, and Article Blitz with a countdown that adapts to your level.\nEvery game now keeps your personal bests and levels, a daily quest ties the arena together, and your answers in Blitz and Ear Training now train your SRS cards too.\nAlso includes two fixes: correct remaining-time labels on the home hero card and a placement-suggestion display fix.",
+  "minSupportedVersionCode": 9
+ }
 }
-}
-
