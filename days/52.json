@@ -1,0 +1,269 @@
+{
+  "level": "A1.3",
+  "title": "Tag 52: Schule & Ausbildung",
+  "subtitle": "School and Vocational Training",
+  "description": "Today it is all about school: lessons, subjects, homework and the timetable — and the Ausbildung, Germany's famous mix of school and work.",
+  "focus": "school vocabulary, reading a timetable (Stundenplan), the Ausbildung",
+  "objectives": [
+    "Talk about school and your class",
+    "Read a Stundenplan",
+    "Name subjects and homework",
+    "Say when lessons begin",
+    "Talk about the Ausbildung"
+  ],
+  "vocabulary": [
+    [
+      "die Schule",
+      "the school (المدرسة)",
+      "Meine Schule ist in Berlin."
+    ],
+    [
+      "der Unterricht",
+      "the lesson / class (الحصة)",
+      "Der Unterricht beginnt um neun Uhr."
+    ],
+    [
+      "das Fach",
+      "the subject (المادة الدراسية)",
+      "Das Fach Deutsch ist wichtig."
+    ],
+    [
+      "die Hausaufgabe",
+      "the homework (الواجب)",
+      "Ich mache die Hausaufgabe heute."
+    ],
+    [
+      "der Kurs",
+      "the course (الكورس)",
+      "Der Kurs ist am Montag."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Der Stundenplan",
+      "body": "Frau Schmidt: Hier ist der Stundenplan.\nTim: Am Montag haben wir Deutsch und Mathe.\nFrau Schmidt: Ja. Der Unterricht beginnt um acht Uhr.\nTim: Und die Pause ist um halb elf."
+    },
+    {
+      "title": "Die Hausaufgabe",
+      "body": "Anna: Hast du die Hausaufgabe?\nLukas: Ja, hier ist mein Heft.\nAnna: Gut. Ich mache die Hausaufgabe auch.\nLukas: Die Hausaufgabe ist für morgen."
+    },
+    {
+      "title": "In der Klasse",
+      "body": "Sarah: Unsere Klasse ist groß.\nTim: Ja, wir sind zwanzig Kinder.\nSarah: Die Tafel ist groß und neu.\nTim: Und der Unterricht ist gut."
+    },
+    {
+      "title": "Mein Kurs",
+      "body": "Anna: Mein Deutschkurs ist am Dienstag.\nLukas: Wer ist dein Lehrer?\nAnna: Frau Schmidt. Der Kurs ist gut.\nLukas: Mein Kurs ist am Freitag."
+    },
+    {
+      "title": "Die Ausbildung",
+      "body": "Tim: Nach der Schule mache ich eine Ausbildung.\nAnna: In der Berufsschule?\nTim: Ja, und ich arbeite auch.\nAnna: Die Ausbildung ist gut."
+    }
+  ],
+  "reading": {
+    "title": "Ein Tag in der Schule",
+    "text": "Tim geht in die Schule. Seine Klasse ist groß. Am Morgen ist Deutschunterricht. Das Fach Deutsch ist wichtig. Der Stundenplan sagt: um zehn Uhr ist Mathe, um zwölf Uhr ist die Pause. Anna schreibt in ihr Heft. Die Tafel ist groß. Nach dem Unterricht macht Tim die Hausaufgabe. Am Abend hat Tim einen Deutschkurs. Der Kurs ist gut."
+  },
+  "culture": {
+    "title": "School and the Ausbildung in Germany",
+    "body": "School in Germany starts early, often at eight o'clock. After school, many young people do an Ausbildung: they learn in a Berufsschule (vocational school) and work in a company at the same time — the famous dual system."
+  },
+  "grammar": {
+    "title": "School Words and the Stundenplan",
+    "body": "1. In der Schule: der Unterricht (the lesson), das Fach (the subject), die Hausaufgabe (the homework, plural: die Hausaufgaben), der Stundenplan (the timetable), die Klasse (the class).\n2. Times with the Stundenplan: Der Unterricht beginnt um acht Uhr. Am Montag haben wir Deutsch. Die Pause ist um halb elf. (days 4 and 51)\n3. haben + subjects: Wir haben heute Mathe (maths) und Deutsch. Am Dienstag haben wir Englisch.\n4. Die Ausbildung: after school, many people do an Ausbildung — they learn in a Berufsschule and work at the same time. (Jobs follow on day 53.)",
+    "quizzes": [
+      {
+        "question": "Der Unterricht ___ um neun Uhr.",
+        "questionAr": "كمّل الفراغ: Der Unterricht ___ um neun Uhr.",
+        "options": [
+          "beginnt",
+          "beginnen",
+          "beginne"
+        ],
+        "optionsAr": [
+          "beginnt (بيبدأ — هو)",
+          "beginnen (بيبدأوا)",
+          "beginne (ببدأ — أنا)"
+        ],
+        "answer": "beginnt"
+      },
+      {
+        "question": "Am Montag haben wir ___.",
+        "questionAr": "كمّل الفراغ: Am Montag haben wir ___.",
+        "options": [
+          "Deutsch",
+          "der Deutsch",
+          "dem Deutsch"
+        ],
+        "optionsAr": [
+          "Deutsch (ألماني — من غير أداة)",
+          "der Deutsch",
+          "dem Deutsch"
+        ],
+        "answer": "Deutsch"
+      },
+      {
+        "question": "Nach der Schule ___ ich eine Ausbildung.",
+        "questionAr": "كمّل الفراغ: Nach der Schule ___ ich eine Ausbildung.",
+        "options": [
+          "mache",
+          "macht",
+          "machen"
+        ],
+        "optionsAr": [
+          "mache (بعمل — أنا)",
+          "macht (بيعمل — هو)",
+          "machen (بيعملوا)"
+        ],
+        "answer": "mache"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "The lesson begins at nine o'clock.",
+      "questionAr": "الحصة بتبدأ الساعة تسعة.",
+      "answer": "Der Unterricht beginnt um neun Uhr."
+    },
+    {
+      "question": "I do my homework in the evening.",
+      "questionAr": "بعمل الواجب بالليل.",
+      "answer": "Ich mache meine Hausaufgabe am Abend."
+    }
+  ],
+  "listening": {
+    "title": "Listening: In the Morning at School",
+    "steps": [
+      "Listen: when does the lesson begin?",
+      "Listen: which subjects are today?"
+    ],
+    "script": "Guten Morgen! Der Unterricht beginnt heute um neun Uhr. Wir haben Deutsch und Mathe. Die Hausaufgabe ist im Heft.",
+    "quiz": {
+      "question": "When does the lesson begin?",
+      "questionAr": "الحصة بتبدأ إمتى؟",
+      "options": [
+        "At nine o'clock",
+        "At eight o'clock",
+        "At ten o'clock"
+      ],
+      "optionsAr": [
+        "تسعة بالظبط",
+        "تمانية بالظبط",
+        "عشرة بالظبط"
+      ],
+      "answer": "At nine o'clock"
+    }
+  },
+  "writing": "Write 4-5 sentences about your school or course: Welche Fächer hast du? Wann beginnt der Unterricht? Was ist deine Hausaufgabe heute?",
+  "model": "Ich gehe in einen Deutschkurs. Der Unterricht beginnt um neun Uhr. Mein Fach ist Deutsch. Die Hausaufgabe mache ich am Abend. Unsere Klasse ist nett.",
+  "checkpoint": "Can you talk about school, subjects, homework and your timetable?",
+  "vocabQuiz": [
+    {
+      "word": "die Schule",
+      "options": [
+        "the school",
+        "the course",
+        "the lesson"
+      ],
+      "optionsAr": [
+        "المدرسة",
+        "الكورس",
+        "الحصة"
+      ],
+      "answer": "the school"
+    },
+    {
+      "word": "das Fach",
+      "options": [
+        "the subject",
+        "the homework",
+        "the class"
+      ],
+      "optionsAr": [
+        "المادة الدراسية",
+        "الواجب",
+        "الفصل"
+      ],
+      "answer": "the subject"
+    }
+  ],
+  "comprehension": {
+    "question": "When is maths on the timetable in the reading text?",
+    "questionAr": "الحساب إمتى في الجدول في نص القراءة؟",
+    "options": [
+      "At ten o'clock",
+      "At twelve o'clock",
+      "At nine o'clock"
+    ],
+    "optionsAr": [
+      "عشرة بالظبط",
+      "اتناشر بالظبط",
+      "تسعة بالظبط"
+    ],
+    "answer": "At ten o'clock"
+  },
+  "trueFalse": [
+    {
+      "statement": "Tim's German lesson is in the morning.",
+      "statementAr": "حصة الألماني بتاعة تيم الصبح.",
+      "answer": true
+    },
+    {
+      "statement": "The break is at nine o'clock.",
+      "statementAr": "البريك الساعة تسعة.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "School Review",
+    "instructions": "Choose the correct answer. Time prepositions from day 51 are here too.",
+    "quiz": [
+      {
+        "question": "Recycle: Die Pause ist ___ halb elf.",
+        "questionAr": "مراجعة — كمّل الفراغ: Die Pause ist ___ halb elf.",
+        "options": [
+          "um",
+          "am",
+          "im"
+        ],
+        "optionsAr": [
+          "um (ساعة)",
+          "am (يوم)",
+          "im (شهر)"
+        ],
+        "answer": "um"
+      },
+      {
+        "question": "Ich lerne ___ einem Jahr Deutsch.",
+        "questionAr": "كمّل الفراغ: Ich lerne ___ einem Jahr Deutsch.",
+        "options": [
+          "seit",
+          "vor",
+          "nach"
+        ],
+        "optionsAr": [
+          "seit (بقالي)",
+          "vor (من — فاتت)",
+          "nach (بعد / إلى)"
+        ],
+        "answer": "seit"
+      },
+      {
+        "question": "Der Unterricht ist ___ Montag.",
+        "questionAr": "كمّل الفراغ: Der Unterricht ist ___ Montag.",
+        "options": [
+          "am",
+          "um",
+          "im"
+        ],
+        "optionsAr": [
+          "am (يوم)",
+          "um (ساعة)",
+          "im (شهر)"
+        ],
+        "answer": "am"
+      }
+    ]
+  },
+  "id": 52
+}

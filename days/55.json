@@ -1,0 +1,269 @@
+{
+  "level": "A1.3",
+  "title": "Tag 55: Formulare & Ämter",
+  "subtitle": "Forms and Offices (Exam: Schreiben Teil 1)",
+  "description": "Today you learn the exam skill that was missing: reading a German form and filling it in — name, date of birth, address and signature.",
+  "focus": "form fields, filling in a form (ausfüllen), offices (Ämter)",
+  "objectives": [
+    "Understand the fields of a German form",
+    "Fill in a form like in the exam (Schreiben Teil 1)",
+    "Use the separable verb ausfüllen",
+    "Give your name, birth date and address",
+    "Sign with die Unterschrift"
+  ],
+  "vocabulary": [
+    [
+      "das Formular",
+      "the form (الاستمارة)",
+      "Das Formular ist auf dem Tisch."
+    ],
+    [
+      "der Familienname",
+      "the family name / surname (اسم العيلة)",
+      "Mein Familienname ist Berger."
+    ],
+    [
+      "das Geburtsdatum",
+      "the date of birth (تاريخ الميلاد)",
+      "Mein Geburtsdatum ist der dritte Mai."
+    ],
+    [
+      "die Unterschrift",
+      "the signature (التوقيع / الإمضاء)",
+      "Hier ist die Unterschrift."
+    ],
+    [
+      "ausfüllen",
+      "to fill in / fill out (يملا الاستمارة)",
+      "Ich fülle das Formular aus."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Im Bürgeramt",
+      "body": "Frau Schmidt: Guten Tag! Hier ist Ihr Formular.\nTim: Was schreibe ich hier?\nFrau Schmidt: Ihren Vornamen und Familiennamen.\nTim: Und das Geburtsdatum?\nFrau Schmidt: Ja, und dann die Unterschrift, bitte."
+    },
+    {
+      "title": "Die Adresse",
+      "body": "Anna: Was ist deine Postleitzahl, Tim?\nTim: 10115. Mein Wohnort ist Berlin.\nAnna: Und die Straße und Hausnummer?\nTim: Gartenstraße fünf."
+    },
+    {
+      "title": "Der Geburtsort",
+      "body": "Sarah: Was ist dein Geburtsort?\nLukas: Mein Geburtsort ist München.\nSarah: Und dein Geburtsdatum?\nLukas: Der zweite Juni."
+    },
+    {
+      "title": "Bitte ausfüllen!",
+      "body": "Anna: Was machst du?\nTim: Ich fülle ein Formular aus.\nAnna: Für das Amt?\nTim: Ja. Vorname, Familienname, Wohnort — alles ist fertig. Die Unterschrift mache ich jetzt."
+    },
+    {
+      "title": "Die Unterschrift",
+      "body": "Lukas: Ist das Formular fertig?\nSarah: Fast. Ich brauche noch die Unterschrift.\nLukas: Hier, bitte.\nSarah: Danke! Jetzt ist das Formular fertig."
+    }
+  ],
+  "reading": {
+    "title": "Ein Formular im Bürgeramt",
+    "text": "Das ist ein Formular vom Bürgeramt. Tim füllt es aus. Vorname: Tim. Familienname: Berger. Geburtsdatum: der dritte Mai. Geburtsort: Berlin. Straße: Gartenstraße, Hausnummer fünf. Postleitzahl: 10115. Wohnort: Berlin. Dann schreibt Tim seine Unterschrift. Das Formular ist fertig."
+  },
+  "culture": {
+    "title": "The Anmeldung: Registering in Germany",
+    "body": "When you move to Germany, you register your address at the Bürgeramt within 14 days — the Anmeldung. You fill in a form and get a Meldebescheinigung (registration certificate). Forms often say: 'Bitte in Druckbuchstaben ausfüllen' — please write in block letters."
+  },
+  "grammar": {
+    "title": "The Fields of a Form and ausfüllen",
+    "body": "1. A German form (das Formular) asks for: der Vorname (first name), der Familienname (family name), das Geburtsdatum (date of birth), der Geburtsort (place of birth), die Straße und die Hausnummer (street and number), die Postleitzahl und der Wohnort (postcode and town), die Telefonnummer, die E-Mail.\n2. ausfüllen is separable: Ich fülle das Formular aus. Füllen Sie das Formular aus, bitte!\n3. At the end you sign: die Unterschrift. First the name in block letters, then the signature.\n4. In the exam (Schreiben Teil 1) you get a short text and a form with five gaps: you read the text and write the right word in each gap.",
+    "quizzes": [
+      {
+        "question": "Was schreibe ich hier? — Ihre ___.",
+        "questionAr": "كمّل الفراغ: Was schreibe ich hier? — Ihre ___.",
+        "options": [
+          "Unterschrift",
+          "Postleitzahl",
+          "Hausnummer"
+        ],
+        "optionsAr": [
+          "Unterschrift (التوقيع)",
+          "Postleitzahl (الرقم البريدي)",
+          "Hausnummer (رقم البيت)"
+        ],
+        "answer": "Unterschrift"
+      },
+      {
+        "question": "„Geburtsdatum“ heißt auf Englisch: ___",
+        "questionAr": "كمّل الفراغ: „Geburtsdatum“ heißt auf Englisch: ___",
+        "options": [
+          "date of birth",
+          "place of birth",
+          "family name"
+        ],
+        "optionsAr": [
+          "تاريخ الميلاد",
+          "مكان الميلاد",
+          "اسم العيلة"
+        ],
+        "answer": "date of birth"
+      },
+      {
+        "question": "Füllen Sie das Formular ___!",
+        "questionAr": "كمّل الفراغ: Füllen Sie das Formular ___!",
+        "options": [
+          "aus",
+          "an",
+          "ab"
+        ],
+        "optionsAr": [
+          "aus (املى)",
+          "an (اتصل)",
+          "ab (الغي)"
+        ],
+        "answer": "aus"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "Please fill in the form.",
+      "questionAr": "من فضلك املا الاستمارة.",
+      "answer": "Bitte füllen Sie das Formular aus."
+    },
+    {
+      "question": "My family name is Berger.",
+      "questionAr": "اسم عيلتي Berger.",
+      "answer": "Mein Familienname ist Berger."
+    }
+  ],
+  "listening": {
+    "title": "Listening: At the Office Counter",
+    "steps": [
+      "Listen: what do you fill in?",
+      "Listen: what is at the end?"
+    ],
+    "script": "Guten Tag! Bitte füllen Sie das Formular aus. Schreiben Sie Ihren Familiennamen, Ihr Geburtsdatum und Ihren Wohnort hier. Und hier ist die Unterschrift, bitte.",
+    "quiz": {
+      "question": "What do you write at the end?",
+      "questionAr": "بتكتب إيه في الآخر؟",
+      "options": [
+        "The signature",
+        "The date",
+        "The address"
+      ],
+      "optionsAr": [
+        "التوقيع",
+        "التاريخ",
+        "العنوان"
+      ],
+      "answer": "The signature"
+    }
+  },
+  "writing": "Fill in this form for yourself (write the fields and your answers): Vorname, Familienname, Geburtsdatum, Geburtsort, Straße und Hausnummer, Postleitzahl und Wohnort, Unterschrift.",
+  "model": "Vorname: Tim. Familienname: Berger. Geburtsdatum: der dritte Mai. Geburtsort: Berlin. Straße: Gartenstraße 5. Postleitzahl: 10115. Wohnort: Berlin. Unterschrift: Tim Berger.",
+  "checkpoint": "Can you read and fill in a German form like in the exam?",
+  "vocabQuiz": [
+    {
+      "word": "das Formular",
+      "options": [
+        "the form",
+        "the signature",
+        "the date of birth"
+      ],
+      "optionsAr": [
+        "الاستمارة",
+        "التوقيع",
+        "تاريخ الميلاد"
+      ],
+      "answer": "the form"
+    },
+    {
+      "word": "ausfüllen",
+      "options": [
+        "to fill in",
+        "to cancel",
+        "to arrange"
+      ],
+      "optionsAr": [
+        "يملا",
+        "يلغي",
+        "يتفق على معاد"
+      ],
+      "answer": "to fill in"
+    }
+  ],
+  "comprehension": {
+    "question": "What is Tim's place of birth (Geburtsort) in the reading text?",
+    "questionAr": "مكان ميلاد تيم إيه في نص القراءة؟",
+    "options": [
+      "Berlin",
+      "Munich",
+      "Hamburg"
+    ],
+    "optionsAr": [
+      "برلين",
+      "ميونخ",
+      "هامبورج"
+    ],
+    "answer": "Berlin"
+  },
+  "trueFalse": [
+    {
+      "statement": "Tim's postcode is 10115.",
+      "statementAr": "الرقم البريدي بتاع تيم 10115.",
+      "answer": true
+    },
+    {
+      "statement": "Tim signs at the beginning of the form.",
+      "statementAr": "تيم بيمضي في أول الاستمارة.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Forms Review",
+    "instructions": "Choose the correct answer. Dates from day 31 and bei from day 43 are here too.",
+    "quiz": [
+      {
+        "question": "Recycle: Mein Geburtsdatum ist ___ dritte Mai.",
+        "questionAr": "مراجعة — كمّل الفراغ: Mein Geburtsdatum ist ___ dritte Mai.",
+        "options": [
+          "der",
+          "den",
+          "dem"
+        ],
+        "optionsAr": [
+          "der (تاريخ — فاعل)",
+          "den (مفعول)",
+          "dem (مجرور)"
+        ],
+        "answer": "der"
+      },
+      {
+        "question": "Ich habe morgen einen Termin ___ Arzt.",
+        "questionAr": "كمّل الفراغ: Ich habe morgen einen Termin ___ Arzt.",
+        "options": [
+          "beim",
+          "zum",
+          "vom"
+        ],
+        "optionsAr": [
+          "beim (عند)",
+          "zum (إلى)",
+          "vom (من)"
+        ],
+        "answer": "beim"
+      },
+      {
+        "question": "Sie arbeitet ___ einer Firma.",
+        "questionAr": "كمّل الفراغ: Sie arbeitet ___ einer Firma.",
+        "options": [
+          "bei",
+          "als",
+          "mit"
+        ],
+        "optionsAr": [
+          "bei (في / عند)",
+          "als (كـ)",
+          "mit (مع)"
+        ],
+        "answer": "bei"
+      }
+    ]
+  },
+  "id": 55
+}

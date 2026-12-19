@@ -1,0 +1,269 @@
+{
+  "level": "A1.3",
+  "title": "Tag 53: Berufe & Arbeitsalltag",
+  "subtitle": "Jobs and Everyday Work",
+  "description": "Today you describe jobs and a normal workday: the company, the boss, colleagues — and who sells, repairs and works from eight to five.",
+  "focus": "jobs (extended), working hours von ... bis, als + job, verkaufen",
+  "objectives": [
+    "Name new jobs and workplaces",
+    "Say where someone works with bei",
+    "Give working hours with von ... bis",
+    "Use verkaufen",
+    "Describe a normal workday"
+  ],
+  "vocabulary": [
+    [
+      "die Firma",
+      "the company (الشركة)",
+      "Die Firma ist in Berlin."
+    ],
+    [
+      "der Chef",
+      "the boss (المدير)",
+      "Mein Chef ist nett."
+    ],
+    [
+      "die Kollegin",
+      "the (female) colleague (الزميلة)",
+      "Meine Kollegin heißt Sarah."
+    ],
+    [
+      "der Mechaniker",
+      "the mechanic (الميكانيكي)",
+      "Der Mechaniker arbeitet in der Werkstatt."
+    ],
+    [
+      "verkaufen",
+      "to sell (يبيع)",
+      "Er verkauft Autos."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "In der Werkstatt",
+      "body": "Lukas: Guten Tag! Mein Auto fährt nicht.\nTim: Kein Problem. Ich bin Mechaniker. Ich repariere das Auto.\nLukas: Danke! Die Werkstatt ist groß.\nTim: Ja. Ich arbeite hier seit einem Jahr."
+    },
+    {
+      "title": "Im Büro",
+      "body": "Anna: Ich arbeite bei einer Firma in Berlin.\nSarah: Was machst du?\nAnna: Ich verkaufe Autos. Mein Chef ist nett.\nSarah: Und der Drucker?\nAnna: Der Drucker ist neu. Das Telefon ist auch neu."
+    },
+    {
+      "title": "Die Kunden",
+      "body": "Sarah: Hast du viele Kunden?\nAnna: Ja, die Kunden kaufen Autos und Telefone.\nSarah: Und deine Kollegin?\nAnna: Meine Kollegin ist hier. Sie verkauft auch Autos."
+    },
+    {
+      "title": "Arbeitszeiten",
+      "body": "Lukas: Wann arbeitest du?\nTim: Ich arbeite von Montag bis Freitag, von acht bis fünf.\nLukas: Und am Samstag?\nTim: Am Samstag arbeite ich nicht."
+    },
+    {
+      "title": "Der Chef",
+      "body": "Anna: Hallo? Hier ist Anna.\nHerr Braun: Guten Tag, hier ist Herr Braun, dein Chef.\nAnna: Guten Tag! Was gibt es?\nHerr Braun: Der Termin ist morgen um neun Uhr."
+    }
+  ],
+  "reading": {
+    "title": "Ein Tag in der Firma",
+    "text": "Tim ist Mechaniker. Er arbeitet in einer Werkstatt. Die Werkstatt ist eine kleine Firma. Er repariert Autos. Sein Chef heißt Herr Braun. Die Kunden sind freundlich. In der Firma gibt es einen Drucker und ein Telefon. Der Chef ruft die Kunden an. Tim arbeitet von acht bis fünf."
+  },
+  "culture": {
+    "title": "Saying Your Job in German",
+    "body": "In German you say your job without an article: 'Ich bin Mechaniker', 'Sie ist Lehrerin'. The boss is 'der Chef' or 'die Chefin'. Many jobs need an Ausbildung first (day 52)."
+  },
+  "grammar": {
+    "title": "Jobs: als, bei, von ... bis, verkaufen",
+    "body": "1. Jobs without article: Er ist Mechaniker. Sie ist Lehrerin. And with als: Ich arbeite als Mechaniker. (als + job, no article)\n2. arbeiten bei + dative: Ich arbeite bei einer Firma. Sie arbeitet bei einer Bank. (bei from day 43)\n3. Working hours with von ... bis: Ich arbeite von acht bis fünf. Am Freitag arbeite ich bis zwölf Uhr.\n4. verkaufen (to sell): ich verkaufe, du verkaufst, er verkauft — like kaufen (day 9) with ver-.",
+    "quizzes": [
+      {
+        "question": "Er arbeitet ___ Mechaniker.",
+        "questionAr": "كمّل الفراغ: Er arbeitet ___ Mechaniker.",
+        "options": [
+          "als",
+          "bei",
+          "mit"
+        ],
+        "optionsAr": [
+          "als (كـ — شغلانة)",
+          "bei (عند / في شركة)",
+          "mit (مع)"
+        ],
+        "answer": "als"
+      },
+      {
+        "question": "Sie arbeitet ___ einer Bank.",
+        "questionAr": "كمّل الفراغ: Sie arbeitet ___ einer Bank.",
+        "options": [
+          "bei",
+          "als",
+          "von"
+        ],
+        "optionsAr": [
+          "bei (في / عند)",
+          "als (كـ)",
+          "von (من)"
+        ],
+        "answer": "bei"
+      },
+      {
+        "question": "Ich arbeite von acht ___ fünf.",
+        "questionAr": "كمّل الفراغ: Ich arbeite von acht ___ fünf.",
+        "options": [
+          "bis",
+          "zu",
+          "nach"
+        ],
+        "optionsAr": [
+          "bis (لحد)",
+          "zu (إلى)",
+          "nach (بعد)"
+        ],
+        "answer": "bis"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "My boss is friendly.",
+      "questionAr": "المدير بتاعي ودود.",
+      "answer": "Mein Chef ist freundlich."
+    },
+    {
+      "question": "She sells cars.",
+      "questionAr": "هي بتبيع عربيات.",
+      "answer": "Sie verkauft Autos."
+    }
+  ],
+  "listening": {
+    "title": "Listening: Anna's Job",
+    "steps": [
+      "Listen: where does Anna work?",
+      "Listen: what does Anna sell?"
+    ],
+    "script": "Hallo, ich bin Anna. Ich arbeite bei einer Firma. Ich verkaufe Autos. Mein Chef ist nett und meine Kollegin heißt Sarah.",
+    "quiz": {
+      "question": "What does Anna sell?",
+      "questionAr": "Anna بتبيع إيه؟",
+      "options": [
+        "Cars",
+        "Computers",
+        "Books"
+      ],
+      "optionsAr": [
+        "عربيات",
+        "كمبيوترات",
+        "كتب"
+      ],
+      "answer": "Cars"
+    }
+  },
+  "writing": "Write 4-5 sentences about a job: Was ist der Beruf? Wo arbeitet er oder sie? Was verkauft oder macht er? Wann arbeitet er?",
+  "model": "Mein Bruder ist Mechaniker. Er arbeitet in einer Werkstatt. Er repariert Autos. Sein Chef ist nett. Er arbeitet von acht bis fünf.",
+  "checkpoint": "Can you describe jobs, workplaces and working hours?",
+  "vocabQuiz": [
+    {
+      "word": "verkaufen",
+      "options": [
+        "to sell",
+        "to buy",
+        "to repair"
+      ],
+      "optionsAr": [
+        "يبيع",
+        "يشتري",
+        "يصلح"
+      ],
+      "answer": "to sell"
+    },
+    {
+      "word": "die Kollegin",
+      "options": [
+        "the (female) colleague",
+        "the boss",
+        "the company"
+      ],
+      "optionsAr": [
+        "الزميلة",
+        "المدير",
+        "الشركة"
+      ],
+      "answer": "the (female) colleague"
+    }
+  ],
+  "comprehension": {
+    "question": "Where does Tim work in the reading text?",
+    "questionAr": "تيم بيشتغل فين في نص القراءة؟",
+    "options": [
+      "In a workshop",
+      "In a school",
+      "In a hotel"
+    ],
+    "optionsAr": [
+      "في ورشة",
+      "في مدرسة",
+      "في أوتيل"
+    ],
+    "answer": "In a workshop"
+  },
+  "trueFalse": [
+    {
+      "statement": "Tim repairs cars.",
+      "statementAr": "تيم بيصلح عربيات.",
+      "answer": true
+    },
+    {
+      "statement": "Tim works from nine to six.",
+      "statementAr": "تيم بيشتغل من تسعة لستة.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Work Review",
+    "instructions": "Choose the correct answer. Days 50 and 51 are here too.",
+    "quiz": [
+      {
+        "question": "Recycle: Der Chef ruft mich ___.",
+        "questionAr": "مراجعة — كمّل الفراغ: Der Chef ruft mich ___.",
+        "options": [
+          "an",
+          "ab",
+          "aus"
+        ],
+        "optionsAr": [
+          "an (بيتصل بيا)",
+          "ab (بيلغي)",
+          "aus (بيملا)"
+        ],
+        "answer": "an"
+      },
+      {
+        "question": "Gestern ___ ich in der Werkstatt.",
+        "questionAr": "كمّل الفراغ: Gestern ___ ich in der Werkstatt.",
+        "options": [
+          "war",
+          "hatte",
+          "bin"
+        ],
+        "optionsAr": [
+          "war (كنت)",
+          "hatte (كان عندي)",
+          "bin (أنا)"
+        ],
+        "answer": "war"
+      },
+      {
+        "question": "Sie lernt ___ einem Jahr Deutsch.",
+        "questionAr": "كمّل الفراغ: Sie lernt ___ einem Jahr Deutsch.",
+        "options": [
+          "seit",
+          "vor",
+          "um"
+        ],
+        "optionsAr": [
+          "seit (بقالها)",
+          "vor (من — فاتت)",
+          "um (في الساعة)"
+        ],
+        "answer": "seit"
+      }
+    ]
+  },
+  "id": 53
+}

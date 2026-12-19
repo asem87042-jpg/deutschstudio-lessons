@@ -1,0 +1,269 @@
+{
+  "level": "A1.3",
+  "title": "Tag 54: Termine & Telefonieren",
+  "subtitle": "Appointments and Phone Calls",
+  "description": "Today you master the telephone: make an appointment, cancel it, and use the formulas Germans really say on the phone.",
+  "focus": "arranging and cancelling appointments (vereinbaren, absagen), phone formulas",
+  "objectives": [
+    "Use the important phone formulas",
+    "Arrange an appointment with vereinbaren",
+    "Cancel an appointment with absagen",
+    "Use anrufen with pronouns",
+    "Check your Kalender"
+  ],
+  "vocabulary": [
+    [
+      "vereinbaren",
+      "to arrange / agree on (يتفق على معاد)",
+      "Wir vereinbaren einen Termin."
+    ],
+    [
+      "absagen",
+      "to cancel (يلغي)",
+      "Ich sage den Termin ab."
+    ],
+    [
+      "der Anruf",
+      "the (phone) call (المكالمة)",
+      "Der Anruf ist wichtig."
+    ],
+    [
+      "der Kalender",
+      "the calendar (التقويم / الأجندة)",
+      "Der Termin steht im Kalender."
+    ],
+    [
+      "die Stimme",
+      "the voice (الصوت)",
+      "Ich kenne deine Stimme."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Ein Anruf in der Praxis",
+      "body": "Ärztin: Praxis Dr. Sommer, guten Tag!\nAnna: Guten Tag, hier ist Anna. Ich möchte einen Termin vereinbaren.\nÄrztin: Morgen um halb elf — geht das?\nAnna: Ja, das geht. Vielen Dank!"
+    },
+    {
+      "title": "Absagen",
+      "body": "Tim: Hallo Sarah! Ich muss den Termin heute absagen.\nSarah: Warum?\nTim: Ich bin krank. Ich rufe morgen an und wir vereinbaren einen neuen Termin.\nSarah: Gute Besserung!"
+    },
+    {
+      "title": "Das Telefon ist besetzt",
+      "body": "Lukas: Ich rufe Anna an.\nSarah: Und?\nLukas: Das Telefon ist besetzt. Ich schreibe eine Nachricht.\nSarah: Oder du rufst später an.\nLukas: Ja, ich rufe später an."
+    },
+    {
+      "title": "Im Kalender",
+      "body": "Frau Schmidt: Wann ist der Test?\nTim: Der Test ist am Freitag.\nFrau Schmidt: Schreib den Termin in den Kalender!\nTim: Ja, der Termin steht schon im Kalender."
+    },
+    {
+      "title": "Die Stimme",
+      "body": "Anna: Hallo?\nTim: Hallo Anna, hier ist Tim.\nAnna: Tim! Ich kenne deine Stimme!\nTim: Ich habe eine Frage."
+    }
+  ],
+  "reading": {
+    "title": "Ein Tag mit vielen Anrufen",
+    "text": "Der erste Anruf ist um acht Uhr. Heute hat Anna viele Termine. Am Morgen ruft sie die Praxis an. Sie vereinbart einen Termin beim Arzt. Dann ruft sie Sarah an, aber das Telefon ist besetzt. Anna schreibt eine Nachricht. Später ruft Sarah an. Anna kennt ihre Stimme. Am Abend sagt Anna einen Termin ab. Alle Termine stehen im Kalender."
+  },
+  "culture": {
+    "title": "Phoning in Germany",
+    "body": "Germans often answer the phone with their surname: 'Berger, guten Tag!' And on the phone you say goodbye with 'Auf Wiederhören!' (hear you again) — not 'Auf Wiedersehen' (see you again)."
+  },
+  "grammar": {
+    "title": "On the Phone: Formulas, vereinbaren, absagen",
+    "body": "1. Phone formulas: Guten Tag, hier ist Anna. / Ja, am Apparat. / Einen Moment, bitte! / Kann ich bitte mit Frau Schmidt sprechen? / Ich rufe später an.\n2. anrufen (day 15) + accusative pronouns (day 34): Ich rufe dich an. Er ruft mich an. Sie ruft uns an.\n3. vereinbaren: Wir vereinbaren einen Termin. absagen is separable: Ich sage den Termin ab. Wir sagen die Party ab.\n4. einen Termin haben: Ich habe morgen einen Termin beim Arzt. Der Termin steht im Kalender.",
+    "quizzes": [
+      {
+        "question": "Ich sage den Termin ___.",
+        "questionAr": "كمّل الفراغ: Ich sage den Termin ___.",
+        "options": [
+          "ab",
+          "an",
+          "aus"
+        ],
+        "optionsAr": [
+          "ab (ألغي)",
+          "an (أتصل)",
+          "aus (أطفي / أملا)"
+        ],
+        "answer": "ab"
+      },
+      {
+        "question": "Wir ___ einen Termin.",
+        "questionAr": "كمّل الفراغ: Wir ___ einen Termin.",
+        "options": [
+          "vereinbaren",
+          "vereinbart",
+          "vereinbare"
+        ],
+        "optionsAr": [
+          "vereinbaren (نتفق — إحنا)",
+          "vereinbart (بيتفق — هو)",
+          "vereinbare (بتفق — أنا)"
+        ],
+        "answer": "vereinbaren"
+      },
+      {
+        "question": "Kann ich bitte mit Frau Schmidt ___?",
+        "questionAr": "كمّل الفراغ: Kann ich bitte mit Frau Schmidt ___?",
+        "options": [
+          "sprechen",
+          "sprichst",
+          "sprecht"
+        ],
+        "optionsAr": [
+          "sprechen (أتكلم)",
+          "sprichst (تتكلم — إنت)",
+          "sprecht (تتكلموا)"
+        ],
+        "answer": "sprechen"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "I have to cancel the appointment.",
+      "questionAr": "لازم ألغي المعاد.",
+      "answer": "Ich muss den Termin absagen."
+    },
+    {
+      "question": "The appointment is in the calendar.",
+      "questionAr": "المعاد موجود في الأجندة.",
+      "answer": "Der Termin steht im Kalender."
+    }
+  ],
+  "listening": {
+    "title": "Listening: A Short Call",
+    "steps": [
+      "Listen: when is the appointment?",
+      "Listen: who is calling?"
+    ],
+    "script": "Hallo, hier ist Lukas. Ich rufe dich später an. Der Termin morgen ist um zehn Uhr. Bitte schreib eine Nachricht!",
+    "quiz": {
+      "question": "When is the appointment?",
+      "questionAr": "المعاد إمتى؟",
+      "options": [
+        "At ten o'clock",
+        "At nine o'clock",
+        "Tomorrow evening"
+      ],
+      "optionsAr": [
+        "عشرة بالظبط",
+        "تسعة بالظبط",
+        "بكرة بالليل"
+      ],
+      "answer": "At ten o'clock"
+    }
+  },
+  "writing": "Write a short phone dialogue (5-6 lines): Rufe an, vereinbare einen Termin oder sage einen Termin ab. Use hier ist, Einen Moment and anrufen.",
+  "model": "Anna: Guten Tag, hier ist Anna. Ich möchte einen Termin vereinbaren.\nFrau Schmidt: Morgen um zehn Uhr?\nAnna: Ja, gut. Ich komme um zehn. Vielen Dank!",
+  "checkpoint": "Can you make, change and cancel appointments on the phone?",
+  "vocabQuiz": [
+    {
+      "word": "absagen",
+      "options": [
+        "to cancel",
+        "to arrange",
+        "to call"
+      ],
+      "optionsAr": [
+        "يلغي",
+        "يتفق على معاد",
+        "يتصل"
+      ],
+      "answer": "to cancel"
+    },
+    {
+      "word": "der Anruf",
+      "options": [
+        "the (phone) call",
+        "the voice",
+        "the calendar"
+      ],
+      "optionsAr": [
+        "المكالمة",
+        "الصوت",
+        "الأجندة"
+      ],
+      "answer": "the (phone) call"
+    }
+  ],
+  "comprehension": {
+    "question": "Where are all the appointments in the reading text?",
+    "questionAr": "كل المواعيد فين في نص القراءة؟",
+    "options": [
+      "In the calendar",
+      "In the notebook",
+      "On the phone"
+    ],
+    "optionsAr": [
+      "في الأجندة",
+      "في الكراسة",
+      "في التليفون"
+    ],
+    "answer": "In the calendar"
+  },
+  "trueFalse": [
+    {
+      "statement": "Anna makes an appointment at the doctor's in the morning.",
+      "statementAr": "Anna بتعمل معاد عند الدكتور الصبح.",
+      "answer": true
+    },
+    {
+      "statement": "Anna cancels all her appointments.",
+      "statementAr": "Anna بتلغي كل مواعيدها.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Phone Review",
+    "instructions": "Choose the correct answer. Separable verbs from days 15 and 48 are here too.",
+    "quiz": [
+      {
+        "question": "Recycle: Ich rufe dich ___.",
+        "questionAr": "مراجعة — كمّل الفراغ: Ich rufe dich ___.",
+        "options": [
+          "an",
+          "ab",
+          "aus"
+        ],
+        "optionsAr": [
+          "an (أتصل بيك)",
+          "ab (ألغي)",
+          "aus (أملا)"
+        ],
+        "answer": "an"
+      },
+      {
+        "question": "Der Zug fährt um neun Uhr ___.",
+        "questionAr": "كمّل الفراغ: Der Zug fährt um neun Uhr ___.",
+        "options": [
+          "ab",
+          "an",
+          "auf"
+        ],
+        "optionsAr": [
+          "ab (بيتحرك)",
+          "an (بيوصل / يتصل)",
+          "auf (على)"
+        ],
+        "answer": "ab"
+      },
+      {
+        "question": "Wir treffen uns ___ Freitag.",
+        "questionAr": "كمّل الفراغ: Wir treffen uns ___ Freitag.",
+        "options": [
+          "am",
+          "um",
+          "im"
+        ],
+        "optionsAr": [
+          "am (يوم)",
+          "um (ساعة)",
+          "im (شهر)"
+        ],
+        "answer": "am"
+      }
+    ]
+  },
+  "id": 54
+}

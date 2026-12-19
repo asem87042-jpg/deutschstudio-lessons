@@ -1,0 +1,269 @@
+{
+  "level": "A1.3",
+  "title": "Tag 56: Wiederholung & Test: Zeit & Arbeit",
+  "subtitle": "Review and Test: Time and Work",
+  "description": "Today is the Block 8 station: you repeat war and hatte, seit and vor, jobs and phone calls — and you fill in a form under time pressure, exactly like Schreiben Teil 1 in the exam.",
+  "focus": "review of days 50-55, form-filling under time pressure (Schreiben Teil 1)",
+  "objectives": [
+    "Repeat war and hatte",
+    "Repeat seit, vor, um, am and im",
+    "Talk about your Alltag and your Arbeit",
+    "Fill in a form under time pressure",
+    "Say your Plan für die Zukunft"
+  ],
+  "vocabulary": [
+    [
+      "die Arbeit",
+      "the work / job (الشغل)",
+      "Die Arbeit beginnt um acht Uhr."
+    ],
+    [
+      "der Feierabend",
+      "the end of work / after work (نهاية الشغل)",
+      "Um fünf Uhr habe ich Feierabend."
+    ],
+    [
+      "der Alltag",
+      "everyday life (الحياة اليومية)",
+      "Im Alltag lerne ich viel Deutsch."
+    ],
+    [
+      "der Plan",
+      "the plan (الخطة)",
+      "Ich habe einen Plan für morgen."
+    ],
+    [
+      "die Zukunft",
+      "the future (المستقبل)",
+      "In der Zukunft möchte ich in Deutschland arbeiten."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Der Test beginnt",
+      "body": "Frau Schmidt: Der Test beginnt! Tim, was ist dein Alltag?\nTim: Am Montag stehe ich um sechs Uhr auf. Ich arbeite von acht bis fünf.\nFrau Schmidt: Gut! Und dein Plan für die Zukunft?\nTim: Ich möchte in Deutschland arbeiten."
+    },
+    {
+      "title": "Feierabend",
+      "body": "Anna: Wann hast du Feierabend?\nLukas: Um fünf Uhr.\nAnna: Und was machst du nach dem Feierabend?\nLukas: Ich treffe meine Familie und meine Freunde."
+    },
+    {
+      "title": "Ein Formular im Test",
+      "body": "Frau Schmidt: Der Test: ein Formular! Ihr habt zehn Minuten.\nTim: Vorname, Familienname, Geburtsdatum — fertig!\nFrau Schmidt: Und die Unterschrift?\nTim: Hier ist sie. Fertig!"
+    },
+    {
+      "title": "Früher und heute",
+      "body": "Sarah: Früher warst du Lehrer.\nLukas: Ja. Früher war ich Lehrer, auch im Winter.\nSarah: Und in der Zukunft?\nLukas: In der Zukunft bin ich Chef."
+    },
+    {
+      "title": "Die Freizeit",
+      "body": "Anna: Wie ist deine Arbeit?\nTim: Gut! Der Alltag ist lang, aber die Freizeit ist schön.\nAnna: Was machst du in der Freizeit?\nTim: Ich lerne Deutsch und mache einen Spaziergang."
+    }
+  ],
+  "reading": {
+    "title": "Mein Alltag und meine Zukunft",
+    "text": "Ich bin Tim. Mein Alltag beginnt am Montag um sieben Uhr. Ich arbeite in einer Firma in Berlin. Die Arbeit beginnt um acht Uhr. Um fünf Uhr habe ich Feierabend. In meiner Freizeit treffe ich meine Familie und mache einen Spaziergang. Im Winter ist es kalt, aber mein Feierabend zu Hause ist schön. Mein Plan für die Zukunft: Ich möchte als Mechaniker arbeiten. Früher war ich Schüler, heute arbeite ich, und in der Zukunft bin ich Chef."
+  },
+  "culture": {
+    "title": "Feierabend: A Word Without Translation",
+    "body": "Feierabend is more than 'end of work': it is the whole free evening after work, and Germans protect it. Shops and offices close, and the evening belongs to family, friends and rest. 'Schönen Feierabend!' is the classic goodbye at work."
+  },
+  "grammar": {
+    "title": "Review: Days 50-55",
+    "body": "1. Past: Gestern war ich im Büro. Wir hatten viel Arbeit. (day 50) Actions in the Perfekt: Ich habe einen Termin vereinbart. (days 22-23)\n2. Time: seit einem Jahr, vor einer Woche, um halb zehn, am Freitag, im Mai. (day 51)\n3. Work: Ich arbeite bei einer Firma als Mechaniker, von acht bis fünf. (day 53)\n4. Phone and forms: Ich sage den Termin ab. Ich fülle das Formular aus. (days 54-55)",
+    "quizzes": [
+      {
+        "question": "Test: Gestern ___ wir viel Arbeit.",
+        "questionAr": "اختبار — كمّل الفراغ: Gestern ___ wir viel Arbeit.",
+        "options": [
+          "hatten",
+          "waren",
+          "sind"
+        ],
+        "optionsAr": [
+          "hatten (كان عندنا)",
+          "waren (كنا)",
+          "sind (نكون)"
+        ],
+        "answer": "hatten"
+      },
+      {
+        "question": "Test: Ich lerne ___ einem Jahr Deutsch.",
+        "questionAr": "اختبار — كمّل الفراغ: Ich lerne ___ einem Jahr Deutsch.",
+        "options": [
+          "seit",
+          "vor",
+          "nach"
+        ],
+        "optionsAr": [
+          "seit (بقالي)",
+          "vor (من — فاتت)",
+          "nach (بعد / إلى)"
+        ],
+        "answer": "seit"
+      },
+      {
+        "question": "Test: Bitte ___ Sie das Formular aus!",
+        "questionAr": "اختبار — كمّل الفراغ: Bitte ___ Sie das Formular aus!",
+        "options": [
+          "füllen",
+          "füllt",
+          "fülle"
+        ],
+        "optionsAr": [
+          "füllen (املى — حضرتك)",
+          "füllt (بيملا — هو)",
+          "fülle (بملا — أنا)"
+        ],
+        "answer": "füllen"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "After work I learn German.",
+      "questionAr": "بعد الشغل بتعلم ألماني.",
+      "answer": "Nach dem Feierabend lerne ich Deutsch."
+    },
+    {
+      "question": "We had a lot of work yesterday.",
+      "questionAr": "كان عندنا شغل كتير إمبارح.",
+      "answer": "Wir hatten gestern viel Arbeit."
+    }
+  ],
+  "listening": {
+    "title": "Listening: The Workday Test",
+    "steps": [
+      "Listen: when does the work begin?",
+      "Listen: when is Feierabend?"
+    ],
+    "script": "Hallo! Mein Alltag: Ich stehe um sieben Uhr auf. Die Arbeit beginnt um acht Uhr. Um fünf Uhr habe ich Feierabend. In der Zukunft möchte ich Chef sein.",
+    "quiz": {
+      "question": "When does he have Feierabend?",
+      "questionAr": "بيخلص شغل إمتى؟",
+      "options": [
+        "At five o'clock",
+        "At eight o'clock",
+        "At seven o'clock"
+      ],
+      "optionsAr": [
+        "خمسة بالظبط",
+        "تمانية بالظبط",
+        "سبعة بالظبط"
+      ],
+      "answer": "At five o'clock"
+    }
+  },
+  "writing": "Exam training: here is a form — fill it in fast and completely (about 5 minutes): Vorname, Familienname, Geburtsdatum, Wohnort, Telefonnummer, Unterschrift. Then write one sentence: Was ist dein Plan für die Zukunft?",
+  "model": "Vorname: Tim. Familienname: Berger. Geburtsdatum: der dritte Mai. Wohnort: Berlin. Telefonnummer: 0123 456789. Unterschrift: Tim Berger. Mein Plan für die Zukunft: Ich möchte als Mechaniker arbeiten.",
+  "checkpoint": "Block 8 test: Can you talk about the past, time, work and telephoning — and fill in a form like in the exam?",
+  "vocabQuiz": [
+    {
+      "word": "der Feierabend",
+      "options": [
+        "after work / closing time",
+        "everyday life",
+        "the future"
+      ],
+      "optionsAr": [
+        "بعد الشغل",
+        "الحياة اليومية",
+        "المستقبل"
+      ],
+      "answer": "after work / closing time"
+    },
+    {
+      "word": "die Zukunft",
+      "options": [
+        "the future",
+        "the plan",
+        "the work"
+      ],
+      "optionsAr": [
+        "المستقبل",
+        "الخطة",
+        "الشغل"
+      ],
+      "answer": "the future"
+    }
+  ],
+  "comprehension": {
+    "question": "What is Tim's plan for the future in the reading text?",
+    "questionAr": "خطة تيم للمستقبل إيه في نص القراءة؟",
+    "options": [
+      "To work as a mechanic",
+      "To be a teacher",
+      "To buy a house"
+    ],
+    "optionsAr": [
+      "يشتغل ميكانيكي",
+      "يبقى مدرس",
+      "يشتري بيت"
+    ],
+    "answer": "To work as a mechanic"
+  },
+  "trueFalse": [
+    {
+      "statement": "Tim's workday ends at five o'clock.",
+      "statementAr": "يوم شغل تيم بيخلص الساعة خمسة.",
+      "answer": true
+    },
+    {
+      "statement": "Tim goes for a walk at work.",
+      "statementAr": "تيم بيتمشى في الشغل.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Block 8 Final Review",
+    "instructions": "Choose the correct answer. Everything from Block 8 is here, plus old friends from days 51-55.",
+    "quiz": [
+      {
+        "question": "Recycle: Der Unterricht beginnt ___ neun Uhr.",
+        "questionAr": "مراجعة — كمّل الفراغ: Der Unterricht beginnt ___ neun Uhr.",
+        "options": [
+          "um",
+          "am",
+          "im"
+        ],
+        "optionsAr": [
+          "um (ساعة)",
+          "am (يوم)",
+          "im (شهر)"
+        ],
+        "answer": "um"
+      },
+      {
+        "question": "Ich sage den Termin ___.",
+        "questionAr": "كمّل الفراغ: Ich sage den Termin ___.",
+        "options": [
+          "ab",
+          "an",
+          "aus"
+        ],
+        "optionsAr": [
+          "ab (ألغي)",
+          "an (أتصل)",
+          "aus (أملا)"
+        ],
+        "answer": "ab"
+      },
+      {
+        "question": "Sie arbeitet ___ einer Bank.",
+        "questionAr": "كمّل الفراغ: Sie arbeitet ___ einer Bank.",
+        "options": [
+          "bei",
+          "als",
+          "für"
+        ],
+        "optionsAr": [
+          "bei (في / عند)",
+          "als (كـ)",
+          "für (عشان / لـ)"
+        ],
+        "answer": "bei"
+      }
+    ]
+  },
+  "id": 56
+}

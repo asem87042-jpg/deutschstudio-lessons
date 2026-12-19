@@ -1,0 +1,269 @@
+{
+  "level": "A1.3",
+  "title": "Tag 51: Seit wann? Zeitpräpositionen komplett",
+  "subtitle": "Time Prepositions Complete: seit, vor, um, am, im",
+  "description": "Today time becomes precise: seit and vor with the dative, um/am/im for every kind of time — and the clock with halb and Viertel.",
+  "focus": "seit/vor + dative, um/am/im, halb and Viertel clock times",
+  "objectives": [
+    "Say since when with seit + dative",
+    "Say how long ago with vor + dative",
+    "Use um, am and im for times, days and months",
+    "Tell the time with halb and Viertel",
+    "Talk about Termine and Stunden"
+  ],
+  "vocabulary": [
+    [
+      "seit",
+      "since / for (من / بقاله)",
+      "Ich lerne seit einem Jahr Deutsch."
+    ],
+    [
+      "halb",
+      "half (نص — قبل الساعة)",
+      "Es ist halb zwei."
+    ],
+    [
+      "das Viertel",
+      "the quarter of an hour (ربع ساعة)",
+      "Es ist Viertel nach eins."
+    ],
+    [
+      "der Termin",
+      "the appointment (المعاد)",
+      "Ich habe morgen einen Termin beim Arzt."
+    ],
+    [
+      "die Stunde",
+      "the hour (الساعة — ٦٠ دقيقة)",
+      "Der Deutschkurs dauert zwei Stunden."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Seit wann?",
+      "body": "Frau Schmidt: Seit wann lernst du Deutsch, Tim?\nTim: Seit einem Jahr. Der Kurs ist jeden Tag.\nFrau Schmidt: Und du, Anna?\nAnna: Ich lerne seit sechs Monaten Deutsch."
+    },
+    {
+      "title": "Ein Termin am Mittag",
+      "body": "Anna: Am Mittag habe ich einen Termin beim Arzt.\nTim: Um wie viel Uhr?\nAnna: Um halb eins. Ich bin immer pünktlich.\nTim: Gut, dann bis morgen!"
+    },
+    {
+      "title": "Viertel nach eins",
+      "body": "Lukas: Wie viel Uhr ist es?\nSarah: Es ist Viertel nach eins.\nLukas: Und der Bus?\nSarah: Der Bus kommt um halb zwei. Wir sind pünktlich."
+    },
+    {
+      "title": "Vor einer Woche",
+      "body": "Tim: Vor einer Woche war ich in Berlin.\nAnna: Und vor einem Monat?\nTim: Vor einem Monat war ich bei Oma.\nAnna: Schön!"
+    },
+    {
+      "title": "Die Pause",
+      "body": "Frau Schmidt: Der Unterricht beginnt um neun Uhr.\nTim: Und die Pause?\nFrau Schmidt: Die Pause ist um Viertel nach zwölf.\nTim: Und am Abend?\nFrau Schmidt: Am Abend lernst du zu Hause."
+    }
+  ],
+  "reading": {
+    "title": "Mein Tag mit Terminen",
+    "text": "Mein Tag beginnt um neun Uhr. Die Pause im Kurs ist um Viertel nach zwölf. Am Mittag habe ich einen Termin beim Arzt, um halb eins. Der Termin dauert eine Stunde. Am Abend lerne ich Deutsch. Ich lerne seit einem Jahr Deutsch. Ich bin immer pünktlich."
+  },
+  "culture": {
+    "title": "Being on Time in Germany",
+    "body": "A Termin is serious in Germany: come five minutes early, never late. And careful with the clock: 'halb zwei' is 1:30 — half TO two, not half past one!"
+  },
+  "grammar": {
+    "title": "seit, vor, um, am, im — and halb/Viertel",
+    "body": "1. seit + dative = since / for (up to now): Ich lerne seit einem Jahr Deutsch. Seit wann? — Seit 2020. Seit einem Monat, seit einer Woche, seit einem Tag.\n2. vor + dative = ago: vor einer Stunde (an hour ago), vor einem Jahr, vor zwei Tagen.\n3. um + clock time: Der Kurs beginnt um neun Uhr. am + day or date: am Montag, am 5. Mai. im + month or season: im Mai, im Sommer.\n4. halb and Viertel: halb zwei = 1:30 (half TO two!). Viertel nach eins = 1:15. Viertel vor zwei = 1:45.",
+    "quizzes": [
+      {
+        "question": "Ich wohne ___ einem Jahr in Berlin.",
+        "questionAr": "كمّل الفراغ: Ich wohne ___ einem Jahr in Berlin.",
+        "options": [
+          "seit",
+          "vor",
+          "um"
+        ],
+        "optionsAr": [
+          "seit (بقالي)",
+          "vor (من — زمن فات وخلص)",
+          "um (في الساعة)"
+        ],
+        "answer": "seit"
+      },
+      {
+        "question": "Es ist halb drei. Das heißt: Es ist ___.",
+        "questionAr": "كمّل الفراغ: Es ist halb drei = Es ist ___.",
+        "options": [
+          "zwei Uhr dreißig",
+          "drei Uhr dreißig",
+          "zwei Uhr"
+        ],
+        "optionsAr": [
+          "اتنين ونص",
+          "تلاتة ونص",
+          "اتنين بالظبط"
+        ],
+        "answer": "zwei Uhr dreißig"
+      },
+      {
+        "question": "Wir treffen uns ___ Montag.",
+        "questionAr": "كمّل الفراغ: Wir treffen uns ___ Montag.",
+        "options": [
+          "am",
+          "im",
+          "um"
+        ],
+        "optionsAr": [
+          "am (يوم)",
+          "im (شهر)",
+          "um (ساعة)"
+        ],
+        "answer": "am"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "I have been learning German for a year.",
+      "questionAr": "بقالي سنة بتعلم ألماني.",
+      "answer": "Ich lerne seit einem Jahr Deutsch."
+    },
+    {
+      "question": "The appointment is at half past nine.",
+      "questionAr": "المعاد الساعة تسعة ونص.",
+      "answer": "Der Termin ist um halb zehn."
+    }
+  ],
+  "listening": {
+    "title": "Listening: The Appointment",
+    "steps": [
+      "Listen: when is the appointment?",
+      "Listen: since when does he learn German?"
+    ],
+    "script": "Guten Morgen! Mein Termin ist heute um Viertel vor zehn. Ich lerne seit einem Monat Deutsch. Der Kurs beginnt um neun Uhr.",
+    "quiz": {
+      "question": "When is the appointment?",
+      "questionAr": "المعاد إمتى؟",
+      "options": [
+        "At a quarter to ten",
+        "At nine o'clock",
+        "At half past ten"
+      ],
+      "optionsAr": [
+        "تسعة إلا ربع",
+        "تسعة بالظبط",
+        "تسعة ونص"
+      ],
+      "answer": "At a quarter to ten"
+    }
+  },
+  "writing": "Write 4-5 sentences about your day with times: Wann beginnt dein Kurs? Seit wann lernst du Deutsch? Was machst du am Abend? Use seit, um, am, im, halb and Viertel.",
+  "model": "Ich lerne seit einem Jahr Deutsch. Der Kurs beginnt um neun Uhr. Die Pause ist um halb elf. Am Abend lerne ich Deutsch zu Hause.",
+  "checkpoint": "Can you say since when, how long ago, and tell the time with halb and Viertel?",
+  "vocabQuiz": [
+    {
+      "word": "der Termin",
+      "options": [
+        "the appointment",
+        "the hour",
+        "the quarter"
+      ],
+      "optionsAr": [
+        "المعاد",
+        "الساعة",
+        "الربع"
+      ],
+      "answer": "the appointment"
+    },
+    {
+      "word": "seit",
+      "options": [
+        "since / for",
+        "ago",
+        "at (time)"
+      ],
+      "optionsAr": [
+        "من / بقاله",
+        "من زمن فات",
+        "في الساعة"
+      ],
+      "answer": "since / for"
+    }
+  ],
+  "comprehension": {
+    "question": "When is the break in the course in the reading text?",
+    "questionAr": "البريك في الكورس إمتى في نص القراءة؟",
+    "options": [
+      "At a quarter past twelve",
+      "At nine o'clock",
+      "In the evening"
+    ],
+    "optionsAr": [
+      "اتناشر وربع",
+      "تسعة بالظبط",
+      "بالليل"
+    ],
+    "answer": "At a quarter past twelve"
+  },
+  "trueFalse": [
+    {
+      "statement": "The appointment at the doctor's is at half past twelve.",
+      "statementAr": "المعاد عند الدكتور الساعة اتناشر ونص.",
+      "answer": true
+    },
+    {
+      "statement": "He has been learning German for six months.",
+      "statementAr": "بقاله ست شهور بيتعلم ألماني.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Time Review",
+    "instructions": "Choose the correct answer. Clock times from day 4 and prepositions from day 43 are here too.",
+    "quiz": [
+      {
+        "question": "Recycle: Der Kurs beginnt ___ neun Uhr.",
+        "questionAr": "مراجعة — كمّل الفراغ: Der Kurs beginnt ___ neun Uhr.",
+        "options": [
+          "um",
+          "am",
+          "im"
+        ],
+        "optionsAr": [
+          "um (ساعة)",
+          "am (يوم)",
+          "im (شهر)"
+        ],
+        "answer": "um"
+      },
+      {
+        "question": "___ einer Stunde war ich zu Hause.",
+        "questionAr": "كمّل الفراغ: ___ einer Stunde war ich zu Hause.",
+        "options": [
+          "Vor",
+          "Seit",
+          "Um"
+        ],
+        "optionsAr": [
+          "Vor (من ساعة — فاتت)",
+          "Seit (من ساعة — لحد دلوقتي)",
+          "Um (في الساعة)"
+        ],
+        "answer": "Vor"
+      },
+      {
+        "question": "Es ist Viertel nach zwei. Das heißt: Es ist ___.",
+        "questionAr": "كمّل الفراغ: Es ist Viertel nach zwei = Es ist ___.",
+        "options": [
+          "zwei Uhr fünfzehn",
+          "zwei Uhr dreißig",
+          "ein Uhr fünfzehn"
+        ],
+        "optionsAr": [
+          "اتنين وربع",
+          "اتنين ونص",
+          "واحدة وربع"
+        ],
+        "answer": "zwei Uhr fünfzehn"
+      }
+    ]
+  },
+  "id": 51
+}
