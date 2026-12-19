@@ -1,0 +1,269 @@
+{
+  "level": "A1.4",
+  "title": "Tag 80: Rückblick 3: Erzählen in der Vergangenheit",
+  "subtitle": "Spiral Review 3: Telling Stories in the Past — Perfekt and Präteritum",
+  "description": "Spiral review of the past: Perfekt and Präteritum together in one story — an adventure at the lake, from der Anfang to das Ende, with a sudden surprise.",
+  "focus": "spiral review: Perfekt (haben/sein) and Präteritum (war, hatte) in narration; story words: Anfang, Ende, plötzlich",
+  "objectives": [
+    "Tell a story in the past: Perfekt and Präteritum mixed",
+    "Build a story: der Anfang, dann, plötzlich, das Ende",
+    "Use erzählen and das Abenteuer",
+    "Use war and hatte for the background of a story",
+    "Choose haben or sein in the Perfekt"
+  ],
+  "vocabulary": [
+    [
+      "erzählen",
+      "to tell, to narrate (يحكي)",
+      "Oma erzählt eine Geschichte."
+    ],
+    [
+      "plötzlich",
+      "suddenly (فجأة)",
+      "Plötzlich war der Hund da."
+    ],
+    [
+      "das Abenteuer",
+      "the adventure (المغامرة)",
+      "Die Fahrt zum See war ein Abenteuer."
+    ],
+    [
+      "der Anfang",
+      "the beginning (البداية)",
+      "Am Anfang war alles gut."
+    ],
+    [
+      "das Ende",
+      "the end (النهاية)",
+      "Das Ende der Geschichte ist schön."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Oma erzählt",
+      "body": "Tim: Oma, erzählst du uns eine Geschichte?\nOma: Gern! Gestern war ich am See. Plötzlich habe ich einen Schatz gesehen!\nTim: Einen Schatz? Wirklich?"
+    },
+    {
+      "title": "Mit dem Boot",
+      "body": "Lukas: Wir sind mit dem Boot über den See gefahren.\nAnna: Und dann war der Wind stark.\nLukas: Ja, aber wir sind gut nach Hause gekommen."
+    },
+    {
+      "title": "Die Höhle",
+      "body": "Sarah: Hinter dem Berg war eine Höhle.\nTim: Wart ihr in der Höhle?\nSarah: Ja! Sie war dunkel und kalt."
+    },
+    {
+      "title": "Der Schatz",
+      "body": "Oma: In der Höhle habe ich eine alte Kiste gefunden.\nAnna: Und der Schatz?\nOma: In der Kiste waren alte Bücher. Das war mein Schatz!"
+    },
+    {
+      "title": "Das Ende der Geschichte",
+      "body": "Tim: Und das Ende, Oma?\nOma: Am Ende waren alle zu Hause und glücklich.\nTim: Eine schöne Geschichte!"
+    }
+  ],
+  "reading": {
+    "title": "Ein Abenteuer am See",
+    "text": "Am Anfang war der Morgen sonnig. Oma und Tim sind mit dem Boot über den See gefahren. Hinter einem Berg haben sie eine Höhle gesehen. Sie sind in die Höhle gegangen. Plötzlich hat Tim eine alte Kiste gefunden. In der Kiste war ein Schatz: alte Bücher und ein Brief. Oma hatte eine Lampe, und sie haben alles gut gesehen. Am Abend sind sie nach Hause gefahren. Das Ende des Tages war schön: Sie hatten ein echtes Abenteuer am See."
+  },
+  "culture": {
+    "title": "Es war einmal…: German Fairy Tales",
+    "body": "German fairy tales begin with the words 'Es war einmal…' (Once upon a time…) and often finish with '…und wenn sie nicht gestorben sind, dann leben sie noch heute.' The brothers Grimm wrote down many of these Märchen. A story with Anfang, Mitte and Ende — that is the German story shape."
+  },
+  "grammar": {
+    "title": "Rückblick: Perfekt & Präteritum — eine Geschichte erzählen",
+    "body": "Spiral review 3 — telling stories in the past:\n1. Perfekt for the actions: haben/sein + Partizip. Movement and change take sein: Wir sind über den See gefahren. Sie sind in die Höhle gegangen. Most verbs take haben: Ich habe eine Kiste gefunden. Oma hat eine Geschichte erzählt.\n2. Präteritum for the background: war (was) and hatte (had): Der Morgen war sonnig. Sie hatte eine Lampe. In stories, sein and haben almost always stand in the Präteritum.\n3. The story shape: Am Anfang … (the beginning). Dann … (then). Plötzlich … (suddenly — the surprise!). Am Ende … / Das Ende ist … (the finish).\n4. plötzlich stands first and the verb stays second: Plötzlich war der Hund da. Plötzlich hat Tim eine Kiste gefunden.\n5. erzählen: Oma erzählt eine Geschichte. Die Geschichte hat einen Anfang und ein Ende.",
+    "quizzes": [
+      {
+        "question": "Wir ___ über den See gefahren.",
+        "questionAr": "إحنا ___ عدينا البحيرة بالقارب. (Perfekt مع sein)",
+        "options": [
+          "sind",
+          "haben",
+          "hat"
+        ],
+        "optionsAr": [
+          "sind (عدينا)",
+          "haben (لأفعال تانية)",
+          "hat (للمفرد)"
+        ],
+        "answer": "sind"
+      },
+      {
+        "question": "Der Morgen ___ sonnig.",
+        "questionAr": "الصبح ___ مشمس. (war)",
+        "options": [
+          "war",
+          "hatte",
+          "ist"
+        ],
+        "optionsAr": [
+          "war (كان)",
+          "hatte (كان عنده)",
+          "ist (يكون — حاضر)"
+        ],
+        "answer": "war"
+      },
+      {
+        "question": "___ hat Tim eine Kiste gefunden.",
+        "questionAr": "___ تيم لقى صندوق. (فجأة — في أول الجملة)",
+        "options": [
+          "Plötzlich",
+          "Ende",
+          "Anfang"
+        ],
+        "optionsAr": [
+          "Plötzlich (فجأة)",
+          "Ende (نهاية)",
+          "Anfang (بداية)"
+        ],
+        "answer": "Plötzlich"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "Suddenly the dog was there.",
+      "questionAr": "فجأة الكلب كان موجود.",
+      "answer": "Plötzlich war der Hund da."
+    },
+    {
+      "question": "Grandma tells a story.",
+      "questionAr": "تيتة بتحكي حكاية.",
+      "answer": "Oma erzählt eine Geschichte."
+    }
+  ],
+  "listening": {
+    "title": "Listening: Oma's Story",
+    "steps": [
+      "Listen: where were Oma and Tim?",
+      "Listen: what did they find?"
+    ],
+    "script": "Hört gut zu! Gestern waren Oma und Tim an einem See. Am Anfang war alles sonnig und still. Sie sind mit einem Boot gefahren. Plötzlich hat Tim hinter einem Berg eine Höhle gesehen. In der Höhle war eine alte Kiste mit einem Schatz. Am Ende sind sie glücklich nach Hause gefahren.",
+    "quiz": {
+      "question": "What did they find in the cave?",
+      "questionAr": "لقوا إيه في الكهف؟",
+      "options": [
+        "An old box with a treasure",
+        "A dog",
+        "A boat"
+      ],
+      "optionsAr": [
+        "صندوق قديم فيه كنز",
+        "كلب",
+        "قارب"
+      ],
+      "answer": "An old box with a treasure"
+    }
+  },
+  "writing": "Write a short story in the past (5-6 sentences): Am Anfang ... Dann ... Plötzlich ... Am Ende ... Use the Perfekt for the actions and war/hatte for the background. Begin: Am Anfang war ...",
+  "model": "Am Anfang war der Tag sonnig. Tim ist mit dem Boot über den See gefahren. Dann hat er eine Höhle gesehen. Plötzlich hat er eine Kiste gefunden. In der Kiste war ein Schatz. Am Ende war er glücklich zu Hause.",
+  "checkpoint": "Spiral review 3: Can you tell a whole story in the past — Perfekt for the actions, war/hatte for the background, from Anfang to Ende?",
+  "vocabQuiz": [
+    {
+      "word": "plötzlich",
+      "options": [
+        "suddenly",
+        "together",
+        "ready"
+      ],
+      "optionsAr": [
+        "فجأة",
+        "مع بعض",
+        "جاهز"
+      ],
+      "answer": "suddenly"
+    },
+    {
+      "word": "das Abenteuer",
+      "options": [
+        "the adventure",
+        "the mistake",
+        "the solution"
+      ],
+      "optionsAr": [
+        "المغامرة",
+        "الغلطة",
+        "الحل"
+      ],
+      "answer": "the adventure"
+    }
+  ],
+  "comprehension": {
+    "question": "What was in the box?",
+    "questionAr": "كان إيه في الصندوق؟",
+    "options": [
+      "Old books and a letter",
+      "Gold and money",
+      "A lamp and a map"
+    ],
+    "optionsAr": [
+      "كتب قديمة وجواب",
+      "دهب وفلوس",
+      "لمبة وخريطة"
+    ],
+    "answer": "Old books and a letter"
+  },
+  "trueFalse": [
+    {
+      "statement": "They went into the cave.",
+      "statementAr": "هما دخلوا الكهف.",
+      "answer": true
+    },
+    {
+      "statement": "The treasure was gold and money.",
+      "statementAr": "الكنز كان دهب وفلوس.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Review: Days 78-79",
+    "instructions": "Choose the correct answer. Modals and dative pronouns are back.",
+    "quiz": [
+      {
+        "question": "Recycle: Ich helfe ___ gern.",
+        "questionAr": "مراجعة — كمّل الفراغ: Ich helfe ___ gern. (ليكو)",
+        "options": [
+          "euch",
+          "ihr",
+          "ihnen"
+        ],
+        "optionsAr": [
+          "euch (ليكو)",
+          "ihr (هي / إنتو)",
+          "ihnen (ليهم)"
+        ],
+        "answer": "euch"
+      },
+      {
+        "question": "Recycle: Wir ___ morgen zusammen nach Köln fahren.",
+        "questionAr": "مراجعة — كمّل الفراغ: Wir ___ morgen zusammen nach Köln fahren. (عايزين)",
+        "options": [
+          "wollen",
+          "will",
+          "wollt"
+        ],
+        "optionsAr": [
+          "wollen (عايزين)",
+          "will (عايز — للمفرد)",
+          "wollt (عايزين — لـ ihr)"
+        ],
+        "answer": "wollen"
+      },
+      {
+        "question": "Recycle: Er ___ nach Hause gefahren.",
+        "questionAr": "مراجعة — كمّل الفراغ: Er ___ nach Hause gefahren. (راح)",
+        "options": [
+          "ist",
+          "hat",
+          "sind"
+        ],
+        "optionsAr": [
+          "ist (راح)",
+          "hat (لأفعال تانية)",
+          "sind (للجمع)"
+        ],
+        "answer": "ist"
+      }
+    ]
+  },
+  "id": 80
+}

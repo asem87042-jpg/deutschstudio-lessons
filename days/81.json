@@ -1,0 +1,269 @@
+{
+  "level": "A1.4",
+  "title": "Tag 81: Probeprüfung: Lesen & Hören",
+  "subtitle": "Mock Exam 1: Reading and Listening — Working with the Clock",
+  "description": "Your first timed mock exam: Lesen and Hören in real Goethe format. The strategies for the clock: questions first, key words, work schnell but genau — and stay ruhig.",
+  "focus": "timed mock exam: Lesen (signs, notices, short texts) and Hören (announcements, phone messages); exam strategies",
+  "objectives": [
+    "Do Lesen in exam format: signs, a notice and a short text",
+    "Do Hören in exam format: an announcement and a phone message",
+    "Work with the clock: die Zeit is short, so plan it",
+    "Use the strategies: questions first, look for key words",
+    "Finish in good time and stay ruhig: Ich bin fertig!"
+  ],
+  "vocabulary": [
+    [
+      "die Zeit",
+      "the time (الوقت)",
+      "Die Zeit ist kurz. Bleib ruhig!"
+    ],
+    [
+      "schnell",
+      "fast (سريع)",
+      "Lies schnell, aber genau!"
+    ],
+    [
+      "langsam",
+      "slowly (على مهل)",
+      "Sprich bitte langsam!"
+    ],
+    [
+      "fertig",
+      "finished, ready (خالص)",
+      "Ich bin fertig mit dem Test."
+    ],
+    [
+      "ruhig",
+      "calm (هادي)",
+      "Bleib ruhig in der Prüfung!"
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Im Prüfungsraum",
+      "body": "Frau Schmidt: Willkommen zur Probeprüfung! Zuerst kommt Lesen. Ihr habt Zeit bis zehn Uhr.\nTim: Mein Platz ist in der Ecke. Der Raum ist groß, und ich bin ein bisschen nervös.\nFrau Schmidt: Bleib ruhig, Tim. Lies zuerst die Fragen."
+    },
+    {
+      "title": "Die Pause",
+      "body": "Anna: In der Pause trinke ich Wasser.\nSarah: Ich auch. Dann kommt Hören.\nAnna: Ich höre die Ansagen gern. Sie sind klar."
+    },
+    {
+      "title": "Der Lautsprecher",
+      "body": "Tim: Der Lautsprecher ist laut. Ich höre alles gut.\nLukas: Gut. Die Durchsage kommt gleich.\nTim: Ich schreibe die Nummern sofort auf."
+    },
+    {
+      "title": "Ein Blatt mit Regeln",
+      "body": "Sarah: Auf meinem Blatt stehen meine Regeln: Zuerst die Fragen lesen!\nAnna: Und die wichtigen Wörter im Text suchen.\nSarah: Ja. So arbeite ich schnell und genau."
+    },
+    {
+      "title": "Fertig!",
+      "body": "Lukas: Ich bin fertig! Und du, Tim?\nTim: Ich auch. Das Lesen war gut.\nLukas: Jetzt warten wir ruhig auf das Hören."
+    }
+  ],
+  "reading": {
+    "title": "Die Probeprüfung am Morgen",
+    "text": "Heute ist die Probeprüfung. Der Raum ist groß und hell. Tims Platz ist in der Ecke am Fenster. Frau Schmidt sagt: ‚Zuerst kommt Lesen. Ihr habt Zeit bis zehn Uhr. Bleibt ruhig und lest zuerst die Fragen!' Tim liest schnell, aber genau. Er sucht die wichtigen Wörter im Text. Um zehn Uhr ist er fertig. Dann kommt die Pause. In der Pause trinkt er Wasser. Nach der Pause kommt Hören: Eine Durchsage über den Lautsprecher und eine Nachricht auf dem Handy. Sarah schreibt die Nummern sofort auf ihr Blatt. Am Ende sind alle fertig und ruhig."
+  },
+  "culture": {
+    "title": "Exam Day: How a Goethe Exam Runs",
+    "body": "At a Goethe exam you come early, you show your passport, and your phone stays off and away. Lesen and Hören come first, then a break, then Schreiben and Sprechen. The examiners are friendly — the day is long, but every part is short. Knowing the plan is half the calm."
+  },
+  "grammar": {
+    "title": "Prüfungsstrategien: Lesen & Hören mit der Uhr",
+    "body": "Mock exam 1 — Lesen and Hören, with strategies:\n1. The clock: Lesen begins at nine. At half past nine, Hören begins. Work with the clock: die Zeit is your plan.\n2. Lesen strategy: first read the questions, then look for the key words in the text (names, numbers, geöffnet/geschlossen). You do not translate every word. Signs and notices are short — the answer is one key word.\n3. Hören strategy: read the questions before the text starts. Listen for numbers, times and place names. You hear every text two times: write the answer the first time, check it the second time.\n4. schnell, aber genau: fast, but exact. A fast wrong answer gives no point; a calm right answer gives one.\n5. fertig und ruhig: When you are fertig, use the rest of the time: read your answers again. Bleib ruhig — panic reads nothing.",
+    "quizzes": [
+      {
+        "question": "Was machst du zuerst im Lesen?",
+        "questionAr": "إيه أول حاجة تعملها في جزء القراءة؟",
+        "options": [
+          "Ich lese die Fragen.",
+          "Ich übersetze jedes Wort.",
+          "Ich warte auf die Pause."
+        ],
+        "optionsAr": [
+          "Ich lese die Fragen. (بقرا الأسئلة)",
+          "Ich übersetze jedes Wort. (بترجم كل كلمة)",
+          "Ich warte auf die Pause. (بستنى البريك)"
+        ],
+        "answer": "Ich lese die Fragen."
+      },
+      {
+        "question": "Im Hören hörst du den Text ___.",
+        "questionAr": "في جزء السمع بتسمع النص ___.",
+        "options": [
+          "zwei Mal",
+          "ein Mal",
+          "zehn Mal"
+        ],
+        "optionsAr": [
+          "zwei Mal (مرتين)",
+          "ein Mal (مرة)",
+          "zehn Mal (عشر مرات)"
+        ],
+        "answer": "zwei Mal"
+      },
+      {
+        "question": "Du bist fertig und hast noch Zeit. Was ist gut?",
+        "questionAr": "خلصت ولسه معاك وقت. إيه الصح؟",
+        "options": [
+          "Ich lese meine Antworten noch einmal.",
+          "Ich gehe sofort nach Hause.",
+          "Ich mache die Augen zu."
+        ],
+        "optionsAr": [
+          "Ich lese meine Antworten noch einmal. (بقرا إجاباتي تاني)",
+          "Ich gehe sofort nach Hause. (بروح البيت على طول)",
+          "Ich mache die Augen zu. (بغمض عيني)"
+        ],
+        "answer": "Ich lese meine Antworten noch einmal."
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "Stay calm!",
+      "questionAr": "خليك هادي!",
+      "answer": "Bleib ruhig!"
+    },
+    {
+      "question": "I am finished.",
+      "questionAr": "أنا خلصت.",
+      "answer": "Ich bin fertig."
+    }
+  ],
+  "listening": {
+    "title": "Listening: Mock Exam — Announcement and Message",
+    "steps": [
+      "Listen to the announcement: when does the mock exam begin?",
+      "Listen to the message: what does Anna ask Tim to bring?"
+    ],
+    "script": "Achtung, eine Durchsage: Die Probeprüfung beginnt heute um neun Uhr in Raum vier. Bringen Sie bitte einen Bleistift mit. Handys sind verboten. Und jetzt eine Nachricht für Tim: Hallo Tim, hier ist Anna. Ich bin im Raum vier. Kannst du mir bitte dein Blatt mit den Regeln bringen? Danke und bis gleich!",
+    "quiz": {
+      "question": "When does the mock exam begin?",
+      "questionAr": "الامتحان التجريبي بيبدأ الساعة كام؟",
+      "options": [
+        "At nine o'clock",
+        "At ten o'clock",
+        "At four o'clock"
+      ],
+      "optionsAr": [
+        "الساعة تسعة",
+        "الساعة عشرة",
+        "الساعة أربعة"
+      ],
+      "answer": "At nine o'clock"
+    }
+  },
+  "writing": "Write your plan for the exam morning (4-5 sentences): When do you come? What do you bring? What is your strategy for Lesen and Hören? Begin: Die Probeprüfung ist am ... Ich komme um ...",
+  "model": "Die Probeprüfung ist am Freitag. Ich komme um halb neun und bringe einen Bleistift mit. Im Lesen lese ich zuerst die Fragen. Im Hören schreibe ich die Nummern sofort auf. Ich bleibe ruhig und bin pünktlich fertig.",
+  "checkpoint": "Mock exam 1: Can you do Lesen and Hören in exam format — questions first, key words, numbers — and finish ruhig and fertig?",
+  "vocabQuiz": [
+    {
+      "word": "die Zeit",
+      "options": [
+        "the time",
+        "the solution",
+        "the end"
+      ],
+      "optionsAr": [
+        "الوقت",
+        "الحل",
+        "النهاية"
+      ],
+      "answer": "the time"
+    },
+    {
+      "word": "ruhig",
+      "options": [
+        "calm",
+        "fast",
+        "alone"
+      ],
+      "optionsAr": [
+        "هادي",
+        "سريع",
+        "لوحده"
+      ],
+      "answer": "calm"
+    }
+  ],
+  "comprehension": {
+    "question": "Where is Tim's place in the room?",
+    "questionAr": "مكان تيم في الأوضة فين؟",
+    "options": [
+      "In the corner by the window",
+      "Next to the door",
+      "In the first row"
+    ],
+    "optionsAr": [
+      "في الركن جنب الشباك",
+      "جنب الباب",
+      "في الصف الأول"
+    ],
+    "answer": "In the corner by the window"
+  },
+  "trueFalse": [
+    {
+      "statement": "Tim reads fast but exactly.",
+      "statementAr": "تيم بيقرا بسرعة بس بدقة.",
+      "answer": true
+    },
+    {
+      "statement": "After the break comes Schreiben.",
+      "statementAr": "بعد البريك بييجي جزء الكتابة.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Review: Days 73-80",
+    "instructions": "Choose the correct answer. Signs, announcements and story words are back.",
+    "quiz": [
+      {
+        "question": "Recycle: Es ist Sonntag. Das Geschäft ist ___.",
+        "questionAr": "مراجعة — كمّل الفراغ: Das Geschäft ist ___. (مقفول)",
+        "options": [
+          "geschlossen",
+          "geöffnet",
+          "ruhig"
+        ],
+        "optionsAr": [
+          "geschlossen (مقفول)",
+          "geöffnet (مفتوح)",
+          "ruhig (هادي)"
+        ],
+        "answer": "geschlossen"
+      },
+      {
+        "question": "Recycle: Der Zug hat zehn Minuten ___.",
+        "questionAr": "مراجعة — كمّل الفراغ: Der Zug hat zehn Minuten ___. (تأخير)",
+        "options": [
+          "Verspätung",
+          "Abfahrt",
+          "Ankunft"
+        ],
+        "optionsAr": [
+          "Verspätung (تأخير)",
+          "Abfahrt (قيام)",
+          "Ankunft (وصول)"
+        ],
+        "answer": "Verspätung"
+      },
+      {
+        "question": "Recycle: ___, dann sind wir nach Hause gefahren.",
+        "questionAr": "مراجعة — كمّل الفراغ: ___, dann sind wir nach Hause gefahren. (في الآخر)",
+        "options": [
+          "Am Ende",
+          "Am Anfang",
+          "Plötzlich"
+        ],
+        "optionsAr": [
+          "Am Ende (في الآخر)",
+          "Am Anfang (في الأول)",
+          "Plötzlich (فجأة)"
+        ],
+        "answer": "Am Ende"
+      }
+    ]
+  },
+  "id": 81
+}

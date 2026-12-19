@@ -1,0 +1,269 @@
+{
+  "level": "A1.4",
+  "title": "Tag 83: Mein Leben in Deutschland",
+  "subtitle": "My Life in Germany — Your Personal Presentation (Sprechen)",
+  "description": "Everything together in one personal project: you present yourself and your life in Germany — your Heimat, your Kultur, your Erfahrung — and you may be stolz.",
+  "focus": "personal presentation (Sprechen Teil 1 extended): my life, my home country, my culture, my experience with German",
+  "objectives": [
+    "Present yourself and your life in 8-10 sentences",
+    "Talk about your Heimat and your Kultur",
+    "Tell your Erfahrung with the German language",
+    "Say what makes you stolz: Ich bin stolz auf …",
+    "Answer questions about your presentation"
+  ],
+  "vocabulary": [
+    [
+      "das Leben",
+      "life (الحياة)",
+      "Mein Leben in Deutschland ist gut."
+    ],
+    [
+      "die Heimat",
+      "the homeland (الوطن)",
+      "Ägypten ist meine Heimat."
+    ],
+    [
+      "die Kultur",
+      "the culture (الثقافة)",
+      "Ich liebe die deutsche Kultur."
+    ],
+    [
+      "stolz",
+      "proud (فخور)",
+      "Ich bin stolz auf mein Deutsch."
+    ],
+    [
+      "die Erfahrung",
+      "experience (الخبرة)",
+      "Die Erfahrung in Berlin ist wichtig für mich."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Die Präsentation beginnt",
+      "body": "Frau Schmidt: Heute präsentiert ihr euer Leben. Tim, du beginnst!\nTim: Gern. Meine Präsentation heißt: Mein Leben in Deutschland.\nFrau Schmidt: Wir hören gern zu."
+    },
+    {
+      "title": "Eine schöne Erinnerung",
+      "body": "Anna: Tim, was ist deine schönste Erinnerung?\nTim: Meine Reise nach Köln mit der Klasse!\nAnna: Ja, das war ein tolles Erlebnis."
+    },
+    {
+      "title": "Mut und Hoffnung",
+      "body": "Sarah: Ich habe ein bisschen Angst vor meiner Präsentation.\nLukas: Du brauchst Mut, Sarah! Und wir haben Hoffnung: Alles wird gut.\nSarah: Danke! Jetzt bin ich ruhig."
+    },
+    {
+      "title": "Freundschaft in der Klasse",
+      "body": "Tim: Die Freundschaft in unserer Klasse ist toll.\nAnna: Ja! Wir lernen zusammen und helfen uns immer.\nTim: Das ist meine schönste Erfahrung hier."
+    },
+    {
+      "title": "Von Herzen",
+      "body": "Frau Schmidt: Sprich von Herzen, dann ist die Präsentation gut.\nSarah: Danke, Frau Schmidt! Ich bin stolz auf unsere Klasse.\nFrau Schmidt: Und wir sind stolz auf euch."
+    }
+  ],
+  "reading": {
+    "title": "Annas Geschichte",
+    "text": "Anna erzählt von ihrem Leben. Ihre Heimat ist Hamburg, aber jetzt wohnt sie in Berlin. Ihr Leben in Berlin ist interessant: Sie geht in die Schule, lernt Deutsch und hat viele Freunde. Die deutsche Kultur findet sie spannend: die Musik, das Essen und die Feste. Ihre schönste Erinnerung ist die Reise nach Köln mit der Klasse. Am Anfang hatte sie ein bisschen Angst, aber ihre Freundschaft mit Sarah gab ihr Mut. Heute hat sie Hoffnung und ist stolz: Sie spricht Deutsch von Herzen. Ihre Erfahrung ist: Deutsch lernen ist ein Abenteuer — und es macht Spaß!"
+  },
+  "culture": {
+    "title": "Telling Your Story: The Short Introduction",
+    "body": "In Germany you introduce yourself often: at the office, in a course, at a new job. A clear story of one minute — name, home, languages, work, one personal thing — opens many doors. It is also Sprechen Teil 1 in the exam. Your story is your business card."
+  },
+  "grammar": {
+    "title": "Die Präsentation: Mein Leben in Deutschland",
+    "body": "Your presentation — the plan (Sprechen Teil 1, long form):\n1. Anfang: Guten Tag! Ich heiße … Ich komme aus … Meine Heimat ist … Ich wohne jetzt in …\n2. Familie und Sprachen: Ich habe einen Bruder / eine Schwester. Ich spreche Arabisch, Englisch und Deutsch.\n3. Mein Leben hier: Ich lerne Deutsch in einem Kurs. Ich arbeite / Ich gehe in die Schule. Meine Hobbys sind …\n4. Meine Erfahrung: Am Anfang war Deutsch schwer. Jetzt ist es leichter. Meine schönste Erinnerung ist …\n5. stolz auf + Akkusativ: Ich bin stolz auf mein Deutsch. Ich bin stolz auf meine Familie.\n6. Questions at the finish: Hast du Fragen? — Answer in whole sentences, short and clear. Spell your name when they ask (day 29): Buchstabieren: A-B-C …",
+    "quizzes": [
+      {
+        "question": "Ich bin stolz ___ mein Deutsch.",
+        "questionAr": "أنا فخور ___ ألمانيتي. (بـ)",
+        "options": [
+          "auf",
+          "von",
+          "mit"
+        ],
+        "optionsAr": [
+          "auf (بـ)",
+          "von (من)",
+          "mit (مع)"
+        ],
+        "answer": "auf"
+      },
+      {
+        "question": "Was sagst du am Anfang deiner Präsentation?",
+        "questionAr": "إيه اللي بتقوله في أول العرض بتاعك؟",
+        "options": [
+          "Guten Tag! Ich heiße …",
+          "Auf Wiedersehen!",
+          "Vielen Dank für das Essen."
+        ],
+        "optionsAr": [
+          "Guten Tag! Ich heiße … (أهلًا! أنا اسمي)",
+          "Auf Wiedersehen! (مع السلامة)",
+          "Vielen Dank für das Essen. (شكرًا على الأكل)"
+        ],
+        "answer": "Guten Tag! Ich heiße …"
+      },
+      {
+        "question": "‚Ägypten ist meine ___.'",
+        "questionAr": "'مصر هي ___.' (وطني)",
+        "options": [
+          "Heimat",
+          "Kultur",
+          "Erfahrung"
+        ],
+        "optionsAr": [
+          "Heimat (وطن)",
+          "Kultur (ثقافة)",
+          "Erfahrung (خبرة)"
+        ],
+        "answer": "Heimat"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "I am proud of my German.",
+      "questionAr": "أنا فخور بألمانيتي.",
+      "answer": "Ich bin stolz auf mein Deutsch."
+    },
+    {
+      "question": "Egypt is my homeland.",
+      "questionAr": "مصر هي وطني.",
+      "answer": "Ägypten ist meine Heimat."
+    }
+  ],
+  "listening": {
+    "title": "Listening: Lukas Presents Himself",
+    "steps": [
+      "Listen: where is Lukas's homeland?",
+      "Listen: what is he proud of?"
+    ],
+    "script": "Guten Tag! Ich heiße Lukas. Meine Heimat ist München, aber ich wohne jetzt in Berlin. Mein Leben hier ist gut: Ich lerne Deutsch und spiele Fußball. Meine Erfahrung ist: Die Sprache ist am Anfang schwer, aber die Klasse hilft mir. Ich bin stolz auf meine Freunde. Danke fürs Zuhören!",
+    "quiz": {
+      "question": "Where is Lukas's homeland?",
+      "questionAr": "وطن لوكاس فين؟",
+      "options": [
+        "Munich",
+        "Berlin",
+        "Hamburg"
+      ],
+      "optionsAr": [
+        "ميونخ",
+        "برلين",
+        "هامبورج"
+      ],
+      "answer": "Munich"
+    }
+  },
+  "writing": "Write your own presentation (8-10 sentences): your name, your Heimat, your family, your languages, your Erfahrung with German, and one thing you are stolz about. Begin: Guten Tag! Ich heiße ... Meine Heimat ist ...",
+  "model": "Guten Tag! Ich heiße Karim. Ich komme aus Ägypten. Ägypten ist meine Heimat. Jetzt lerne ich Deutsch für meine Zukunft. Meine Erfahrung ist: Am Anfang war die Sprache schwer, aber heute spreche ich gern. Ich bin stolz auf mein Deutsch und auf meine Familie.",
+  "checkpoint": "Presentation day: Can you present your life in Germany — Heimat, Kultur, Erfahrung — and say 'Ich bin stolz auf …'?",
+  "vocabQuiz": [
+    {
+      "word": "die Heimat",
+      "options": [
+        "the homeland",
+        "the culture",
+        "the experience"
+      ],
+      "optionsAr": [
+        "الوطن",
+        "الثقافة",
+        "الخبرة"
+      ],
+      "answer": "the homeland"
+    },
+    {
+      "word": "stolz",
+      "options": [
+        "proud",
+        "calm",
+        "fast"
+      ],
+      "optionsAr": [
+        "فخور",
+        "هادي",
+        "سريع"
+      ],
+      "answer": "proud"
+    }
+  ],
+  "comprehension": {
+    "question": "What is Anna's most beautiful memory?",
+    "questionAr": "إيه أجمل ذكرى عند آنا؟",
+    "options": [
+      "The trip to Cologne with the class",
+      "Her first day in Berlin",
+      "A party with her family"
+    ],
+    "optionsAr": [
+      "سفرية كولونيا مع الفصل",
+      "أول يوم ليها في برلين",
+      "حفلة مع عيلتها"
+    ],
+    "answer": "The trip to Cologne with the class"
+  },
+  "trueFalse": [
+    {
+      "statement": "Anna's homeland is Hamburg.",
+      "statementAr": "وطن آنا هو هامبورج.",
+      "answer": true
+    },
+    {
+      "statement": "Anna finds the German culture boring.",
+      "statementAr": "آنا شايفة الثقافة الألمانية مملة.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Review: Days 29-82",
+    "instructions": "Choose the correct answer. Spelling, countries and joy about the future are back.",
+    "quiz": [
+      {
+        "question": "Recycle: Stellen Sie sich vor! Zuerst sagen Sie Ihren ___.",
+        "questionAr": "مراجعة — عرّف بنفسك! الأول بتقول ___. (اسمك)",
+        "options": [
+          "Namen",
+          "Fehler",
+          "Zettel"
+        ],
+        "optionsAr": [
+          "Namen (اسم)",
+          "Fehler (غلطة)",
+          "Zettel (ورقة)"
+        ],
+        "answer": "Namen"
+      },
+      {
+        "question": "Recycle: Er kommt aus Ägypten. Er spricht ___.",
+        "questionAr": "مراجعة — هو من مصر. بيتكلم ___. (عربي)",
+        "options": [
+          "Arabisch",
+          "Arabien",
+          "Araber"
+        ],
+        "optionsAr": [
+          "Arabisch (عربي)",
+          "Arabien (شبه جزيرة العرب)",
+          "Araber (عربي — شخص)"
+        ],
+        "answer": "Arabisch"
+      },
+      {
+        "question": "Recycle: Ich freue mich ___ die Präsentation.",
+        "questionAr": "مراجعة — كمّل الفراغ: Ich freue mich ___ die Präsentation. (مبسوط بـ)",
+        "options": [
+          "auf",
+          "über",
+          "von"
+        ],
+        "optionsAr": [
+          "auf (بـ — لحاجة جاية)",
+          "über (بـ — لحاجة موجودة)",
+          "von (من)"
+        ],
+        "answer": "auf"
+      }
+    ]
+  },
+  "id": 83
+}

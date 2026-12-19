@@ -1,0 +1,269 @@
+{
+  "level": "A1.4",
+  "title": "Tag 79: Rückblick 2: Akkusativ & Dativ",
+  "subtitle": "Spiral Review 2: Accusative and Dative — The Pronoun Clinic",
+  "description": "Spiral review of the cases: accusative and dative with articles, verbs and pronouns. Today the dative pronouns become complete: uns, euch, ihnen, Ihnen.",
+  "focus": "spiral review: accusative and dative; dative pronouns completed (uns, euch, ihnen, Ihnen); finding and fixing case errors",
+  "objectives": [
+    "Use accusative and dative articles and pronouns safely",
+    "Complete the dative pronouns: mir, dir, ihm, ihr, uns, euch, ihnen, Ihnen",
+    "Find a case error and name the Lösung",
+    "Practise the cases with üben and wiederholen",
+    "Use helfen, danken and geben with the dative"
+  ],
+  "vocabulary": [
+    [
+      "der Fehler",
+      "the mistake (الغلطة)",
+      "Der Fehler ist in diesem Satz."
+    ],
+    [
+      "die Lösung",
+      "the solution (الحل)",
+      "Die Lösung ist: den, nicht dem."
+    ],
+    [
+      "üben",
+      "to practise (يتدرب)",
+      "Wir üben die Fälle jeden Tag."
+    ],
+    [
+      "wiederholen",
+      "to repeat, to revise (يراجع)",
+      "Ich wiederhole die Pronomen."
+    ],
+    [
+      "verstehen",
+      "to understand (يفهم)",
+      "Jetzt verstehe ich den Dativ."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Ein Fehler im Satz",
+      "body": "Tim: Ich schreibe mit meinem Bleistift: ‚Ich sehe dem Mann.' Ist das richtig?\nAnna: Nein, da ist ein Fehler. sehen braucht den Akkusativ: Ich sehe den Mann.\nTim: Danke! Jetzt verstehe ich es."
+    },
+    {
+      "title": "An der Tafel",
+      "body": "Frau Schmidt: Lukas, gibst du mir bitte das Heft?\nLukas: Ja, hier ist es. Ich gebe Ihnen das Heft.\nFrau Schmidt: Danke. Jetzt schreibe ich den Satz mit der Kreide an die Tafel."
+    },
+    {
+      "title": "Uns und euch",
+      "body": "Anna: Hilfst du uns bei den Pronomen?\nTim: Ja, ich helfe euch. Und ihr helft uns morgen.\nAnna: Gut, wir üben zusammen."
+    },
+    {
+      "title": "ihnen oder Ihnen?",
+      "body": "Sarah: Die Schüler sind da. Ich schreibe ihnen einen Brief.\nLukas: Und Frau Schmidt? Dankst du ihr auch?\nSarah: Ja! Ich danke Ihnen, Frau Schmidt, für die Hilfe."
+    },
+    {
+      "title": "Die Regel",
+      "body": "Frau Schmidt: Die Regel ist kurz: sehen, kaufen, haben — Akkusativ. helfen, danken, geben — Dativ.\nTim: Und das Beispiel an der Tafel ist gut.\nFrau Schmidt: Dann wiederholen wir die Regel morgen."
+    }
+  ],
+  "reading": {
+    "title": "Tim und die zwei Fälle",
+    "text": "Tim hat ein Heft für die zwei Fälle: Akkusativ und Dativ. Heute übt die Klasse die Pronomen. Frau Schmidt schreibt mit der Kreide einen Satz an die Tafel: ‚Ich sehe dem Mann.' Tim lacht: ‚Da ist ein Fehler!' Die Lösung ist: Ich sehe den Mann. Dann schreibt Frau Schmidt die Regel an die Tafel: helfen, danken, geben — Dativ! Und ein Beispiel: Ich gebe ihr das Buch. Ich schreibe ihnen einen Brief. Ich danke Ihnen! Tim schreibt alles mit seinem Bleistift in sein Heft. Jetzt versteht er die Fälle gut."
+  },
+  "culture": {
+    "title": "Why Germans Love Their Cases",
+    "body": "German cases show who does what — so the words can move: 'Den Mann sieht die Frau' and 'Die Frau sieht den Mann' mean the same. The case, not the place, tells the role. That is why der, den and dem are small words with a big job."
+  },
+  "grammar": {
+    "title": "Rückblick: Akkusativ & Dativ — Dativpronomen komplett",
+    "body": "Spiral review 2 — the cases and their pronouns:\n1. Accusative (Wen? Was?): den/einen (m), die/eine (f), das/ein (n), die (pl). Verbs: sehen, kaufen, haben, brauchen. Pronouns: mich, dich, ihn, sie, es, uns, euch, sie.\n2. Dative (Wem?): dem/einem (m/n), der/einer (f), den (pl). Verbs: helfen, danken, gefallen; geben takes dative + accusative: Ich gebe ihr das Buch.\n3. Dative pronouns — NOW COMPLETE (day 21 + today): mir, dir, ihm, ihr, uns, euch, ihnen, Ihnen. Note: uns and euch are the same in accusative and dative. ihnen = to them (small i), Ihnen = to you, formal (capital I!).\n4. The clinic — three classic errors: ‚Ich sehe dem Mann' → den Mann (sehen + Akk). ‚Ich helfe dich' → Ich helfe dir (helfen + Dat). ‚Ich gebe es ihn' → Ich gebe es ihm (geben + Dat).\n5. Short rule: Akkusativ für die Sache oder Person direkt am Verb; Dativ für die Person, die etwas bekommt oder der man hilft.",
+    "quizzes": [
+      {
+        "question": "Ich helfe ___ gern.",
+        "questionAr": "أنا بحب أساعد___. (إنتو — Dativ)",
+        "options": [
+          "euch",
+          "ihr",
+          "ihnen"
+        ],
+        "optionsAr": [
+          "euch (ليكو)",
+          "ihr (هي / إنتو)",
+          "ihnen (ليهم)"
+        ],
+        "answer": "euch"
+      },
+      {
+        "question": "Sie gibt ___ Mann das Buch.",
+        "questionAr": "هي بتدي الراجل الكتاب. (dem/den)",
+        "options": [
+          "dem",
+          "den",
+          "der"
+        ],
+        "optionsAr": [
+          "dem (للراجل — Dativ)",
+          "den (الراجل — Akkusativ)",
+          "der (للست — Dativ)"
+        ],
+        "answer": "dem"
+      },
+      {
+        "question": "Wir schreiben ___ einen Brief, Frau Schmidt!",
+        "questionAr": "إحنا بنكتب لحضرتك جواب يا فرو شميت! (Ihnen)",
+        "options": [
+          "Ihnen",
+          "ihnen",
+          "ihr"
+        ],
+        "optionsAr": [
+          "Ihnen (لحضرتك)",
+          "ihnen (ليهم)",
+          "ihr (ليها)"
+        ],
+        "answer": "Ihnen"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "I understand the solution.",
+      "questionAr": "أنا فاهم الحل.",
+      "answer": "Ich verstehe die Lösung."
+    },
+    {
+      "question": "She helps us.",
+      "questionAr": "هي بتساعدنا.",
+      "answer": "Sie hilft uns."
+    }
+  ],
+  "listening": {
+    "title": "Listening: In the Pronoun Clinic",
+    "steps": [
+      "Listen: what do they practise today?",
+      "Listen: which pronoun does the teacher use for the class?"
+    ],
+    "script": "Hallo! Heute üben wir die Fälle: Akkusativ und Dativ. Bringt euer Heft mit! Ich schreibe Sätze an die Tafel, und ihr sucht den Fehler. Ich helfe euch, und ihr helft uns. Am Donnerstag wiederholen wir alles. Bis dann!",
+    "quiz": {
+      "question": "What do they practise today?",
+      "questionAr": "بيتدربوا على إيه النهارده؟",
+      "options": [
+        "The cases: accusative and dative",
+        "The modal verbs",
+        "The past tense"
+      ],
+      "optionsAr": [
+        "الحالات: Akkusativ وDativ",
+        "الأفعال الناقصة",
+        "الماضي"
+      ],
+      "answer": "The cases: accusative and dative"
+    }
+  },
+  "writing": "Write 5 sentences: two with dative pronouns (uns, euch, ihnen or Ihnen), two with accusative pronouns (mich, dich, ihn, sie, es), and one with a dative verb (helfen, danken, geben). Begin: Ich helfe euch. / Sie sieht ihn. / ...",
+  "model": "Ich helfe euch bei den Fällen. Wir schreiben ihnen einen Brief. Ich danke Ihnen, Frau Schmidt! Tim sieht sie jeden Tag. Anna kauft es im Geschäft.",
+  "checkpoint": "Spiral review 2: Can you use accusative and dative pronouns — now complete with uns, euch, ihnen and Ihnen — and fix a case error?",
+  "vocabQuiz": [
+    {
+      "word": "der Fehler",
+      "options": [
+        "the mistake",
+        "the solution",
+        "the example"
+      ],
+      "optionsAr": [
+        "الغلطة",
+        "الحل",
+        "المثال"
+      ],
+      "answer": "the mistake"
+    },
+    {
+      "word": "verstehen",
+      "options": [
+        "to understand",
+        "to practise",
+        "to repeat"
+      ],
+      "optionsAr": [
+        "يفهم",
+        "يتدرب",
+        "يراجع"
+      ],
+      "answer": "to understand"
+    }
+  ],
+  "comprehension": {
+    "question": "What does Frau Schmidt write on the board?",
+    "questionAr": "فرو شميت بتكتب إيه على السبورة؟",
+    "options": [
+      "A sentence with an error, then the rule",
+      "A list of new words",
+      "The homework for Friday"
+    ],
+    "optionsAr": [
+      "جملة فيها غلطة وبعدين القاعدة",
+      "ليستة كلمات جديدة",
+      "واجب يوم الجمعة"
+    ],
+    "answer": "A sentence with an error, then the rule"
+  },
+  "trueFalse": [
+    {
+      "statement": "Tim finds the error in the sentence.",
+      "statementAr": "تيم بيلاقي الغلطة في الجملة.",
+      "answer": true
+    },
+    {
+      "statement": "The dative pronoun for 'to them' is Ihnen.",
+      "statementAr": "ضمير الـ Dativ لـ 'ليهم' هو Ihnen.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Review: Days 71-78",
+    "instructions": "Choose the correct answer. Accusative prepositions, pronouns and dative prepositions are back.",
+    "quiz": [
+      {
+        "question": "Recycle: Das Geschenk ist ___ dich.",
+        "questionAr": "مراجعة — كمّل الفراغ: Das Geschenk ist ___ dich. (ليك)",
+        "options": [
+          "für",
+          "mit",
+          "von"
+        ],
+        "optionsAr": [
+          "für (لـ)",
+          "mit (مع)",
+          "von (من)"
+        ],
+        "answer": "für"
+      },
+      {
+        "question": "Recycle: Ich warte auf ___.",
+        "questionAr": "مراجعة — كمّل الفراغ: Ich warte auf ___. (مستنيك)",
+        "options": [
+          "dich",
+          "dir",
+          "mich"
+        ],
+        "optionsAr": [
+          "dich (إنت)",
+          "dir (ليك — Dativ)",
+          "mich (أنا)"
+        ],
+        "answer": "dich"
+      },
+      {
+        "question": "Recycle: Sie wohnt bei ___ Oma.",
+        "questionAr": "مراجعة — كمّل الفراغ: Sie wohnt bei ___ Oma. (عند جدتها)",
+        "options": [
+          "der",
+          "die",
+          "das"
+        ],
+        "optionsAr": [
+          "der (جدتها — Dativ)",
+          "die (Nominativ)",
+          "das (محايد)"
+        ],
+        "answer": "der"
+      }
+    ]
+  },
+  "id": 79
+}

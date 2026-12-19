@@ -1,0 +1,269 @@
+{
+  "level": "A1.4",
+  "title": "Tag 78: Rückblick 1: Präsens & Modalverben",
+  "subtitle": "Spiral Review 1: Present Tense and Modal Verbs — A Week in Cologne",
+  "description": "Spiral review in a new city: a week in Köln with the present tense, the modal verbs and the separable verbs — the grammar of A1.1 in fresh stories.",
+  "focus": "spiral review: present tense, modal verbs (können, müssen, wollen, dürfen, sollen, möchten), separable verbs",
+  "objectives": [
+    "Tell about a week in Köln in the present tense",
+    "Use the modal verbs: können, müssen, wollen, dürfen, sollen, möchten",
+    "Split separable verbs correctly: aufstehen, einkaufen, mitkommen",
+    "Talk about a shared trip: das Erlebnis, zusammen, gemeinsam",
+    "Say allein and bereit: Ich fahre allein. Ich bin bereit."
+  ],
+  "vocabulary": [
+    [
+      "das Erlebnis",
+      "an experience (تجربة)",
+      "Die Reise nach Köln ist ein Erlebnis."
+    ],
+    [
+      "zusammen",
+      "together (مع بعض)",
+      "Wir fahren zusammen nach Köln."
+    ],
+    [
+      "allein",
+      "alone (لوحده)",
+      "Tim fährt allein mit dem Zug."
+    ],
+    [
+      "gemeinsam",
+      "together, jointly (سوا)",
+      "Wir lernen gemeinsam Deutsch."
+    ],
+    [
+      "bereit",
+      "ready (جاهز)",
+      "Ich bin bereit. Wir können fahren."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Am Bahnhof in Köln",
+      "body": "Tim: Wir sind in Köln! Der Dom ist hier in der Nähe.\nAnna: Ich möchte den Dom sehen. Können wir zu Fuß gehen?\nTim: Ja, gern. Der Dom ist groß und schön."
+    },
+    {
+      "title": "Auf dem Schiff",
+      "body": "Anna: Das Schiff fährt um drei Uhr ab.\nSarah: Ich will ein Foto machen. Darf ich hier stehen?\nAnna: Ja, natürlich. Der Fluss ist schön."
+    },
+    {
+      "title": "Auf dem Turm",
+      "body": "Lukas: Wir müssen auf den Turm! Von oben sieht man den Rhein.\nTim: Und die Insel auch!\nLukas: Das ist ein tolles Erlebnis."
+    },
+    {
+      "title": "Gemeinsam kochen",
+      "body": "Sarah: Heute kochen wir gemeinsam.\nAnna: Ich kaufe das Gemüse ein.\nSarah: Und ich mache den Salat. Tim hilft mir."
+    },
+    {
+      "title": "Bereit für morgen",
+      "body": "Frau Schmidt: Seid ihr bereit für morgen?\nTim: Ja! Wir stehen früh auf und fahren zusammen zum Dom.\nFrau Schmidt: Gut. Ihr sollt um acht Uhr am Bahnhof sein."
+    }
+  ],
+  "reading": {
+    "title": "Eine Woche in Köln",
+    "text": "Tim, Anna, Lukas und Sarah sind eine Woche in Köln. Am Montag sehen sie den Dom. Der Dom ist groß und alt. Am Dienstag fahren sie mit einem Schiff auf dem Fluss. Das Schiff ist groß und weiß. Am Mittwoch gehen sie auf einen Turm. Von oben sehen sie den Rhein und eine Insel. Am Donnerstag kochen sie gemeinsam. Anna kauft das Gemüse ein, und Sarah macht einen Salat. Am Freitag sind alle bereit: Sie fahren zusammen nach Hause. Die Woche in Köln ist ein großes Erlebnis."
+  },
+  "culture": {
+    "title": "Köln and Its Cathedral",
+    "body": "The Kölner Dom is one of the most famous churches in the world. People worked on it for more than 600 years: it began in 1248 and was finished in 1880. The two towers are 157 metres high. From the station you see the Dom at once — it stands next door."
+  },
+  "grammar": {
+    "title": "Rückblick: Präsens, Modalverben, trennbare Verben",
+    "body": "Spiral review 1 — the present tense system:\n1. Present tense: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en. Strong verbs change their vowel: fahren → du fährst, er fährt; sehen → du siehst.\n2. Modal verbs: können, müssen, wollen, dürfen, sollen, möchten. The modal verb is the second word in the sentence, the main verb stands as infinitive in last position: Wir müssen auf den Turm. Ich möchte den Dom sehen.\n3. Modal meanings: können = can, müssen = must, wollen = want, dürfen = may, sollen = should, möchten = would like.\n4. Separable verbs split: aufstehen → Wir stehen früh auf. einkaufen → Ich kaufe Gemüse ein. abfahren → Das Schiff fährt um drei Uhr ab.\n5. zusammen / gemeinsam = together (with others), allein = alone, bereit = ready: Ich bin bereit.",
+    "quizzes": [
+      {
+        "question": "Wir ___ den Dom sehen.",
+        "questionAr": "إحنا ___ نشوف الكاتدرائية. (عايزين)",
+        "options": [
+          "möchten",
+          "möchte",
+          "möchtet"
+        ],
+        "optionsAr": [
+          "möchten (عايزين)",
+          "möchte (عايز — للمفرد)",
+          "möchtet (عايزين — لـ ihr)"
+        ],
+        "answer": "möchten"
+      },
+      {
+        "question": "Das Schiff ___ um drei Uhr ___.",
+        "questionAr": "السفينة ___ الساعة تلاتة. (بتقوم — فعل منفصل)",
+        "options": [
+          "fährt … ab",
+          "abfährt … um",
+          "fahren … ab"
+        ],
+        "optionsAr": [
+          "fährt … ab (بتقوم)",
+          "abfährt … um (ترتيب غلط)",
+          "fahren … ab (مصدر)"
+        ],
+        "answer": "fährt … ab"
+      },
+      {
+        "question": "Ihr ___ um acht Uhr am Bahnhof sein.",
+        "questionAr": "لازم تبقوا في المحطة الساعة تمانية. (sollen)",
+        "options": [
+          "sollt",
+          "sollen",
+          "soll"
+        ],
+        "optionsAr": [
+          "sollt (لازم — لـ ihr)",
+          "sollen (لازم — لـ wir/sie)",
+          "soll (لازم — للمفرد)"
+        ],
+        "answer": "sollt"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "We travel together to Cologne.",
+      "questionAr": "إحنا مسافرين مع بعض لكولونيا.",
+      "answer": "Wir fahren zusammen nach Köln."
+    },
+    {
+      "question": "I am ready.",
+      "questionAr": "أنا جاهز.",
+      "answer": "Ich bin bereit."
+    }
+  ],
+  "listening": {
+    "title": "Listening: Frau Schmidt's Plan for Cologne",
+    "steps": [
+      "Listen: where do they go first?",
+      "Listen: when must they be at the station?"
+    ],
+    "script": "Hallo zusammen! Morgen fahren wir nach Köln. Zuerst sehen wir den Dom. Dann fahren wir mit einem Schiff auf dem Fluss. Ihr dürft Fotos machen. Am Abend kochen wir gemeinsam. Ihr sollt um acht Uhr am Bahnhof sein. Seid ihr bereit?",
+    "quiz": {
+      "question": "What do they see first?",
+      "questionAr": "هيشوفوا إيه الأول؟",
+      "options": [
+        "The cathedral (Dom)",
+        "The tower",
+        "The bridge"
+      ],
+      "optionsAr": [
+        "الكاتدرائية",
+        "البرج",
+        "الكوبري"
+      ],
+      "answer": "The cathedral (Dom)"
+    }
+  },
+  "writing": "Write about a day in Köln (4-5 sentences in the present tense): use two modal verbs and two separable verbs. Begin: Wir sind in Köln. Ich möchte ... / Wir stehen früh auf und ...",
+  "model": "Wir sind in Köln. Ich möchte den Dom sehen. Wir stehen früh auf und frühstücken gemeinsam. Dann fahren wir mit einem Schiff. Am Abend kaufe ich ein Geschenk ein.",
+  "checkpoint": "Spiral review 1: Can you talk about a trip in the present tense — with modal verbs and separable verbs split correctly?",
+  "vocabQuiz": [
+    {
+      "word": "zusammen",
+      "options": [
+        "together",
+        "alone",
+        "ready"
+      ],
+      "optionsAr": [
+        "مع بعض",
+        "لوحده",
+        "جاهز"
+      ],
+      "answer": "together"
+    },
+    {
+      "word": "bereit",
+      "options": [
+        "ready",
+        "together",
+        "alone"
+      ],
+      "optionsAr": [
+        "جاهز",
+        "مع بعض",
+        "لوحده"
+      ],
+      "answer": "ready"
+    }
+  ],
+  "comprehension": {
+    "question": "What do they see from the tower?",
+    "questionAr": "بيشوفوا إيه من فوق البرج؟",
+    "options": [
+      "The Rhine and an island",
+      "The station and the ship",
+      "The cathedral and the market"
+    ],
+    "optionsAr": [
+      "نهر الراين وجزيرة",
+      "المحطة والسفينة",
+      "الكاتدرائية والسوق"
+    ],
+    "answer": "The Rhine and an island"
+  },
+  "trueFalse": [
+    {
+      "statement": "On Tuesday they travel by ship.",
+      "statementAr": "يوم التلات بيسافروا بالسفينة.",
+      "answer": true
+    },
+    {
+      "statement": "On Friday they cook together.",
+      "statementAr": "يوم الجمعة بيطبخوا مع بعض.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Review: Earlier Blocks",
+    "instructions": "Choose the correct answer. Perfekt, dative prepositions and weil are back.",
+    "quiz": [
+      {
+        "question": "Recycle: Wir ___ gestern Fußball gespielt.",
+        "questionAr": "مراجعة — كمّل الفراغ: Wir ___ gestern Fußball gespielt. (لعبنا)",
+        "options": [
+          "haben",
+          "sind",
+          "ist"
+        ],
+        "optionsAr": [
+          "haben (لعبنا)",
+          "sind (لحركة)",
+          "ist (للمفرد)"
+        ],
+        "answer": "haben"
+      },
+      {
+        "question": "Recycle: Ich fahre ___ dem Bus in die Stadt.",
+        "questionAr": "مراجعة — كمّل الفراغ: Ich fahre ___ dem Bus. (بالأتوبيس)",
+        "options": [
+          "mit",
+          "für",
+          "gegen"
+        ],
+        "optionsAr": [
+          "mit (مع)",
+          "für (لـ)",
+          "gegen (ضد)"
+        ],
+        "answer": "mit"
+      },
+      {
+        "question": "Recycle: Er bleibt zu Hause, ___ er krank ist.",
+        "questionAr": "مراجعة — كمّل الفراغ: Er bleibt zu Hause, ___ er krank ist. (لأنه)",
+        "options": [
+          "weil",
+          "denn",
+          "deshalb"
+        ],
+        "optionsAr": [
+          "weil (لأن)",
+          "denn (لأن — فعل تاني)",
+          "deshalb (عشان كده)"
+        ],
+        "answer": "weil"
+      }
+    ]
+  },
+  "id": 78
+}

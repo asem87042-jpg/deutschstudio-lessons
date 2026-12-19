@@ -1,0 +1,269 @@
+{
+  "level": "A1.4",
+  "title": "Tag 82: Probeprüfung: Schreiben & Sprechen",
+  "subtitle": "Mock Exam 2: Writing and Speaking — Form, Message, Cards, Requests",
+  "description": "Your second timed mock exam: Schreiben Teil 1 (the form) and Teil 2 (the message), and Sprechen Teil 1 to 3 — introduce yourself, ask about cards, make requests.",
+  "focus": "timed mock exam: Schreiben Teil 1 (form) and Teil 2 (message); Sprechen Teil 1 (introduce yourself, spelling), Teil 2 (card questions), Teil 3 (requests)",
+  "objectives": [
+    "Fill in a form fast and correctly (Schreiben Teil 1)",
+    "Write the exam message in about 30 words (Schreiben Teil 2)",
+    "Introduce yourself and spell your name (Sprechen Teil 1)",
+    "Ask card questions and make polite requests (Sprechen Teil 2 and 3)",
+    "Know every Aufgabe and every Teil of your exam"
+  ],
+  "vocabulary": [
+    [
+      "die Aufgabe",
+      "the task (المهمة)",
+      "Die erste Aufgabe ist das Formular."
+    ],
+    [
+      "der Teil",
+      "the part (الجزء)",
+      "Jeder Teil hat 25 Punkte."
+    ],
+    [
+      "die Minute",
+      "the minute (الدقيقة)",
+      "Du hast zwanzig Minuten Zeit."
+    ],
+    [
+      "schwer",
+      "difficult, heavy (صعب)",
+      "Die Aufgabe ist nicht schwer."
+    ],
+    [
+      "leicht",
+      "easy, light (سهل)",
+      "Sprechen ist für mich leicht."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Das Formular",
+      "body": "Frau Schmidt: Zuerst kommt Teil 1: das Formular. Name, Adresse, Geburtsdatum, Beruf.\nTim: Fertig! Das war leicht.\nFrau Schmidt: Gut. Du hast noch Zeit für Teil 2."
+    },
+    {
+      "title": "Die Nachricht",
+      "body": "Anna: Zuerst schreibe ich die Anrede: Liebe Sarah, …\nSarah: Und am Ende die Grußformel und deine Unterschrift!\nAnna: Ja. Ungefähr dreißig Wörter, dann bin ich fertig."
+    },
+    {
+      "title": "Sprechen Teil 1",
+      "body": "Frau Schmidt: Jetzt sprechen wir. Stellen Sie sich vor!\nTim: Ich heiße Tim Berger. Ich komme aus Berlin und wohne in Berlin.\nFrau Schmidt: Buchstabieren Sie bitte Ihren Namen!\nTim: B-E-R-G-E-R."
+    },
+    {
+      "title": "Karten: Thema Essen",
+      "body": "Anna: Du bist mein Partner, Lukas. Mein Thema ist Essen.\nLukas: Was isst du gern zum Frühstück?\nAnna: Ich esse gern Brot mit Käse. Jetzt tauschen wir die Rollen!"
+    },
+    {
+      "title": "Eine Bitte im Gespräch",
+      "body": "Sarah: Ich habe eine Bitte: Kannst du mir bitte dein Buch geben?\nLukas: Ja, gern. Hier ist es.\nSarah: Danke! Das Gespräch war gut."
+    }
+  ],
+  "reading": {
+    "title": "Der zweite Probetag",
+    "text": "Heute ist der zweite Probetag: Schreiben und Sprechen. Zuerst füllt Tim ein Formular aus: Name, Adresse, Geburtsdatum. Das ist Teil 1 und geht schnell. Dann schreibt er eine Nachricht an Sarah. Er beginnt mit der Anrede und endet mit der Grußformel. Nach der Pause kommt Sprechen. Tim stellt sich vor und buchstabiert seinen Namen. Dann bekommt er eine Karte. Das Thema ist Essen, und sein Partner Lukas fragt: ‚Was isst du gern?' Am Ende macht Tim eine Bitte im Gespräch: ‚Kannst du mir bitte ein Glas Wasser bringen?' Lukas sagt: ‚Ja, gern.' Dann tauschen sie die Rollen. Tim ist fertig und zufrieden."
+  },
+  "culture": {
+    "title": "The Form Is King: German Paperwork",
+    "body": "Germany runs on forms: at the office, at the doctor, at school. A form wants short, exact answers — name, address, date of birth — and a clear signature. Schreiben Teil 1 trains exactly this life skill. Who can fill a form can master German paperwork."
+  },
+  "grammar": {
+    "title": "Die Probeprüfung: Schreiben & Sprechen komplett",
+    "body": "Mock exam 2 — Schreiben and Sprechen, all parts:\n1. Schreiben Teil 1 — the form (day 55): Familienname, Vorname, Geburtsdatum, Adresse, Beruf. Short answers, clear letters, nothing more. This Teil is fast points.\n2. Schreiben Teil 2 — the message (day 75): Absender, Datum, Betreff, Anrede, about 30 words, Grußformel, Unterschrift. You have about twenty minutes for Schreiben in the exam — plan: form first, then the message.\n3. Sprechen Teil 1: introduce yourself (Name, Land, Wohnort, Sprachen, Beruf, Hobby) and spell: Buchstabieren Sie Ihren Namen! (day 29).\n4. Sprechen Teil 2: a card with a Thema — ask your Partner questions, answer his questions, then change roles.\n5. Sprechen Teil 3: make a Bitte with bitte and react: Ja, gern. / Tut mir leid.\n6. schwer oder leicht? Say it honestly after the mock: Das Formular war leicht. Die Nachricht war ein bisschen schwer. Both are okay — now you know your exam.",
+    "quizzes": [
+      {
+        "question": "Was steht in Schreiben Teil 1 auf dem Papier?",
+        "questionAr": "إيه اللي بيبقى على الورقة في جزء الكتابة الأول؟",
+        "options": [
+          "Ein Formular",
+          "Eine Geschichte",
+          "Ein Fahrplan"
+        ],
+        "optionsAr": [
+          "Ein Formular (استمارة)",
+          "Eine Geschichte (حكاية)",
+          "Ein Fahrplan (جدول مواعيد)"
+        ],
+        "answer": "Ein Formular"
+      },
+      {
+        "question": "Wie buchstabiert man ‚Tim'?",
+        "questionAr": "إزاي بتتهجى كلمة 'Tim'؟",
+        "options": [
+          "T-I-M",
+          "T-E-M",
+          "D-I-M"
+        ],
+        "optionsAr": [
+          "T-I-M",
+          "T-E-M",
+          "D-I-M"
+        ],
+        "answer": "T-I-M"
+      },
+      {
+        "question": "In Sprechen Teil 3 machst du ___.",
+        "questionAr": "في جزء الكلام التالت إنت بتعمل ___.",
+        "options": [
+          "eine Bitte",
+          "ein Formular",
+          "eine Durchsage"
+        ],
+        "optionsAr": [
+          "eine Bitte (طلب)",
+          "ein Formular (استمارة)",
+          "eine Durchsage (نداء)"
+        ],
+        "answer": "eine Bitte"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "The task is easy.",
+      "questionAr": "المهمة سهلة.",
+      "answer": "Die Aufgabe ist leicht."
+    },
+    {
+      "question": "You have twenty minutes.",
+      "questionAr": "معاك عشرين دقيقة.",
+      "answer": "Du hast zwanzig Minuten Zeit."
+    }
+  ],
+  "listening": {
+    "title": "Listening: Mock Exam — The Examiner Explains",
+    "steps": [
+      "Listen: what do you write first?",
+      "Listen: what is the card topic in Sprechen?"
+    ],
+    "script": "Willkommen zur Probeprüfung! Zuerst schreiben Sie ein Formular: Name, Adresse, Geburtsdatum. Dann schreiben Sie eine kurze Nachricht. Nach der Pause sprechen wir: Sie stellen sich vor und buchstabieren Ihren Namen. Dann bekommen Sie eine Karte zum Thema Familie. Am Ende machen Sie eine Bitte. Wir beginnen jetzt!",
+    "quiz": {
+      "question": "What do you write first?",
+      "questionAr": "بتكتب إيه الأول؟",
+      "options": [
+        "A form",
+        "A message",
+        "A story"
+      ],
+      "optionsAr": [
+        "استمارة",
+        "رسالة",
+        "حكاية"
+      ],
+      "answer": "A form"
+    }
+  },
+  "writing": "Exam practice, two tasks: (1) Write the form lines for yourself: Familienname / Vorname / Geburtsdatum / Beruf. (2) Write the exam message to your teacher (about 30 words): You are ill and cannot come to the course on Friday. Use Anrede, Grußformel and your name.",
+  "model": "Familienname: Berger\nVorname: Tim\nGeburtsdatum: 12. Mai 2002\nBeruf: Schüler\n\nLiebe Frau Schmidt,\nich bin krank und kann am Freitag nicht zum Kurs kommen. Ich lerne zu Hause und komme am Montag wieder.\nViele Grüße\nTim Berger",
+  "checkpoint": "Mock exam 2: Can you fill the form, write the message, introduce yourself and spell, ask card questions and make a request?",
+  "vocabQuiz": [
+    {
+      "word": "die Minute",
+      "options": [
+        "the minute",
+        "the part",
+        "the task"
+      ],
+      "optionsAr": [
+        "الدقيقة",
+        "الجزء",
+        "المهمة"
+      ],
+      "answer": "the minute"
+    },
+    {
+      "word": "schwer",
+      "options": [
+        "difficult",
+        "easy",
+        "calm"
+      ],
+      "optionsAr": [
+        "صعب",
+        "سهل",
+        "هادي"
+      ],
+      "answer": "difficult"
+    }
+  ],
+  "comprehension": {
+    "question": "What is Tim's card topic in Sprechen?",
+    "questionAr": "إيه موضوع الكارت بتاع تيم في جزء الكلام؟",
+    "options": [
+      "Food (Essen)",
+      "Family",
+      "Sport"
+    ],
+    "optionsAr": [
+      "الأكل",
+      "العيلة",
+      "الرياضة"
+    ],
+    "answer": "Food (Essen)"
+  },
+  "trueFalse": [
+    {
+      "statement": "Tim fills in the form first.",
+      "statementAr": "تيم بيملا الاستمارة الأول.",
+      "answer": true
+    },
+    {
+      "statement": "In Sprechen, Lukas is the examiner.",
+      "statementAr": "في جزء الكلام، لوكاس هو الممتحن.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Review: Days 55-76",
+    "instructions": "Choose the correct answer. Forms, messages and requests are back.",
+    "quiz": [
+      {
+        "question": "Recycle: Der ___ steht oben auf dem Brief.",
+        "questionAr": "مراجعة — كمّل الفراغ: Der ___ steht oben auf dem Brief. (المُرسِل)",
+        "options": [
+          "Absender",
+          "Gruß",
+          "Ausgang"
+        ],
+        "optionsAr": [
+          "Absender (مُرسِل)",
+          "Gruß (تحية)",
+          "Ausgang (مخرج)"
+        ],
+        "answer": "Absender"
+      },
+      {
+        "question": "Recycle: Mein Vorschlag ist gut. — Ja, ich bin ___.",
+        "questionAr": "مراجعة — اقتراحي كويس. — أيوه، أنا ___. (موافق)",
+        "options": [
+          "einverstanden",
+          "fertig",
+          "bereit"
+        ],
+        "optionsAr": [
+          "einverstanden (موافق)",
+          "fertig (خالص)",
+          "bereit (جاهز)"
+        ],
+        "answer": "einverstanden"
+      },
+      {
+        "question": "Recycle: ‚Familienname' schreibst du in ein ___.",
+        "questionAr": "مراجعة — 'اسم العيلة' بتكتبه في ___.",
+        "options": [
+          "Formular",
+          "Essen",
+          "Wetter"
+        ],
+        "optionsAr": [
+          "Formular (استمارة)",
+          "Essen (أكل)",
+          "Wetter (طقس)"
+        ],
+        "answer": "Formular"
+      }
+    ]
+  },
+  "id": 82
+}

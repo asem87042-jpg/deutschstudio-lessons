@@ -1,0 +1,269 @@
+{
+  "level": "A1.4",
+  "title": "Tag 84: A1 Abschlussprüfung",
+  "subtitle": "The Final A1 Exam — All Four Skills, One Big Day",
+  "description": "The final station of A1: your complete mock exam — Lesen, Hören, Schreiben, Sprechen — and then: Geschafft! Your Ergebnis, your Zertifikat and your next Ziel.",
+  "focus": "final A1 mock exam (all modules, all skills); results, certificate and the road after A1",
+  "objectives": [
+    "Do the complete final mock: Lesen, Hören, Schreiben, Sprechen",
+    "Use every strategy from days 73 to 82 under time",
+    "Read your Ergebnis and count your points",
+    "Say it at the finish: Geschafft!",
+    "Name your next Ziel after A1: weiter lernen!"
+  ],
+  "vocabulary": [
+    [
+      "geschafft",
+      "done it!, managed it (عملتها!)",
+      "Geschafft! Ich habe die Prüfung bestanden!"
+    ],
+    [
+      "der Erfolg",
+      "success (النجاح)",
+      "Die Prüfung ist ein Erfolg für mich."
+    ],
+    [
+      "weiter",
+      "further, on (أكمل)",
+      "Nach A1 lerne ich weiter."
+    ],
+    [
+      "das Ziel",
+      "the goal (الهدف)",
+      "Mein Ziel ist das B1-Zertifikat."
+    ],
+    [
+      "viel Glück",
+      "good luck! (بالتوفيق!)",
+      "Viel Glück für die Prüfung!"
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Vor der Prüfung",
+      "body": "Frau Schmidt: Viel Glück, Kinder! Ihr schafft das.\nTim: Danke! Ich bin bereit und ruhig.\nFrau Schmidt: Dann beginnt jetzt die Abschlussprüfung."
+    },
+    {
+      "title": "In der Pause",
+      "body": "Anna: Lesen war leicht, Hören war ein bisschen schwer.\nLukas: Ja. Aber wir sind noch nicht fertig.\nAnna: Nach der Pause kommen Schreiben und Sprechen."
+    },
+    {
+      "title": "Das Ergebnis",
+      "body": "Tim: Ich habe 88 Punkte!\nAnna: Ich habe 84 Punkte. Wir haben die Prüfung bestanden!\nTim: Geschafft!"
+    },
+    {
+      "title": "Das Fest am Abend",
+      "body": "Sarah: Heute Abend ist unser Fest!\nLukas: Mit Musik und Kuchen für alle.\nSarah: Und am Ende gibt es Applaus für die ganze Klasse."
+    },
+    {
+      "title": "Ein Lied zum Schluss",
+      "body": "Anna: Wir singen ein Lied für Sie, Frau Schmidt!\nTim: Und auf dem Kuchen sind drei Kerzen. Ich mache ein Foto mit meiner Kamera!\nFrau Schmidt: Vielen Dank! Ich bin stolz auf euch."
+    }
+  ],
+  "reading": {
+    "title": "Der große Tag",
+    "text": "Heute ist der große Tag: die A1-Abschlussprüfung. Frau Schmidt sagt: ‚Viel Glück! Ihr schafft das.' Am Morgen kommen Lesen und Hören. Tim liest schnell und genau, und er schreibt die Nummern sofort auf. Nach der Pause kommen Schreiben und Sprechen. Tim füllt das Formular aus, schreibt eine Nachricht und präsentiert sein Leben. Am Nachmittag kommt das Ergebnis: Tim hat 88 Punkte, Anna hat 84 Punkte. Sie haben die Prüfung bestanden! Geschafft! Am Abend gibt es ein Fest mit Musik und Kuchen. Es gibt Applaus für alle. Die Klasse singt ein Lied, und auf dem Kuchen sind Kerzen. Tim macht ein Foto mit der Kamera. Tims nächstes Ziel ist A2. Er lernt weiter."
+  },
+  "culture": {
+    "title": "After A1: What the Certificate Opens",
+    "body": "The A1 certificate is the first official step: schools, offices and many employers in Germany know it. After A1 comes A2, then B1 — the level for most apprenticeships (Ausbildung). Every level opens new doors: more work, more study, more life in German. Today you finish A1. Weiter geht's!"
+  },
+  "grammar": {
+    "title": "Der große Tag: Die Abschlussprüfung im Überblick",
+    "body": "The final exam — the whole A1 in one view:\n1. The four modules: Lesen (25 Punkte), Hören (25 Punkte), Schreiben (25 Punkte), Sprechen (25 Punkte) — 100 Punkte. With 60 points or more you have bestanden (day 77).\n2. Your strategies: Lesen — questions first, key words. Hören — numbers and times, listen two times. Schreiben — form first, then the message with Anrede and Grußformel. Sprechen — whole sentences, polite requests, stay ruhig.\n3. Your A1 grammar, all of it: Präsens and modal verbs, Perfekt and war/hatte, Akkusativ and Dativ with all pronouns, prepositions, weil and denn, comparative and superlative. You know it all — practice was the way, and today is the test.\n4. After the exam: das Ergebnis, das Zertifikat — and then weiter: A2 is the next Ziel.\n5. The most important sentence today: Viel Glück — und: Ich schaffe das!",
+    "quizzes": [
+      {
+        "question": "Wie viele Punkte hat jeder Teil der Prüfung?",
+        "questionAr": "كل جزء في الامتحان عليه كام نقطة؟",
+        "options": [
+          "25 Punkte",
+          "60 Punkte",
+          "100 Punkte"
+        ],
+        "optionsAr": [
+          "25 Punkte (٢٥ نقطة)",
+          "60 Punkte (٦٠ نقطة)",
+          "100 Punkte (١٠٠ نقطة)"
+        ],
+        "answer": "25 Punkte"
+      },
+      {
+        "question": "Ab wie vielen Punkten hast du bestanden?",
+        "questionAr": "من كام نقطة تعتبر ناجح؟",
+        "options": [
+          "60 Punkte",
+          "25 Punkte",
+          "50 Punkte"
+        ],
+        "optionsAr": [
+          "60 Punkte (٦٠ نقطة)",
+          "25 Punkte (٢٥ نقطة)",
+          "50 Punkte (٥٠ نقطة)"
+        ],
+        "answer": "60 Punkte"
+      },
+      {
+        "question": "Was bekommst du nach der bestandenen Prüfung?",
+        "questionAr": "بتاخد إيه بعد ما تنجح في الامتحان؟",
+        "options": [
+          "Ein Zertifikat",
+          "Ein Formular",
+          "Eine Durchsage"
+        ],
+        "optionsAr": [
+          "Ein Zertifikat (شهادة)",
+          "Ein Formular (استمارة)",
+          "Eine Durchsage (نداء)"
+        ],
+        "answer": "Ein Zertifikat"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "I did it!",
+      "questionAr": "أنا عملتها!",
+      "answer": "Ich habe es geschafft!"
+    },
+    {
+      "question": "Good luck!",
+      "questionAr": "بالتوفيق!",
+      "answer": "Viel Glück!"
+    }
+  ],
+  "listening": {
+    "title": "Listening: Final Exam — The Last Announcement",
+    "steps": [
+      "Listen: when does the final exam begin?",
+      "Listen: what do the students get at the end?"
+    ],
+    "script": "Achtung, eine Durchsage: Die A1-Abschlussprüfung beginnt heute um neun Uhr. Bringen Sie bitte einen Bleistift mit. Handys sind verboten. Das Ergebnis kommt am Nachmittag. Am Ende bekommen Sie Ihr Zertifikat. Viel Glück an alle!",
+    "quiz": {
+      "question": "What do the students get at the end?",
+      "questionAr": "الطلبة بياخدوا إيه في الآخر؟",
+      "options": [
+        "Their certificate",
+        "A new form",
+        "A ticket"
+      ],
+      "optionsAr": [
+        "شهادتهم",
+        "استمارة جديدة",
+        "تذكرة"
+      ],
+      "answer": "Their certificate"
+    }
+  },
+  "writing": "Final task, two parts: (1) Write the exam message (Schreiben Teil 2, about 30 words): thank your teacher and write your next Ziel. (2) Write three sentences: your Ergebnis, your feeling today, and your next Ziel after A1.",
+  "model": "Liebe Frau Schmidt,\nvielen Dank für den Kurs! Deutsch war am Anfang schwer, aber heute spreche ich gern. Mein nächstes Ziel ist A2.\nViele Grüße\nTim\n\nMein Ergebnis ist 88 Punkte. Ich bin stolz und glücklich. Nach A1 lerne ich weiter: Mein Ziel ist das B1-Zertifikat.",
+  "checkpoint": "Final day: Can you do the complete A1 exam — all four skills — and say at the finish: Geschafft!?",
+  "vocabQuiz": [
+    {
+      "word": "das Ziel",
+      "options": [
+        "the goal",
+        "the success",
+        "the result"
+      ],
+      "optionsAr": [
+        "الهدف",
+        "النجاح",
+        "النتيجة"
+      ],
+      "answer": "the goal"
+    },
+    {
+      "word": "der Erfolg",
+      "options": [
+        "success",
+        "the goal",
+        "the point"
+      ],
+      "optionsAr": [
+        "النجاح",
+        "الهدف",
+        "النقطة"
+      ],
+      "answer": "success"
+    }
+  ],
+  "comprehension": {
+    "question": "What is Tim's next goal?",
+    "questionAr": "إيه هدف تيم الجاي؟",
+    "options": [
+      "The A2 level",
+      "A trip to Cologne",
+      "A new job in Munich"
+    ],
+    "optionsAr": [
+      "مستوى A2",
+      "سفرية لكولونيا",
+      "شغل جديد في ميونخ"
+    ],
+    "answer": "The A2 level"
+  },
+  "trueFalse": [
+    {
+      "statement": "Tim has 88 points.",
+      "statementAr": "تيم جاب ٨٨ نقطة.",
+      "answer": true
+    },
+    {
+      "statement": "The party is in the morning.",
+      "statementAr": "الحفلة الصبح.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "A1 Final Review",
+    "instructions": "Choose the correct answer. The whole A1 says hello one last time.",
+    "quiz": [
+      {
+        "question": "Recycle: Sie gibt ___ das Buch.",
+        "questionAr": "مراجعة أخيرة — كمّل الفراغ: Sie gibt ___ das Buch. (ليها)",
+        "options": [
+          "ihr",
+          "ihm",
+          "sie"
+        ],
+        "optionsAr": [
+          "ihr (ليها)",
+          "ihm (ليه)",
+          "sie (هي)"
+        ],
+        "answer": "ihr"
+      },
+      {
+        "question": "Recycle: Wir ___ zusammen nach Köln gefahren.",
+        "questionAr": "مراجعة أخيرة — كمّل الفراغ: Wir ___ zusammen nach Köln gefahren. (سافرنا)",
+        "options": [
+          "sind",
+          "haben",
+          "ist"
+        ],
+        "optionsAr": [
+          "sind (سافرنا)",
+          "haben (لأفعال تانية)",
+          "ist (للمفرد)"
+        ],
+        "answer": "sind"
+      },
+      {
+        "question": "Recycle: 84 Punkte! Das ___ ist toll.",
+        "questionAr": "مراجعة أخيرة — ٨٤ نقطة! الـ ___ تحفة. (النتيجة)",
+        "options": [
+          "Ergebnis",
+          "Formular",
+          "Gleis"
+        ],
+        "optionsAr": [
+          "Ergebnis (نتيجة)",
+          "Formular (استمارة)",
+          "Gleis (رصيف)"
+        ],
+        "answer": "Ergebnis"
+      }
+    ]
+  },
+  "id": 84
+}
