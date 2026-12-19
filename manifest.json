@@ -1,5 +1,5 @@
 {
- "version": 15,
+ "version": 16,
  "days": [
   {
    "id": 1,
@@ -2658,6 +2658,272 @@
     {
      "file": "day-70-reading.mp3",
      "sha256": "83969889bfb7397d2345cd1b7613aed5bbea6621ae8280512f991628039e7e27"
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "date": "",
+   "level": "A1.4",
+   "title": "Tag 71: Für, ohne, um: Akkusativpräpositionen",
+   "file": "days/71.json",
+   "sha256": "9c950e310fdb78a4aba34cb83503e1b7caca5a65a1553cc2359f65ae9a0a828d",
+   "audio": [
+    {
+     "file": "day-71-listening.mp3",
+     "sha256": "ae1b01974073eff06a36c24b10d05328bfaf146815fff8f38c539e60143255cf"
+    },
+    {
+     "file": "day-71-dialogue-1.mp3",
+     "sha256": "5c2bedf5bbdcb707cc1ce8d5d69e2eaad3eaa8b2255b2643cd0ab4a469fa4ea0"
+    },
+    {
+     "file": "day-71-dialogue-2.mp3",
+     "sha256": "ba0cf490387dc40270bc2068aafdcc4151a7edb9d7c3031c9989798799e22e9d"
+    },
+    {
+     "file": "day-71-dialogue-3.mp3",
+     "sha256": "6096f3664f7752fab994130ea2b3baa11c867f49f41176a04164957db9cd42b6"
+    },
+    {
+     "file": "day-71-dialogue-4.mp3",
+     "sha256": "378837fa5c4fc08c11e59b73492286674e318e9df61d1cfc0c8311067a350951"
+    },
+    {
+     "file": "day-71-dialogue-5.mp3",
+     "sha256": "274854c058bdd7f6dc14f699ebc5af2abc147db0541073d14f3436d80954d8af"
+    },
+    {
+     "file": "day-71-reading.mp3",
+     "sha256": "7f8105218a0158225521992e87545e092f2a9ec9fafd9dbd28e61691457d942f"
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "date": "",
+   "level": "A1.4",
+   "title": "Tag 72: Warten auf: Verben mit Präpositionen",
+   "file": "days/72.json",
+   "sha256": "583c1ad333aa254d3dc6888a58f210815523c705b635eb1396c5370987322599",
+   "audio": [
+    {
+     "file": "day-72-listening.mp3",
+     "sha256": "155d9c4216203fbd3750ff5ee6496a9ea5ea91ffaae35d10d0d9af877e53217c"
+    },
+    {
+     "file": "day-72-dialogue-1.mp3",
+     "sha256": "017cfd65887cd5d75e6a7ff3f80be0a48048902efaf8ab779fe0de2949dd1abf"
+    },
+    {
+     "file": "day-72-dialogue-2.mp3",
+     "sha256": "76904c9e0a0f9e119f6291e38de35b66ea41d36598f73db78363600c2b914f0b"
+    },
+    {
+     "file": "day-72-dialogue-3.mp3",
+     "sha256": "1f7a695889418c7f4a964c981cc5ba3c959f8807ee7e792fca5cf9f43ce6e3d6"
+    },
+    {
+     "file": "day-72-dialogue-4.mp3",
+     "sha256": "1e2d608e942105fb7498f805558f3906887d8bfba65a5f0d1ac2b51952bb148a"
+    },
+    {
+     "file": "day-72-dialogue-5.mp3",
+     "sha256": "88687d86d06cbdd22966205931960f62624a056639d6ef190e7cbbbd05491ead"
+    },
+    {
+     "file": "day-72-reading.mp3",
+     "sha256": "14c3bcc5dc64d1f3c6bdbce7a40d2cf4aa7c01d5483c8ea69848e59de4bb0ec1"
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "date": "",
+   "level": "A1.4",
+   "title": "Tag 73: Lesetraining: Schilder & Anzeigen",
+   "file": "days/73.json",
+   "sha256": "795c9e606ffcc45a6f18352f568b171a6df7d3e1f28938a0a5d1a56a5c3accf9",
+   "audio": [
+    {
+     "file": "day-73-listening.mp3",
+     "sha256": "8b7c263b3af17e3f6955ba7c8d7921cbfbf11947e727c7ce0323ab83c0742867"
+    },
+    {
+     "file": "day-73-dialogue-1.mp3",
+     "sha256": "8f00cff476aba7dcc5b2fb94fe157aca141f1e194016b4ccdc0c883e9227890f"
+    },
+    {
+     "file": "day-73-dialogue-2.mp3",
+     "sha256": "ecf4311d33ab4774ef53d65741081fb970926b89c191d6638a5facba06a3841c"
+    },
+    {
+     "file": "day-73-dialogue-3.mp3",
+     "sha256": "e497a1b35c0a067d6a30f8cc0e9251f87133d75296733f90f759288120aa24ce"
+    },
+    {
+     "file": "day-73-dialogue-4.mp3",
+     "sha256": "232be80cbd26578fc48d5966f4700390818f3bdee0c9132f8512c4175d5be48c"
+    },
+    {
+     "file": "day-73-dialogue-5.mp3",
+     "sha256": "af66ffa3493f665b60282c8f3e9573f1dd55acd465708a4c3939362b7ae7b86f"
+    },
+    {
+     "file": "day-73-reading.mp3",
+     "sha256": "1fcb46553a027afb569ace37183da322ab5f4e1037f74e6ee8b53962b12f81cd"
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "date": "",
+   "level": "A1.4",
+   "title": "Tag 74: Hörentraining: Ansagen & Durchsagen",
+   "file": "days/74.json",
+   "sha256": "b668b1de49e72ff0000625941ec6683a6bf3fac29153015bf6a97c6883136cc5",
+   "audio": [
+    {
+     "file": "day-74-listening.mp3",
+     "sha256": "8276574cdbcd3c33f12879d3e8b77145d5fde128b3546043dc458005e638f44d"
+    },
+    {
+     "file": "day-74-dialogue-1.mp3",
+     "sha256": "5e1e1d9b8dc21ca312d6daa3eb462812e192ec255df23b26b5a53b45b8d9ca3b"
+    },
+    {
+     "file": "day-74-dialogue-2.mp3",
+     "sha256": "d3ad5e852229ec2632d79b52b8cdd2c531986faf3e638240df591126fbe2a530"
+    },
+    {
+     "file": "day-74-dialogue-3.mp3",
+     "sha256": "36d69e171b4cb9d09e55cda3d0ff2c5dd3054b27842cfcfeca6e15457132020b"
+    },
+    {
+     "file": "day-74-dialogue-4.mp3",
+     "sha256": "e94189ba7a45632caee3e60b41ac1d8bad16cd377252bbfa945358c8d7b20463"
+    },
+    {
+     "file": "day-74-dialogue-5.mp3",
+     "sha256": "62e3afea114039c6b9b48887a5074370993cf30ad5c0a656737053cfabf10161"
+    },
+    {
+     "file": "day-74-reading.mp3",
+     "sha256": "f211d7541421695cf0f683e0ad9eab7c27c3a1771bddb4b88fb7f60f42beaa01"
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "date": "",
+   "level": "A1.4",
+   "title": "Tag 75: Schreibtraining: Nachrichten & E-Mails",
+   "file": "days/75.json",
+   "sha256": "366a4f7cac9a8a8ed79c3c3f4b0d31170cdec79a872dc332ff2160e26304601a",
+   "audio": [
+    {
+     "file": "day-75-listening.mp3",
+     "sha256": "4af3774698de09d910f7b66fd9b3a89aa28dd7753560bbb685bb6dda91daa583"
+    },
+    {
+     "file": "day-75-dialogue-1.mp3",
+     "sha256": "8317d4a72ee40a28b712db9207542569719de78453d0a820e28f5621a3437ee4"
+    },
+    {
+     "file": "day-75-dialogue-2.mp3",
+     "sha256": "d81976d55e39068db667e91edb166f8f5c9eb9f2c50e43f93271c92c223df77e"
+    },
+    {
+     "file": "day-75-dialogue-3.mp3",
+     "sha256": "d492926102786573c5b783d1773b3e463df067492c89d2b6d57ccec5c796f7ce"
+    },
+    {
+     "file": "day-75-dialogue-4.mp3",
+     "sha256": "57a70decfa756346269832ce9f53eda28482f1c88f890befa1e806ce0ecaf8e6"
+    },
+    {
+     "file": "day-75-dialogue-5.mp3",
+     "sha256": "20dffef53774b90137fc1cb7ba8b42cde868713ba684ddc05e0e98e5c7574d4a"
+    },
+    {
+     "file": "day-75-reading.mp3",
+     "sha256": "da91f5cbf3006caa827c974836d0b24c3f31677de29d1d0880035b8efebfa432"
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "date": "",
+   "level": "A1.4",
+   "title": "Tag 76: Sprechtraining: Fragen & Bitten",
+   "file": "days/76.json",
+   "sha256": "cc6350c641020b90267f29801b94de90c9e57f8b696a9da3425179ebc9adf285",
+   "audio": [
+    {
+     "file": "day-76-listening.mp3",
+     "sha256": "df4d7b0c5ef68cd47b3cd2445d556300eb818ba73d25342945f50006af53298b"
+    },
+    {
+     "file": "day-76-dialogue-1.mp3",
+     "sha256": "d3a6cf82a68187d9ba6630e3c4946307baaba3c389768497a924605464779230"
+    },
+    {
+     "file": "day-76-dialogue-2.mp3",
+     "sha256": "c71a11d2447099b26fb0f98e5a3acd80264a80cd0f1c457ef8af6c588fb2e3c1"
+    },
+    {
+     "file": "day-76-dialogue-3.mp3",
+     "sha256": "3708cfba9960e5040d58a53f4220ce37ec07cf4d1ea91a434922e40c29064a47"
+    },
+    {
+     "file": "day-76-dialogue-4.mp3",
+     "sha256": "39cc6c9187eb70ab966b090f715aea327065ee1f555915d3a3e3eff4b4c05940"
+    },
+    {
+     "file": "day-76-dialogue-5.mp3",
+     "sha256": "8b997b81dc8edefe38f701096bd8b93298f134466dfa936af02120014700dafa"
+    },
+    {
+     "file": "day-76-reading.mp3",
+     "sha256": "a0387a6955a27956f398672d94e8d03f695cc374413ea460d5b17e89e5cbc084"
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "date": "",
+   "level": "A1.4",
+   "title": "Tag 77: Wiederholung & Test: Prüfungstraining",
+   "file": "days/77.json",
+   "sha256": "593207d57b8f7de0d7d06cded44cc0174e4ca95ad4f27249e37dc09d523aefa2",
+   "audio": [
+    {
+     "file": "day-77-listening.mp3",
+     "sha256": "4e1d0bdd263cb530c4cea8eb82d4e44b44a1a9108ad54c77320ebc10844550e9"
+    },
+    {
+     "file": "day-77-dialogue-1.mp3",
+     "sha256": "be284e58dcf948df16a9c50fa7e2d8643289c8e4251660e187b7b999db05bb3e"
+    },
+    {
+     "file": "day-77-dialogue-2.mp3",
+     "sha256": "71d37b582f3fcec7da95127918bae872e469bdac8767f11228ccfe4885066fa2"
+    },
+    {
+     "file": "day-77-dialogue-3.mp3",
+     "sha256": "1c729a277c8c17d1549be7c222a50a881cabf48ee434e5f31fdc110bf2f590a2"
+    },
+    {
+     "file": "day-77-dialogue-4.mp3",
+     "sha256": "2b1e8f8a38d9e9325018d878141356381d0fcc046c60b5045023f0975958f9b8"
+    },
+    {
+     "file": "day-77-dialogue-5.mp3",
+     "sha256": "10fbe0d7ca6328d9ee82b35ddf57b72a4e0a55a2519e2c5002c4190ffabbf7e0"
+    },
+    {
+     "file": "day-77-reading.mp3",
+     "sha256": "1bcbae0d16a9f4e3b458070db2ba60ccf22d3989b3cdfe768ff9205b0e43331c"
     }
    ]
   }
