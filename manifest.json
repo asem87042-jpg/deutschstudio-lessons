@@ -1,5 +1,5 @@
 {
- "version": 18,
+ "version": 19,
  "days": [
   {
    "id": 1,
@@ -1603,7 +1603,7 @@
    "level": "A1.3",
    "title": "Tag 43: Mit dem Bus: Präpositionen mit Dativ",
    "file": "days/43.json",
-   "sha256": "43ac42b7406fff8ddba7036f180b5f739e07998b298405275e92ee51357f59f1",
+   "sha256": "b0e72e3084a071aa6eb76e7943b62dd88635e0bf930936083f4b143e1039eca3",
    "audio": [
     {
      "file": "day-43-listening.mp3",
@@ -1641,7 +1641,7 @@
    "level": "A1.3",
    "title": "Tag 44: Wo? Wechselpräpositionen mit Dativ",
    "file": "days/44.json",
-   "sha256": "8fa0f321ed46c8eb441dec5f3b8b79f03de1506e6676f5c62a7ab9d466672dd9",
+   "sha256": "bc39a8525f59342e5ebb32d388d2bdb7f140ad41ce90bd7271ea3b5f72f40735",
    "audio": [
     {
      "file": "day-44-listening.mp3",
@@ -1679,7 +1679,7 @@
    "level": "A1.3",
    "title": "Tag 45: Wohin? Wechselpräpositionen mit Akkusativ",
    "file": "days/45.json",
-   "sha256": "eb311c2a6335c127b2a6a5525937f33e36c68470f3bf3f0441b8f0d50fcbef33",
+   "sha256": "7231edf4e5657bc867daad36a7ee11817f60d3a5d79e7337df1457866efb8a76",
    "audio": [
     {
      "file": "day-45-listening.mp3",
@@ -1707,7 +1707,7 @@
     },
     {
      "file": "day-45-reading.mp3",
-     "sha256": "f538a419f523af3efac5acbfc9bc6b58ed7d45ab1af44884af8a4dd296ed640c"
+     "sha256": "040323b87da17bd0cc517a257216c987d0ecf185c37612a954dcaeb4933f810b"
     }
    ]
   },
@@ -1717,7 +1717,7 @@
    "level": "A1.3",
    "title": "Tag 46: Im Hotel: Ein Zimmer buchen",
    "file": "days/46.json",
-   "sha256": "6b062c773de3c0ba60754af6ae03dd54b587b95fa2911c0702c295781d98fb3a",
+   "sha256": "366e3d59aef9033b73bd5ea32aa97f615afdc16fcd2db5488349b1259bb0f416",
    "audio": [
     {
      "file": "day-46-listening.mp3",
@@ -1741,7 +1741,7 @@
     },
     {
      "file": "day-46-dialogue-5.mp3",
-     "sha256": "0601ef95caf1783f02b2d55f0060379980aafbefbb65ac17a595c0b4eff539b7"
+     "sha256": "c1ddb5e88196cec7aa0a9a0c3d5dee0bad33ec68f4d747aa48acc31b1d83b05d"
     },
     {
      "file": "day-46-reading.mp3",
@@ -1755,7 +1755,7 @@
    "level": "A1.3",
    "title": "Tag 47: Post & Bank",
    "file": "days/47.json",
-   "sha256": "d7ef51c8321fc6b1a226d6208ee09ef15ffc61d05abe8610173b3563f1e9e6d9",
+   "sha256": "85254458e5ef5c0ce10bcd11bbd6d482872cc874eed3a029ed571fd102a40b11",
    "audio": [
     {
      "file": "day-47-listening.mp3",
@@ -1793,7 +1793,7 @@
    "level": "A1.3",
    "title": "Tag 48: Verkehrsmittel & Fahrpläne",
    "file": "days/48.json",
-   "sha256": "5d7b3b4b4f489157bf3ef7b18a413339d421c1fa49076aa29ae87896380cfbf1",
+   "sha256": "18790459df970d82ff9f8ecf842487a5a7e8ecbb9ca1ad2021924e4b28dbcff4",
    "audio": [
     {
      "file": "day-48-listening.mp3",
@@ -1817,11 +1817,11 @@
     },
     {
      "file": "day-48-dialogue-5.mp3",
-     "sha256": "4a38b0f12229879dbcbf5edd37860d905cff687f9e44b2061c944a8e664af0c7"
+     "sha256": "7c9d3bc37b14bfd98c2aad4ec99272210ce24da7d697cddfb917e5fd3c2a7315"
     },
     {
      "file": "day-48-reading.mp3",
-     "sha256": "232702cbb1b91183378655dcecee082a02e2b5534c6c60118c7d655931b1aeb1"
+     "sha256": "4a9870c1695912fff93b9cc106316783a8effe785856ce76e870901cef68d237"
     }
    ]
   },
@@ -1831,7 +1831,7 @@
    "level": "A1.3",
    "title": "Tag 49: Wiederholung & Test: In der Stadt",
    "file": "days/49.json",
-   "sha256": "f96828f3d463a51ee38bbfd51815745d8ea5086c5c60c240df1c0e5d8944b000",
+   "sha256": "36ef3f294e7c445ae94e2d2d9db7f3b5604edc9bca75b354cace73aebca64f56",
    "audio": [
     {
      "file": "day-49-listening.mp3",
@@ -1869,7 +1869,7 @@
    "level": "A1.3",
    "title": "Tag 50: War & hatte: Präteritum",
    "file": "days/50.json",
-   "sha256": "69efe52a0c4d048980afa6465a5680f135118ef79c48fb75942ef3a905efaa4d",
+   "sha256": "87a785e10fb56a3c81f0f9ee63b9b92f000a1f68130d26019a8a2d331bb1a233",
    "audio": [
     {
      "file": "day-50-listening.mp3",
@@ -1907,7 +1907,7 @@
    "level": "A1.3",
    "title": "Tag 51: Seit wann? Zeitpräpositionen komplett",
    "file": "days/51.json",
-   "sha256": "132a51895cd335a5cb4e4ed7630cf62936b248e7e8bae28930348feb7c622be7",
+   "sha256": "a79b4443e4f2cb0f796aeba5dbb9b61e377c4aaac5c0fdc112e5b7a826a0ca18",
    "audio": [
     {
      "file": "day-51-listening.mp3",
@@ -1945,7 +1945,7 @@
    "level": "A1.3",
    "title": "Tag 52: Schule & Ausbildung",
    "file": "days/52.json",
-   "sha256": "b83b55fc67c9bd387b0d3dad20d1887ed7669d393493a21235d28d76cf415fde",
+   "sha256": "de5e345645b0e885f36ad48cf46bbf39b95139a3ae9fe2ee33c975d048b61239",
    "audio": [
     {
      "file": "day-52-listening.mp3",
@@ -2021,7 +2021,7 @@
    "level": "A1.3",
    "title": "Tag 54: Termine & Telefonieren",
    "file": "days/54.json",
-   "sha256": "606a2af9831359608b980a22f62dd9a44348ab64601043c09c781a608c746734",
+   "sha256": "6e2ebe2f541f14965f220f249632bc5db5274ee480f3f179a1d2798b144ec30c",
    "audio": [
     {
      "file": "day-54-listening.mp3",
@@ -2059,7 +2059,7 @@
    "level": "A1.3",
    "title": "Tag 55: Formulare & Ämter",
    "file": "days/55.json",
-   "sha256": "c335550832e7b95686e7cc099b47bec2b0b2a02791029969f41c435c93f9fb82",
+   "sha256": "4e320ee9a2eb1645a6aba4da7a5cc211ce2a90585eba79d4b19a3cfe2a4a6807",
    "audio": [
     {
      "file": "day-55-listening.mp3",
@@ -2087,7 +2087,7 @@
     },
     {
      "file": "day-55-reading.mp3",
-     "sha256": "3d44f357d863fde0648a212d0d5a8c05d0b8d4d3418173189db99ef4f4d1e32c"
+     "sha256": "48ad5799e34e205d5085a5f137e670cdeb12b8d0a0b129e7b520f72664635b62"
     }
    ]
   },
@@ -2097,7 +2097,7 @@
    "level": "A1.3",
    "title": "Tag 56: Wiederholung & Test: Zeit & Arbeit",
    "file": "days/56.json",
-   "sha256": "307eb76e02edd082c78763ec307adaf5a19f7eecafb3350262c9fc3832aaf218",
+   "sha256": "57c3eca7463d7975da4c1034341a91b1f5992d17541e596ecc30069bd14fb5af",
    "audio": [
     {
      "file": "day-56-listening.mp3",
@@ -2125,7 +2125,7 @@
     },
     {
      "file": "day-56-reading.mp3",
-     "sha256": "323b0634cd6f9684a7172d62a7d5005df1365090210ea1f65ac1ca0e86c8b0e2"
+     "sha256": "0e250eef353d89030c0d98b254678b5a5420995682b888f99b408363afa1d52d"
     }
    ]
   },
