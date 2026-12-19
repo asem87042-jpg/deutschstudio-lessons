@@ -1,5 +1,5 @@
 {
- "version": 16,
+ "version": 17,
  "days": [
   {
    "id": 1,
@@ -2924,6 +2924,272 @@
     {
      "file": "day-77-reading.mp3",
      "sha256": "1bcbae0d16a9f4e3b458070db2ba60ccf22d3989b3cdfe768ff9205b0e43331c"
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "date": "",
+   "level": "A1.4",
+   "title": "Tag 78: Rückblick 1: Präsens & Modalverben",
+   "file": "days/78.json",
+   "sha256": "d3962bb478b3798800c3728b7455fcdc84537f91dbc7701941f0b374701e57dc",
+   "audio": [
+    {
+     "file": "day-78-listening.mp3",
+     "sha256": "a4d1653cb36f5cdcbdc9258ded08302d6fc5b80c701fcadcb2102170b418b1e7"
+    },
+    {
+     "file": "day-78-dialogue-1.mp3",
+     "sha256": "305661c61e99aa53cbf676f35f299af98f378c642fee4f60c1a136d1ac2f4b8a"
+    },
+    {
+     "file": "day-78-dialogue-2.mp3",
+     "sha256": "95c28288c3f078b0312eb04f076fdbc4f55f87c311fefa65113803d37e8587c2"
+    },
+    {
+     "file": "day-78-dialogue-3.mp3",
+     "sha256": "83e44e529e45de8f1a8797f9d7d826779578a538f1a2f6e4f4422857e45885f4"
+    },
+    {
+     "file": "day-78-dialogue-4.mp3",
+     "sha256": "c6e2fd86f33f85f9c5f06b8ed2df480e38323046b45918295ee34cba9da1a891"
+    },
+    {
+     "file": "day-78-dialogue-5.mp3",
+     "sha256": "afb699e23a4f7bfe19399460f22942eb8daa7dcef3c12a1e4141fde2e2e3671f"
+    },
+    {
+     "file": "day-78-reading.mp3",
+     "sha256": "a540d6357998d77981a01b8b60fe2e5708dd096a5fedb46feee3e9b46c0d51f5"
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "date": "",
+   "level": "A1.4",
+   "title": "Tag 79: Rückblick 2: Akkusativ & Dativ",
+   "file": "days/79.json",
+   "sha256": "d5fd7197c800b0e58f8111aa756e92d55c7579ec3dcdbddb6409941a0e41aac6",
+   "audio": [
+    {
+     "file": "day-79-listening.mp3",
+     "sha256": "115b534e32f5bc9d0bae15f5788da4c6d1b4fa78f85947e45a36586b3c17b237"
+    },
+    {
+     "file": "day-79-dialogue-1.mp3",
+     "sha256": "b841e787bf204a4053cbb309fc23ca904d766fcb1a7d66742891b9c417b9bc47"
+    },
+    {
+     "file": "day-79-dialogue-2.mp3",
+     "sha256": "cdd7f6b98159e8fe69aaf5b5ae2b9d448dbdf0ca002dc995161f05bffb1cf0dc"
+    },
+    {
+     "file": "day-79-dialogue-3.mp3",
+     "sha256": "8f868571b7857dbe42b6599b5be59b07017a9e19b69e925be3a1aec62c30416e"
+    },
+    {
+     "file": "day-79-dialogue-4.mp3",
+     "sha256": "650b353c41e14c2d575819eaddc24eca320dd1bf71e398c229d8ad84141d0563"
+    },
+    {
+     "file": "day-79-dialogue-5.mp3",
+     "sha256": "1d645bdb28ac675a849bde53ce35de5961f4b82216cb95edb3f65c95d471ef7e"
+    },
+    {
+     "file": "day-79-reading.mp3",
+     "sha256": "7bb3fbda320029e3ef005fcd4f60e0a1b55a6086319b281f5d3e78becdf455ea"
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "date": "",
+   "level": "A1.4",
+   "title": "Tag 80: Rückblick 3: Erzählen in der Vergangenheit",
+   "file": "days/80.json",
+   "sha256": "ffb9187eadeff625a32738f03074aaf5938eb205ead58eda214e86ff0f2ea7fe",
+   "audio": [
+    {
+     "file": "day-80-listening.mp3",
+     "sha256": "9ec75a15e49ccd094d6214b83a3343a058ae3a30866f4b488f708518fc43f572"
+    },
+    {
+     "file": "day-80-dialogue-1.mp3",
+     "sha256": "3402a1824df3faed4890cfab86e59ffcfd448e9aa30bbe755d283fba17592244"
+    },
+    {
+     "file": "day-80-dialogue-2.mp3",
+     "sha256": "c6fb0022760ab9641f27072838b251897262d5551e7b445160bfca6359e24f65"
+    },
+    {
+     "file": "day-80-dialogue-3.mp3",
+     "sha256": "1a5bd0320d0a61eb06c6af9ddd4bed31fcd3274c9e2b51ca2b1ea5647e33a07a"
+    },
+    {
+     "file": "day-80-dialogue-4.mp3",
+     "sha256": "55ac41bfbf6c11f5c028b0d54d3f1cfaaac4bd8ba9af9304240e92aa1ce94c13"
+    },
+    {
+     "file": "day-80-dialogue-5.mp3",
+     "sha256": "f8b192c74fb2662fa6904e5ecaaca9b87f129135e887b1b20546efe2742d6541"
+    },
+    {
+     "file": "day-80-reading.mp3",
+     "sha256": "fdd80c2ebba8a11551ccec34316efef6c07da02c1d86297b98bb9b1d1651b432"
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "date": "",
+   "level": "A1.4",
+   "title": "Tag 81: Probeprüfung: Lesen & Hören",
+   "file": "days/81.json",
+   "sha256": "c47b446e71d283d4e8bdae43bc020544c95fba9d3aa86e0088812c457009f272",
+   "audio": [
+    {
+     "file": "day-81-listening.mp3",
+     "sha256": "a67913f2e8bc1e9c5172e7af8b9f003b3d78c3d6e823f49cec31cacb2e42e2ad"
+    },
+    {
+     "file": "day-81-dialogue-1.mp3",
+     "sha256": "3477177485c22572ff5dba23cc08e3fdf6dd191b87b80b59d692196760a3320d"
+    },
+    {
+     "file": "day-81-dialogue-2.mp3",
+     "sha256": "4a776a10f65e49ece378305adce5e101b011e96e57163ad97186ed0c9403320d"
+    },
+    {
+     "file": "day-81-dialogue-3.mp3",
+     "sha256": "57786a79ce23e07324a0bf8ab5d0ae33e70e25a18c6d8622c00a12970e88e33b"
+    },
+    {
+     "file": "day-81-dialogue-4.mp3",
+     "sha256": "f007817fb94cf91a2472e483bf582dd546e6545d8f191fe6a10ce636993f4a5d"
+    },
+    {
+     "file": "day-81-dialogue-5.mp3",
+     "sha256": "a4448ef08ef9a040a72b069719e6d2ff6420e48c29e20f20858d3c7cca8b59be"
+    },
+    {
+     "file": "day-81-reading.mp3",
+     "sha256": "8f024e9131a05521e362bd5b2688d472be8083741ee52e80ef2f30b8347865a6"
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "date": "",
+   "level": "A1.4",
+   "title": "Tag 82: Probeprüfung: Schreiben & Sprechen",
+   "file": "days/82.json",
+   "sha256": "32a71f29d349ccd676da2be79db2c4e74376a6fd60d595f6f0663c9224bfbb25",
+   "audio": [
+    {
+     "file": "day-82-listening.mp3",
+     "sha256": "a21d890f79e5ae876da0fd2bb87c71bda4e95e2457e4bc5010d58299966f40ee"
+    },
+    {
+     "file": "day-82-dialogue-1.mp3",
+     "sha256": "cdd10563875b0de9bfccc3891cfb244076bd1c31331402eabf5f0b1b2145ebd3"
+    },
+    {
+     "file": "day-82-dialogue-2.mp3",
+     "sha256": "87dec3ea3418aa993677e777e9234b90ba4db3b492c898134ee61649a22f2dd0"
+    },
+    {
+     "file": "day-82-dialogue-3.mp3",
+     "sha256": "0a4315290fe7f377657af3234de119e25e31c0571cd0ebe0d0b7b0759c8cde38"
+    },
+    {
+     "file": "day-82-dialogue-4.mp3",
+     "sha256": "3e1ed0e6e0145e39a309dfaaeada85f84e905aa636c94e7a68d12b3f8db145f2"
+    },
+    {
+     "file": "day-82-dialogue-5.mp3",
+     "sha256": "215588ab45e88fe361432db6625985ff385057a3e6d3f65342ea4a81c4cbaaf2"
+    },
+    {
+     "file": "day-82-reading.mp3",
+     "sha256": "bfa70c00a0062ff9a840aa4d16a4187ddcdc60a69cd27265740c459d9b9473c6"
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "date": "",
+   "level": "A1.4",
+   "title": "Tag 83: Mein Leben in Deutschland",
+   "file": "days/83.json",
+   "sha256": "5ea148a75576d2c75e6eed6e3b577c086a52c340e791dff668a4c9958e07e3aa",
+   "audio": [
+    {
+     "file": "day-83-listening.mp3",
+     "sha256": "4b5b1ae78d832deb2beef0121a86594fe659d3cc147ce6d0ec4c25eb5473b987"
+    },
+    {
+     "file": "day-83-dialogue-1.mp3",
+     "sha256": "01962102d36ac9fe10c906d83000908690e20e0081c04b3a3fc9681e87eae08f"
+    },
+    {
+     "file": "day-83-dialogue-2.mp3",
+     "sha256": "5daa831502fe9d12c229dd77f9919a7b4f2dad13fd4f035f2e502e1463c9f6e0"
+    },
+    {
+     "file": "day-83-dialogue-3.mp3",
+     "sha256": "4bb363397253106068b06e3c5409ad2ce2fb4f6dcc5ce080a608cf003b11969d"
+    },
+    {
+     "file": "day-83-dialogue-4.mp3",
+     "sha256": "0d327881d676a072822d81d9e1ac700c82040828a734f50494d8a01d7b93f7c8"
+    },
+    {
+     "file": "day-83-dialogue-5.mp3",
+     "sha256": "0c8a1e4c9ab57ca559986085cb5a0d8724bf1ff9a711adcf25cda768c1c16fec"
+    },
+    {
+     "file": "day-83-reading.mp3",
+     "sha256": "1a198e35f2a4a76babeed69d7ab1db014c86c134b26914903c8ec05798fed4f4"
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "date": "",
+   "level": "A1.4",
+   "title": "Tag 84: A1 Abschlussprüfung",
+   "file": "days/84.json",
+   "sha256": "7a39cd4f6d9e2af9ec11291b58940702d621218ea3539daa3fe5953eef4db78a",
+   "audio": [
+    {
+     "file": "day-84-listening.mp3",
+     "sha256": "24b0c78674b6bcf3766273d3ae9344ccbb6e1f31744255be74f918679e45c6c2"
+    },
+    {
+     "file": "day-84-dialogue-1.mp3",
+     "sha256": "b8bb61afef4e857000ce59a4c58bc01d7b6c350daa9a8a4827d20d05f1fdfe2a"
+    },
+    {
+     "file": "day-84-dialogue-2.mp3",
+     "sha256": "b3bc6bc431d1e2e8b4893f2b3d6021b3cb7ac91ca4287197f279a25b6a6f94a8"
+    },
+    {
+     "file": "day-84-dialogue-3.mp3",
+     "sha256": "2a936f11aae8953f021031c1bd254416e1b023540ff56bb923a864b3f1605f7b"
+    },
+    {
+     "file": "day-84-dialogue-4.mp3",
+     "sha256": "1b97777160712e3bd9238ccf06574a2512fe2c37cf9e06c042b3cd71787b87e8"
+    },
+    {
+     "file": "day-84-dialogue-5.mp3",
+     "sha256": "175a5765538caae2a839085b64d42920e82ddbf7242aa7a6afb79135fe8784e3"
+    },
+    {
+     "file": "day-84-reading.mp3",
+     "sha256": "035971b80e25f2c77878e07c0ac0e2b6f541903d0046a167998cca0d05a5b5e9"
     }
    ]
   }
