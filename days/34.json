@@ -81,7 +81,7 @@
           "euch"
         ],
         "optionsAr": [
-          "ihn (هو — للمذكر)",
+          "ihn (هو)",
           "mich (أنا)",
           "euch (إنتوا)"
         ],
@@ -111,7 +111,7 @@
           "ihn"
         ],
         "optionsAr": [
-          "euch (إنتوا — جمع مخاطب)",
+          "euch (إنتوا)",
           "uns (إحنا)",
           "ihn (هو)"
         ],
@@ -140,7 +140,7 @@
     "script": "Hallo! Anna sieht Tim. Sie sieht ihn jeden Tag. Am Abend ruft sie uns an. Wir freuen uns.",
     "quiz": {
       "question": "Who does Anna call in the evening?",
-      "questionAr": "أنا بتكلم مين بالليل؟",
+      "questionAr": "Anna بتتصل بمين في المسا؟",
       "options": [
         "us",
         "him",

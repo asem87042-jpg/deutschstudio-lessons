@@ -82,8 +82,8 @@
         ],
         "optionsAr": [
           "Arabisch (العربية)",
-          "arabisch Land (تركيب غلط)",
-          "das Arabisch (بأداة — غلط)"
+          "arabisch Land",
+          "das Arabisch"
         ],
         "answer": "Arabisch"
       },
@@ -96,9 +96,9 @@
           "ein"
         ],
         "optionsAr": [
-          "eine (واحدة — مؤنث)",
-          "einen (مذكر)",
-          "ein (محايد)"
+          "eine (واحدة)",
+          "einen",
+          "ein"
         ],
         "answer": "eine"
       },
@@ -128,7 +128,7 @@
     {
       "question": "There is a river in my city.",
       "questionAr": "فيه نهر في مدينتي.",
-      "answer": "Es gibt einen Fluss in meiner Stadt."
+      "answer": "Es gibt einen Fluss in der Stadt."
     }
   ],
   "listening": {
@@ -155,7 +155,7 @@
     }
   },
   "writing": "Write a short test answer: spell your name, write your country and language, and one sentence with 'Es gibt ...'.",
-  "model": "Ich heiße Anna. A-N-N-A. Ich komme aus Ägypten und spreche Arabisch. In meiner Stadt gibt es einen Fluss.",
+  "model": "Ich heiße Anna. A-N-N-A. Ich komme aus Ägypten und spreche Arabisch. Hier gibt es einen Fluss.",
   "checkpoint": "Block 5 test: Can you spell, talk about countries and dates, understand big numbers, and use 'es gibt' and the accusative pronouns?",
   "vocabQuiz": [
     {

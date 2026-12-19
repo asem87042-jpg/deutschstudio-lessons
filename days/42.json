@@ -66,7 +66,7 @@
   },
   "culture": {
     "title": "Writing in the A1 Test",
-    "body": "In Schreiben Teil 2 you write a short message of about 30 words. Today's station practises the same skill: a short, clear text about a person."
+    "body": "In Schreiben Teil 2 you write a short message of about 30 words to a person: the task gives you points to cover, and your message has an opening and a closing. Today's station is different — it is descriptive writing practice: a short, clear text about a person. That is good preparation for writing about people, in the exam and in everyday life."
   },
   "grammar": {
     "title": "Review: Days 36-41",
@@ -96,15 +96,15 @@
           "dieses"
         ],
         "optionsAr": [
-          "diese (مؤنث)",
-          "dieser (مذكر)",
-          "dieses (محايد)"
+          "diese",
+          "dieser",
+          "dieses"
         ],
         "answer": "diese"
       },
       {
         "question": "Test: ___ ist im Garten. (nobody)",
-        "questionAr": "اختبار — كمّل الفراغ: ___ ist im Garten.",
+        "questionAr": "اختبار — كمّل الفراغ: ___ ist im Garten. (المقصود: محدش)",
         "options": [
           "Niemand",
           "Jemand",
@@ -154,7 +154,7 @@
       "answer": "A person"
     }
   },
-  "writing": "Write a short text (about 30 words) about a person: name, family, hair, friendly or not — like in the exam.",
+  "writing": "Write a short text (about 30 words) about a person: name, family, hair, friendly or not.",
   "model": "Meine Freundin heißt Anna. Sie ist freundlich und nicht verheiratet. Ihre Haare sind lang und dunkel. Ihre Eltern wohnen in Kairo. Ich freue mich über unsere Freundschaft.",
   "checkpoint": "Block 6 test: Can you write a short text about a person and use reflexives, possessives, dieser/welcher, indefinites and adjective endings?",
   "vocabQuiz": [
@@ -220,7 +220,7 @@
     "quiz": [
       {
         "question": "Recycle: Mein ___ heißt Tim. (friend, male)",
-        "questionAr": "مراجعة — كمّل الفراغ: Mein ___ heißt Tim.",
+        "questionAr": "مراجعة — كمّل الفراغ: Mein ___ heißt Tim. (المقصود: صديق ذكر)",
         "options": [
           "Freund",
           "Sohn",

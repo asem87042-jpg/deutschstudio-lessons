@@ -81,9 +81,9 @@
           "eine"
         ],
         "optionsAr": [
-          "einen (واحد — مذكر Akkusativ)",
-          "ein (واحد — محايد)",
-          "eine (واحدة — مؤنث)"
+          "einen (واحد)",
+          "ein (واحد)",
+          "eine (واحدة)"
         ],
         "answer": "einen"
       },
@@ -96,9 +96,9 @@
           "ein"
         ],
         "optionsAr": [
-          "eine (واحدة — مؤنث)",
-          "einen (مذكر Akkusativ)",
-          "ein (محايد)"
+          "eine (واحدة)",
+          "einen",
+          "ein"
         ],
         "answer": "eine"
       },
@@ -111,9 +111,9 @@
           "keine"
         ],
         "optionsAr": [
-          "keinen (مفيش — مذكر Akkusativ)",
-          "kein (محايد)",
-          "keine (مؤنث / جمع)"
+          "keinen (مفيش)",
+          "kein",
+          "keine"
         ],
         "answer": "keinen"
       }
@@ -137,7 +137,7 @@
       "Listen for two places.",
       "Listen: Is there a park?"
     ],
-    "script": "Hallo! In meiner Stadt gibt es einen Fluss und eine Brücke. Es gibt einen großen Platz. Es gibt keinen Park.",
+    "script": "Hallo! Hier gibt es einen Fluss und eine Brücke. Es gibt einen großen Platz. Es gibt keinen Park.",
     "quiz": {
       "question": "What is NOT in the town?",
       "questionAr": "إيه اللي مش موجود في المدينة؟",
@@ -155,7 +155,7 @@
     }
   },
   "writing": "Write three sentences about your town. Use 'Es gibt einen/ein/eine ...' and one sentence with 'kein-'.",
-  "model": "In meiner Stadt gibt es einen Fluss. Es gibt eine Brücke. Es gibt keinen Park.",
+  "model": "Hier gibt es einen Fluss. Es gibt eine Brücke. Es gibt keinen Park.",
   "checkpoint": "Can you describe a place with 'es gibt' and the accusative forms of 'ein-' and 'kein-'?",
   "vocabQuiz": [
     {

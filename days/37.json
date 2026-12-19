@@ -62,7 +62,7 @@
   ],
   "reading": {
     "title": "Unsere Familie",
-    "text": "Unsere Familie ist groß. Meine Eltern wohnen in Kairo. Unser Haus ist klein, aber der Garten ist groß. Heute ist ein guter Tag: Die Familie kommt. Ihre Tochter Anna liest ein Buch, und ihr Sohn Tim spielt. Eine Person fragt: Ist das euer Haus? Ja, das ist unser Haus. Alles ist klar und nett."
+    "text": "Unsere Familie ist groß. Meine Eltern wohnen in Kairo. Unser Haus ist klein, aber der Garten ist groß. Heute ist ein guter Tag: Die Familie kommt. Anna liest ein Buch, und ihr Bruder Tim spielt. Eine Person fragt: Ist das euer Haus? Ja, das ist unser Haus. Alles ist klar und nett."
   },
   "culture": {
     "title": "Family Words in Germany",
@@ -96,9 +96,9 @@
           "eure"
         ],
         "optionsAr": [
-          "euren (مذكر مفعول)",
-          "euer (مذكر فاعل)",
-          "eure (مؤنث)"
+          "euren",
+          "euer",
+          "eure"
         ],
         "answer": "euren"
       },
@@ -137,7 +137,7 @@
       "Listen for where Anna's parents live.",
       "Listen for the son and the daughter."
     ],
-    "script": "Guten Tag! Ich heiße Anna. Meine Eltern wohnen in Kairo. Unser Haus ist klein. Ihr Sohn heißt Tim und ihre Tochter heißt Sarah. Unsere Familie ist nett.",
+    "script": "Guten Tag! Ich heiße Anna. Meine Eltern wohnen in Kairo. Unser Haus ist klein. Mein Bruder heißt Tim und meine Schwester heißt Sarah. Unsere Familie ist nett.",
     "quiz": {
       "question": "Where do Anna's parents live?",
       "questionAr": "أهل Anna ساكنين فين؟",
@@ -220,7 +220,7 @@
     "quiz": [
       {
         "question": "Recycle: Meine ___ heißt Anna. (mother)",
-        "questionAr": "مراجعة — كمّل الفراغ: Meine ___ heißt Anna.",
+        "questionAr": "مراجعة — كمّل الفراغ: Meine ___ heißt Anna. (المقصود: الأم)",
         "options": [
           "Mutter",
           "Tochter",

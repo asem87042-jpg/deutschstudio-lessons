@@ -81,8 +81,8 @@
           "hat"
         ],
         "optionsAr": [
-          "sind (جمع)",
-          "ist (مفرد)",
+          "sind",
+          "ist",
           "hat (عنده)"
         ],
         "answer": "sind"
@@ -96,9 +96,9 @@
           "sieht"
         ],
         "optionsAr": [
-          "siehst (لـ du)",
-          "sehe (لـ ich)",
-          "sieht (لـ er/sie)"
+          "siehst",
+          "sehe",
+          "sieht"
         ],
         "answer": "siehst"
       },
@@ -137,21 +137,21 @@
       "Listen for Sarah's hair.",
       "Listen: is Sarah friendly?"
     ],
-    "script": "Das ist Sarah. Sie ist freundlich und nett. Ihre Haare sind hell und lang. Sie ist nicht groß. Heute ist das Wetter gut.",
+    "script": "Das ist Sarah. Sie ist freundlich und nett. Ihre Haare sind hell und kurz. Sie ist nicht groß. Heute ist das Wetter gut.",
     "quiz": {
       "question": "How is Sarah's hair?",
       "questionAr": "شعر Sarah عامل إزاي؟",
       "options": [
-        "light and long",
+        "light and short",
         "dark and short",
         "dark and long"
       ],
       "optionsAr": [
-        "فاتح وطويل",
+        "فاتح وقصير",
         "غامق وقصير",
         "غامق وطويل"
       ],
-      "answer": "light and long"
+      "answer": "light and short"
     }
   },
   "writing": "Describe a friend in 4 sentences: friendly or not, tall or small, hair dark or light, long or short.",

@@ -70,7 +70,7 @@
   },
   "grammar": {
     "title": "Months, Seasons and Dates",
-    "body": "1. Months: Januar, Februar, März, April, Mai, Juni, Juli, August, September, Oktober, November, Dezember. Month alone: im + month — im Mai, im Winter, im Frühling.\n2. Exact date: am + ordinal + month — am ersten Mai, am zweiten Juni, am dritten Mai, am vierten Juli, am fünften August. From 6: am sechsten, siebten, achten, neunten, zehnten.\n3. Ask: Welcher Tag ist heute? — Heute ist der zweite Juni. Welches Datum ist heute? — Der zweite Juni.",
+    "body": "1. Months: Januar, Februar, März, April, Mai, Juni, Juli, August, September, Oktober, November, Dezember. Month alone: im + month — im Mai, im Winter, im Frühling.\n2. Exact date: am + ordinal + month — am ersten Mai, am zweiten Juni, am dritten Mai, am vierten Juli, am fünften August. From 6: am sechsten, siebten, achten, neunten, zehnten. From 20 the ending is -sten (من أول عشرين النهاية بتبقى -sten): am zwanzigsten Mai, am einundzwanzigsten Juni, am dreißigsten Juli, am einunddreißigsten Mai.\n3. Ask: Welcher Tag ist heute? — Heute ist der zweite Juni. Welches Datum ist heute? — Der zweite Juni.",
     "quizzes": [
       {
         "question": "Die Feier ist ___ Mai.",
@@ -81,8 +81,8 @@
           "in"
         ],
         "optionsAr": [
-          "im (في شهر — للشهر)",
-          "am (في يوم — لليوم بالظبط)",
+          "im (في شهر)",
+          "am (في يوم)",
           "in (في)"
         ],
         "answer": "im"
@@ -96,7 +96,7 @@
           "an"
         ],
         "optionsAr": [
-          "am (في — لليوم بالظبط)",
+          "am (في)",
           "im (في شهر)",
           "an (على / عند)"
         ],

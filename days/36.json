@@ -2,7 +2,7 @@
   "level": "A1.3",
   "title": "Tag 36: Sich freuen & sich vorstellen",
   "subtitle": "Reflexive Verbs and Introducing Yourself",
-  "description": "Today you introduce yourself completely, like in Sprechen Teil 1: name, country, language, family — and you learn reflexive verbs with 'sich'.",
+  "description": "Today you introduce yourself completely, like in Sprechen Teil 1: name, age, country, place of residence, languages, job and hobby — and you learn reflexive verbs with 'sich'.",
   "focus": "reflexive verbs (sich freuen, sich vorstellen), introducing yourself",
   "objectives": [
     "Introduce yourself completely",
@@ -49,7 +49,7 @@
     },
     {
       "title": "Das Buch und der Name",
-      "body": "Tim: Anna, das Buch ist gut. Wie ist der Name?\nAnna: Der Name ist klein: „Mein Tag“.\nTim: Ich freue mich über das Buch.\nAnna: Ich freue mich auch."
+      "body": "Tim: Anna, das Buch ist gut. Wie heißt das Buch?\nAnna: Es heißt „Mein Tag“.\nTim: Ich freue mich über das Buch.\nAnna: Ich freue mich auch."
     },
     {
       "title": "Der Test und die Freundin",
@@ -66,7 +66,7 @@
   },
   "culture": {
     "title": "Introducing Yourself in Germany",
-    "body": "In the Goethe A1 speaking test you introduce yourself: name, age, country, language, job and family. A friendly sentence is: 'Ich freue mich!' — I am pleased to meet you."
+    "body": "In the Goethe A1 speaking test (Sprechen Teil 1) you introduce yourself: name, age, country, place of residence, languages, job and hobby. A friendly sentence is: 'Ich freue mich!' — I am pleased to meet you."
   },
   "grammar": {
     "title": "Reflexive Verbs with sich",
@@ -81,8 +81,8 @@
           "sich"
         ],
         "optionsAr": [
-          "mich (نفسي — لـ ich)",
-          "dich (نفسك — لـ du)",
+          "mich (نفسي)",
+          "dich (نفسك)",
           "sich (نفسه/نفسها)"
         ],
         "answer": "mich"
@@ -154,8 +154,8 @@
       "answer": "No, he is not married"
     }
   },
-  "writing": "Introduce yourself in 4-5 sentences: name, country, language, married or not, and one sentence with 'Ich freue mich'.",
-  "model": "Mein Name ist Anna. Ich komme aus Ägypten und spreche Arabisch. Ich bin nicht verheiratet. Meine Freundin heißt Sarah. Ich freue mich über den Kurs.",
+  "writing": "Introduce yourself in about 7 sentences: name, age, country, place of residence, languages, job, hobby, and one sentence with 'Ich freue mich'.",
+  "model": "Mein Name ist Anna. Ich bin 23 Jahre alt. Ich komme aus Ägypten und wohne in Kairo. Ich spreche Arabisch und Deutsch. Ich bin Studentin. Mein Hobby ist Lesen. Ich freue mich über den Kurs.",
   "checkpoint": "Can you introduce yourself completely and use mich, dich, sich, uns and euch with sich freuen?",
   "vocabQuiz": [
     {
@@ -220,7 +220,7 @@
     "quiz": [
       {
         "question": "Recycle: Wie ist deine ___? — Bahnhofstraße 5.",
-        "questionAr": "مراجعة — كمّل الفراغ: Wie ist deine ___?",
+        "questionAr": "مراجعة — كمّل الفراغ: Wie ist deine ___? — Bahnhofstraße 5.",
         "options": [
           "Adresse",
           "Freundin",

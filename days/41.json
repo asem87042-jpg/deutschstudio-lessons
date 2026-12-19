@@ -81,9 +81,9 @@
           "großes"
         ],
         "optionsAr": [
-          "große (بعد der)",
-          "großer (بعد ein — مذكر)",
-          "großes (محايد)"
+          "große",
+          "großer",
+          "großes"
         ],
         "answer": "große"
       },
@@ -96,9 +96,9 @@
           "schöner"
         ],
         "optionsAr": [
-          "schönes (محايد بعد ein)",
-          "schöne (مؤنث)",
-          "schöner (مذكر)"
+          "schönes",
+          "schöne",
+          "schöner"
         ],
         "answer": "schönes"
       },
@@ -111,9 +111,9 @@
           "neuer"
         ],
         "optionsAr": [
-          "neuen (مذكر مفعول)",
-          "neue (مؤنث)",
-          "neuer (مذكر فاعل)"
+          "neuen",
+          "neue",
+          "neuer"
         ],
         "answer": "neuen"
       }

@@ -81,9 +81,9 @@
           "Dieses"
         ],
         "optionsAr": [
-          "Diese (مؤنث)",
-          "Dieser (مذكر)",
-          "Dieses (محايد)"
+          "Diese",
+          "Dieser",
+          "Dieses"
         ],
         "answer": "Diese"
       },
@@ -96,9 +96,9 @@
           "diese"
         ],
         "optionsAr": [
-          "diesen (مذكر مفعول)",
-          "dieser (مذكر فاعل)",
-          "diese (مؤنث)"
+          "diesen",
+          "dieser",
+          "diese"
         ],
         "answer": "diesen"
       },
@@ -111,9 +111,9 @@
           "Welche"
         ],
         "optionsAr": [
-          "Welches (محايد)",
-          "Welcher (مذكر)",
-          "Welche (مؤنث)"
+          "Welches",
+          "Welcher",
+          "Welche"
         ],
         "answer": "Welches"
       }
@@ -220,7 +220,7 @@
     "quiz": [
       {
         "question": "Recycle: Dieser ___ ist leicht. (sentence)",
-        "questionAr": "مراجعة — كمّل الفراغ: Dieser ___ ist leicht.",
+        "questionAr": "مراجعة — كمّل الفراغ: Dieser ___ ist leicht. (المقصود: الجملة)",
         "options": [
           "Satz",
           "Test",

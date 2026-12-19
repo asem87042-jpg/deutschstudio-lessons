@@ -112,7 +112,7 @@
         ],
         "optionsAr": [
           "zwei Euro und 50 Cent (يوروين وخمسين سنت)",
-          "zwei Euro und 50 Euro (غلط)",
+          "zwei Euro und 50 Euro",
           "fünfzig Euro (خمسين يورو)"
         ],
         "answer": "zwei Euro und 50 Cent"
@@ -155,7 +155,7 @@
     }
   },
   "writing": "Write three prices and one year. Use 'Das ... kostet ... Euro' and 'Das Jahr ist ...'.",
-  "model": "Das Buch kostet hundert Euro. Der Kaffee kostet drei Euro und 50 Cent. Das Jahr ist zweitausendsechsundzwanzig.",
+  "model": "Das Buch kostet hundert Euro. Der Kaffee kostet drei Euro und 50 Cent. Das Brot kostet zwei Euro und 30 Cent. Das Jahr ist zweitausendsechsundzwanzig.",
   "checkpoint": "Can you say numbers to a million, say a year and say a price with euros and cents?",
   "vocabQuiz": [
     {

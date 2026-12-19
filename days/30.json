@@ -81,8 +81,8 @@
           "sprechen"
         ],
         "optionsAr": [
-          "sprichst (بتتكلم — لـ du)",
-          "spricht (بيتكلم — لـ er/sie)",
+          "sprichst (بتتكلم)",
+          "spricht (بيتكلم)",
           "sprechen (بيتكلموا / إحنا بنتكلم)"
         ],
         "answer": "sprichst"
@@ -98,7 +98,7 @@
         "optionsAr": [
           "kommt (بييجي)",
           "kommt aus (بييجي من)",
-          "aus kommt (ترتيب غلط)"
+          "aus kommt"
         ],
         "answer": "kommt"
       },
@@ -112,8 +112,8 @@
         ],
         "optionsAr": [
           "Arabisch (العربية)",
-          "arabisch Land (تركيب غلط)",
-          "das Arabisch (بأداة — غلط هنا)"
+          "arabisch Land",
+          "das Arabisch"
         ],
         "answer": "Arabisch"
       }
@@ -189,7 +189,7 @@
   ],
   "comprehension": {
     "question": "Where does Anna come from in the reading text?",
-    "questionAr": "أنا جاية منين في نص القراءة؟",
+    "questionAr": "Anna جاية منين في نص القراءة؟",
     "options": [
       "from Egypt",
       "from Spain",
