@@ -1,5 +1,5 @@
 {
- "version": 11,
+ "version": 12,
  "days": [
   {
    "id": 1,
@@ -1594,6 +1594,272 @@
     {
      "file": "day-42-reading.mp3",
      "sha256": "79df4218152e0cfa41513e49c52fb577825c4a367782058e37447041f5999363"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "date": "",
+   "level": "A1.3",
+   "title": "Tag 43: Mit dem Bus: Präpositionen mit Dativ",
+   "file": "days/43.json",
+   "sha256": "43ac42b7406fff8ddba7036f180b5f739e07998b298405275e92ee51357f59f1",
+   "audio": [
+    {
+     "file": "day-43-listening.mp3",
+     "sha256": "95a259f20f0851df66a6d3e6d1c8163481b05f581b63fbd0a286594dad8f3cef"
+    },
+    {
+     "file": "day-43-dialogue-1.mp3",
+     "sha256": "de1df48abd8b19895c4f8e5060180c9fdba817d8059f7a66bcd5d69d5d2ff44b"
+    },
+    {
+     "file": "day-43-dialogue-2.mp3",
+     "sha256": "fc7e5852530c2e157178a3f90ce37378862e73de497d7cfd6206abdc6eaad669"
+    },
+    {
+     "file": "day-43-dialogue-3.mp3",
+     "sha256": "eea7c71b1863a4483247d396148fe292c801502adf15ec9e22e7202442dfb340"
+    },
+    {
+     "file": "day-43-dialogue-4.mp3",
+     "sha256": "9412a64e55c0ff0bd076f799094d2612d47055d132c7e9da333385f3ccbbaf9b"
+    },
+    {
+     "file": "day-43-dialogue-5.mp3",
+     "sha256": "46c542459b9d38e2218e6e2163bf679460021f2ab422a7c12d8596c33ea85007"
+    },
+    {
+     "file": "day-43-reading.mp3",
+     "sha256": "a6dcbc4c5e64e1ba5c656d22017263e2c12075ea89e087c4e2d1bdee1d56f67c"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "date": "",
+   "level": "A1.3",
+   "title": "Tag 44: Wo? Wechselpräpositionen mit Dativ",
+   "file": "days/44.json",
+   "sha256": "8fa0f321ed46c8eb441dec5f3b8b79f03de1506e6676f5c62a7ab9d466672dd9",
+   "audio": [
+    {
+     "file": "day-44-listening.mp3",
+     "sha256": "5fe4d6596706ad704eb49884f9d8d6f784c979d2f932ed5d6fe054244b6f84d1"
+    },
+    {
+     "file": "day-44-dialogue-1.mp3",
+     "sha256": "2ab9800d61364b5676d37ec889c7b76f0d34d318c3216825cfd85274e939e30f"
+    },
+    {
+     "file": "day-44-dialogue-2.mp3",
+     "sha256": "c5e756f29ee4e7698555f95a63c3299406d3e1a8d253dadb824004bd57f1b6b9"
+    },
+    {
+     "file": "day-44-dialogue-3.mp3",
+     "sha256": "6cf5419943b8a9b82489e076b49163866461dde568be68c81f69ed2a850cd730"
+    },
+    {
+     "file": "day-44-dialogue-4.mp3",
+     "sha256": "cb720c6c02b3502f55a58dc36092911ac2c1f8d59f0ca1df51e1ed4327099aba"
+    },
+    {
+     "file": "day-44-dialogue-5.mp3",
+     "sha256": "8d35c575de31cb19c3033acef5bce7e730369fe96f836434968ba494aa335a95"
+    },
+    {
+     "file": "day-44-reading.mp3",
+     "sha256": "a661b7617cf3a74c08a4b3695afde40710940b7070b3d91936924d1c48bc2d34"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "date": "",
+   "level": "A1.3",
+   "title": "Tag 45: Wohin? Wechselpräpositionen mit Akkusativ",
+   "file": "days/45.json",
+   "sha256": "eb311c2a6335c127b2a6a5525937f33e36c68470f3bf3f0441b8f0d50fcbef33",
+   "audio": [
+    {
+     "file": "day-45-listening.mp3",
+     "sha256": "4d413ea53cd69017f7c549c66004f8545037eabe46825625310b9dd8ee5486c5"
+    },
+    {
+     "file": "day-45-dialogue-1.mp3",
+     "sha256": "ea15b3de5d58a13714176514a3a2266be49a4b0500aebffe002d4539568ec9c6"
+    },
+    {
+     "file": "day-45-dialogue-2.mp3",
+     "sha256": "ca0a4f99b596c57b1e89af76efbda4247c87589238bde59224d21cd082ef3c63"
+    },
+    {
+     "file": "day-45-dialogue-3.mp3",
+     "sha256": "5c0ab66a604ea2bf052223aefb9999a5b3a4d7bd63ec4a8ae8425dc7df848df2"
+    },
+    {
+     "file": "day-45-dialogue-4.mp3",
+     "sha256": "3aeae84b5221dc6a38194bc858c72a9c1910c48adfa4b16bc7aebf0ee5baef3f"
+    },
+    {
+     "file": "day-45-dialogue-5.mp3",
+     "sha256": "40bdfb443797df0252b7069c7cdfc46e6f00da33722f7ab8c29b5331b9e61f76"
+    },
+    {
+     "file": "day-45-reading.mp3",
+     "sha256": "f538a419f523af3efac5acbfc9bc6b58ed7d45ab1af44884af8a4dd296ed640c"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "date": "",
+   "level": "A1.3",
+   "title": "Tag 46: Im Hotel: Ein Zimmer buchen",
+   "file": "days/46.json",
+   "sha256": "6b062c773de3c0ba60754af6ae03dd54b587b95fa2911c0702c295781d98fb3a",
+   "audio": [
+    {
+     "file": "day-46-listening.mp3",
+     "sha256": "3f6c3d2789b5b6853eec9fd101ebbc443928ce2423de6630e5b45daffdb3b0b7"
+    },
+    {
+     "file": "day-46-dialogue-1.mp3",
+     "sha256": "b7e19d4378e759c340e0e8a18ab6f62a372345811e677970a15c5dd16bd1ba61"
+    },
+    {
+     "file": "day-46-dialogue-2.mp3",
+     "sha256": "9d7739d221ad77be9f1169118976e17829f03b9b9ee9aba6d64c8e2a85033910"
+    },
+    {
+     "file": "day-46-dialogue-3.mp3",
+     "sha256": "c2900b5723a9b5ebb24909c9472b7e1006b023d9dfa2943f2432096bb131275f"
+    },
+    {
+     "file": "day-46-dialogue-4.mp3",
+     "sha256": "7bef49b60c37127bbb02fc7925b4d07f08a4ec67d0aedd3bac8e7ff772361ffd"
+    },
+    {
+     "file": "day-46-dialogue-5.mp3",
+     "sha256": "0601ef95caf1783f02b2d55f0060379980aafbefbb65ac17a595c0b4eff539b7"
+    },
+    {
+     "file": "day-46-reading.mp3",
+     "sha256": "fa295d6578d84a20cb6656b889323f7bb80dc5ce6aaccfcecd2f795199b2693c"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "date": "",
+   "level": "A1.3",
+   "title": "Tag 47: Post & Bank",
+   "file": "days/47.json",
+   "sha256": "d7ef51c8321fc6b1a226d6208ee09ef15ffc61d05abe8610173b3563f1e9e6d9",
+   "audio": [
+    {
+     "file": "day-47-listening.mp3",
+     "sha256": "0e9fc3fe3887a914302dfe54319218206c07296869eb078155ce26cebf609e75"
+    },
+    {
+     "file": "day-47-dialogue-1.mp3",
+     "sha256": "845b9bd417026a48b2b5c869d3062e5f6a1760a8152f994f5960640321376907"
+    },
+    {
+     "file": "day-47-dialogue-2.mp3",
+     "sha256": "d06763fa907ad736f82000382c6358615680a1bd7f22daaaf32e1ef2867bc612"
+    },
+    {
+     "file": "day-47-dialogue-3.mp3",
+     "sha256": "4ad09304b26160e28328db34656efe2f78a10915afbda1ffc878eb1c2426e6a0"
+    },
+    {
+     "file": "day-47-dialogue-4.mp3",
+     "sha256": "1657b3caaa0d917fc113527bb0aa0de418032a36af9764b62ff7407e6b822b04"
+    },
+    {
+     "file": "day-47-dialogue-5.mp3",
+     "sha256": "d30f550fc1545780ddcfebd6ee341c0bc43d85b79192ef267b057f354dab0523"
+    },
+    {
+     "file": "day-47-reading.mp3",
+     "sha256": "f1e560ee0686a2ee4b1f2cdc7a6d37e1411688b76ac77ad2c7687feb56df1165"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "date": "",
+   "level": "A1.3",
+   "title": "Tag 48: Verkehrsmittel & Fahrpläne",
+   "file": "days/48.json",
+   "sha256": "5d7b3b4b4f489157bf3ef7b18a413339d421c1fa49076aa29ae87896380cfbf1",
+   "audio": [
+    {
+     "file": "day-48-listening.mp3",
+     "sha256": "74ec3ba216b46e0bf4913a6aea1f3d59c43d25350b7a60e06ca0b2587c176583"
+    },
+    {
+     "file": "day-48-dialogue-1.mp3",
+     "sha256": "f28e3c2ffafebcfe61be93c14f1f2d6bb9a11c86f67bfb6fa1e1c6c09a61160c"
+    },
+    {
+     "file": "day-48-dialogue-2.mp3",
+     "sha256": "6ada37ef981be362b78b7ec8a6f4f706bf7d5451268b9f26a0d9c4c0a6b4afa0"
+    },
+    {
+     "file": "day-48-dialogue-3.mp3",
+     "sha256": "183138c662392a701cfd182751d1831b3ca87ced010d1e27d5ea18768e43c59a"
+    },
+    {
+     "file": "day-48-dialogue-4.mp3",
+     "sha256": "c24323d92541320681aa74d923f903975ba371e1b58d78249c4796d795e98695"
+    },
+    {
+     "file": "day-48-dialogue-5.mp3",
+     "sha256": "4a38b0f12229879dbcbf5edd37860d905cff687f9e44b2061c944a8e664af0c7"
+    },
+    {
+     "file": "day-48-reading.mp3",
+     "sha256": "232702cbb1b91183378655dcecee082a02e2b5534c6c60118c7d655931b1aeb1"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "date": "",
+   "level": "A1.3",
+   "title": "Tag 49: Wiederholung & Test: In der Stadt",
+   "file": "days/49.json",
+   "sha256": "f96828f3d463a51ee38bbfd51815745d8ea5086c5c60c240df1c0e5d8944b000",
+   "audio": [
+    {
+     "file": "day-49-listening.mp3",
+     "sha256": "d7ebeb6f2969ad9940399b7153586af89ffae7d5b6dc9ef392f2c3d5a4093c4b"
+    },
+    {
+     "file": "day-49-dialogue-1.mp3",
+     "sha256": "36753754d386ace639135219c8ac8ec73a198286982c372f44c52100106c271e"
+    },
+    {
+     "file": "day-49-dialogue-2.mp3",
+     "sha256": "c0f168b57b941c56ff81e3278521ef3355fec5f2ef09ed6ddf2c1e9680d1045c"
+    },
+    {
+     "file": "day-49-dialogue-3.mp3",
+     "sha256": "8d104931b37e99e057d3aae8bf9410e24a73998c635a75bb3e741e61f032809a"
+    },
+    {
+     "file": "day-49-dialogue-4.mp3",
+     "sha256": "0b5100b327a5a72616af7121d99d8a31d0baaf6f7b067e804b3773dc1abdb004"
+    },
+    {
+     "file": "day-49-dialogue-5.mp3",
+     "sha256": "621b796aed3517051eb0896f429cc663980e236c679908560007a5a1579fd3a8"
+    },
+    {
+     "file": "day-49-reading.mp3",
+     "sha256": "bafb48de6a558d341b8023e767276926c1d8c375dcf29eb3c4a0fbd3252639fe"
     }
    ]
   }
