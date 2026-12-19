@@ -1,5 +1,5 @@
 {
- "version": 14,
+ "version": 15,
  "days": [
   {
    "id": 1,
@@ -2392,6 +2392,272 @@
     {
      "file": "day-63-reading.mp3",
      "sha256": "3dde2ddc652b290531a27bf1544bda6d442938c134be159c7d0e204ef5232dd4"
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "date": "",
+   "level": "A1.4",
+   "title": "Tag 64: Es regnet: Wetter komplett",
+   "file": "days/64.json",
+   "sha256": "930e035b4883e323e39ae3acc9c5cc4df9492deb41155c114c199b2079e5415b",
+   "audio": [
+    {
+     "file": "day-64-listening.mp3",
+     "sha256": "8a87402a6258c4c751e8be454a33db1d045299de821e68bc6207477b8d7d8a58"
+    },
+    {
+     "file": "day-64-dialogue-1.mp3",
+     "sha256": "fc4a7e3bb83690dd8e62219ed88b9b205a66aaca878e0d6a2ca7b52f02a7357c"
+    },
+    {
+     "file": "day-64-dialogue-2.mp3",
+     "sha256": "7c579737fb4efce5c7a70a66cf2c784d0a3a24a9632f0c8e5149fb877983a7dc"
+    },
+    {
+     "file": "day-64-dialogue-3.mp3",
+     "sha256": "e77a720b1c9efb9f317ebf81465352b88633725b41f4007b5f0d0344a6082706"
+    },
+    {
+     "file": "day-64-dialogue-4.mp3",
+     "sha256": "550d076648e8f6f8b66bdfd6e867ecbc7b90a26d0527d059df580347ae136800"
+    },
+    {
+     "file": "day-64-dialogue-5.mp3",
+     "sha256": "e81c35a764f5cfb47f9709b06612edabace7be2f3cd6ef039ddef3271d9d734b"
+    },
+    {
+     "file": "day-64-reading.mp3",
+     "sha256": "6a11f71981b3e59655e746e544715a3e7a44dc88f96e14d81623c78c25428a79"
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "date": "",
+   "level": "A1.4",
+   "title": "Tag 65: Sport & Vereine",
+   "file": "days/65.json",
+   "sha256": "5ffab8766cc8b774bdb670d3423550359bc12b91d76ec0676e89f53ded103559",
+   "audio": [
+    {
+     "file": "day-65-listening.mp3",
+     "sha256": "90b4ccd74480fd53166b642fb8b6c4d57cd19817f20cefbc5815cd4802ba9c2e"
+    },
+    {
+     "file": "day-65-dialogue-1.mp3",
+     "sha256": "e1e3f0d0e1c4a6b588164d16a9c50cf1dce23398ba352a3ebbf70faf12ee6c77"
+    },
+    {
+     "file": "day-65-dialogue-2.mp3",
+     "sha256": "2d9efff5ac6af345cb216bb43c4b36797e27debf7f282f6f59880a81d899a6ae"
+    },
+    {
+     "file": "day-65-dialogue-3.mp3",
+     "sha256": "fca196636e266ed9adcb1237140dccb085bac863993fd6f640a492fde101f1fe"
+    },
+    {
+     "file": "day-65-dialogue-4.mp3",
+     "sha256": "95fcba802eafea48b377df8609ceb0dfd61fb07cdcb70e62c199899722a6cbcb"
+    },
+    {
+     "file": "day-65-dialogue-5.mp3",
+     "sha256": "2771e81a0dbc5fe2615fe641b9dcff75c5bb5f194cacde346a14f41c87905d84"
+    },
+    {
+     "file": "day-65-reading.mp3",
+     "sha256": "f4e227374be6cb53fcaa1d77585eee9540ce38613c7e18577fd45476aef64000"
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "date": "",
+   "level": "A1.4",
+   "title": "Tag 66: Kino, Musik & Zeitung",
+   "file": "days/66.json",
+   "sha256": "034471a4ccaa4f3ac297769a9c8bc81c09a66849633d91dc939f12bafd15a272",
+   "audio": [
+    {
+     "file": "day-66-listening.mp3",
+     "sha256": "8fbce171d429a2ead6180fa6f2ce042ae5a1bfa571371d5e122ea42c146da1aa"
+    },
+    {
+     "file": "day-66-dialogue-1.mp3",
+     "sha256": "96bee10803f96751721dde7959a251a01aa9d5dd04a544d8136216ab0f18f342"
+    },
+    {
+     "file": "day-66-dialogue-2.mp3",
+     "sha256": "599d65b74e65bfb9d050cd635f217d0e8dae0318afba71e480fb59db4fb5cff2"
+    },
+    {
+     "file": "day-66-dialogue-3.mp3",
+     "sha256": "4e14788a45e2a3048b3e988306530865fee84e34800877c64aecc4b4a81feab7"
+    },
+    {
+     "file": "day-66-dialogue-4.mp3",
+     "sha256": "9675a4cd6269e3f3b332676ff8695842027c84132529dea5c74312c91fbcbbcd"
+    },
+    {
+     "file": "day-66-dialogue-5.mp3",
+     "sha256": "44bb53a6b674dbe10ee19de01165b9903aab3fc6763cbea7857cf3b52380140f"
+    },
+    {
+     "file": "day-66-reading.mp3",
+     "sha256": "f4e74854bc0e4c768562ab38547ca0cf6895936679889c426eb86207a4ace323"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "date": "",
+   "level": "A1.4",
+   "title": "Tag 67: Handy, Computer & E-Mail",
+   "file": "days/67.json",
+   "sha256": "d50c3dcbdce5afd2f6e26978444c25af136e95baa460d639e629dd7e3a4fb74f",
+   "audio": [
+    {
+     "file": "day-67-listening.mp3",
+     "sha256": "6fc36118dcee655f3e26c01594c4972abe2cef13cfca31cbdffcc914b41ef94f"
+    },
+    {
+     "file": "day-67-dialogue-1.mp3",
+     "sha256": "69ddfb930987cba7329ee09a8a13704c42e04ff73ff9a68f9be15c5748769235"
+    },
+    {
+     "file": "day-67-dialogue-2.mp3",
+     "sha256": "97ad6342cdedb1abcb9909478574b1651c8c260e892db8f05edce134998173f4"
+    },
+    {
+     "file": "day-67-dialogue-3.mp3",
+     "sha256": "37e72f3757a2d80ac3edc0112a0070edeb1aebd41bd045b26c0f670163a08bce"
+    },
+    {
+     "file": "day-67-dialogue-4.mp3",
+     "sha256": "1f0480fa81117877a97da1ddefc85e2dff8f62376faaad9bae99a1c9e06f3b20"
+    },
+    {
+     "file": "day-67-dialogue-5.mp3",
+     "sha256": "16f1bec215b8168adf50cf30eb9a1a531225c7b8f990f24a8ff6119ace0dbb88"
+    },
+    {
+     "file": "day-67-reading.mp3",
+     "sha256": "49954b2c5e2b8c4c6cdd8b3f5dc53069c65ccc71df5a7ca5763fcb051bce846d"
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "date": "",
+   "level": "A1.4",
+   "title": "Tag 68: Tiere & Haustiere",
+   "file": "days/68.json",
+   "sha256": "62c20ecea35202775584dd84436422a6805d99c4e9f1d6e31d7b338753e17dee",
+   "audio": [
+    {
+     "file": "day-68-listening.mp3",
+     "sha256": "f8eb50d94367f1dc165b51357d4a86d61876a6985a087b789b824e26158c0747"
+    },
+    {
+     "file": "day-68-dialogue-1.mp3",
+     "sha256": "a1322ef8a1076ce398cdf12bc52a4835b93104e1e8d96fda50767b9d85f917fc"
+    },
+    {
+     "file": "day-68-dialogue-2.mp3",
+     "sha256": "7fe7b4cb0cd5952f2c9782655b9b86fba5ea7c6678175428789afa199f678655"
+    },
+    {
+     "file": "day-68-dialogue-3.mp3",
+     "sha256": "00d615e0eea4ed5c0ba54b3a3246750b63dd917eac06d66d6bf367a0d6cc1967"
+    },
+    {
+     "file": "day-68-dialogue-4.mp3",
+     "sha256": "1cf20712eba4abbe67315aa6230e9e881c3ded7f30c72ae7a47c166000c6ad80"
+    },
+    {
+     "file": "day-68-dialogue-5.mp3",
+     "sha256": "048a012f17e3ea530c7f3d115688ff99abc131cfd5ed6091b31d93a15b45dd80"
+    },
+    {
+     "file": "day-68-reading.mp3",
+     "sha256": "9f5175b72551bedde1961545f0334cf7d642fa74fc9e3e73446adbf7cf06e8c6"
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "date": "",
+   "level": "A1.4",
+   "title": "Tag 69: Am größten, am besten: Superlativ",
+   "file": "days/69.json",
+   "sha256": "89ffd8259febd6752857139e6bdbfa3cbf660956c13847d135b4ff03f076a5ca",
+   "audio": [
+    {
+     "file": "day-69-listening.mp3",
+     "sha256": "67a467e5aafb724b42ffb6b1cf3f83aaa38dc2758227cb789b960778b83d180d"
+    },
+    {
+     "file": "day-69-dialogue-1.mp3",
+     "sha256": "637c82a8348ef0b10141851843b3ffb37368fd94a8e63ffd3cd0960b1e193889"
+    },
+    {
+     "file": "day-69-dialogue-2.mp3",
+     "sha256": "6466406c037258d1dc19c6c5793be3f77156beaea59ee1a65aa89d157b463cd9"
+    },
+    {
+     "file": "day-69-dialogue-3.mp3",
+     "sha256": "26cdac68ec49465d46deca3a02cf4dd17ae3f9b80a0f2bb14707e9ceb6a9fab9"
+    },
+    {
+     "file": "day-69-dialogue-4.mp3",
+     "sha256": "d92407c57815339812564af3456b4b8de87f043135d41cc0899e7f59d08e5742"
+    },
+    {
+     "file": "day-69-dialogue-5.mp3",
+     "sha256": "00be09c09d2957ccea1c90e098ae4a6d7457d88bf03ca4d3ea6f78a1e566e475"
+    },
+    {
+     "file": "day-69-reading.mp3",
+     "sha256": "498fe10843e6e52ed8028a4337e128e610f57ad3447fbec0f7afe9e56cdd88f1"
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "date": "",
+   "level": "A1.4",
+   "title": "Tag 70: Wiederholung & Test: Freizeit & Medien",
+   "file": "days/70.json",
+   "sha256": "56dc28ebe2e8002cf00c7d816e53487454768654a6b230fc14f345adea4c512c",
+   "audio": [
+    {
+     "file": "day-70-listening.mp3",
+     "sha256": "405d5651342bc8a5fd2395fd2333cb7cf0d6f9c7316610fd90a1a7d42b97fead"
+    },
+    {
+     "file": "day-70-dialogue-1.mp3",
+     "sha256": "4d9df41dac169a77d644d67e394300d3ecaf59208dd0cba48372b24818343ee0"
+    },
+    {
+     "file": "day-70-dialogue-2.mp3",
+     "sha256": "2f7a78a98c6310a7c0ba4fda3ca3210c29ed5988c35544b6cc0c89a260a026b3"
+    },
+    {
+     "file": "day-70-dialogue-3.mp3",
+     "sha256": "87802e499d574b2a1606e680625af72d6f00f0d5e3885216590b89eb14baf60d"
+    },
+    {
+     "file": "day-70-dialogue-4.mp3",
+     "sha256": "203418b9e7dd1757b4550366ed48dbc0686acbf16ee51e79a2a8c55c292d900f"
+    },
+    {
+     "file": "day-70-dialogue-5.mp3",
+     "sha256": "95f356eaea42d966e09cc1852f393853712d05302f93f83ef8db4f3274c0dcab"
+    },
+    {
+     "file": "day-70-reading.mp3",
+     "sha256": "83969889bfb7397d2345cd1b7613aed5bbea6621ae8280512f991628039e7e27"
     }
    ]
   }
