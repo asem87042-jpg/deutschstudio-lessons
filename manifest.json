@@ -1,5 +1,5 @@
 {
- "version": 10,
+ "version": 11,
  "days": [
   {
    "id": 1,
@@ -1328,6 +1328,272 @@
     {
      "file": "day-35-reading.mp3",
      "sha256": "22f90d4dc96278451ebf722308b4fe9095c35a74e42a2bec2873aac5e669e391"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "date": "",
+   "level": "A1.3",
+   "title": "Tag 36: Sich freuen & sich vorstellen",
+   "file": "days/36.json",
+   "sha256": "9240b9a48db9eb72907e774d625603b78f7fe2824d21caf8c204eb02422b18e0",
+   "audio": [
+    {
+     "file": "day-36-listening.mp3",
+     "sha256": "98de4409fa6ae520dfae0e3d31144cfc21773562da4e606acb5e4cc478dc5b6c"
+    },
+    {
+     "file": "day-36-dialogue-1.mp3",
+     "sha256": "907bca549918d4aac23ab984afc15d81d12ffab6fbdf37c5e54e414f759aa678"
+    },
+    {
+     "file": "day-36-dialogue-2.mp3",
+     "sha256": "7da1ee9bffb7c97bc666563900d024432b42b6effd5e5836323e5a6d3734ceff"
+    },
+    {
+     "file": "day-36-dialogue-3.mp3",
+     "sha256": "3cab93bbfe31ff8b4c0397a02f21fd4f299a658afd9966080a0d05b3ec9642fb"
+    },
+    {
+     "file": "day-36-dialogue-4.mp3",
+     "sha256": "995c5d29b5cb9f89dbe5a52ad300fbc83e75102a11c8d8c552a52a2d4099b3df"
+    },
+    {
+     "file": "day-36-dialogue-5.mp3",
+     "sha256": "6fdc98bd13ab415b1eae3e62ce343a6bf59a42813c5212eb1bb714b611055d34"
+    },
+    {
+     "file": "day-36-reading.mp3",
+     "sha256": "08848d0536abceef44f1127e030bb90dfec9cf04cd00ca9bf9258b8c47783fc0"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "date": "",
+   "level": "A1.3",
+   "title": "Tag 37: Die ganze Familie & alle Possessivartikel",
+   "file": "days/37.json",
+   "sha256": "5108f0141c9d282593d940b8ec4cea5eba71fc63a6237d7e5f58718aabb28a8c",
+   "audio": [
+    {
+     "file": "day-37-listening.mp3",
+     "sha256": "19dc7eedd3162ed98034740d52c553d7b3bd8d8c3cdc4b5f51916e2c0b3b8773"
+    },
+    {
+     "file": "day-37-dialogue-1.mp3",
+     "sha256": "a1a065398ded6a79dd91c54531b6971d440595d5cc176c3aec8f32776b8c6e6c"
+    },
+    {
+     "file": "day-37-dialogue-2.mp3",
+     "sha256": "be649365d03796509559ade86e90287aa0e17631109b60d8a34f4e79b31b9a5e"
+    },
+    {
+     "file": "day-37-dialogue-3.mp3",
+     "sha256": "15c4df98448ac40dc1a7fdc3dcbcc1a4b6acb05cbc88fa8a3031e494e5b97ad9"
+    },
+    {
+     "file": "day-37-dialogue-4.mp3",
+     "sha256": "e995cbced47fae1bcfba4065c9f8e9aac4cdbc96554e9ddd765fdc8df24aff4c"
+    },
+    {
+     "file": "day-37-dialogue-5.mp3",
+     "sha256": "383c9ad69e5c06c1b442b0d43cce230042e7e57a2f601f19046760451f34d7e7"
+    },
+    {
+     "file": "day-37-reading.mp3",
+     "sha256": "46db45bf1811e4449bf9e33678ba3a00e55cb7c55eae46d79158e35c70c3926c"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "date": "",
+   "level": "A1.3",
+   "title": "Tag 38: Wie siehst du aus?",
+   "file": "days/38.json",
+   "sha256": "691ea7df5308f245d4a45ef7cc2a840e1a0e3ba27eab97e2e8df834c8663e199",
+   "audio": [
+    {
+     "file": "day-38-listening.mp3",
+     "sha256": "6fc670c9aa452e41c4856287d0032b970d83a7ea35f6a785c08248ee132644c9"
+    },
+    {
+     "file": "day-38-dialogue-1.mp3",
+     "sha256": "cf332ef670701780bae4cd46c027382948216f407c3507d283999014654ea2ac"
+    },
+    {
+     "file": "day-38-dialogue-2.mp3",
+     "sha256": "ca078986f5ff98dcea719fe6c32dfd3babf27b32aad9fbf14f7b3583a0e09f90"
+    },
+    {
+     "file": "day-38-dialogue-3.mp3",
+     "sha256": "db2c441238e73dbc44df1b1ae9539d965202b08665d8956b9a0858a8640b1124"
+    },
+    {
+     "file": "day-38-dialogue-4.mp3",
+     "sha256": "dc773321975eb0a5c0a5fe0962e5f1a8d0e1d43405cb2cf8700bcfafec73efdc"
+    },
+    {
+     "file": "day-38-dialogue-5.mp3",
+     "sha256": "c7386ff0f77d0369c30c7a3b1df00dc490164cc31b2aa74c444dec251c9deb7e"
+    },
+    {
+     "file": "day-38-reading.mp3",
+     "sha256": "33c596462cf06ed4f570aa977e2b9789605fc9ef82e2455cb5f9ee4e3f0a5d52"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "date": "",
+   "level": "A1.3",
+   "title": "Tag 39: Dieser, welcher & beide",
+   "file": "days/39.json",
+   "sha256": "7c9b2cc76072f19c53034eb28e08920b212196c7467bcba352471c6fef77d813",
+   "audio": [
+    {
+     "file": "day-39-listening.mp3",
+     "sha256": "dbf8047359b0f2d68700f5c89fecf38344684bb8fcdf694a7d7cd677ca1a37f3"
+    },
+    {
+     "file": "day-39-dialogue-1.mp3",
+     "sha256": "e4a26e3cc977b252b0ab0d4ce14a20f229ee2aca27e18009923e4ca9204860e5"
+    },
+    {
+     "file": "day-39-dialogue-2.mp3",
+     "sha256": "f8634dd452c512de98a1073931afa67f7f6a49d5b14dbfe89b2497839a6b24fc"
+    },
+    {
+     "file": "day-39-dialogue-3.mp3",
+     "sha256": "4688672dc1d7d5c687bdee08d96c28c293046cc25ef0315ac0d31190f5e46f19"
+    },
+    {
+     "file": "day-39-dialogue-4.mp3",
+     "sha256": "6be0f5d959bfb3e84d20e8d32ceebae643e779cc88a4de2539d6d0137c8f3c35"
+    },
+    {
+     "file": "day-39-dialogue-5.mp3",
+     "sha256": "bd02252ac397da578e1abfe8f6dfe8117bf2d82fe9cc62a693f90d534d0eb63b"
+    },
+    {
+     "file": "day-39-reading.mp3",
+     "sha256": "b4800e376a0b4f4c18b3a8046724d80c1ba44bc3c5d06322a88c2027cd056d44"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "date": "",
+   "level": "A1.3",
+   "title": "Tag 40: Etwas, nichts & niemand",
+   "file": "days/40.json",
+   "sha256": "96c52833f7bf74d5456906b3ca19984861bc975db4b866e62f251fc8facf2220",
+   "audio": [
+    {
+     "file": "day-40-listening.mp3",
+     "sha256": "65ab90cca6be75b4c34c9f4b462f482af6a9d0b984871ffe49912d5ef4044dd3"
+    },
+    {
+     "file": "day-40-dialogue-1.mp3",
+     "sha256": "c6426053d35f76aefebc6d4cc39e77a3f61876615e0d510b3a0eacab58505daf"
+    },
+    {
+     "file": "day-40-dialogue-2.mp3",
+     "sha256": "3cd64cdbc1a23c0bc707e8949645d7969f5709abc9f18d6c9f1187d2c5a477d7"
+    },
+    {
+     "file": "day-40-dialogue-3.mp3",
+     "sha256": "e5f1fd8e665f4038c1e4e8007ccb18d620b66b9dfff31fd9a1dec1a688b37404"
+    },
+    {
+     "file": "day-40-dialogue-4.mp3",
+     "sha256": "f47c0f56ac54a7822d9f40fe9b64c96a14564eeba98ce86707d538ef5e322915"
+    },
+    {
+     "file": "day-40-dialogue-5.mp3",
+     "sha256": "ed6ad5d56dbefdb6abc54494d1af4403ebd3adf2ef0e46408ceed15d34ffc328"
+    },
+    {
+     "file": "day-40-reading.mp3",
+     "sha256": "c77e6b268dd48f9909c90768aa0bb1d74f81453f82d3b5ddb5748f006395d799"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "date": "",
+   "level": "A1.3",
+   "title": "Tag 41: Der große Mann: Adjektive nach dem Artikel",
+   "file": "days/41.json",
+   "sha256": "4247b9107192dc6bef0006f59988638f8b18617af2f597bd51597420b62002c7",
+   "audio": [
+    {
+     "file": "day-41-listening.mp3",
+     "sha256": "871ae2a08cb223ef76b41e1b58c9496dea683c9d28e4fa24a6ffcac933960ae2"
+    },
+    {
+     "file": "day-41-dialogue-1.mp3",
+     "sha256": "bc9108c300a00ff4eac7e2765a97a17ce353131d0fd752b303fcff5580f7519e"
+    },
+    {
+     "file": "day-41-dialogue-2.mp3",
+     "sha256": "4e06e7cafc958dbd515139980a6af30cd1ff3345724ca58d32bacad01def93af"
+    },
+    {
+     "file": "day-41-dialogue-3.mp3",
+     "sha256": "d2d609fa3703f31fecd1365d20df15057f6a9e9360aa79debdaef058dee83c9d"
+    },
+    {
+     "file": "day-41-dialogue-4.mp3",
+     "sha256": "4f367a21d7769c76fc083e65b42468c8f38e6833720559772e81b1c9d18478b5"
+    },
+    {
+     "file": "day-41-dialogue-5.mp3",
+     "sha256": "4cc5dabc7ed6add3e2909ad5d396046f14b9c2c10a33cde5f6d1b3176b084816"
+    },
+    {
+     "file": "day-41-reading.mp3",
+     "sha256": "740c38a452fdb096a32f197c0a3f9e1cac6c45fe1b7b565404ab0b08d4282630"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "date": "",
+   "level": "A1.3",
+   "title": "Tag 42: Wiederholung & Test: Menschen",
+   "file": "days/42.json",
+   "sha256": "d5c2ac19c3f2b74f294b4aedf8cf5d2b9bda62acb26dc233641dfb404f470f01",
+   "audio": [
+    {
+     "file": "day-42-listening.mp3",
+     "sha256": "d2f5dfa748d47b17a2a5b391ea9e08f220cc5c6f3d8dc155c9e61365c4545d35"
+    },
+    {
+     "file": "day-42-dialogue-1.mp3",
+     "sha256": "b95a02e012e016556f9fd3067b53e921036dae24c1a733e9b74e56893f763276"
+    },
+    {
+     "file": "day-42-dialogue-2.mp3",
+     "sha256": "b787632325a37b9cb8dbb4e25a9625747d6d53f33e2123e5c9395ecac727f490"
+    },
+    {
+     "file": "day-42-dialogue-3.mp3",
+     "sha256": "8601ca6e21207092e90bcaff94d828e32423a4c8dd9ccf193a92a29a9db1f4ea"
+    },
+    {
+     "file": "day-42-dialogue-4.mp3",
+     "sha256": "de46ace3c72c3e25bf8f0e732c673153c57e2720ba95b9a59b9fdb2a7da99130"
+    },
+    {
+     "file": "day-42-dialogue-5.mp3",
+     "sha256": "c250e4a5e28a1198a9c0114ad57bfcc136647dd6aad20c7b8fbd902b7804aa92"
+    },
+    {
+     "file": "day-42-reading.mp3",
+     "sha256": "79df4218152e0cfa41513e49c52fb577825c4a367782058e37447041f5999363"
     }
    ]
   }
