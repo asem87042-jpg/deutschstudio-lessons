@@ -70,7 +70,7 @@
   },
   "grammar": {
     "title": "Präteritum: war and hatte",
-    "body": "1. sein and haben have their own simple past: war (was/were) and hatte (had). You use them all the time for yesterday and earlier.\n2. war: ich war, du warst, er/sie/es war, wir waren, ihr wart, sie/Sie waren. Example: Gestern war ich zu Hause.\n3. hatte: ich hatte, du hattest, er/sie/es hatte, wir hatten, ihr hattet, sie/Sie hatten. Example: Wir hatten einen Hund.\n4. For actions you still use the Perfekt (days 22-23): Ich habe einen Film gesehen. But sein and haben almost always use war/hatte: Ich war gestern zu Hause.",
+    "body": "1. sein and haben have their own simple past: war (was/were) and hatte (had). You use them all the time for yesterday and earlier.\n2. war: ich war, du warst, er/sie/es war, wir waren, ihr wart, sie/Sie waren. Example: Gestern war ich zu Hause.\n3. hatte: ich hatte, du hattest, er/sie/es hatte, wir hatten, ihr hattet, sie/Sie hatten. Example: Wir hatten einen Hund.\n4. In everyday conversation, use the Perfekt for most past actions (days 22-23): Ich habe einen Film gesehen. But sein and haben almost always use war/hatte: Ich war gestern zu Hause.",
     "quizzes": [
       {
         "question": "Gestern ___ ich zu Hause.",
@@ -83,7 +83,7 @@
         "optionsAr": [
           "war (كنت)",
           "hatte (كان عندي)",
-          "bin (أنا — مضارع)"
+          "bin (أنا)"
         ],
         "answer": "war"
       },
@@ -98,7 +98,7 @@
         "optionsAr": [
           "hatte (كان عندها)",
           "war (كانت)",
-          "ist (هي — مضارع)"
+          "ist (هي)"
         ],
         "answer": "hatte"
       },
@@ -113,7 +113,7 @@
         "optionsAr": [
           "war (كانت)",
           "hatte (كان عندها)",
-          "sind (يكونوا — مضارع)"
+          "sind (يكونوا)"
         ],
         "answer": "war"
       }

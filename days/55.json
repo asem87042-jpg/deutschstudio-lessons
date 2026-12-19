@@ -62,19 +62,19 @@
   ],
   "reading": {
     "title": "Ein Formular im Bürgeramt",
-    "text": "Das ist ein Formular vom Bürgeramt. Tim füllt es aus. Vorname: Tim. Familienname: Berger. Geburtsdatum: der dritte Mai. Geburtsort: Berlin. Straße: Gartenstraße, Hausnummer fünf. Postleitzahl: 10115. Wohnort: Berlin. Dann schreibt Tim seine Unterschrift. Das Formular ist fertig."
+    "text": "Das ist ein Formular vom Bürgeramt. Tim füllt es aus. Vorname: Tim. Familienname: Berger. Geburtsdatum: 03.05.2000. Geburtsort: Berlin. Straße: Gartenstraße, Hausnummer fünf. Postleitzahl: 10115. Wohnort: Berlin. Dann schreibt Tim seine Unterschrift. Das Formular ist fertig."
   },
   "culture": {
     "title": "The Anmeldung: Registering in Germany",
-    "body": "When you move to Germany, you register your address at the Bürgeramt within 14 days — the Anmeldung. You fill in a form and get a Meldebescheinigung (registration certificate). Forms often say: 'Bitte in Druckbuchstaben ausfüllen' — please write in block letters."
+    "body": "When you move to Germany, you register your address at the Bürgeramt within 14 days after moving into your home — the Anmeldung. You fill in a form and get a Meldebescheinigung (registration certificate). Forms often say: 'Bitte in Druckbuchstaben ausfüllen' — please write in block letters."
   },
   "grammar": {
     "title": "The Fields of a Form and ausfüllen",
     "body": "1. A German form (das Formular) asks for: der Vorname (first name), der Familienname (family name), das Geburtsdatum (date of birth), der Geburtsort (place of birth), die Straße und die Hausnummer (street and number), die Postleitzahl und der Wohnort (postcode and town), die Telefonnummer, die E-Mail.\n2. ausfüllen is separable: Ich fülle das Formular aus. Füllen Sie das Formular aus, bitte!\n3. At the end you sign: die Unterschrift. First the name in block letters, then the signature.\n4. In the exam (Schreiben Teil 1) you get a short text and a form with five gaps: you read the text and write the right word in each gap.",
     "quizzes": [
       {
-        "question": "Was schreibe ich hier? — Ihre ___.",
-        "questionAr": "كمّل الفراغ: Was schreibe ich hier? — Ihre ___.",
+        "question": "„Hier bitte unterschreiben.“ — Hier ist meine ___.",
+        "questionAr": "كمّل الفراغ: „Hier bitte unterschreiben.“ — Hier ist meine ___.",
         "options": [
           "Unterschrift",
           "Postleitzahl",
@@ -89,7 +89,7 @@
       },
       {
         "question": "„Geburtsdatum“ heißt auf Englisch: ___",
-        "questionAr": "كمّل الفراغ: „Geburtsdatum“ heißt auf Englisch: ___",
+        "questionAr": "كمّل الفراغ: „Geburtsdatum“ معناها بالعربي: ___",
         "options": [
           "date of birth",
           "place of birth",
@@ -154,8 +154,8 @@
       "answer": "The signature"
     }
   },
-  "writing": "Fill in this form for yourself (write the fields and your answers): Vorname, Familienname, Geburtsdatum, Geburtsort, Straße und Hausnummer, Postleitzahl und Wohnort, Unterschrift.",
-  "model": "Vorname: Tim. Familienname: Berger. Geburtsdatum: der dritte Mai. Geburtsort: Berlin. Straße: Gartenstraße 5. Postleitzahl: 10115. Wohnort: Berlin. Unterschrift: Tim Berger.",
+  "writing": "Exam practice — Schreiben Teil 1: Read the text about Lukas. Then fill in the form: write the right fact in each gap (1-5).\nText: Das ist Lukas Schneider. Er ist am 2. Juni 1999 in München geboren. Lukas wohnt in München, in der Blumenstraße 12. Die Postleitzahl ist 80331.\nForm: Vorname: Lukas. Familienname: (1) ___. Geburtsdatum: (2) ___. Geburtsort: (3) ___. Straße und Hausnummer: (4) ___. Postleitzahl: (5) ___. Wohnort: München.",
+  "model": "Vorname: Lukas. Familienname: Schneider. Geburtsdatum: 02.06.1999. Geburtsort: München. Straße und Hausnummer: Blumenstraße 12. Postleitzahl: 80331. Wohnort: München.",
   "checkpoint": "Can you read and fill in a German form like in the exam?",
   "vocabQuiz": [
     {
@@ -227,9 +227,9 @@
           "dem"
         ],
         "optionsAr": [
-          "der (تاريخ — فاعل)",
-          "den (مفعول)",
-          "dem (مجرور)"
+          "der",
+          "den",
+          "dem"
         ],
         "answer": "der"
       },

@@ -62,7 +62,7 @@
   ],
   "reading": {
     "title": "Ein neues Zimmer",
-    "text": "Heute ist unser Zimmer neu. Wir stellen den Schrank an die Wand und das Bett in die Ecke. Tim legt das Buch auf den Tisch. Anna hängt das Bild an die Wand. Ich stelle die Lampe ans Fenster. Die Tasche legen wir auf den Boden. Jetzt ist das Zimmer schön und klar."
+    "text": "Heute räumen wir unser Zimmer um. Wir stellen den Schrank an die Wand und das Bett in die Ecke. Tim legt das Buch auf den Tisch. Anna hängt das Bild an die Wand. Ich stelle die Lampe ans Fenster. Die Tasche legen wir auf den Boden. Jetzt ist das Zimmer schön und klar."
   },
   "culture": {
     "title": "Moving Day",
@@ -81,9 +81,9 @@
           "das"
         ],
         "optionsAr": [
-          "den (للمذكر في الـ Akkusativ)",
-          "dem (دي للـ Dativ)",
-          "das (للمحايد)"
+          "den",
+          "dem",
+          "das"
         ],
         "answer": "den"
       },
@@ -96,9 +96,9 @@
           "dem"
         ],
         "optionsAr": [
-          "die (للمؤنث في الـ Akkusativ)",
-          "der (دي للـ Dativ)",
-          "dem (دي للـ Dativ)"
+          "die",
+          "der",
+          "dem"
         ],
         "answer": "die"
       },
@@ -111,9 +111,9 @@
           "dem"
         ],
         "optionsAr": [
-          "die (للمؤنث في الـ Akkusativ)",
-          "der (دي للـ Dativ)",
-          "dem (دي للـ Dativ)"
+          "die",
+          "der",
+          "dem"
         ],
         "answer": "die"
       }
@@ -154,8 +154,8 @@
       "answer": "On the wall"
     }
   },
-  "writing": "Write 4-5 sentences: tidy a room. Wohin stellst du den Tisch? Wohin legst du das Buch? Wohin hängst du das Bild? Use the accusative.",
-  "model": "Ich stelle den Tisch ans Fenster. Ich lege das Buch auf den Tisch. Ich hänge das Bild an die Wand. Den Schrank stelle ich in die Ecke.",
+  "writing": "Write 4-5 sentences: tidy a room. Wohin stellst du den Tisch? Wohin legst du das Buch? Wohin hängst du das Bild? Use the accusative. Write also one instruction: Leg …! / Stell …! / Häng …!",
+  "model": "Ich stelle den Tisch ans Fenster. Ich lege das Buch auf den Tisch. Ich hänge das Bild an die Wand. Den Schrank stelle ich in die Ecke. Leg das Buch auf den Tisch!",
   "checkpoint": "Can you use stellen, legen and hängen with Wohin? + accusative?",
   "vocabQuiz": [
     {
@@ -227,9 +227,9 @@
           "das"
         ],
         "optionsAr": [
-          "dem (Dativ — مكان ثابت)",
-          "den (Akkusativ — اتجاه)",
-          "das (للمحايد)"
+          "dem",
+          "den",
+          "das"
         ],
         "answer": "dem"
       },
@@ -242,9 +242,9 @@
           "der"
         ],
         "optionsAr": [
-          "das (للمحايد في الـ Akkusativ)",
-          "dem (دي للـ Dativ)",
-          "der (للمؤنث)"
+          "das",
+          "dem",
+          "der"
         ],
         "answer": "das"
       },
@@ -257,9 +257,9 @@
           "dem"
         ],
         "optionsAr": [
-          "die (Akkusativ)",
-          "der (Dativ)",
-          "dem (Dativ)"
+          "die",
+          "der",
+          "dem"
         ],
         "answer": "die"
       }

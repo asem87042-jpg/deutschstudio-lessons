@@ -73,19 +73,19 @@
     "body": "1. Phone formulas: Guten Tag, hier ist Anna. / Ja, am Apparat. / Einen Moment, bitte! / Kann ich bitte mit Frau Schmidt sprechen? / Ich rufe später an.\n2. anrufen (day 15) + accusative pronouns (day 34): Ich rufe dich an. Er ruft mich an. Sie ruft uns an.\n3. vereinbaren: Wir vereinbaren einen Termin. absagen is separable: Ich sage den Termin ab. Wir sagen die Party ab.\n4. einen Termin haben: Ich habe morgen einen Termin beim Arzt. Der Termin steht im Kalender.",
     "quizzes": [
       {
-        "question": "Ich sage den Termin ___.",
-        "questionAr": "كمّل الفراغ: Ich sage den Termin ___.",
+        "question": "Ich ___ den Termin ab.",
+        "questionAr": "كمّل الفراغ: Ich ___ den Termin ab.",
         "options": [
-          "ab",
-          "an",
-          "aus"
+          "sage",
+          "rufe",
+          "höre"
         ],
         "optionsAr": [
-          "ab (ألغي)",
-          "an (أتصل)",
-          "aus (أطفي / أملا)"
+          "sage (بقول)",
+          "rufe (بتصل)",
+          "höre (بسمع)"
         ],
-        "answer": "ab"
+        "answer": "sage"
       },
       {
         "question": "Wir ___ einen Termin.",
@@ -96,9 +96,9 @@
           "vereinbare"
         ],
         "optionsAr": [
-          "vereinbaren (نتفق — إحنا)",
-          "vereinbart (بيتفق — هو)",
-          "vereinbare (بتفق — أنا)"
+          "vereinbaren (نتفق)",
+          "vereinbart (بيتفق)",
+          "vereinbare (بتفق)"
         ],
         "answer": "vereinbaren"
       },
@@ -112,7 +112,7 @@
         ],
         "optionsAr": [
           "sprechen (أتكلم)",
-          "sprichst (تتكلم — إنت)",
+          "sprichst (تتكلم)",
           "sprecht (تتكلموا)"
         ],
         "answer": "sprechen"
@@ -155,7 +155,7 @@
     }
   },
   "writing": "Write a short phone dialogue (5-6 lines): Rufe an, vereinbare einen Termin oder sage einen Termin ab. Use hier ist, Einen Moment and anrufen.",
-  "model": "Anna: Guten Tag, hier ist Anna. Ich möchte einen Termin vereinbaren.\nFrau Schmidt: Morgen um zehn Uhr?\nAnna: Ja, gut. Ich komme um zehn. Vielen Dank!",
+  "model": "Anna: Guten Tag, hier ist Anna. Ich rufe an: Ich möchte einen Termin vereinbaren.\nFrau Schmidt: Einen Moment, bitte. Ich sehe im Kalender nach.\nFrau Schmidt: Morgen um zehn Uhr?\nAnna: Ja, gut. Ich komme um zehn.\nFrau Schmidt: Gut, bis morgen!\nAnna: Vielen Dank! Auf Wiederhören!",
   "checkpoint": "Can you make, change and cancel appointments on the phone?",
   "vocabQuiz": [
     {
@@ -234,19 +234,19 @@
         "answer": "an"
       },
       {
-        "question": "Der Zug fährt um neun Uhr ___.",
-        "questionAr": "كمّل الفراغ: Der Zug fährt um neun Uhr ___.",
+        "question": "Der Zug ___ um neun Uhr ab.",
+        "questionAr": "كمّل الفراغ: Der Zug ___ um neun Uhr ab.",
         "options": [
-          "ab",
-          "an",
-          "auf"
+          "fährt",
+          "kommt",
+          "geht"
         ],
         "optionsAr": [
-          "ab (بيتحرك)",
-          "an (بيوصل / يتصل)",
-          "auf (على)"
+          "fährt (بيمشي)",
+          "kommt (بييجي)",
+          "geht (بيروح)"
         ],
-        "answer": "ab"
+        "answer": "fährt"
       },
       {
         "question": "Wir treffen uns ___ Freitag.",

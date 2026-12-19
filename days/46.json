@@ -57,7 +57,7 @@
     },
     {
       "title": "Im Zimmer",
-      "body": "Tim: Das Zimmer ist schön. Ist eine Dusche hier?\nFrau Weber: Ja. Ein Handtuch ist auch im Zimmer.\nTim: Und das Frühstück?\nFrau Weber: Das Frühstück ist um acht Uhr."
+      "body": "Tim: Das Zimmer ist schön. Hat das Zimmer eine Dusche?\nFrau Weber: Ja. Ein Handtuch ist auch im Zimmer.\nTim: Und das Frühstück?\nFrau Weber: Das Frühstück ist um acht Uhr."
     }
   ],
   "reading": {
@@ -73,8 +73,8 @@
     "body": "1. möchte is the polite 'would like': Ich möchte ein Zimmer buchen. The infinitive goes to the end.\n2. Ask politely at the reception: Haben Sie ein Zimmer frei? Was kostet eine Nacht? Wie viele Nächte bleiben Sie?\n3. Say how long you stay with the accusative: eine Nacht, zwei Nächte, eine Woche. Example: Ich bleibe zwei Nächte.\n4. mit + dative at the hotel: ein Zimmer mit Frühstück, mit Dusche.",
     "quizzes": [
       {
-        "question": "Ich ___ ein Einzelzimmer buchen.",
-        "questionAr": "كمّل الفراغ: Ich ___ ein Einzelzimmer buchen.",
+        "question": "Ich ___ ein Einzelzimmer buchen. (would like)",
+        "questionAr": "كمّل الفراغ: Ich ___ ein Einzelzimmer buchen. (المقصود: عايز بأدب)",
         "options": [
           "möchte",
           "muss",
@@ -96,8 +96,8 @@
           "Ist"
         ],
         "optionsAr": [
-          "Haben (لـ Sie)",
-          "Habt (لـ ihr)",
+          "Haben",
+          "Habt",
           "Ist (يكون)"
         ],
         "answer": "Haben"
@@ -219,8 +219,8 @@
     "instructions": "Choose the correct answer. Old friends are here too: der Schlüssel, das Hotel, sechzig.",
     "quiz": [
       {
-        "question": "Recycle: Das ___ ist in Berlin. (day 28)",
-        "questionAr": "مراجعة — كمّل الفراغ: Das ___ ist in Berlin.",
+        "question": "Recycle: Das ___ ist in Berlin. (hotel)",
+        "questionAr": "مراجعة — كمّل الفراغ: Das ___ ist in Berlin. (المقصود: فندق)",
         "options": [
           "Hotel",
           "Zimmer",
@@ -242,9 +242,9 @@
           "bucht"
         ],
         "optionsAr": [
-          "buchen (المصدر — بييجي في الآخر)",
-          "buchst (لـ du)",
-          "bucht (لـ er/sie)"
+          "buchen",
+          "buchst",
+          "bucht"
         ],
         "answer": "buchen"
       },

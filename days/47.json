@@ -96,8 +96,8 @@
           "nach"
         ],
         "optionsAr": [
-          "zur (zu der — للمؤنث)",
-          "zum (zu dem — للمذكر)",
+          "zur",
+          "zum",
           "nach (إلى مدينة)"
         ],
         "answer": "zur"
@@ -111,9 +111,9 @@
           "einem"
         ],
         "optionsAr": [
-          "ein (للمحايد في الـ Akkusativ)",
-          "einen (للمذكر)",
-          "einem (دي للـ Dativ)"
+          "ein",
+          "einen",
+          "einem"
         ],
         "answer": "ein"
       }
@@ -253,12 +253,12 @@
         "questionAr": "كمّل الفراغ: Die Bank ist ___ Markt.",
         "options": [
           "am",
-          "im",
+          "zum",
           "vom"
         ],
         "optionsAr": [
           "am (an dem)",
-          "im (in dem)",
+          "zum (لـ)",
           "vom (von dem)"
         ],
         "answer": "am"

@@ -81,9 +81,9 @@
           "beginne"
         ],
         "optionsAr": [
-          "beginnt (بيبدأ — هو)",
+          "beginnt (بيبدأ)",
           "beginnen (بيبدأوا)",
-          "beginne (ببدأ — أنا)"
+          "beginne (ببدأ)"
         ],
         "answer": "beginnt"
       },
@@ -96,7 +96,7 @@
           "dem Deutsch"
         ],
         "optionsAr": [
-          "Deutsch (ألماني — من غير أداة)",
+          "Deutsch (ألماني)",
           "der Deutsch",
           "dem Deutsch"
         ],
@@ -111,8 +111,8 @@
           "machen"
         ],
         "optionsAr": [
-          "mache (بعمل — أنا)",
-          "macht (بيعمل — هو)",
+          "mache (بعمل)",
+          "macht (بيعمل)",
           "machen (بيعملوا)"
         ],
         "answer": "mache"

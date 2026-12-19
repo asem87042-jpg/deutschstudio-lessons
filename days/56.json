@@ -2,7 +2,7 @@
   "level": "A1.3",
   "title": "Tag 56: Wiederholung & Test: Zeit & Arbeit",
   "subtitle": "Review and Test: Time and Work",
-  "description": "Today is the Block 8 station: you repeat war and hatte, seit and vor, jobs and phone calls — and you fill in a form under time pressure, exactly like Schreiben Teil 1 in the exam.",
+  "description": "Today is the Block 8 station: you repeat war and hatte, seit and vor, jobs and phone calls — and you fill in a form under time pressure — exam-style form practice, like Schreiben Teil 1 in the exam.",
   "focus": "review of days 50-55, form-filling under time pressure (Schreiben Teil 1)",
   "objectives": [
     "Repeat war and hatte",
@@ -62,7 +62,7 @@
   ],
   "reading": {
     "title": "Mein Alltag und meine Zukunft",
-    "text": "Ich bin Tim. Mein Alltag beginnt am Montag um sieben Uhr. Ich arbeite in einer Firma in Berlin. Die Arbeit beginnt um acht Uhr. Um fünf Uhr habe ich Feierabend. In meiner Freizeit treffe ich meine Familie und mache einen Spaziergang. Im Winter ist es kalt, aber mein Feierabend zu Hause ist schön. Mein Plan für die Zukunft: Ich möchte als Mechaniker arbeiten. Früher war ich Schüler, heute arbeite ich, und in der Zukunft bin ich Chef."
+    "text": "Ich bin Tim. Mein Alltag beginnt am Montag um sieben Uhr. Ich arbeite in einer Firma in Berlin. Die Arbeit beginnt um acht Uhr. Um fünf Uhr habe ich Feierabend. In meiner Freizeit treffe ich meine Familie und mache einen Spaziergang. Im Winter ist es kalt, aber mein Feierabend zu Hause ist schön. Mein Plan für die Zukunft: Ich möchte in Berlin arbeiten und mehr Deutsch lernen. Früher war ich Schüler, heute arbeite ich, und in der Zukunft bin ich Chef."
   },
   "culture": {
     "title": "Feierabend: A Word Without Translation",
@@ -111,9 +111,9 @@
           "fülle"
         ],
         "optionsAr": [
-          "füllen (املى — حضرتك)",
-          "füllt (بيملا — هو)",
-          "fülle (بملا — أنا)"
+          "füllen (املى)",
+          "füllt (بيملا)",
+          "fülle (بملا)"
         ],
         "answer": "füllen"
       }
@@ -154,8 +154,8 @@
       "answer": "At five o'clock"
     }
   },
-  "writing": "Exam training: here is a form — fill it in fast and completely (about 5 minutes): Vorname, Familienname, Geburtsdatum, Wohnort, Telefonnummer, Unterschrift. Then write one sentence: Was ist dein Plan für die Zukunft?",
-  "model": "Vorname: Tim. Familienname: Berger. Geburtsdatum: der dritte Mai. Wohnort: Berlin. Telefonnummer: 0123 456789. Unterschrift: Tim Berger. Mein Plan für die Zukunft: Ich möchte als Mechaniker arbeiten.",
+  "writing": "Exam training: Read the text about Sarah. Then complete the form: five facts are missing (1-5). (practice target: about 5 minutes — in the real exam you have about 20 minutes for Schreiben Teil 1 and Teil 2 together)\nText: Das ist Sarah Klein. Sie ist am 15. März 2001 in Hamburg geboren. Sarah wohnt in Berlin. Ihre Telefonnummer ist 0176 234567.\nForm: Vorname: Sarah. Familienname: (1) ___. Geburtsdatum: (2) ___. Wohnort: (3) ___. Telefonnummer: (4) ___. Unterschrift: (5) ___.\nThen write one sentence: Was ist dein Plan für die Zukunft?",
+  "model": "Vorname: Sarah. Familienname: Klein. Geburtsdatum: 15.03.2001. Wohnort: Berlin. Telefonnummer: 0176 234567. Unterschrift: Sarah Klein. Mein Plan für die Zukunft: Ich möchte in Berlin arbeiten und mehr Deutsch lernen.",
   "checkpoint": "Block 8 test: Can you talk about the past, time, work and telephoning — and fill in a form like in the exam?",
   "vocabQuiz": [
     {
@@ -191,16 +191,16 @@
     "question": "What is Tim's plan for the future in the reading text?",
     "questionAr": "خطة تيم للمستقبل إيه في نص القراءة؟",
     "options": [
-      "To work as a mechanic",
+      "To work in Berlin and learn more German",
       "To be a teacher",
       "To buy a house"
     ],
     "optionsAr": [
-      "يشتغل ميكانيكي",
+      "يشتغل في برلين ويتعلم ألماني أكتر",
       "يبقى مدرس",
       "يشتري بيت"
     ],
-    "answer": "To work as a mechanic"
+    "answer": "To work in Berlin and learn more German"
   },
   "trueFalse": [
     {
@@ -234,19 +234,19 @@
         "answer": "um"
       },
       {
-        "question": "Ich sage den Termin ___.",
-        "questionAr": "كمّل الفراغ: Ich sage den Termin ___.",
+        "question": "Ich ___ den Termin ab.",
+        "questionAr": "كمّل الفراغ: Ich ___ den Termin ab.",
         "options": [
-          "ab",
-          "an",
-          "aus"
+          "sage",
+          "rufe",
+          "höre"
         ],
         "optionsAr": [
-          "ab (ألغي)",
-          "an (أتصل)",
-          "aus (أملا)"
+          "sage (بقول)",
+          "rufe (بتصل)",
+          "höre (بسمع)"
         ],
-        "answer": "ab"
+        "answer": "sage"
       },
       {
         "question": "Sie arbeitet ___ einer Bank.",

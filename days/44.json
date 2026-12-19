@@ -66,7 +66,7 @@
   },
   "culture": {
     "title": "Describing a Picture",
-    "body": "In the Goethe A1 speaking test you often describe a picture: where is the table, where is the lamp? With auf, an, unter, vor and hinter + dative you can say where everything is."
+    "body": "In the Goethe A1 speaking test (Sprechen Teil 3), picture cards ask you to make a request and to react to one — you do not describe the picture. But in everyday life you often say where things are: where is the table, where is the lamp? With auf, an, unter, vor and hinter + dative you can say where everything is."
   },
   "grammar": {
     "title": "Two-Way Prepositions: Wo? → Dative",
@@ -81,9 +81,9 @@
           "die"
         ],
         "optionsAr": [
-          "der (للمؤنث في الـ Dativ)",
-          "dem (للمذكر/المحايد)",
-          "die (دي للـ Akkusativ)"
+          "der",
+          "dem",
+          "die"
         ],
         "answer": "der"
       },
@@ -96,15 +96,15 @@
           "den"
         ],
         "optionsAr": [
-          "dem (للمذكر في الـ Dativ)",
-          "der (للمؤنث)",
-          "den (دي للـ Akkusativ)"
+          "dem",
+          "der",
+          "den"
         ],
         "answer": "dem"
       },
       {
-        "question": "Ich warte ___ der Tür.",
-        "questionAr": "كمّل الفراغ: Ich warte ___ der Tür.",
+        "question": "Ich warte ___ der Tür. (in front of the door)",
+        "questionAr": "كمّل الفراغ: Ich warte ___ der Tür. (المقصود: قدام الباب)",
         "options": [
           "vor",
           "hinter",
@@ -155,7 +155,7 @@
     }
   },
   "writing": "Describe your room in 4-5 sentences: Wo ist dein Bett? Wo ist der Tisch? Use auf, an, über, vor and hinter with the dative.",
-  "model": "Mein Zimmer ist klein. Das Bett ist an der Wand. Der Tisch ist am Fenster. Auf dem Tisch ist ein Buch. Die Lampe ist über dem Tisch.",
+  "model": "Mein Zimmer ist klein. Das Bett ist an der Wand. Der Tisch ist am Fenster. Auf dem Tisch ist ein Buch. Die Lampe ist über dem Tisch. Der Stuhl steht vor dem Tisch. Der Schlüssel liegt hinter dem Buch.",
   "checkpoint": "Can you say where things are with auf, an, über, vor and hinter + dative?",
   "vocabQuiz": [
     {
@@ -220,7 +220,7 @@
     "quiz": [
       {
         "question": "Recycle: Der Schlüssel ist ___ dem Tisch. (under)",
-        "questionAr": "مراجعة — كمّل الفراغ: Der Schlüssel ist ___ dem Tisch.",
+        "questionAr": "مراجعة — كمّل الفراغ: Der Schlüssel ist ___ dem Tisch. (المقصود: تحت)",
         "options": [
           "unter",
           "über",
@@ -250,7 +250,7 @@
       },
       {
         "question": "Die Uhr ist ___ der Tür. (above)",
-        "questionAr": "كمّل الفراغ: Die Uhr ist ___ der Tür.",
+        "questionAr": "كمّل الفراغ: Die Uhr ist ___ der Tür. (المقصود: فوق)",
         "options": [
           "über",
           "unter",

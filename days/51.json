@@ -66,7 +66,7 @@
   },
   "culture": {
     "title": "Being on Time in Germany",
-    "body": "A Termin is serious in Germany: come five minutes early, never late. And careful with the clock: 'halb zwei' is 1:30 — half TO two, not half past one!"
+    "body": "A Termin is serious in Germany: come five minutes early, never late. And careful with the clock: 'halb zwei' is 1:30 — half TO two, not 2:30!"
   },
   "grammar": {
     "title": "seit, vor, um, am, im — and halb/Viertel",
@@ -96,9 +96,9 @@
           "zwei Uhr"
         ],
         "optionsAr": [
-          "اتنين ونص",
-          "تلاتة ونص",
-          "اتنين بالظبط"
+          "zwei Uhr dreißig",
+          "drei Uhr dreißig",
+          "zwei Uhr"
         ],
         "answer": "zwei Uhr dreißig"
       },
@@ -147,15 +147,15 @@
         "At half past ten"
       ],
       "optionsAr": [
-        "تسعة إلا ربع",
+        "عشرة إلا ربع",
         "تسعة بالظبط",
-        "تسعة ونص"
+        "عشرة ونص"
       ],
       "answer": "At a quarter to ten"
     }
   },
   "writing": "Write 4-5 sentences about your day with times: Wann beginnt dein Kurs? Seit wann lernst du Deutsch? Was machst du am Abend? Use seit, um, am, im, halb and Viertel.",
-  "model": "Ich lerne seit einem Jahr Deutsch. Der Kurs beginnt um neun Uhr. Die Pause ist um halb elf. Am Abend lerne ich Deutsch zu Hause.",
+  "model": "Ich lerne seit einem Jahr Deutsch. Im Mai beginnt der Kurs um Viertel nach neun. Die Pause ist um halb elf. Am Abend lerne ich Deutsch zu Hause.",
   "checkpoint": "Can you say since when, how long ago, and tell the time with halb and Viertel?",
   "vocabQuiz": [
     {
@@ -257,9 +257,9 @@
           "ein Uhr fünfzehn"
         ],
         "optionsAr": [
-          "اتنين وربع",
-          "اتنين ونص",
-          "واحدة وربع"
+          "zwei Uhr fünfzehn",
+          "zwei Uhr dreißig",
+          "ein Uhr fünfzehn"
         ],
         "answer": "zwei Uhr fünfzehn"
       }

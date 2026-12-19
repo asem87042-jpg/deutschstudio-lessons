@@ -96,9 +96,9 @@
           "das"
         ],
         "optionsAr": [
-          "dem (Dativ — مكان)",
-          "den (Akkusativ — اتجاه)",
-          "das (للمحايد)"
+          "dem",
+          "den",
+          "das"
         ],
         "answer": "dem"
       },
@@ -111,9 +111,9 @@
           "dem"
         ],
         "optionsAr": [
-          "die (Akkusativ — اتجاه)",
-          "der (Dativ)",
-          "dem (Dativ)"
+          "die",
+          "der",
+          "dem"
         ],
         "answer": "die"
       }
@@ -189,7 +189,7 @@
   ],
   "comprehension": {
     "question": "Where is the bank on the city plan in the reading text?",
-    "questionAr": "البنك فين في خطة المدينة في نص القراءة؟",
+    "questionAr": "البنك فين في خريطة المدينة في نص القراءة؟",
     "options": [
       "Next to the post office",
       "At the station",
@@ -205,7 +205,7 @@
   "trueFalse": [
     {
       "statement": "The hotel is on the right on the plan.",
-      "statementAr": "الأوتيل على اليمين في الخطة.",
+      "statementAr": "الأوتيل على اليمين على الخريطة.",
       "answer": true
     },
     {
@@ -219,8 +219,8 @@
     "instructions": "Choose the correct answer. Everything from Block 7 is here, plus old friends: der Zug, das Bett, die Tür.",
     "quiz": [
       {
-        "question": "Recycle: Der ___ fährt um acht Uhr ab. (day 13)",
-        "questionAr": "مراجعة — كمّل الفراغ: Der ___ fährt um acht Uhr ab.",
+        "question": "Recycle: Der ___ fährt um acht Uhr ab. (day 13) (train)",
+        "questionAr": "مراجعة — كمّل الفراغ: Der ___ fährt um acht Uhr ab. (المقصود: القطر)",
         "options": [
           "Zug",
           "Bus",
@@ -242,15 +242,15 @@
           "das"
         ],
         "optionsAr": [
-          "den (Akkusativ — اتجاه)",
-          "dem (Dativ)",
-          "das (للمحايد)"
+          "den",
+          "dem",
+          "das"
         ],
         "answer": "den"
       },
       {
-        "question": "Wo ist die Information? — ___ Bahnhof.",
-        "questionAr": "كمّل الفراغ: Wo ist die Information? — ___ Bahnhof.",
+        "question": "Wo ist die Information? — ___ Bahnhof. (at the station)",
+        "questionAr": "كمّل الفراغ: Wo ist die Information? — ___ Bahnhof. (المقصود: عند المحطة)",
         "options": [
           "Am",
           "Im",

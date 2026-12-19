@@ -57,12 +57,12 @@
     },
     {
       "title": "Zu spät!",
-      "body": "Lukas: Der Zug ist spät! Er fährt um neun Uhr ab, nicht um acht.\nTim: Oh nein! Und unser Zug nach Berlin?\nLukas: Er kommt von Gleis zwei, in Richtung Berlin.\nTim: Schnell, wir laufen!"
+      "body": "Lukas: Der Zug hat Verspätung! Er fährt um neun Uhr ab, nicht um acht.\nTim: Oh nein! Und unser Zug nach Berlin?\nLukas: Er kommt von Gleis zwei, in Richtung Berlin.\nTim: Schnell, wir laufen!"
     }
   ],
   "reading": {
     "title": "Ein Fahrplan",
-    "text": "Der Zug fährt um acht Uhr von Gleis eins in Richtung Berlin ab. Die Fahrt dauert zwei Stunden. Wir kommen um zehn Uhr pünktlich in Berlin an. Wir müssen nicht umsteigen. Am Abend ist der Bus nach Hause spät. Anna geht dann zu Fuß."
+    "text": "Der Zug fährt um acht Uhr von Gleis eins in Richtung Berlin ab. Die Fahrt dauert zwei Stunden. Wir kommen um zehn Uhr pünktlich in Berlin an. Wir müssen nicht umsteigen. Am Abend hat der Bus nach Hause Verspätung. Anna geht dann zu Fuß."
   },
   "culture": {
     "title": "Trains and Timetables",
@@ -73,19 +73,19 @@
     "body": "1. abfahren and ankommen are separable: the prefix goes to the end. Der Zug fährt um acht Uhr ab. Wir kommen um zehn Uhr an.\n2. Questions: Wann fährt der Zug ab? Wann kommen wir in Berlin an? Wo fährt der Bus ab? — Von Gleis eins.\n3. Transport with mit + dative: mit dem Bus, mit dem Zug, mit dem Auto. But: zu Fuß gehen (no mit!).\n4. Times: um acht Uhr (at eight o'clock). Example: Die Fahrt dauert zwei Stunden.",
     "quizzes": [
       {
-        "question": "Der Bus fährt um sieben Uhr ___.",
-        "questionAr": "كمّل الفراغ: Der Bus fährt um sieben Uhr ___.",
+        "question": "Der Bus ___ um sieben Uhr ab.",
+        "questionAr": "كمّل الفراغ: Der Bus ___ um sieben Uhr ab.",
         "options": [
-          "ab",
-          "an",
-          "auf"
+          "fährt",
+          "kommt",
+          "geht"
         ],
         "optionsAr": [
-          "ab (يمشي)",
-          "an (يوصل)",
-          "auf (على/يفتح)"
+          "fährt (بيمشي)",
+          "kommt (بييجي)",
+          "geht (بيروح)"
         ],
-        "answer": "ab"
+        "answer": "fährt"
       },
       {
         "question": "Wir kommen um zehn Uhr in Berlin ___.",
@@ -227,9 +227,9 @@
           "müsst"
         ],
         "optionsAr": [
-          "müssen (لـ wir)",
-          "muss (لـ ich/er)",
-          "müsst (لـ ihr)"
+          "müssen",
+          "muss",
+          "müsst"
         ],
         "answer": "müssen"
       },

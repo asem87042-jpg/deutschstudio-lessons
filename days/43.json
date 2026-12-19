@@ -88,8 +88,8 @@
         "answer": "mit"
       },
       {
-        "question": "Nach dem Kurs sind wir ___ Sarah.",
-        "questionAr": "كمّل الفراغ: Nach dem Kurs sind wir ___ Sarah.",
+        "question": "Nach dem Kurs sind wir ___ Sarah. (at Sarah's place)",
+        "questionAr": "كمّل الفراغ: Nach dem Kurs sind wir ___ Sarah. (المقصود: عند سارة في بيتها)",
         "options": [
           "bei",
           "mit",
@@ -155,7 +155,7 @@
     }
   },
   "writing": "Write 4-5 sentences about travelling in your city: Womit fährst du? Wohin? Wer ist bei dir? Use mit, nach, von, bei and zu.",
-  "model": "Ich fahre mit dem Bus in die Stadt. Nach dem Kurs fahre ich nach Hause. Am Abend bin ich bei Anna. Wir lernen Deutsch. Anna kommt vom Bahnhof.",
+  "model": "Ich fahre mit dem Bus zum Bahnhof. Nach dem Kurs fahre ich nach Hause. Am Abend bin ich bei Anna. Wir lernen Deutsch. Anna kommt vom Bahnhof.",
   "checkpoint": "Can you use mit, nach, von, bei and zu with the dative and say how you travel?",
   "vocabQuiz": [
     {
@@ -223,19 +223,19 @@
         "questionAr": "مراجعة — كمّل الفراغ: Der ___ fährt um neun Uhr.",
         "options": [
           "Zug",
-          "Bus",
+          "Koffer",
           "Markt"
         ],
         "optionsAr": [
           "Zug (القطر)",
-          "Bus (الأتوبيس)",
+          "Koffer (الشنطة)",
           "Markt (السوق)"
         ],
         "answer": "Zug"
       },
       {
-        "question": "Ich komme ___ Bahnhof.",
-        "questionAr": "كمّل الفراغ: Ich komme ___ Bahnhof.",
+        "question": "Ich komme ___ Bahnhof. (from the station)",
+        "questionAr": "كمّل الفراغ: Ich komme ___ Bahnhof. (المقصود: من المحطة)",
         "options": [
           "vom",
           "zum",
