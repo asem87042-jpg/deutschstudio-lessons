@@ -1,0 +1,269 @@
+{
+  "level": "A1.3",
+  "title": "Tag 42: Wiederholung & Test: Menschen",
+  "subtitle": "Review and Test: People",
+  "description": "Today is the Block 6 station: you write a short text about a person and repeat reflexives, possessives, descriptions, dieser/welcher, indefinites and adjective endings.",
+  "focus": "review of days 36-41, writing a short text about a person",
+  "objectives": [
+    "Write a short text about a person",
+    "Repeat reflexive verbs and possessives",
+    "Describe a person precisely",
+    "Use dieser, welcher and beide",
+    "Use etwas, nichts, jemand, niemand, alles"
+  ],
+  "vocabulary": [
+    [
+      "schreiben",
+      "to write (يكتب)",
+      "Ich schreibe einen Text."
+    ],
+    [
+      "die Geschichte",
+      "the story (القصة / الحكاية)",
+      "Die Geschichte ist schön."
+    ],
+    [
+      "der Text",
+      "the text (النص)",
+      "Der Text ist kurz."
+    ],
+    [
+      "die Karte",
+      "the card / map (الكارت / الخريطة)",
+      "Die Karte ist neu."
+    ],
+    [
+      "der Zettel",
+      "the note / slip of paper (الورقة الصغيرة)",
+      "Der Zettel ist hier."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Der Test: einen Text schreiben",
+      "body": "Frau Schmidt: Der Test beginnt. Schreibt einen Text über eine Person.\nTim: Ich schreibe über meine Freundin.\nFrau Schmidt: Gut. Der Text ist wichtig.\nTim: Ich freue mich. Alles ist klar."
+    },
+    {
+      "title": "Das Thema: eine Person",
+      "body": "Anna: Das Thema ist eine Person. Ich schreibe eine Geschichte.\nSarah: Über wen? Über deine Freundin?\nAnna: Ja. Sie ist freundlich und ihre Haare sind lang.\nSarah: Die Geschichte ist schön."
+    },
+    {
+      "title": "Die Gruppe schreibt",
+      "body": "Lukas: Die Gruppe schreibt jetzt. Jeder hat einen Zettel.\nTim: Auf dem Zettel ist ein Name.\nLukas: Welcher Name? Dieser Name?\nTim: Ja, dieser Name. Beide Zettel sind neu."
+    },
+    {
+      "title": "Jetzt: die Karte",
+      "body": "Sarah: Jetzt kommt die Karte. Was ist auf der Karte?\nAnna: Auf der Karte ist unsere Stadt. Dort ist unser Haus.\nSarah: Und die neue Straße?\nAnna: Die neue Straße ist dort. Alles ist klar."
+    },
+    {
+      "title": "Klar: niemand schreibt falsch",
+      "body": "Frau Schmidt: Ist alles klar? Niemand schreibt falsch.\nTim: Ich schreibe etwas über meinen Sohn.\nFrau Schmidt: Gut. Jemand schreibt über seine Tochter.\nTim: Die richtige Geschichte ist hier."
+    }
+  ],
+  "reading": {
+    "title": "Ein Text über Anna",
+    "text": "Heute ist der Test. Das Thema ist eine Person. Tim schreibt einen Text über Anna. Die Geschichte ist kurz und schön: Anna ist freundlich, ihre Haare sind lang und dunkel. Sie ist nicht verheiratet. Ihre Eltern wohnen in Kairo. Die Gruppe liest den Text. Jetzt ist alles klar. Niemand schreibt falsch. Frau Schmidt sagt: Gut gemacht!"
+  },
+  "culture": {
+    "title": "Writing in the A1 Test",
+    "body": "In Schreiben Teil 2 you write a short message of about 30 words. Today's station practises the same skill: a short, clear text about a person."
+  },
+  "grammar": {
+    "title": "Review: Days 36-41",
+    "body": "1. Reflexives: ich freue mich, du freust dich, er freut sich, wir freuen uns.\n2. Possessives: unser, euer (eure, euren), Ihr — accusative masculine: unseren/euren/Ihren Sohn.\n3. Describing: freundlich, Haare dunkel/hell, lang/kurz. dieser/welcher + beide, dort.\n4. Indefinites: etwas, nichts, jemand, niemand, alles. Adjective endings: der große Mann, eine neue Jacke, einen neuen Pullover.",
+    "quizzes": [
+      {
+        "question": "Test: Wir freuen ___ über den Text.",
+        "questionAr": "اختبار — كمّل الفراغ: Wir freuen ___ über den Text.",
+        "options": [
+          "uns",
+          "euch",
+          "sich"
+        ],
+        "optionsAr": [
+          "uns (نفسنا)",
+          "euch (نفسكم)",
+          "sich (نفسه)"
+        ],
+        "answer": "uns"
+      },
+      {
+        "question": "Test: Ich sehe ___ neue Frau dort.",
+        "questionAr": "اختبار — كمّل الفراغ: Ich sehe ___ neue Frau dort.",
+        "options": [
+          "diese",
+          "dieser",
+          "dieses"
+        ],
+        "optionsAr": [
+          "diese (مؤنث)",
+          "dieser (مذكر)",
+          "dieses (محايد)"
+        ],
+        "answer": "diese"
+      },
+      {
+        "question": "Test: ___ ist im Garten. (nobody)",
+        "questionAr": "اختبار — كمّل الفراغ: ___ ist im Garten.",
+        "options": [
+          "Niemand",
+          "Jemand",
+          "Etwas"
+        ],
+        "optionsAr": [
+          "Niemand (محدش)",
+          "Jemand (حد)",
+          "Etwas (حاجة)"
+        ],
+        "answer": "Niemand"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "I write a short text about my friend.",
+      "questionAr": "أنا بكتب نص قصير عن صاحبتي.",
+      "answer": "Ich schreibe einen kurzen Text über meine Freundin."
+    },
+    {
+      "question": "The story is beautiful and the card is new.",
+      "questionAr": "القصة جميلة والكارت جديد.",
+      "answer": "Die Geschichte ist schön und die Karte ist neu."
+    }
+  ],
+  "listening": {
+    "title": "Listening: The Writing Test",
+    "steps": [
+      "Listen for the topic.",
+      "Listen for the note."
+    ],
+    "script": "Guten Tag! Hier ist der Test. Das Thema ist eine Person. Schreibt einen kurzen Text. Der Zettel ist auf dem Tisch. Alles ist klar.",
+    "quiz": {
+      "question": "What is the topic of the test?",
+      "questionAr": "موضوع الاختبار إيه؟",
+      "options": [
+        "A person",
+        "A city",
+        "Food"
+      ],
+      "optionsAr": [
+        "شخص",
+        "مدينة",
+        "أكل"
+      ],
+      "answer": "A person"
+    }
+  },
+  "writing": "Write a short text (about 30 words) about a person: name, family, hair, friendly or not — like in the exam.",
+  "model": "Meine Freundin heißt Anna. Sie ist freundlich und nicht verheiratet. Ihre Haare sind lang und dunkel. Ihre Eltern wohnen in Kairo. Ich freue mich über unsere Freundschaft.",
+  "checkpoint": "Block 6 test: Can you write a short text about a person and use reflexives, possessives, dieser/welcher, indefinites and adjective endings?",
+  "vocabQuiz": [
+    {
+      "word": "die Geschichte",
+      "options": [
+        "the story",
+        "the text",
+        "the card"
+      ],
+      "optionsAr": [
+        "القصة",
+        "النص",
+        "الكارت"
+      ],
+      "answer": "the story"
+    },
+    {
+      "word": "schreiben",
+      "options": [
+        "to write",
+        "to read",
+        "to listen"
+      ],
+      "optionsAr": [
+        "يكتب",
+        "يقرأ",
+        "يسمع"
+      ],
+      "answer": "to write"
+    }
+  ],
+  "comprehension": {
+    "question": "Who does Tim write about in the reading text?",
+    "questionAr": "تيم بيكتب عن مين في نص القراءة؟",
+    "options": [
+      "Anna",
+      "Sarah",
+      "His son"
+    ],
+    "optionsAr": [
+      "Anna",
+      "Sarah",
+      "ابنه"
+    ],
+    "answer": "Anna"
+  },
+  "trueFalse": [
+    {
+      "statement": "Anna's parents live in Cairo.",
+      "statementAr": "أهل Anna ساكنين في القاهرة.",
+      "answer": true
+    },
+    {
+      "statement": "Somebody writes wrong in the test.",
+      "statementAr": "حد بيكتب غلط في الاختبار.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Block 6 Final Review",
+    "instructions": "Choose the correct answer. Everything from Block 6 is here, plus old friends: der Freund, die Stadt, groß.",
+    "quiz": [
+      {
+        "question": "Recycle: Mein ___ heißt Tim. (friend, male)",
+        "questionAr": "مراجعة — كمّل الفراغ: Mein ___ heißt Tim.",
+        "options": [
+          "Freund",
+          "Sohn",
+          "Text"
+        ],
+        "optionsAr": [
+          "Freund (الصاحب)",
+          "Sohn (الابن)",
+          "Text (النص)"
+        ],
+        "answer": "Freund"
+      },
+      {
+        "question": "Das ist ein ___ Text. (kurz)",
+        "questionAr": "كمّل الفراغ: Das ist ein ___ Text.",
+        "options": [
+          "kurzer",
+          "kurze",
+          "kurzes"
+        ],
+        "optionsAr": [
+          "kurzer (مذكر بعد ein)",
+          "kurze (مؤنث)",
+          "kurzes (محايد)"
+        ],
+        "answer": "kurzer"
+      },
+      {
+        "question": "___ Bücher sind neu.",
+        "questionAr": "كمّل الفراغ: ___ Bücher sind neu.",
+        "options": [
+          "Beide",
+          "Dieser",
+          "Niemand"
+        ],
+        "optionsAr": [
+          "Beide (الاتنين)",
+          "Dieser (ده)",
+          "Niemand (محدش)"
+        ],
+        "answer": "Beide"
+      }
+    ]
+  },
+  "id": 42
+}

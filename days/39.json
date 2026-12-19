@@ -1,0 +1,269 @@
+{
+  "level": "A1.3",
+  "title": "Tag 39: Dieser, welcher & beide",
+  "subtitle": "This One, Which One and Both",
+  "description": "Today you point and choose: dieser, diese, dieses — and ask welcher? You also learn beide and dort.",
+  "focus": "demonstrative dieser, question word welcher, beide, dort",
+  "objectives": [
+    "Use dieser, diese, dieses",
+    "Ask welcher, welche, welches",
+    "Use both: beide",
+    "Say where something is: dort",
+    "Choose between two things"
+  ],
+  "vocabulary": [
+    [
+      "dieser",
+      "this (masculine) (ده / هذا)",
+      "Dieser Mann ist freundlich."
+    ],
+    [
+      "welcher",
+      "which (masculine) (أنهي / أي)",
+      "Welcher Tag ist heute?"
+    ],
+    [
+      "beide",
+      "both (الاتنين)",
+      "Beide Bücher sind gut."
+    ],
+    [
+      "dort",
+      "there (هناك)",
+      "Das Haus dort ist groß."
+    ],
+    [
+      "das Beispiel",
+      "the example (المثال)",
+      "Das Beispiel ist leicht."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Der Test: welcher?",
+      "body": "Frau Schmidt: Der Test ist heute. Welcher Test?\nTim: Dieser Test hier. Er ist leicht.\nFrau Schmidt: Gut. Und welcher Tag ist morgen?\nTim: Morgen ist Freitag."
+    },
+    {
+      "title": "Das Buch dort",
+      "body": "Anna: Das Buch dort ist gut.\nSarah: Welches Buch? Dieses Buch?\nAnna: Ja, dieses Buch. Beide Bücher sind gut.\nSarah: Ich lese dieses Buch heute."
+    },
+    {
+      "title": "Die Person dort",
+      "body": "Lukas: Die Person dort ist meine Freundin.\nTim: Welche Person? Diese Frau?\nLukas: Ja, diese Frau dort. Sie ist nett.\nTim: Beide Personen sind freundlich."
+    },
+    {
+      "title": "Klar: ein Beispiel",
+      "body": "Frau Schmidt: Ist alles klar? Hier ist ein Beispiel.\nAnna: Das Beispiel ist klar. Dieser Satz ist leicht.\nFrau Schmidt: Gut. Und dieser Satz?\nAnna: Beide Sätze sind leicht."
+    },
+    {
+      "title": "Der Tag heute",
+      "body": "Sarah: Welcher Tag ist heute?\nTim: Heute ist Montag. Dieser Tag ist gut.\nSarah: Und der Tag dort im Buch?\nTim: Das ist ein Beispiel. Beide Tage sind gut."
+    }
+  ],
+  "reading": {
+    "title": "Im Kurs: dieser oder welcher?",
+    "text": "Heute ist der Test im Kurs. Frau Schmidt fragt: Welcher Test ist leicht? Tim sagt: Dieser Test ist leicht. Anna liest das Buch dort. Dieses Buch ist gut, und das Beispiel ist klar. Eine Person dort ist Sarah. Beide Bücher sind gut. Der Tag heute ist ein guter Tag."
+  },
+  "culture": {
+    "title": "Pointing and Choosing",
+    "body": "In a shop you can point and say: 'Dieser Pullover, bitte.' With welcher you ask the seller to help you choose — a very useful A1 sentence."
+  },
+  "grammar": {
+    "title": "dieser and welcher",
+    "body": "1. dieser works like der: dieser Mann, diese Frau, dieses Buch, diese Bücher (plural).\n2. Accusative: only masculine changes: Ich sehe diesen Mann. Diese Frau / dieses Buch stay.\n3. welcher asks the same way: Welcher Mann? Welche Frau? Welches Buch? Accusative: Welchen Mann siehst du?\n4. beide = both (plural verb): Beide Bücher sind gut. dort = there.",
+    "quizzes": [
+      {
+        "question": "___ Frau dort ist nett.",
+        "questionAr": "كمّل الفراغ: ___ Frau dort ist nett.",
+        "options": [
+          "Diese",
+          "Dieser",
+          "Dieses"
+        ],
+        "optionsAr": [
+          "Diese (مؤنث)",
+          "Dieser (مذكر)",
+          "Dieses (محايد)"
+        ],
+        "answer": "Diese"
+      },
+      {
+        "question": "Ich sehe ___ Mann dort.",
+        "questionAr": "كمّل الفراغ: Ich sehe ___ Mann dort.",
+        "options": [
+          "diesen",
+          "dieser",
+          "diese"
+        ],
+        "optionsAr": [
+          "diesen (مذكر مفعول)",
+          "dieser (مذكر فاعل)",
+          "diese (مؤنث)"
+        ],
+        "answer": "diesen"
+      },
+      {
+        "question": "___ Buch liest du? — Dieses Buch.",
+        "questionAr": "كمّل الفراغ: ___ Buch liest du?",
+        "options": [
+          "Welches",
+          "Welcher",
+          "Welche"
+        ],
+        "optionsAr": [
+          "Welches (محايد)",
+          "Welcher (مذكر)",
+          "Welche (مؤنث)"
+        ],
+        "answer": "Welches"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "Which book is good? — This book here.",
+      "questionAr": "أنهي كتاب كويس؟ — الكتاب ده هنا.",
+      "answer": "Welches Buch ist gut? — Dieses Buch hier."
+    },
+    {
+      "question": "Both people there are friendly.",
+      "questionAr": "الشخصين اللي هناك ودودين.",
+      "answer": "Beide Personen dort sind freundlich."
+    }
+  ],
+  "listening": {
+    "title": "Listening: Which Day?",
+    "steps": [
+      "Listen for the day.",
+      "Listen for the book."
+    ],
+    "script": "Welcher Tag ist heute? Heute ist Montag. Dieser Tag ist gut. Das Buch dort ist auch gut. Beide Bücher sind leicht.",
+    "quiz": {
+      "question": "Which day is today in the listening?",
+      "questionAr": "النهارده يوم إيه في الاستماع؟",
+      "options": [
+        "Monday",
+        "Friday",
+        "Sunday"
+      ],
+      "optionsAr": [
+        "الاتنين",
+        "الجمعة",
+        "الحد"
+      ],
+      "answer": "Monday"
+    }
+  },
+  "writing": "Write 4 sentences with dieser, diese, dieses and beide about things in your room.",
+  "model": "Dieser Tisch ist groß. Diese Lampe ist hell. Dieses Buch ist gut. Beide Bücher dort sind leicht.",
+  "checkpoint": "Can you choose with dieser and ask welcher, welche, welches — also in the accusative?",
+  "vocabQuiz": [
+    {
+      "word": "das Beispiel",
+      "options": [
+        "the example",
+        "the test",
+        "the day"
+      ],
+      "optionsAr": [
+        "المثال",
+        "الاختبار",
+        "اليوم"
+      ],
+      "answer": "the example"
+    },
+    {
+      "word": "beide",
+      "options": [
+        "both",
+        "there",
+        "which"
+      ],
+      "optionsAr": [
+        "الاتنين",
+        "هناك",
+        "أنهي"
+      ],
+      "answer": "both"
+    }
+  ],
+  "comprehension": {
+    "question": "Which test is easy in the reading text?",
+    "questionAr": "أنهي اختبار سهل في نص القراءة؟",
+    "options": [
+      "This test",
+      "The test there",
+      "Both tests"
+    ],
+    "optionsAr": [
+      "الاختبار ده",
+      "الاختبار اللي هناك",
+      "الاختبارين"
+    ],
+    "answer": "This test"
+  },
+  "trueFalse": [
+    {
+      "statement": "Anna reads the book over there.",
+      "statementAr": "Anna بتقرأ الكتاب اللي هناك.",
+      "answer": true
+    },
+    {
+      "statement": "Only one book is good.",
+      "statementAr": "كتاب واحد بس هو الكويس.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Choosing Review",
+    "instructions": "Choose the correct answer. Old words are here too: der Satz, die Frage, freundlich.",
+    "quiz": [
+      {
+        "question": "Recycle: Dieser ___ ist leicht. (sentence)",
+        "questionAr": "مراجعة — كمّل الفراغ: Dieser ___ ist leicht.",
+        "options": [
+          "Satz",
+          "Test",
+          "Tag"
+        ],
+        "optionsAr": [
+          "Satz (الجملة)",
+          "Test (الاختبار)",
+          "Tag (اليوم)"
+        ],
+        "answer": "Satz"
+      },
+      {
+        "question": "Welche ___ ist das? — Diese Frau dort.",
+        "questionAr": "كمّل الفراغ: Welche ___ ist das?",
+        "options": [
+          "Frau",
+          "Mann",
+          "Buch"
+        ],
+        "optionsAr": [
+          "Frau (الست)",
+          "Mann (الراجل)",
+          "Buch (الكتاب)"
+        ],
+        "answer": "Frau"
+      },
+      {
+        "question": "___ Bücher sind gut.",
+        "questionAr": "كمّل الفراغ: ___ Bücher sind gut.",
+        "options": [
+          "Beide",
+          "Dieser",
+          "Dort"
+        ],
+        "optionsAr": [
+          "Beide (الاتنين)",
+          "Dieser (ده)",
+          "Dort (هناك)"
+        ],
+        "answer": "Beide"
+      }
+    ]
+  },
+  "id": 39
+}

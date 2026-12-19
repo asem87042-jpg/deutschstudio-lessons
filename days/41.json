@@ -1,0 +1,269 @@
+{
+  "level": "A1.3",
+  "title": "Tag 41: Der große Mann: Adjektive nach dem Artikel",
+  "subtitle": "Adjective Endings after the Article",
+  "description": "Today you describe precisely: der große Mann, die neue Jacke, ein schönes Haus — adjective endings in nominative and accusative, the basics.",
+  "focus": "adjective endings after der- and ein- (nominative and accusative basics)",
+  "objectives": [
+    "Use adjective endings after der, die, das",
+    "Use endings after ein, eine",
+    "Use endings in the accusative",
+    "Say new, beautiful, important, right, wrong",
+    "Describe people and things precisely"
+  ],
+  "vocabulary": [
+    [
+      "neu",
+      "new (جديد)",
+      "Das Buch ist neu."
+    ],
+    [
+      "schön",
+      "beautiful / nice (جميل / حلو)",
+      "Die Stadt ist schön."
+    ],
+    [
+      "wichtig",
+      "important (مهم)",
+      "Der Test ist wichtig."
+    ],
+    [
+      "richtig",
+      "right / correct (صح)",
+      "Die Antwort ist richtig."
+    ],
+    [
+      "falsch",
+      "wrong (غلط)",
+      "Die Antwort ist falsch."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Der Schüler und das neue Buch",
+      "body": "Tim: Der Schüler hat ein neues Buch.\nAnna: Das neue Buch ist schön.\nTim: Ja. Der wichtige Test ist morgen.\nAnna: Die richtige Antwort ist hier."
+    },
+    {
+      "title": "Die Schülerin und die schöne Jacke",
+      "body": "Sarah: Die Schülerin trägt eine schöne Jacke.\nAnna: Die schöne Jacke ist neu.\nSarah: Und die falsche Antwort?\nAnna: Die falsche Antwort ist dort. Das Wetter ist schön heute."
+    },
+    {
+      "title": "Die Lehrerin erklärt",
+      "body": "Frau Schmidt: Die Lehrerin erklärt: der große Mann, die neue Frau.\nTim: Und das schöne Haus?\nFrau Schmidt: Richtig! Das ist die richtige Antwort.\nTim: Klar! Der wichtige Satz ist hier."
+    },
+    {
+      "title": "Klar: richtig oder falsch?",
+      "body": "Lukas: Ist alles klar? Die neue Übung ist wichtig.\nSarah: Ja. Die richtige Antwort ist leicht.\nLukas: Und die falsche Antwort?\nSarah: Die falsche Antwort ist auch hier. Die Feier ist morgen."
+    },
+    {
+      "title": "Die schöne Feier",
+      "body": "Anna: Die schöne Feier ist am Freitag.\nTim: Das neue Kleid ist schön.\nAnna: Danke! Der wichtige Tag ist Freitag.\nTim: Richtig. Alles ist klar."
+    }
+  ],
+  "reading": {
+    "title": "Ein neuer Tag im Kurs",
+    "text": "Heute ist ein neuer Tag im Kurs. Der Schüler Tim hat ein neues Buch. Die Schülerin Anna trägt eine schöne Jacke. Die Lehrerin erklärt die wichtige Übung. Das Wetter ist schön und alles ist klar. Die richtige Antwort ist leicht, die falsche Antwort ist dort. Morgen ist die schöne Feier. Der wichtige Test ist am Freitag."
+  },
+  "culture": {
+    "title": "Precise Descriptions",
+    "body": "German adjective endings look hard, but at A1 you only need the basics: after der/die/das the ending is usually -e, and after ein it shows the gender: ein neuer Mann, eine neue Frau, ein neues Buch."
+  },
+  "grammar": {
+    "title": "Adjective Endings (Basics)",
+    "body": "1. After der/die/das (nominative): -e. der große Mann, die neue Jacke, das schöne Haus. Plural: -en: die neuen Bücher.\n2. After ein/eine (nominative): ein großer Mann, eine neue Jacke, ein schönes Haus.\n3. Accusative: masculine -en: Ich sehe den großen Mann / einen neuen Pullover. Feminine and neuter like nominative: die neue Jacke, ein schönes Haus.\n4. After sein, no ending: Der Mann ist groß. Die Antwort ist richtig.",
+    "quizzes": [
+      {
+        "question": "Der ___ Mann ist freundlich. (groß)",
+        "questionAr": "كمّل الفراغ: Der ___ Mann ist freundlich.",
+        "options": [
+          "große",
+          "großer",
+          "großes"
+        ],
+        "optionsAr": [
+          "große (بعد der)",
+          "großer (بعد ein — مذكر)",
+          "großes (محايد)"
+        ],
+        "answer": "große"
+      },
+      {
+        "question": "Das ist ein ___ Haus. (schön)",
+        "questionAr": "كمّل الفراغ: Das ist ein ___ Haus.",
+        "options": [
+          "schönes",
+          "schöne",
+          "schöner"
+        ],
+        "optionsAr": [
+          "schönes (محايد بعد ein)",
+          "schöne (مؤنث)",
+          "schöner (مذكر)"
+        ],
+        "answer": "schönes"
+      },
+      {
+        "question": "Ich kaufe einen ___ Pullover. (neu, accusative)",
+        "questionAr": "كمّل الفراغ: Ich kaufe einen ___ Pullover.",
+        "options": [
+          "neuen",
+          "neue",
+          "neuer"
+        ],
+        "optionsAr": [
+          "neuen (مذكر مفعول)",
+          "neue (مؤنث)",
+          "neuer (مذكر فاعل)"
+        ],
+        "answer": "neuen"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "The new book is important and beautiful.",
+      "questionAr": "الكتاب الجديد مهم وجميل.",
+      "answer": "Das neue Buch ist wichtig und schön."
+    },
+    {
+      "question": "I see the tall man and the new woman.",
+      "questionAr": "أنا شايف الراجل الطويل والست الجديدة.",
+      "answer": "Ich sehe den großen Mann und die neue Frau."
+    }
+  ],
+  "listening": {
+    "title": "Listening: The New Jacket",
+    "steps": [
+      "Listen for the jacket.",
+      "Listen for the important day."
+    ],
+    "script": "Anna hat eine neue Jacke. Die schöne Jacke ist hell. Der wichtige Test ist am Freitag. Die richtige Antwort ist leicht.",
+    "quiz": {
+      "question": "When is the important test?",
+      "questionAr": "الاختبار المهم إمتى؟",
+      "options": [
+        "On Friday",
+        "Today",
+        "On Monday"
+      ],
+      "optionsAr": [
+        "يوم الجمعة",
+        "النهارده",
+        "يوم الاتنين"
+      ],
+      "answer": "On Friday"
+    }
+  },
+  "writing": "Describe your room in 4 sentences with adjective endings: der/die/das + adjective, and one sentence with ein/eine.",
+  "model": "Der große Tisch ist neu. Die schöne Lampe ist hell. Das neue Buch ist wichtig. Ich habe einen neuen Stuhl.",
+  "checkpoint": "Can you say der große Mann, die neue Jacke, ein schönes Haus and einen neuen Pullover correctly?",
+  "vocabQuiz": [
+    {
+      "word": "wichtig",
+      "options": [
+        "important",
+        "wrong",
+        "new"
+      ],
+      "optionsAr": [
+        "مهم",
+        "غلط",
+        "جديد"
+      ],
+      "answer": "important"
+    },
+    {
+      "word": "falsch",
+      "options": [
+        "wrong",
+        "right",
+        "beautiful"
+      ],
+      "optionsAr": [
+        "غلط",
+        "صح",
+        "جميل"
+      ],
+      "answer": "wrong"
+    }
+  ],
+  "comprehension": {
+    "question": "What does Anna wear in the reading text?",
+    "questionAr": "Anna لابسة إيه في نص القراءة؟",
+    "options": [
+      "A beautiful jacket",
+      "A new dress",
+      "A long jacket"
+    ],
+    "optionsAr": [
+      "جاكيت جميل",
+      "فستان جديد",
+      "جاكيت طويل"
+    ],
+    "answer": "A beautiful jacket"
+  },
+  "trueFalse": [
+    {
+      "statement": "The important test is on Friday.",
+      "statementAr": "الاختبار المهم يوم الجمعة.",
+      "answer": true
+    },
+    {
+      "statement": "The right answer is hard.",
+      "statementAr": "الإجابة الصح صعبة.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Adjective Review",
+    "instructions": "Choose the correct answer. Old words are here too: freundlich, dunkel, jemand.",
+    "quiz": [
+      {
+        "question": "Recycle: Die ___ Lehrerin hilft uns. (freundlich)",
+        "questionAr": "مراجعة — كمّل الفراغ: Die ___ Lehrerin hilft uns.",
+        "options": [
+          "freundliche",
+          "freundlicher",
+          "freundliches"
+        ],
+        "optionsAr": [
+          "freundliche (مؤنث بعد die)",
+          "freundlicher (مذكر)",
+          "freundliches (محايد)"
+        ],
+        "answer": "freundliche"
+      },
+      {
+        "question": "Das ist eine ___ Antwort. (richtig)",
+        "questionAr": "كمّل الفراغ: Das ist eine ___ Antwort.",
+        "options": [
+          "richtige",
+          "richtiger",
+          "richtiges"
+        ],
+        "optionsAr": [
+          "richtige (مؤنث)",
+          "richtiger (مذكر)",
+          "richtiges (محايد)"
+        ],
+        "answer": "richtige"
+      },
+      {
+        "question": "Ich sehe den ___ Mann. (groß, accusative)",
+        "questionAr": "كمّل الفراغ: Ich sehe den ___ Mann.",
+        "options": [
+          "großen",
+          "große",
+          "großer"
+        ],
+        "optionsAr": [
+          "großen (مذكر مفعول)",
+          "große (فاعل)",
+          "großer (بعد ein)"
+        ],
+        "answer": "großen"
+      }
+    ]
+  },
+  "id": 41
+}

@@ -1,0 +1,269 @@
+{
+  "level": "A1.3",
+  "title": "Tag 38: Wie siehst du aus?",
+  "subtitle": "What Do You Look Like?",
+  "description": "Today you describe people: hair, dark and light, long and short — and say if a person is friendly.",
+  "focus": "describing appearance and character with sein and haben",
+  "objectives": [
+    "Describe hair: dark, light, long",
+    "Say a person is friendly",
+    "Ask: Wie siehst du aus?",
+    "Describe a friend",
+    "Understand a description of a person"
+  ],
+  "vocabulary": [
+    [
+      "freundlich",
+      "friendly (ودود / لطيف)",
+      "Die Lehrerin ist freundlich."
+    ],
+    [
+      "die Haare",
+      "the hair (الشعر)",
+      "Meine Haare sind dunkel."
+    ],
+    [
+      "dunkel",
+      "dark (غامق)",
+      "Seine Haare sind dunkel."
+    ],
+    [
+      "hell",
+      "light / bright (فاتح)",
+      "Ihre Haare sind hell."
+    ],
+    [
+      "lang",
+      "long (طويل)",
+      "Ihre Haare sind lang."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Der Schüler beschreibt sich",
+      "body": "Frau Schmidt: Wie siehst du aus, Tim?\nTim: Ich bin groß. Meine Haare sind dunkel und kurz.\nFrau Schmidt: Und du bist freundlich, Tim.\nTim: Danke! Der Schüler hier ist auch freundlich."
+    },
+    {
+      "title": "Die Schülerin und das Wetter",
+      "body": "Anna: Das Wetter ist gut heute. Die Sonne ist hell.\nSarah: Ja. Deine Haare sind lang und dunkel, Anna.\nAnna: Und deine Haare sind hell, Sarah.\nSarah: Die Schülerin dort ist meine Freundin."
+    },
+    {
+      "title": "Die Gruppe beschreibt Personen",
+      "body": "Lukas: Die Gruppe beschreibt Personen. Wer ist das?\nTim: Das ist Anna. Sie ist freundlich. Ihre Haare sind lang.\nLukas: Und wer ist das?\nTim: Das ist Sarah. Ihre Haare sind hell."
+    },
+    {
+      "title": "Jetzt: freundlich oder nicht?",
+      "body": "Sarah: Ist der Lehrer freundlich?\nAnna: Ja, er ist sehr freundlich. Jetzt ist er hier.\nSarah: Seine Haare sind dunkel.\nAnna: Und er ist groß."
+    },
+    {
+      "title": "Hell und dunkel",
+      "body": "Tim: Das Zimmer ist hell.\nAnna: Ja, aber am Abend ist es dunkel.\nTim: Deine Haare sind dunkel, Anna.\nAnna: Und deine Haare sind hell und kurz, Tim."
+    }
+  ],
+  "reading": {
+    "title": "Zwei Freundinnen",
+    "text": "Anna und Sarah sind Freundinnen. Anna ist freundlich. Ihre Haare sind lang und dunkel. Sarah ist auch freundlich, aber ihre Haare sind hell und kurz. Heute ist das Wetter gut und die Sonne ist hell. Die Gruppe ist im Garten. Ein Schüler und eine Schülerin beschreiben die Personen: Jetzt kennen wir Anna und Sarah gut."
+  },
+  "culture": {
+    "title": "Describing People Politely",
+    "body": "In Germany people describe hair and size freely, but comments about weight are impolite. Friendly A1 words are: freundlich, nett, groß, klein."
+  },
+  "grammar": {
+    "title": "Describing People: sein and haben",
+    "body": "1. Character and size with sein: Sie ist freundlich. Er ist groß.\n2. Hair with haben or sein: Sie hat lange Haare. Ihre Haare sind lang und dunkel. (die Haare is plural — use sind.)\n3. Ask: Wie siehst du aus? Wie sieht er aus? (aussehen is separable: aus goes to the end.)\n4. Opposites: dunkel ↔ hell, lang ↔ kurz, groß ↔ klein.",
+    "quizzes": [
+      {
+        "question": "Ihre Haare ___ lang und dunkel.",
+        "questionAr": "كمّل الفراغ: Ihre Haare ___ lang und dunkel.",
+        "options": [
+          "sind",
+          "ist",
+          "hat"
+        ],
+        "optionsAr": [
+          "sind (جمع)",
+          "ist (مفرد)",
+          "hat (عنده)"
+        ],
+        "answer": "sind"
+      },
+      {
+        "question": "Wie ___ du aus?",
+        "questionAr": "كمّل الفراغ: Wie ___ du aus?",
+        "options": [
+          "siehst",
+          "sehe",
+          "sieht"
+        ],
+        "optionsAr": [
+          "siehst (لـ du)",
+          "sehe (لـ ich)",
+          "sieht (لـ er/sie)"
+        ],
+        "answer": "siehst"
+      },
+      {
+        "question": "Das Gegenteil von dunkel ist ___.",
+        "questionAr": "عكس dunkel هو ___.",
+        "options": [
+          "hell",
+          "lang",
+          "freundlich"
+        ],
+        "optionsAr": [
+          "hell (فاتح)",
+          "lang (طويل)",
+          "freundlich (ودود)"
+        ],
+        "answer": "hell"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "Her hair is long and dark. She is friendly.",
+      "questionAr": "شعرها طويل وغامق. هي ودودة.",
+      "answer": "Ihre Haare sind lang und dunkel. Sie ist freundlich."
+    },
+    {
+      "question": "What do you look like? — I am tall and my hair is light.",
+      "questionAr": "شكلك عامل إزاي؟ — أنا طويل وشعري فاتح.",
+      "answer": "Wie siehst du aus? — Ich bin groß und meine Haare sind hell."
+    }
+  ],
+  "listening": {
+    "title": "Listening: Sarah",
+    "steps": [
+      "Listen for Sarah's hair.",
+      "Listen: is Sarah friendly?"
+    ],
+    "script": "Das ist Sarah. Sie ist freundlich und nett. Ihre Haare sind hell und lang. Sie ist nicht groß. Heute ist das Wetter gut.",
+    "quiz": {
+      "question": "How is Sarah's hair?",
+      "questionAr": "شعر Sarah عامل إزاي؟",
+      "options": [
+        "light and long",
+        "dark and short",
+        "dark and long"
+      ],
+      "optionsAr": [
+        "فاتح وطويل",
+        "غامق وقصير",
+        "غامق وطويل"
+      ],
+      "answer": "light and long"
+    }
+  },
+  "writing": "Describe a friend in 4 sentences: friendly or not, tall or small, hair dark or light, long or short.",
+  "model": "Meine Freundin heißt Anna. Sie ist freundlich und nett. Sie ist groß. Ihre Haare sind lang und dunkel.",
+  "checkpoint": "Can you describe a person with freundlich, Haare, dunkel, hell and lang?",
+  "vocabQuiz": [
+    {
+      "word": "die Haare",
+      "options": [
+        "the hair",
+        "the head",
+        "the hand"
+      ],
+      "optionsAr": [
+        "الشعر",
+        "الرأس",
+        "الإيد"
+      ],
+      "answer": "the hair"
+    },
+    {
+      "word": "freundlich",
+      "options": [
+        "friendly",
+        "dark",
+        "long"
+      ],
+      "optionsAr": [
+        "ودود",
+        "غامق",
+        "طويل"
+      ],
+      "answer": "friendly"
+    }
+  ],
+  "comprehension": {
+    "question": "How is Sarah's hair in the reading text?",
+    "questionAr": "شعر Sarah عامل إزاي في نص القراءة؟",
+    "options": [
+      "light and short",
+      "dark and long",
+      "light and long"
+    ],
+    "optionsAr": [
+      "فاتح وقصير",
+      "غامق وطويل",
+      "فاتح وطويل"
+    ],
+    "answer": "light and short"
+  },
+  "trueFalse": [
+    {
+      "statement": "Anna and Sarah are both friendly.",
+      "statementAr": "Anna وSarah الاتنين ودودين.",
+      "answer": true
+    },
+    {
+      "statement": "Anna's hair is light.",
+      "statementAr": "شعر Anna فاتح.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Describing Review",
+    "instructions": "Choose the correct answer. Old words are here too: groß, klein, nett.",
+    "quiz": [
+      {
+        "question": "Recycle: Er ist nicht klein, er ist ___.",
+        "questionAr": "مراجعة — كمّل الفراغ: Er ist nicht klein, er ist ___.",
+        "options": [
+          "groß",
+          "dunkel",
+          "lang"
+        ],
+        "optionsAr": [
+          "groß (كبير / طويل)",
+          "dunkel (غامق)",
+          "lang (طويل)"
+        ],
+        "answer": "groß"
+      },
+      {
+        "question": "Seine Haare sind ___ und kurz.",
+        "questionAr": "كمّل الفراغ: Seine Haare sind ___ und kurz.",
+        "options": [
+          "hell",
+          "freundlich",
+          "nett"
+        ],
+        "optionsAr": [
+          "hell (فاتح)",
+          "freundlich (ودود)",
+          "nett (لطيف)"
+        ],
+        "answer": "hell"
+      },
+      {
+        "question": "Die Lehrerin ist sehr ___.",
+        "questionAr": "كمّل الفراغ: Die Lehrerin ist sehr ___.",
+        "options": [
+          "freundlich",
+          "lang",
+          "dunkel"
+        ],
+        "optionsAr": [
+          "freundlich (ودودة)",
+          "lang (طويل)",
+          "dunkel (غامق)"
+        ],
+        "answer": "freundlich"
+      }
+    ]
+  },
+  "id": 38
+}

@@ -1,0 +1,269 @@
+{
+  "level": "A1.3",
+  "title": "Tag 37: Die ganze Familie & alle Possessivartikel",
+  "subtitle": "The Whole Family and All Possessive Articles",
+  "description": "Today you complete the possessive articles with unser, euer and Ihr, use them in the accusative, and describe your whole family.",
+  "focus": "possessive articles unser/euer/Ihr, possessives in the accusative, family",
+  "objectives": [
+    "Use unser, euer and Ihr",
+    "Use possessive articles in the accusative",
+    "Talk about parents, daughter and son",
+    "Describe your whole family",
+    "Ask about another family politely"
+  ],
+  "vocabulary": [
+    [
+      "unser",
+      "our (بتاعنا)",
+      "Unser Haus ist klein."
+    ],
+    [
+      "euer",
+      "your (plural, informal) (بتاعكم)",
+      "Euer Garten ist groß."
+    ],
+    [
+      "die Eltern",
+      "the parents (الأب والأم / الوالدين)",
+      "Meine Eltern wohnen in Kairo."
+    ],
+    [
+      "die Tochter",
+      "the daughter (البنت / الابنة)",
+      "Ihre Tochter heißt Anna."
+    ],
+    [
+      "der Sohn",
+      "the son (الابن)",
+      "Ihr Sohn ist zehn Jahre alt."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Die Familie von Anna",
+      "body": "Tim: Anna, ist das deine Familie?\nAnna: Ja. Das sind meine Eltern. Unser Haus ist dort.\nTim: Und die Person hier?\nAnna: Das ist meine Schwester. Die Familie ist nett."
+    },
+    {
+      "title": "Ein Tag bei den Eltern",
+      "body": "Sarah: Heute ist ein guter Tag. Ich besuche meine Eltern.\nLukas: Wohnt ihr Sohn auch hier?\nSarah: Nein, ihr Sohn wohnt in Berlin. Ihre Tochter wohnt hier.\nLukas: Euer Tag ist gut!"
+    },
+    {
+      "title": "Die Person und unser Buch",
+      "body": "Frau Schmidt: Die Person liest unser Buch.\nTim: Ist das euer Buch?\nFrau Schmidt: Ja, das ist unser Buch. Und das ist euer Test.\nTim: Danke!"
+    },
+    {
+      "title": "Klar: unser und euer",
+      "body": "Anna: Ist alles klar? Unser Kurs ist gut.\nSarah: Ja, klar. Euer Kurs ist auch gut.\nAnna: Wir sehen unsere Lehrerin.\nSarah: Und ihr seht euren Lehrer."
+    },
+    {
+      "title": "Das Buch der Tochter",
+      "body": "Lukas: Das Buch ist von ihrer Tochter.\nTim: Kennst du ihren Sohn?\nLukas: Ja, ich kenne ihren Sohn und ihre Tochter.\nTim: Ihre Familie ist groß."
+    }
+  ],
+  "reading": {
+    "title": "Unsere Familie",
+    "text": "Unsere Familie ist groß. Meine Eltern wohnen in Kairo. Unser Haus ist klein, aber der Garten ist groß. Heute ist ein guter Tag: Die Familie kommt. Ihre Tochter Anna liest ein Buch, und ihr Sohn Tim spielt. Eine Person fragt: Ist das euer Haus? Ja, das ist unser Haus. Alles ist klar und nett."
+  },
+  "culture": {
+    "title": "Family Words in Germany",
+    "body": "Germans often say 'meine Eltern' for mother and father together. For one parent there is no common A1 word — you say 'meine Mutter' or 'mein Vater'."
+  },
+  "grammar": {
+    "title": "Possessive Articles: unser, euer, Ihr",
+    "body": "1. You know mein, dein, sein, ihr. Now complete: unser (our), euer (your, plural), Ihr (your, formal).\n2. Endings work like ein: unser Sohn, unsere Tochter, unser Haus; euer Sohn, eure Tochter (euer loses the second e: eure, euren).\n3. Accusative: only masculine changes: Ich sehe unseren Sohn / euren Lehrer / Ihren Sohn. Feminine, neuter and plural stay: unsere Tochter, unser Haus, unsere Eltern.",
+    "quizzes": [
+      {
+        "question": "Das ist ___ Haus. (wir)",
+        "questionAr": "كمّل الفراغ: Das ist ___ Haus. (إحنا)",
+        "options": [
+          "unser",
+          "euer",
+          "Ihr"
+        ],
+        "optionsAr": [
+          "unser (بتاعنا)",
+          "euer (بتاعكم)",
+          "Ihr (بتاع حضرتك)"
+        ],
+        "answer": "unser"
+      },
+      {
+        "question": "Ich sehe ___ Sohn. (ihr, accusative)",
+        "questionAr": "كمّل الفراغ: Ich sehe ___ Sohn. (بتاعكم — مفعول)",
+        "options": [
+          "euren",
+          "euer",
+          "eure"
+        ],
+        "optionsAr": [
+          "euren (مذكر مفعول)",
+          "euer (مذكر فاعل)",
+          "eure (مؤنث)"
+        ],
+        "answer": "euren"
+      },
+      {
+        "question": "Frau Schmidt, ist das ___ Tochter?",
+        "questionAr": "كمّل الفراغ: Frau Schmidt, ist das ___ Tochter?",
+        "options": [
+          "Ihre",
+          "eure",
+          "unsere"
+        ],
+        "optionsAr": [
+          "Ihre (بتاعة حضرتك)",
+          "eure (بتاعتكم)",
+          "unsere (بتاعتنا)"
+        ],
+        "answer": "Ihre"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "Our house is small, but our garden is big.",
+      "questionAr": "بيتنا صغير، بس جنينتنا كبيرة.",
+      "answer": "Unser Haus ist klein, aber unser Garten ist groß."
+    },
+    {
+      "question": "I know your son and your daughter. (formal)",
+      "questionAr": "أنا أعرف ابن حضرتك وبنت حضرتك.",
+      "answer": "Ich kenne Ihren Sohn und Ihre Tochter."
+    }
+  ],
+  "listening": {
+    "title": "Listening: Anna's Family",
+    "steps": [
+      "Listen for where Anna's parents live.",
+      "Listen for the son and the daughter."
+    ],
+    "script": "Guten Tag! Ich heiße Anna. Meine Eltern wohnen in Kairo. Unser Haus ist klein. Ihr Sohn heißt Tim und ihre Tochter heißt Sarah. Unsere Familie ist nett.",
+    "quiz": {
+      "question": "Where do Anna's parents live?",
+      "questionAr": "أهل Anna ساكنين فين؟",
+      "options": [
+        "In Cairo",
+        "In Berlin",
+        "In the garden"
+      ],
+      "optionsAr": [
+        "في القاهرة",
+        "في برلين",
+        "في الجنينة"
+      ],
+      "answer": "In Cairo"
+    }
+  },
+  "writing": "Write about your family in 4-5 sentences: your parents, your house, and one sentence with 'unser'.",
+  "model": "Meine Eltern wohnen in Alexandria. Unser Haus ist klein, aber unser Garten ist groß. Meine Schwester heißt Anna. Unsere Familie ist nett.",
+  "checkpoint": "Can you use unser, euer and Ihr — also in the accusative — and describe your whole family?",
+  "vocabQuiz": [
+    {
+      "word": "die Eltern",
+      "options": [
+        "the parents",
+        "the daughter",
+        "the son"
+      ],
+      "optionsAr": [
+        "الوالدين",
+        "الابنة",
+        "الابن"
+      ],
+      "answer": "the parents"
+    },
+    {
+      "word": "unser",
+      "options": [
+        "our",
+        "your (plural)",
+        "her"
+      ],
+      "optionsAr": [
+        "بتاعنا",
+        "بتاعكم",
+        "بتاعها"
+      ],
+      "answer": "our"
+    }
+  ],
+  "comprehension": {
+    "question": "How is the family's house in the reading text?",
+    "questionAr": "بيت العيلة عامل إزاي في نص القراءة؟",
+    "options": [
+      "small",
+      "big",
+      "new"
+    ],
+    "optionsAr": [
+      "صغير",
+      "كبير",
+      "جديد"
+    ],
+    "answer": "small"
+  },
+  "trueFalse": [
+    {
+      "statement": "Anna reads a book in the reading text.",
+      "statementAr": "Anna بتقرأ كتاب في نص القراءة.",
+      "answer": true
+    },
+    {
+      "statement": "The garden is small.",
+      "statementAr": "الجنينة صغيرة.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Family Review",
+    "instructions": "Choose the correct answer. Old words are here too: die Mutter, der Vater, sich freuen.",
+    "quiz": [
+      {
+        "question": "Recycle: Meine ___ heißt Anna. (mother)",
+        "questionAr": "مراجعة — كمّل الفراغ: Meine ___ heißt Anna.",
+        "options": [
+          "Mutter",
+          "Tochter",
+          "Familie"
+        ],
+        "optionsAr": [
+          "Mutter (الأم)",
+          "Tochter (الابنة)",
+          "Familie (العيلة)"
+        ],
+        "answer": "Mutter"
+      },
+      {
+        "question": "Wir sehen ___ Eltern. (our)",
+        "questionAr": "كمّل الفراغ: Wir sehen ___ Eltern.",
+        "options": [
+          "unsere",
+          "unseren",
+          "unser"
+        ],
+        "optionsAr": [
+          "unsere (جمع)",
+          "unseren (مذكر مفعول)",
+          "unser (محايد)"
+        ],
+        "answer": "unsere"
+      },
+      {
+        "question": "Ist das ___ Garten? (ihr, plural)",
+        "questionAr": "كمّل الفراغ: Ist das ___ Garten?",
+        "options": [
+          "euer",
+          "euren",
+          "eure"
+        ],
+        "optionsAr": [
+          "euer (مذكر فاعل)",
+          "euren (مذكر مفعول)",
+          "eure (مؤنث)"
+        ],
+        "answer": "euer"
+      }
+    ]
+  },
+  "id": 37
+}

@@ -1,0 +1,269 @@
+{
+  "level": "A1.3",
+  "title": "Tag 40: Etwas, nichts & niemand",
+  "subtitle": "Something, Nothing and Nobody",
+  "description": "Today you make indefinite statements: etwas, nichts, jemand, niemand and alles.",
+  "focus": "indefinite pronouns etwas, nichts, jemand, niemand, alles",
+  "objectives": [
+    "Say something and nothing",
+    "Say somebody and nobody",
+    "Use alles",
+    "Ask: Ist jemand hier?",
+    "Answer with nichts and niemand"
+  ],
+  "vocabulary": [
+    [
+      "etwas",
+      "something (حاجة)",
+      "Ich möchte etwas trinken."
+    ],
+    [
+      "nichts",
+      "nothing (ولا حاجة)",
+      "Ich möchte nichts essen."
+    ],
+    [
+      "jemand",
+      "somebody (حد)",
+      "Jemand ist hier."
+    ],
+    [
+      "niemand",
+      "nobody (محدش)",
+      "Niemand ist hier."
+    ],
+    [
+      "alles",
+      "everything (كل حاجة)",
+      "Alles ist gut."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Die Gruppe: jemand hier?",
+      "body": "Frau Schmidt: Ist jemand hier? Die Gruppe ist klein heute.\nTim: Ja, ich bin hier. Anna ist auch hier.\nFrau Schmidt: Gut. Möchtet ihr etwas trinken?\nTim: Ja, etwas Wasser, bitte."
+    },
+    {
+      "title": "Das Thema: Essen",
+      "body": "Anna: Das Thema ist Essen. Möchtest du etwas essen?\nSarah: Nein, danke. Ich möchte nichts essen.\nAnna: Und etwas trinken?\nSarah: Ja, etwas Wasser. Alles ist gut."
+    },
+    {
+      "title": "Jetzt: niemand da",
+      "body": "Lukas: Jetzt ist niemand im Büro.\nTim: Niemand? Ist jemand im Garten?\nLukas: Nein, niemand ist da. Alles ist ruhig.\nTim: Gut, wir lernen hier."
+    },
+    {
+      "title": "Die Person und etwas",
+      "body": "Sarah: Die Person dort möchte etwas fragen.\nAnna: Jemand fragt etwas? Gut.\nSarah: Sie fragt: Ist alles klar?\nAnna: Ja, alles ist klar."
+    },
+    {
+      "title": "Das Buch: alles oder nichts",
+      "body": "Tim: Das Buch ist gut. Ich verstehe alles.\nAnna: Alles? Ich verstehe nichts!\nTim: Jemand hilft dir. Ich helfe dir.\nAnna: Danke! Jetzt verstehe ich etwas."
+    }
+  ],
+  "reading": {
+    "title": "Ein ruhiger Tag im Kurs",
+    "text": "Heute ist die Gruppe klein. Jemand fragt: Ist alles klar? Anna sagt: Ja, alles ist gut. Tim möchte etwas trinken, aber Sarah möchte nichts essen. Jetzt ist niemand im Garten. Das Thema ist Essen und Trinken. Eine Person liest ein Buch. Sie versteht alles. Niemand hat Angst vor dem Test."
+  },
+  "culture": {
+    "title": "Small Words, Big Help",
+    "body": "With etwas, nichts and jemand you can talk even when you do not know the exact word: 'Ich möchte etwas essen' works in every café in Germany."
+  },
+  "grammar": {
+    "title": "Indefinite Pronouns",
+    "body": "1. etwas = something, nichts = nothing: Ich möchte etwas essen. Ich esse nichts.\n2. jemand = somebody, niemand = nobody: Jemand ist hier. Niemand ist hier.\n3. Accusative: jemanden / niemanden: Ich sehe jemanden. Ich sehe niemanden. (etwas, nichts, alles do not change.)\n4. alles = everything: Alles ist gut. Ich verstehe alles.",
+    "quizzes": [
+      {
+        "question": "Ich möchte ___ trinken.",
+        "questionAr": "كمّل الفراغ: Ich möchte ___ trinken.",
+        "options": [
+          "etwas",
+          "niemand",
+          "alles klar"
+        ],
+        "optionsAr": [
+          "etwas (حاجة)",
+          "niemand (محدش)",
+          "alles klar (كله تمام)"
+        ],
+        "answer": "etwas"
+      },
+      {
+        "question": "___ ist im Büro. (nobody)",
+        "questionAr": "كمّل الفراغ: ___ ist im Büro.",
+        "options": [
+          "Niemand",
+          "Jemand",
+          "Etwas"
+        ],
+        "optionsAr": [
+          "Niemand (محدش)",
+          "Jemand (حد)",
+          "Etwas (حاجة)"
+        ],
+        "answer": "Niemand"
+      },
+      {
+        "question": "Ich sehe ___ dort. (somebody, accusative)",
+        "questionAr": "كمّل الفراغ: Ich sehe ___ dort.",
+        "options": [
+          "jemanden",
+          "jemand",
+          "niemand"
+        ],
+        "optionsAr": [
+          "jemanden (حد — مفعول)",
+          "jemand (حد — فاعل)",
+          "niemand (محدش)"
+        ],
+        "answer": "jemanden"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "I would like something to drink, please.",
+      "questionAr": "عايز حاجة أشربها لو سمحت.",
+      "answer": "Ich möchte etwas trinken, bitte."
+    },
+    {
+      "question": "Nobody is here. Everything is quiet.",
+      "questionAr": "محدش هنا. كل حاجة هادية.",
+      "answer": "Niemand ist hier. Alles ist ruhig."
+    }
+  ],
+  "listening": {
+    "title": "Listening: In the Café",
+    "steps": [
+      "Listen: what does Anna want?",
+      "Listen: is somebody there?"
+    ],
+    "script": "Guten Tag! Jemand ist im Café. Anna möchte etwas trinken. Tim möchte nichts essen. Alles ist gut und ruhig.",
+    "quiz": {
+      "question": "What does Tim want to eat?",
+      "questionAr": "تيم عايز ياكل إيه؟",
+      "options": [
+        "Nothing",
+        "Something",
+        "Everything"
+      ],
+      "optionsAr": [
+        "ولا حاجة",
+        "حاجة",
+        "كل حاجة"
+      ],
+      "answer": "Nothing"
+    }
+  },
+  "writing": "Write 4 sentences with etwas, nichts, jemand or niemand and alles about your day.",
+  "model": "Heute möchte ich etwas lernen. Jemand hilft mir. Ich esse nichts am Morgen. Alles ist gut.",
+  "checkpoint": "Can you use etwas, nichts, jemand, niemand and alles — also jemanden and niemanden?",
+  "vocabQuiz": [
+    {
+      "word": "niemand",
+      "options": [
+        "nobody",
+        "somebody",
+        "something"
+      ],
+      "optionsAr": [
+        "محدش",
+        "حد",
+        "حاجة"
+      ],
+      "answer": "nobody"
+    },
+    {
+      "word": "alles",
+      "options": [
+        "everything",
+        "nothing",
+        "both"
+      ],
+      "optionsAr": [
+        "كل حاجة",
+        "ولا حاجة",
+        "الاتنين"
+      ],
+      "answer": "everything"
+    }
+  ],
+  "comprehension": {
+    "question": "Who wants nothing to eat in the reading text?",
+    "questionAr": "مين مش عايز ياكل حاجة في نص القراءة؟",
+    "options": [
+      "Sarah",
+      "Tim",
+      "Anna"
+    ],
+    "optionsAr": [
+      "Sarah",
+      "Tim",
+      "Anna"
+    ],
+    "answer": "Sarah"
+  },
+  "trueFalse": [
+    {
+      "statement": "Somebody asks if everything is clear.",
+      "statementAr": "حد بيسأل لو كل حاجة واضحة.",
+      "answer": true
+    },
+    {
+      "statement": "Many people are in the garden.",
+      "statementAr": "ناس كتير في الجنينة.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Indefinite Review",
+    "instructions": "Choose the correct answer. Old words are here too: dieser, beide, nett.",
+    "quiz": [
+      {
+        "question": "Recycle: ___ Mann dort ist nett.",
+        "questionAr": "مراجعة — كمّل الفراغ: ___ Mann dort ist nett.",
+        "options": [
+          "Dieser",
+          "Jemand",
+          "Etwas"
+        ],
+        "optionsAr": [
+          "Dieser (ده)",
+          "Jemand (حد)",
+          "Etwas (حاجة)"
+        ],
+        "answer": "Dieser"
+      },
+      {
+        "question": "Ich verstehe ___ . (nothing)",
+        "questionAr": "كمّل الفراغ: Ich verstehe ___.",
+        "options": [
+          "nichts",
+          "niemand",
+          "jemand"
+        ],
+        "optionsAr": [
+          "nichts (ولا حاجة)",
+          "niemand (محدش)",
+          "jemand (حد)"
+        ],
+        "answer": "nichts"
+      },
+      {
+        "question": "___ ist gut heute.",
+        "questionAr": "كمّل الفراغ: ___ ist gut heute.",
+        "options": [
+          "Alles",
+          "Niemand",
+          "Etwas"
+        ],
+        "optionsAr": [
+          "Alles (كل حاجة)",
+          "Niemand (محدش)",
+          "Etwas (حاجة)"
+        ],
+        "answer": "Alles"
+      }
+    ]
+  },
+  "id": 40
+}

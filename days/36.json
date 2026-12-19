@@ -1,0 +1,269 @@
+{
+  "level": "A1.3",
+  "title": "Tag 36: Sich freuen & sich vorstellen",
+  "subtitle": "Reflexive Verbs and Introducing Yourself",
+  "description": "Today you introduce yourself completely, like in Sprechen Teil 1: name, country, language, family — and you learn reflexive verbs with 'sich'.",
+  "focus": "reflexive verbs (sich freuen, sich vorstellen), introducing yourself",
+  "objectives": [
+    "Introduce yourself completely",
+    "Use sich freuen and sich vorstellen",
+    "Say your name and spell it",
+    "Talk about a friend",
+    "Say if you are married"
+  ],
+  "vocabulary": [
+    [
+      "sich freuen",
+      "to be happy / pleased (يفرح / ينبسط)",
+      "Ich freue mich über deine E-Mail."
+    ],
+    [
+      "der Name",
+      "the name (الاسم)",
+      "Mein Name ist Anna."
+    ],
+    [
+      "die Freundin",
+      "the friend (female) / girlfriend (الصاحبة)",
+      "Meine Freundin heißt Sarah."
+    ],
+    [
+      "nett",
+      "nice / kind (لطيف)",
+      "Frau Schmidt ist nett."
+    ],
+    [
+      "verheiratet",
+      "married (متجوز / متجوزة)",
+      "Ich bin nicht verheiratet."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Die Gruppe stellt sich vor",
+      "body": "Frau Schmidt: Guten Morgen! Die Gruppe stellt sich vor. Wie ist dein Name?\nTim: Mein Name ist Tim. Ich komme aus Deutschland.\nFrau Schmidt: Nett! Und du, Anna?\nAnna: Ich heiße Anna und ich freue mich. Jetzt bin ich hier im Kurs."
+    },
+    {
+      "title": "Eine Person stellt sich vor",
+      "body": "Sarah: Hallo! Ich bin Sarah. Eine Person hier ist meine Freundin.\nLukas: Freut mich! Ich heiße Lukas.\nSarah: Bist du verheiratet, Lukas?\nLukas: Nein, ich bin nicht verheiratet."
+    },
+    {
+      "title": "Das Buch und der Name",
+      "body": "Tim: Anna, das Buch ist gut. Wie ist der Name?\nAnna: Der Name ist klein: „Mein Tag“.\nTim: Ich freue mich über das Buch.\nAnna: Ich freue mich auch."
+    },
+    {
+      "title": "Der Test und die Freundin",
+      "body": "Sarah: Der Test ist am Freitag. Ich freue mich nicht.\nAnna: Keine Angst! Du bist nett und gut.\nSarah: Danke, meine Freundin!\nAnna: Jetzt lernen wir zusammen."
+    },
+    {
+      "title": "Jetzt: sich vorstellen",
+      "body": "Frau Schmidt: Jetzt stellt ihr euch vor. Tim, bitte!\nTim: Ich heiße Tim, ich bin nett und nicht verheiratet.\nFrau Schmidt: Sehr gut! Anna?\nAnna: Mein Name ist Anna. Ich freue mich über den Kurs."
+    }
+  ],
+  "reading": {
+    "title": "Anna stellt sich vor",
+    "text": "Anna stellt sich vor: Mein Name ist Anna. Ich komme aus Ägypten und spreche Arabisch und Deutsch. Jetzt bin ich im Kurs. Die Gruppe ist nett. Eine Person ist meine Freundin: Sarah. Ich freue mich über den Kurs und über das Buch. Der Test ist am Freitag, aber ich habe keine Angst."
+  },
+  "culture": {
+    "title": "Introducing Yourself in Germany",
+    "body": "In the Goethe A1 speaking test you introduce yourself: name, age, country, language, job and family. A friendly sentence is: 'Ich freue mich!' — I am pleased to meet you."
+  },
+  "grammar": {
+    "title": "Reflexive Verbs with sich",
+    "body": "1. Some verbs need a reflexive pronoun: sich freuen, sich vorstellen.\n2. ich freue mich · du freust dich · er/sie freut sich · wir freuen uns · ihr freut euch · sie/Sie freuen sich.\n3. The pronoun is the same set as the accusative pronouns (mich, dich, uns, euch) — only er/sie/es and sie/Sie use sich.\n4. sich vorstellen: Ich stelle mich vor. (separable: vor goes to the end)",
+    "quizzes": [
+      {
+        "question": "Ich freue ___ über den Kurs.",
+        "questionAr": "كمّل الفراغ: Ich freue ___ über den Kurs.",
+        "options": [
+          "mich",
+          "dich",
+          "sich"
+        ],
+        "optionsAr": [
+          "mich (نفسي — لـ ich)",
+          "dich (نفسك — لـ du)",
+          "sich (نفسه/نفسها)"
+        ],
+        "answer": "mich"
+      },
+      {
+        "question": "Er stellt ___ vor.",
+        "questionAr": "كمّل الفراغ: Er stellt ___ vor.",
+        "options": [
+          "sich",
+          "mich",
+          "uns"
+        ],
+        "optionsAr": [
+          "sich (نفسه)",
+          "mich (نفسي)",
+          "uns (نفسنا)"
+        ],
+        "answer": "sich"
+      },
+      {
+        "question": "Wir freuen ___ über das Buch.",
+        "questionAr": "كمّل الفراغ: Wir freuen ___ über das Buch.",
+        "options": [
+          "uns",
+          "euch",
+          "sich"
+        ],
+        "optionsAr": [
+          "uns (نفسنا)",
+          "euch (نفسكم)",
+          "sich (نفسه)"
+        ],
+        "answer": "uns"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "My name is Anna. I am pleased.",
+      "questionAr": "اسمي Anna. أنا مبسوطة.",
+      "answer": "Mein Name ist Anna. Ich freue mich."
+    },
+    {
+      "question": "Are you married? — No, I am not married.",
+      "questionAr": "إنت متجوز؟ — لأ، أنا مش متجوز.",
+      "answer": "Bist du verheiratet? — Nein, ich bin nicht verheiratet."
+    }
+  ],
+  "listening": {
+    "title": "Listening: Tim Introduces Himself",
+    "steps": [
+      "Listen for Tim's name.",
+      "Listen: is Tim married?"
+    ],
+    "script": "Guten Tag! Mein Name ist Tim. Ich komme aus Deutschland und spreche Deutsch und Englisch. Ich bin nett und nicht verheiratet. Meine Freundin heißt Anna. Ich freue mich über den Kurs.",
+    "quiz": {
+      "question": "Is Tim married?",
+      "questionAr": "تيم متجوز؟",
+      "options": [
+        "No, he is not married",
+        "Yes, he is married",
+        "He does not say"
+      ],
+      "optionsAr": [
+        "لأ، مش متجوز",
+        "أيوه، متجوز",
+        "مش بيقول"
+      ],
+      "answer": "No, he is not married"
+    }
+  },
+  "writing": "Introduce yourself in 4-5 sentences: name, country, language, married or not, and one sentence with 'Ich freue mich'.",
+  "model": "Mein Name ist Anna. Ich komme aus Ägypten und spreche Arabisch. Ich bin nicht verheiratet. Meine Freundin heißt Sarah. Ich freue mich über den Kurs.",
+  "checkpoint": "Can you introduce yourself completely and use mich, dich, sich, uns and euch with sich freuen?",
+  "vocabQuiz": [
+    {
+      "word": "der Name",
+      "options": [
+        "the name",
+        "the friend",
+        "the book"
+      ],
+      "optionsAr": [
+        "الاسم",
+        "الصاحبة",
+        "الكتاب"
+      ],
+      "answer": "the name"
+    },
+    {
+      "word": "verheiratet",
+      "options": [
+        "married",
+        "nice",
+        "happy"
+      ],
+      "optionsAr": [
+        "متجوز",
+        "لطيف",
+        "مبسوط"
+      ],
+      "answer": "married"
+    }
+  ],
+  "comprehension": {
+    "question": "Who is Anna's friend in the reading text?",
+    "questionAr": "صاحبة Anna مين في نص القراءة؟",
+    "options": [
+      "Sarah",
+      "Tim",
+      "Frau Schmidt"
+    ],
+    "optionsAr": [
+      "Sarah",
+      "Tim",
+      "Frau Schmidt"
+    ],
+    "answer": "Sarah"
+  },
+  "trueFalse": [
+    {
+      "statement": "Anna is happy about the course.",
+      "statementAr": "Anna مبسوطة بالكورس.",
+      "answer": true
+    },
+    {
+      "statement": "Anna is afraid of the test on Friday.",
+      "statementAr": "Anna خايفة من الاختبار يوم الجمعة.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Reflexive Review",
+    "instructions": "Choose the correct answer. Old words are here too: die Adresse, sprechen, mich.",
+    "quiz": [
+      {
+        "question": "Recycle: Wie ist deine ___? — Bahnhofstraße 5.",
+        "questionAr": "مراجعة — كمّل الفراغ: Wie ist deine ___?",
+        "options": [
+          "Adresse",
+          "Freundin",
+          "Gruppe"
+        ],
+        "optionsAr": [
+          "Adresse (العنوان)",
+          "Freundin (الصاحبة)",
+          "Gruppe (المجموعة)"
+        ],
+        "answer": "Adresse"
+      },
+      {
+        "question": "Du freust ___ über die E-Mail.",
+        "questionAr": "كمّل الفراغ: Du freust ___ über die E-Mail.",
+        "options": [
+          "dich",
+          "mich",
+          "sich"
+        ],
+        "optionsAr": [
+          "dich (نفسك)",
+          "mich (نفسي)",
+          "sich (نفسه)"
+        ],
+        "answer": "dich"
+      },
+      {
+        "question": "Meine ___ heißt Sarah.",
+        "questionAr": "كمّل الفراغ: Meine ___ heißt Sarah.",
+        "options": [
+          "Freundin",
+          "Name",
+          "Test"
+        ],
+        "optionsAr": [
+          "Freundin (الصاحبة)",
+          "Name (الاسم)",
+          "Test (الاختبار)"
+        ],
+        "answer": "Freundin"
+      }
+    ]
+  },
+  "id": 36
+}
