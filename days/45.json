@@ -1,0 +1,269 @@
+{
+  "level": "A1.3",
+  "title": "Tag 45: Wohin? Wechselpräpositionen mit Akkusativ",
+  "subtitle": "Two-Way Prepositions with the Accusative (Direction)",
+  "description": "Today things move: stellen, legen and hängen put things somewhere — and the question Wohin? takes the accusative.",
+  "focus": "two-way prepositions for direction (Wohin? + accusative), stellen/legen/hängen",
+  "objectives": [
+    "Ask Wohin? and answer with the accusative",
+    "Use stellen, legen and hängen",
+    "Move furniture in a room",
+    "Use the contractions ins and ans",
+    "Give instructions for tidying a room"
+  ],
+  "vocabulary": [
+    [
+      "stellen",
+      "to put (standing) (يحط واقف)",
+      "Ich stelle den Stuhl an den Tisch."
+    ],
+    [
+      "legen",
+      "to put (lying) (يحط ممدّد)",
+      "Ich lege das Buch auf den Tisch."
+    ],
+    [
+      "hängen",
+      "to hang (يعلّق)",
+      "Wir hängen das Bild an die Wand."
+    ],
+    [
+      "das Bild",
+      "the picture (الصورة)",
+      "Das Bild ist schön."
+    ],
+    [
+      "der Schrank",
+      "the wardrobe / cupboard (الدولاب)",
+      "Der Schrank ist groß."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Wir stellen den Tisch",
+      "body": "Tim: Wohin stellen wir den Tisch?\nAnna: Wir stellen den Tisch an das Fenster.\nTim: Und den Stuhl?\nAnna: Den Stuhl stellen wir an den Tisch."
+    },
+    {
+      "title": "Das Bild an die Wand",
+      "body": "Sarah: Ich hänge das Bild an die Wand.\nLukas: Wohin? An diese Wand?\nSarah: Ja, an die Wand in der Ecke.\nLukas: Das Bild ist schön."
+    },
+    {
+      "title": "Leg das Buch auf den Tisch!",
+      "body": "Frau Schmidt: Tim, leg das Buch auf den Tisch!\nTim: Und den Zettel?\nFrau Schmidt: Leg den Zettel in den Schrank.\nTim: Gut, alles klar."
+    },
+    {
+      "title": "Der Schrank kommt an die Wand",
+      "body": "Anna: Wohin kommt der Schrank?\nTim: Der Schrank kommt an die Wand.\nAnna: Und die Tasche?\nTim: Leg die Tasche auf den Boden!"
+    },
+    {
+      "title": "Ins Zimmer",
+      "body": "Lukas: Ich stelle die Lampe ins Zimmer.\nSarah: Und wohin legst du die Karte?\nLukas: Ich lege die Karte auf den Schrank.\nSarah: Gut. Das Zimmer ist jetzt schön."
+    }
+  ],
+  "reading": {
+    "title": "Ein neues Zimmer",
+    "text": "Heute ist unser Zimmer neu. Wir stellen den Schrank an die Wand und das Bett in die Ecke. Tim legt das Buch auf den Tisch. Anna hängt das Bild an die Wand. Ich stelle die Lampe ans Fenster. Die Tasche legen wir auf den Boden. Jetzt ist das Zimmer schön und klar."
+  },
+  "culture": {
+    "title": "Moving Day",
+    "body": "When people in Germany move house, friends help — and three verbs do all the work: stellen, legen, hängen. A picture goes an die Wand (direction, accusative!), and then it ist an der Wand (position, dative)."
+  },
+  "grammar": {
+    "title": "Two-Way Prepositions: Wohin? → Accusative",
+    "body": "1. The same nine prepositions: for direction — the question Wohin? (where to?) — they take the accusative: der → den, das → das, die → die.\n2. Examples: auf den Tisch, an die Wand, in die Ecke, vor die Tür.\n3. Three verbs of putting: stellen (put standing), legen (put lying), hängen (hang). Their position partners are stehen, liegen, hängen: Ich lege das Buch auf den Tisch. — Das Buch liegt auf dem Tisch.\n4. Contractions: in das = ins, an das = ans. Example: Ich stelle die Lampe ans Fenster.",
+    "quizzes": [
+      {
+        "question": "Ich lege das Buch auf ___ Tisch.",
+        "questionAr": "كمّل الفراغ: Ich lege das Buch auf ___ Tisch.",
+        "options": [
+          "den",
+          "dem",
+          "das"
+        ],
+        "optionsAr": [
+          "den (للمذكر في الـ Akkusativ)",
+          "dem (دي للـ Dativ)",
+          "das (للمحايد)"
+        ],
+        "answer": "den"
+      },
+      {
+        "question": "Anna hängt das Bild an ___ Wand.",
+        "questionAr": "كمّل الفراغ: Anna hängt das Bild an ___ Wand.",
+        "options": [
+          "die",
+          "der",
+          "dem"
+        ],
+        "optionsAr": [
+          "die (للمؤنث في الـ Akkusativ)",
+          "der (دي للـ Dativ)",
+          "dem (دي للـ Dativ)"
+        ],
+        "answer": "die"
+      },
+      {
+        "question": "Er stellt den Stuhl in ___ Ecke.",
+        "questionAr": "كمّل الفراغ: Er stellt den Stuhl in ___ Ecke.",
+        "options": [
+          "die",
+          "der",
+          "dem"
+        ],
+        "optionsAr": [
+          "die (للمؤنث في الـ Akkusativ)",
+          "der (دي للـ Dativ)",
+          "dem (دي للـ Dativ)"
+        ],
+        "answer": "die"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "I put the book on the table.",
+      "questionAr": "أنا بحط الكتاب على الترابيزة.",
+      "answer": "Ich lege das Buch auf den Tisch."
+    },
+    {
+      "question": "We hang the picture on the wall.",
+      "questionAr": "إحنا بنعلّق الصورة على الحيطة.",
+      "answer": "Wir hängen das Bild an die Wand."
+    }
+  ],
+  "listening": {
+    "title": "Listening: Tidying the Room",
+    "steps": [
+      "Listen: where does Tim put the chair?",
+      "Listen: where does Anna hang the picture?"
+    ],
+    "script": "Wir machen das Zimmer schön. Tim stellt den Stuhl an den Tisch. Anna hängt das Bild an die Wand. Ich lege das Buch in den Schrank. Jetzt ist alles gut.",
+    "quiz": {
+      "question": "Where does Anna hang the picture?",
+      "questionAr": "Anna بتعلّق الصورة فين؟",
+      "options": [
+        "On the wall",
+        "On the table",
+        "In the cupboard"
+      ],
+      "optionsAr": [
+        "على الحيطة",
+        "على الترابيزة",
+        "في الدولاب"
+      ],
+      "answer": "On the wall"
+    }
+  },
+  "writing": "Write 4-5 sentences: tidy a room. Wohin stellst du den Tisch? Wohin legst du das Buch? Wohin hängst du das Bild? Use the accusative.",
+  "model": "Ich stelle den Tisch ans Fenster. Ich lege das Buch auf den Tisch. Ich hänge das Bild an die Wand. Den Schrank stelle ich in die Ecke.",
+  "checkpoint": "Can you use stellen, legen and hängen with Wohin? + accusative?",
+  "vocabQuiz": [
+    {
+      "word": "legen",
+      "options": [
+        "to put (lying)",
+        "to hang",
+        "to book"
+      ],
+      "optionsAr": [
+        "يحط ممدّد",
+        "يعلّق",
+        "يحجز"
+      ],
+      "answer": "to put (lying)"
+    },
+    {
+      "word": "der Schrank",
+      "options": [
+        "the wardrobe",
+        "the picture",
+        "the table"
+      ],
+      "optionsAr": [
+        "الدولاب",
+        "الصورة",
+        "الترابيزة"
+      ],
+      "answer": "the wardrobe"
+    }
+  ],
+  "comprehension": {
+    "question": "Where does the bed go in the reading text?",
+    "questionAr": "السرير بيروح فين في نص القراءة؟",
+    "options": [
+      "In the corner",
+      "On the table",
+      "At the window"
+    ],
+    "optionsAr": [
+      "في الركن",
+      "على الترابيزة",
+      "عند الشباك"
+    ],
+    "answer": "In the corner"
+  },
+  "trueFalse": [
+    {
+      "statement": "Tim puts the book on the table.",
+      "statementAr": "تيم بيحط الكتاب على الترابيزة.",
+      "answer": true
+    },
+    {
+      "statement": "The lamp goes behind the door.",
+      "statementAr": "اللمبة بتروح ورا الباب.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Direction Review",
+    "instructions": "Choose the correct answer. Old friends are here too: unter dem Tisch (Wo?), die Tür, das Bett.",
+    "quiz": [
+      {
+        "question": "Recycle: Der Schlüssel liegt unter ___ Tisch. (Wo?)",
+        "questionAr": "مراجعة — كمّل الفراغ: Der Schlüssel liegt unter ___ Tisch.",
+        "options": [
+          "dem",
+          "den",
+          "das"
+        ],
+        "optionsAr": [
+          "dem (Dativ — مكان ثابت)",
+          "den (Akkusativ — اتجاه)",
+          "das (للمحايد)"
+        ],
+        "answer": "dem"
+      },
+      {
+        "question": "Ich stelle das Bett vor ___ Fenster.",
+        "questionAr": "كمّل الفراغ: Ich stelle das Bett vor ___ Fenster.",
+        "options": [
+          "das",
+          "dem",
+          "der"
+        ],
+        "optionsAr": [
+          "das (للمحايد في الـ Akkusativ)",
+          "dem (دي للـ Dativ)",
+          "der (للمؤنث)"
+        ],
+        "answer": "das"
+      },
+      {
+        "question": "Wohin hängst du die Karte? — An ___ Wand.",
+        "questionAr": "كمّل الفراغ: Wohin hängst du die Karte? — An ___ Wand.",
+        "options": [
+          "die",
+          "der",
+          "dem"
+        ],
+        "optionsAr": [
+          "die (Akkusativ)",
+          "der (Dativ)",
+          "dem (Dativ)"
+        ],
+        "answer": "die"
+      }
+    ]
+  },
+  "id": 45
+}

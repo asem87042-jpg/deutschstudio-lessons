@@ -1,0 +1,269 @@
+{
+  "level": "A1.3",
+  "title": "Tag 49: Wiederholung & Test: In der Stadt",
+  "subtitle": "Review and Test: In the City",
+  "description": "Today is the Block 7 station: you plan a trip and repeat dative prepositions, two-way prepositions, hotel, post and bank, and timetables — and you read a city plan and signs.",
+  "focus": "review of days 43-48, planning a trip, reading a city plan and signs",
+  "objectives": [
+    "Plan a trip with transport and hotel",
+    "Repeat mit, nach, von, bei, zu",
+    "Repeat Wo? + dative and Wohin? + accusative",
+    "Read a city plan and signs",
+    "Use Reise, Koffer, Pass, Ticket and Information"
+  ],
+  "vocabulary": [
+    [
+      "die Reise",
+      "the trip (الرحلة)",
+      "Die Reise nach Berlin ist schön."
+    ],
+    [
+      "der Koffer",
+      "the suitcase (شنطة السفر)",
+      "Mein Koffer ist groß."
+    ],
+    [
+      "der Pass",
+      "the passport (جواز السفر)",
+      "Mein Pass ist im Koffer."
+    ],
+    [
+      "das Ticket",
+      "the ticket (التذكرة)",
+      "Das Ticket kostet zwanzig Euro."
+    ],
+    [
+      "die Information",
+      "the information desk (الاستعلامات)",
+      "Die Information ist am Bahnhof."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Der Test: eine Reise planen",
+      "body": "Frau Schmidt: Der Test beginnt. Wir planen eine Reise.\nTim: Ich fahre mit dem Zug nach Berlin.\nFrau Schmidt: Gut. Wo ist dein Koffer?\nTim: Mein Koffer ist hier. Mein Gepäck ist auch hier. Die Reise ist morgen."
+    },
+    {
+      "title": "Am Bahnhof",
+      "body": "Anna: Entschuldigung, wo ist die Information?\nFrau Weber: Die Information ist dort, links.\nAnna: Danke. Ich brauche ein Ticket nach München.\nFrau Weber: Hier ist Ihr Ticket. Gute Reise!"
+    },
+    {
+      "title": "Der Pass ist im Koffer",
+      "body": "Sarah: Wo ist dein Pass?\nLukas: Mein Pass ist im Koffer.\nSarah: Und dein Ausweis?\nLukas: Mein Ausweis ist auch im Koffer.\nSarah: Und der Koffer ist hinter der Tür."
+    },
+    {
+      "title": "Im Hotel in Berlin",
+      "body": "Tim: Guten Tag! Ich möchte ein Einzelzimmer buchen.\nFrau Weber: Zwei Nächte?\nTim: Ja, zwei Nächte, mit Frühstück.\nFrau Weber: Gut. Hier ist der Schlüssel."
+    },
+    {
+      "title": "Der Stadtplan",
+      "body": "Anna: Der Stadtplan ist gut. Links ist der Bahnhof, rechts ist das Hotel.\nTim: Die Post ist am Markt, die Bank ist neben der Post.\nAnna: Und die Altstadt mit dem Dom?\nTim: Die Altstadt ist dort. Mein Rucksack ist hier."
+    }
+  ],
+  "reading": {
+    "title": "Ein Stadtplan",
+    "text": "Das ist ein Stadtplan von Berlin. Links ist der Bahnhof, rechts ist das Hotel. Die Information ist am Bahnhof. An der Information ist ein Schild. Auf dem Schild steht: Ausgang. Die Post ist am Markt und die Bank ist neben der Post. Der Bus fährt vom Bahnhof in die Stadt. Die Altstadt ist schön. Der Dom ist in der Altstadt. Mein Ausweis ist im Koffer und unser Gepäck ist im Hotel. Mein Rucksack ist auch im Hotel."
+  },
+  "culture": {
+    "title": "Information Desks and Signs",
+    "body": "At German stations and airports, the Information desk helps you with plans, tickets and directions. Important signs everywhere: Ausgang (exit), Eingang (entrance) and Notausgang (emergency exit)."
+  },
+  "grammar": {
+    "title": "Review: Days 43-48",
+    "body": "1. Dative prepositions: mit dem Bus, nach Berlin, vom Bahnhof, bei Anna, zum Markt.\n2. Wo? + dative: Das Bild ist an der Wand. Wohin? + accusative: Ich hänge das Bild an die Wand.\n3. Hotel and post: Ich möchte ein Zimmer buchen. Ich schicke ein Paket an meine Schwester.\n4. Timetables: Der Zug fährt um acht Uhr ab und kommt um zehn Uhr an.",
+    "quizzes": [
+      {
+        "question": "Test: Ich fahre ___ dem Auto nach München.",
+        "questionAr": "اختبار — كمّل الفراغ: Ich fahre ___ dem Auto nach München.",
+        "options": [
+          "mit",
+          "bei",
+          "an"
+        ],
+        "optionsAr": [
+          "mit (بـ)",
+          "bei (عند)",
+          "an (على/إلى)"
+        ],
+        "answer": "mit"
+      },
+      {
+        "question": "Test: Das Buch liegt auf ___ Tisch. (Wo?)",
+        "questionAr": "اختبار — كمّل الفراغ: Das Buch liegt auf ___ Tisch.",
+        "options": [
+          "dem",
+          "den",
+          "das"
+        ],
+        "optionsAr": [
+          "dem (Dativ — مكان)",
+          "den (Akkusativ — اتجاه)",
+          "das (للمحايد)"
+        ],
+        "answer": "dem"
+      },
+      {
+        "question": "Test: Wir stellen den Schrank an ___ Wand. (Wohin?)",
+        "questionAr": "اختبار — كمّل الفراغ: Wir stellen den Schrank an ___ Wand.",
+        "options": [
+          "die",
+          "der",
+          "dem"
+        ],
+        "optionsAr": [
+          "die (Akkusativ — اتجاه)",
+          "der (Dativ)",
+          "dem (Dativ)"
+        ],
+        "answer": "die"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "My passport is in the suitcase.",
+      "questionAr": "جواز سفري في شنطة السفر.",
+      "answer": "Mein Pass ist im Koffer."
+    },
+    {
+      "question": "The train departs at eight and arrives at ten.",
+      "questionAr": "القطر بيمشي الساعة تمانية ويوصل الساعة عشرة.",
+      "answer": "Der Zug fährt um acht Uhr ab und kommt um zehn Uhr an."
+    }
+  ],
+  "listening": {
+    "title": "Listening: The Trip Test",
+    "steps": [
+      "Listen: how does Tim travel?",
+      "Listen: where is the information?"
+    ],
+    "script": "Guten Tag! Unsere Reise geht nach Berlin. Wir fahren mit dem Zug. Mein Koffer und mein Pass sind hier. Die Information ist am Bahnhof, links.",
+    "quiz": {
+      "question": "How does Tim travel?",
+      "questionAr": "تيم بيسافر بإيه؟",
+      "options": [
+        "By train",
+        "By car",
+        "On foot"
+      ],
+      "optionsAr": [
+        "بالقطر",
+        "بالعربية",
+        "مشي"
+      ],
+      "answer": "By train"
+    }
+  },
+  "writing": "Write a short travel plan (about 30 words): Wohin fährst du? Womit? Was ist in deinem Koffer? Wo ist das Hotel?",
+  "model": "Ich fahre mit dem Zug nach Berlin. Mein Pass ist im Koffer. Das Hotel ist am Bahnhof. Die Reise ist morgen. Ich freue mich!",
+  "checkpoint": "Block 7 test: Can you travel in the city — prepositions, hotel, post, bank and timetables — and read a city plan?",
+  "vocabQuiz": [
+    {
+      "word": "der Pass",
+      "options": [
+        "the passport",
+        "the suitcase",
+        "the ticket"
+      ],
+      "optionsAr": [
+        "جواز السفر",
+        "شنطة السفر",
+        "التذكرة"
+      ],
+      "answer": "the passport"
+    },
+    {
+      "word": "die Reise",
+      "options": [
+        "the trip",
+        "the ride",
+        "the night"
+      ],
+      "optionsAr": [
+        "الرحلة",
+        "المشوار",
+        "الليلة"
+      ],
+      "answer": "the trip"
+    }
+  ],
+  "comprehension": {
+    "question": "Where is the bank on the city plan in the reading text?",
+    "questionAr": "البنك فين في خطة المدينة في نص القراءة؟",
+    "options": [
+      "Next to the post office",
+      "At the station",
+      "In the old town"
+    ],
+    "optionsAr": [
+      "جنب مكتب البريد",
+      "في المحطة",
+      "في المدينة القديمة"
+    ],
+    "answer": "Next to the post office"
+  },
+  "trueFalse": [
+    {
+      "statement": "The hotel is on the right on the plan.",
+      "statementAr": "الأوتيل على اليمين في الخطة.",
+      "answer": true
+    },
+    {
+      "statement": "The bus goes from the market to the city.",
+      "statementAr": "الأتوبيس بيروح من السوق للمدينة.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Block 7 Final Review",
+    "instructions": "Choose the correct answer. Everything from Block 7 is here, plus old friends: der Zug, das Bett, die Tür.",
+    "quiz": [
+      {
+        "question": "Recycle: Der ___ fährt um acht Uhr ab. (day 13)",
+        "questionAr": "مراجعة — كمّل الفراغ: Der ___ fährt um acht Uhr ab.",
+        "options": [
+          "Zug",
+          "Bus",
+          "Koffer"
+        ],
+        "optionsAr": [
+          "Zug (القطر)",
+          "Bus (الأتوبيس)",
+          "Koffer (شنطة السفر)"
+        ],
+        "answer": "Zug"
+      },
+      {
+        "question": "Ich lege das Ticket in ___ Koffer.",
+        "questionAr": "كمّل الفراغ: Ich lege das Ticket in ___ Koffer.",
+        "options": [
+          "den",
+          "dem",
+          "das"
+        ],
+        "optionsAr": [
+          "den (Akkusativ — اتجاه)",
+          "dem (Dativ)",
+          "das (للمحايد)"
+        ],
+        "answer": "den"
+      },
+      {
+        "question": "Wo ist die Information? — ___ Bahnhof.",
+        "questionAr": "كمّل الفراغ: Wo ist die Information? — ___ Bahnhof.",
+        "options": [
+          "Am",
+          "Im",
+          "Vom"
+        ],
+        "optionsAr": [
+          "Am (an dem)",
+          "Im (in dem)",
+          "Vom (von dem)"
+        ],
+        "answer": "Am"
+      }
+    ]
+  },
+  "id": 49
+}

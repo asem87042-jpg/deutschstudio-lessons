@@ -1,0 +1,269 @@
+{
+  "level": "A1.3",
+  "title": "Tag 43: Mit dem Bus: Präpositionen mit Dativ",
+  "subtitle": "Dative Prepositions: mit, nach, von, bei, zu",
+  "description": "Today the dative prepositions become a system: mit, nach, von, bei and zu always take the dative — and you travel through the city with them.",
+  "focus": "dative prepositions (mit, nach, von, bei, zu), travelling by bus",
+  "objectives": [
+    "Say how you travel: mit dem Bus, mit dem Zug",
+    "Use nach for cities and nach Hause",
+    "Use von and the contraction vom",
+    "Say who you are at: bei Anna",
+    "Use zum and zur for places in town"
+  ],
+  "vocabulary": [
+    [
+      "mit",
+      "with / by (مع / بـ)",
+      "Ich fahre mit dem Bus."
+    ],
+    [
+      "nach",
+      "to (cities) / after (لـ مدينة / بعد)",
+      "Wir fahren nach Berlin."
+    ],
+    [
+      "von",
+      "from / of (من)",
+      "Ich komme vom Bahnhof."
+    ],
+    [
+      "bei",
+      "at someone's place (عند)",
+      "Anna ist heute bei Sarah."
+    ],
+    [
+      "der Bus",
+      "the bus (الأتوبيس)",
+      "Der Bus ist da."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Mit dem Bus in die Stadt",
+      "body": "Tim: Wir fahren heute in die Stadt.\nAnna: Womit? Mit dem Bus oder mit dem Taxi?\nTim: Mit dem Bus. Die Linie 5 ist hier.\nAnna: Gut. Der Fahrer wartet schon. Meine Tasche ist hier."
+    },
+    {
+      "title": "Nach dem Kurs",
+      "body": "Sarah: Nach dem Kurs fahre ich nach Hause.\nLukas: Ich fahre nach München.\nSarah: Nach München? Schön!\nLukas: Ja, ich bin dann bei Oma."
+    },
+    {
+      "title": "Vom Bahnhof",
+      "body": "Frau Schmidt: Woher kommst du, Tim?\nTim: Ich komme vom Bahnhof.\nFrau Schmidt: Und Anna?\nTim: Anna kommt von der Arbeit."
+    },
+    {
+      "title": "Bei Anna",
+      "body": "Anna: Heute bin ich bei Sarah.\nTim: Was macht ihr bei Sarah?\nAnna: Wir lernen jetzt Deutsch und trinken Kaffee.\nTim: Gut, ich bin bei Lukas."
+    },
+    {
+      "title": "Zum Bahnhof, bitte!",
+      "body": "Tim: Entschuldigung! Wie komme ich zum Bahnhof?\nFrau Weber: Gehen Sie hier rechts und dann geradeaus.\nTim: Danke! Und zum Hotel?\nFrau Weber: Das Hotel ist dort, bei dem Markt."
+    }
+  ],
+  "reading": {
+    "title": "Ein Tag in der Stadt",
+    "text": "Tim fährt heute mit dem Bus in die Stadt. Die Linie 5 fährt zum Bahnhof. Der Fahrer ist nett. Anna hat eine Tasche. Sie fährt nach dem Kurs nach Hause und ist am Abend bei Sarah. Ein Taxi ist teuer. Tim und Anna fahren jetzt mit dem Bus."
+  },
+  "culture": {
+    "title": "Travelling by Bus and Train",
+    "body": "In German cities you buy a ticket before you travel. People say 'mit dem Bus', 'mit dem Zug' or 'mit dem Auto' — always mit + dative. Short trips in the city are often 'zu Fuß' or by bike."
+  },
+  "grammar": {
+    "title": "Dative Prepositions: mit, nach, von, bei, zu",
+    "body": "1. These five prepositions always take the dative: mit (with/by), nach (to/after), von (from/of), bei (at), zu (to).\n2. Dative articles: der/das → dem, die → der. Examples: mit dem Bus, von dem Bahnhof, bei der Frau, zu dem Hotel.\n3. Contractions: von dem = vom, zu dem = zum, zu der = zur, bei dem = beim. Example: Ich komme vom Bahnhof. Wir gehen zum Markt.\n4. nach + city/country has no article: nach Berlin, nach München. And: nach Hause (home), nach dem Kurs (after the course).",
+    "quizzes": [
+      {
+        "question": "Ich fahre ___ dem Zug in die Stadt.",
+        "questionAr": "كمّل الفراغ: Ich fahre ___ dem Zug in die Stadt.",
+        "options": [
+          "mit",
+          "nach",
+          "bei"
+        ],
+        "optionsAr": [
+          "mit (بـ / مع)",
+          "nach (إلى)",
+          "bei (عند)"
+        ],
+        "answer": "mit"
+      },
+      {
+        "question": "Nach dem Kurs sind wir ___ Sarah.",
+        "questionAr": "كمّل الفراغ: Nach dem Kurs sind wir ___ Sarah.",
+        "options": [
+          "bei",
+          "mit",
+          "von"
+        ],
+        "optionsAr": [
+          "bei (عند)",
+          "mit (مع)",
+          "von (من)"
+        ],
+        "answer": "bei"
+      },
+      {
+        "question": "Wir fahren am Freitag ___ München.",
+        "questionAr": "كمّل الفراغ: Wir fahren am Freitag ___ München.",
+        "options": [
+          "nach",
+          "zu",
+          "mit"
+        ],
+        "optionsAr": [
+          "nach (إلى مدينة)",
+          "zu (إلى مكان)",
+          "mit (مع)"
+        ],
+        "answer": "nach"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "I travel by bus to the station.",
+      "questionAr": "أنا بسافر بالأتوبيس للمحطة.",
+      "answer": "Ich fahre mit dem Bus zum Bahnhof."
+    },
+    {
+      "question": "After the course I am at Anna's place.",
+      "questionAr": "بعد الكورس أنا عند Anna.",
+      "answer": "Nach dem Kurs bin ich bei Anna."
+    }
+  ],
+  "listening": {
+    "title": "Listening: At the Bus Stop",
+    "steps": [
+      "Listen: how does Tim travel?",
+      "Listen: where does Anna go after the course?"
+    ],
+    "script": "Guten Morgen! Ich fahre heute mit dem Bus zum Bahnhof. Meine Tasche ist hier. Nach dem Kurs fährt Anna nach Hause. Sie ist am Abend bei Sarah.",
+    "quiz": {
+      "question": "How does Tim travel?",
+      "questionAr": "تيم بيسافر بإيه؟",
+      "options": [
+        "By bus",
+        "By train",
+        "On foot"
+      ],
+      "optionsAr": [
+        "بالأتوبيس",
+        "بالقطر",
+        "مشي"
+      ],
+      "answer": "By bus"
+    }
+  },
+  "writing": "Write 4-5 sentences about travelling in your city: Womit fährst du? Wohin? Wer ist bei dir? Use mit, nach, von, bei and zu.",
+  "model": "Ich fahre mit dem Bus in die Stadt. Nach dem Kurs fahre ich nach Hause. Am Abend bin ich bei Anna. Wir lernen Deutsch. Anna kommt vom Bahnhof.",
+  "checkpoint": "Can you use mit, nach, von, bei and zu with the dative and say how you travel?",
+  "vocabQuiz": [
+    {
+      "word": "der Bus",
+      "options": [
+        "the bus",
+        "the train",
+        "the car"
+      ],
+      "optionsAr": [
+        "الأتوبيس",
+        "القطر",
+        "العربية"
+      ],
+      "answer": "the bus"
+    },
+    {
+      "word": "bei",
+      "options": [
+        "at someone's place",
+        "from",
+        "to (cities)"
+      ],
+      "optionsAr": [
+        "عند حد",
+        "من",
+        "إلى مدينة"
+      ],
+      "answer": "at someone's place"
+    }
+  ],
+  "comprehension": {
+    "question": "Where is Anna in the evening in the reading text?",
+    "questionAr": "Anna فين بالليل في نص القراءة؟",
+    "options": [
+      "At Sarah's place",
+      "At the station",
+      "In Munich"
+    ],
+    "optionsAr": [
+      "عند Sarah",
+      "في المحطة",
+      "في ميونخ"
+    ],
+    "answer": "At Sarah's place"
+  },
+  "trueFalse": [
+    {
+      "statement": "Tim travels by train today.",
+      "statementAr": "تيم مسافر بالقطر النهاردة.",
+      "answer": false
+    },
+    {
+      "statement": "Anna is at Sarah's place in the evening.",
+      "statementAr": "Anna عند Sarah بالليل.",
+      "answer": true
+    }
+  ],
+  "review": {
+    "title": "Dative Preposition Review",
+    "instructions": "Choose the correct answer. Old friends are here too: der Zug, die Fahrkarte, rechts.",
+    "quiz": [
+      {
+        "question": "Recycle: Der ___ fährt um neun Uhr.",
+        "questionAr": "مراجعة — كمّل الفراغ: Der ___ fährt um neun Uhr.",
+        "options": [
+          "Zug",
+          "Bus",
+          "Markt"
+        ],
+        "optionsAr": [
+          "Zug (القطر)",
+          "Bus (الأتوبيس)",
+          "Markt (السوق)"
+        ],
+        "answer": "Zug"
+      },
+      {
+        "question": "Ich komme ___ Bahnhof.",
+        "questionAr": "كمّل الفراغ: Ich komme ___ Bahnhof.",
+        "options": [
+          "vom",
+          "zum",
+          "bei"
+        ],
+        "optionsAr": [
+          "vom (من المحطة)",
+          "zum (للمحطة)",
+          "bei (عند)"
+        ],
+        "answer": "vom"
+      },
+      {
+        "question": "Wir gehen ___ Markt.",
+        "questionAr": "كمّل الفراغ: Wir gehen ___ Markt.",
+        "options": [
+          "zum",
+          "vom",
+          "nach"
+        ],
+        "optionsAr": [
+          "zum (للسوق)",
+          "vom (من السوق)",
+          "nach (إلى)"
+        ],
+        "answer": "zum"
+      }
+    ]
+  },
+  "id": 43
+}

@@ -1,0 +1,269 @@
+{
+  "level": "A1.3",
+  "title": "Tag 47: Post & Bank",
+  "subtitle": "Post Office and Bank",
+  "description": "Today you send a parcel at the post office and use basic sentences at the bank: schicken, Geld and Konto.",
+  "focus": "sending letters and parcels (schicken), money and bank basics",
+  "objectives": [
+    "Send a letter and a parcel",
+    "Use schicken with the accusative",
+    "Send something to a person: an + accusative",
+    "Say basic sentences at the bank",
+    "Go zur Post and in die Bank"
+  ],
+  "vocabulary": [
+    [
+      "die Post",
+      "the post office (مكتب البريد)",
+      "Die Post ist in der Stadt."
+    ],
+    [
+      "das Paket",
+      "the parcel (الطرد)",
+      "Das Paket ist groß."
+    ],
+    [
+      "schicken",
+      "to send (يبعت)",
+      "Ich schicke ein Paket an meine Schwester."
+    ],
+    [
+      "das Geld",
+      "the money (الفلوس)",
+      "Ich habe kein Geld."
+    ],
+    [
+      "die Bank",
+      "the bank (البنك)",
+      "Die Bank ist am Markt."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Ein Paket schicken",
+      "body": "Tim: Guten Tag! Ich möchte ein Paket schicken.\nFrau Weber: Wohin?\nTim: An meine Schwester in Berlin.\nFrau Weber: Gut. Das Paket kostet fünf Euro."
+    },
+    {
+      "title": "Einen Brief schicken",
+      "body": "Anna: Ich schicke einen Brief an meinen Bruder.\nSarah: Nach Ägypten?\nAnna: Ja. Ich brauche eine Briefmarke.\nSarah: Die Briefmarken sind bei der Post."
+    },
+    {
+      "title": "Zur Post gehen",
+      "body": "Lukas: Wohin gehst du?\nTim: Ich gehe zur Post. Ich schicke ein Paket.\nLukas: Ich komme mit.\nTim: Gut, wir gehen zusammen."
+    },
+    {
+      "title": "In der Bank",
+      "body": "Anna: Guten Tag! Ich brauche Geld.\nHerr Braun: Haben Sie ein Konto?\nAnna: Ja, hier ist meine Karte.\nHerr Braun: Gut. Der Geldautomat ist dort."
+    },
+    {
+      "title": "Die Kreditkarte",
+      "body": "Sarah: Ich habe eine Kreditkarte.\nLukas: Ich nicht. Ich habe nur Geld.\nSarah: Die Bank ist am Markt.\nLukas: Wir gehen in die Bank."
+    }
+  ],
+  "reading": {
+    "title": "Zur Post und in die Bank",
+    "text": "Tim geht zur Post. Er schickt ein Paket an seine Schwester. Ein Brief an seinen Bruder kostet einen Euro. Die Briefmarke ist auf dem Brief. Anna geht in die Bank. Sie hat ein Konto und eine Kreditkarte. Sie braucht Geld vom Geldautomaten."
+  },
+  "culture": {
+    "title": "Post and Bank in Germany",
+    "body": "The Deutsche Post sells stamps and sends parcels all over the world. At the bank many people pay by card, but cash is still very popular in Germany. Post offices and banks are usually closed on Sundays."
+  },
+  "grammar": {
+    "title": "schicken and Sending: an + Accusative",
+    "body": "1. schicken (to send) is regular: ich schicke, du schickst, er schickt, wir schicken. The thing you send is in the accusative: Ich schicke ein Paket, einen Brief.\n2. The person you send to: an + accusative. Example: Ich schicke das Paket an meine Schwester. Ich schicke den Brief an meinen Bruder.\n3. Places: zur Post (zu der Post), in die Bank (direction, accusative), in der Bank (position, dative).\n4. At the bank: Ich brauche Geld. Ich habe ein Konto. Das Geld ist in der Bank.",
+    "quizzes": [
+      {
+        "question": "Ich schicke einen Brief ___ meinen Bruder.",
+        "questionAr": "كمّل الفراغ: Ich schicke einen Brief ___ meinen Bruder.",
+        "options": [
+          "an",
+          "mit",
+          "bei"
+        ],
+        "optionsAr": [
+          "an (إلى شخص)",
+          "mit (مع)",
+          "bei (عند)"
+        ],
+        "answer": "an"
+      },
+      {
+        "question": "Wir gehen ___ Post.",
+        "questionAr": "كمّل الفراغ: Wir gehen ___ Post.",
+        "options": [
+          "zur",
+          "zum",
+          "nach"
+        ],
+        "optionsAr": [
+          "zur (zu der — للمؤنث)",
+          "zum (zu dem — للمذكر)",
+          "nach (إلى مدينة)"
+        ],
+        "answer": "zur"
+      },
+      {
+        "question": "Er schickt ___ Paket an seine Oma.",
+        "questionAr": "كمّل الفراغ: Er schickt ___ Paket an seine Oma.",
+        "options": [
+          "ein",
+          "einen",
+          "einem"
+        ],
+        "optionsAr": [
+          "ein (للمحايد في الـ Akkusativ)",
+          "einen (للمذكر)",
+          "einem (دي للـ Dativ)"
+        ],
+        "answer": "ein"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "I send a parcel to my sister.",
+      "questionAr": "أنا ببعت طرد لأختي.",
+      "answer": "Ich schicke ein Paket an meine Schwester."
+    },
+    {
+      "question": "I need money from the bank.",
+      "questionAr": "أنا محتاج فلوس من البنك.",
+      "answer": "Ich brauche Geld von der Bank."
+    }
+  ],
+  "listening": {
+    "title": "Listening: At the Post Office",
+    "steps": [
+      "Listen: what does Tim send?",
+      "Listen: where does the parcel go?"
+    ],
+    "script": "Guten Tag! Ich bin Tim. Ich schicke ein Paket an meine Schwester in Berlin. Das Paket kostet fünf Euro. Die Post ist in der Stadt.",
+    "quiz": {
+      "question": "Where does the parcel go?",
+      "questionAr": "الطرد رايح فين؟",
+      "options": [
+        "To his sister in Berlin",
+        "To his brother in Munich",
+        "To Anna"
+      ],
+      "optionsAr": [
+        "لأخته في برلين",
+        "لأخوه في ميونخ",
+        "لـ Anna"
+      ],
+      "answer": "To his sister in Berlin"
+    }
+  },
+  "writing": "Write 4-5 sentences: you are at the post office and then at the bank. Send a parcel and say what you need.",
+  "model": "Ich gehe zur Post. Ich schicke ein Paket an meine Schwester. Dann gehe ich in die Bank. Ich brauche Geld. Mein Konto ist hier.",
+  "checkpoint": "Can you send a letter and a parcel with schicken + an, and say basic sentences at the bank?",
+  "vocabQuiz": [
+    {
+      "word": "schicken",
+      "options": [
+        "to send",
+        "to book",
+        "to arrive"
+      ],
+      "optionsAr": [
+        "يبعت",
+        "يحجز",
+        "يوصل"
+      ],
+      "answer": "to send"
+    },
+    {
+      "word": "das Geld",
+      "options": [
+        "the money",
+        "the parcel",
+        "the bank"
+      ],
+      "optionsAr": [
+        "الفلوس",
+        "الطرد",
+        "البنك"
+      ],
+      "answer": "the money"
+    }
+  ],
+  "comprehension": {
+    "question": "What does Anna have at the bank in the reading text?",
+    "questionAr": "Anna معاها إيه في البنك في نص القراءة؟",
+    "options": [
+      "An account and a credit card",
+      "A parcel",
+      "A letter"
+    ],
+    "optionsAr": [
+      "حساب وكارت بنك",
+      "طرد",
+      "جواب"
+    ],
+    "answer": "An account and a credit card"
+  },
+  "trueFalse": [
+    {
+      "statement": "Tim sends the parcel to his brother.",
+      "statementAr": "تيم بيبعت الطرد لأخوه.",
+      "answer": false
+    },
+    {
+      "statement": "The stamp is on the letter.",
+      "statementAr": "الطابع على الجواب.",
+      "answer": true
+    }
+  ],
+  "review": {
+    "title": "Post & Bank Review",
+    "instructions": "Choose the correct answer. Old friends are here too: der Bruder, die Schwester, der Euro.",
+    "quiz": [
+      {
+        "question": "Recycle: Meine ___ wohnt in Berlin. (sister)",
+        "questionAr": "مراجعة — كمّل الفراغ: Meine ___ wohnt in Berlin.",
+        "options": [
+          "Schwester",
+          "Bruder",
+          "Post"
+        ],
+        "optionsAr": [
+          "Schwester (الأخت)",
+          "Bruder (الأخ)",
+          "Post (البريد)"
+        ],
+        "answer": "Schwester"
+      },
+      {
+        "question": "Ich schicke das Paket ___ meine Oma.",
+        "questionAr": "كمّل الفراغ: Ich schicke das Paket ___ meine Oma.",
+        "options": [
+          "an",
+          "bei",
+          "mit"
+        ],
+        "optionsAr": [
+          "an (إلى)",
+          "bei (عند)",
+          "mit (مع)"
+        ],
+        "answer": "an"
+      },
+      {
+        "question": "Die Bank ist ___ Markt.",
+        "questionAr": "كمّل الفراغ: Die Bank ist ___ Markt.",
+        "options": [
+          "am",
+          "im",
+          "vom"
+        ],
+        "optionsAr": [
+          "am (an dem)",
+          "im (in dem)",
+          "vom (von dem)"
+        ],
+        "answer": "am"
+      }
+    ]
+  },
+  "id": 47
+}

@@ -1,0 +1,269 @@
+{
+  "level": "A1.3",
+  "title": "Tag 48: Verkehrsmittel & Fahrpläne",
+  "subtitle": "Transport and Timetables",
+  "description": "Today you read timetables: trains and buses depart and arrive — abfahren and ankommen with times and places.",
+  "focus": "timetables, abfahren/ankommen (separable verbs), means of transport",
+  "objectives": [
+    "Read a simple timetable",
+    "Say when a train departs and arrives",
+    "Use abfahren and ankommen correctly",
+    "Compare transport: mit dem Auto, mit dem Zug, zu Fuß",
+    "Ask: Wann fährt der Zug ab?"
+  ],
+  "vocabulary": [
+    [
+      "das Auto",
+      "the car (العربية)",
+      "Das Auto ist neu."
+    ],
+    [
+      "abfahren",
+      "to depart (يمشي / يتحرك)",
+      "Der Zug fährt um neun Uhr ab."
+    ],
+    [
+      "ankommen",
+      "to arrive (يوصل)",
+      "Wir kommen um zehn Uhr in Berlin an."
+    ],
+    [
+      "die Fahrt",
+      "the ride / journey (المشوار)",
+      "Die Fahrt ist lang."
+    ],
+    [
+      "zu Fuß",
+      "on foot (مشي على الرجلين)",
+      "Ich gehe zu Fuß in die Stadt."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Wann fährt der Zug ab?",
+      "body": "Tim: Wann fährt der Zug ab?\nAnna: Der Zug fährt um acht Uhr ab.\nTim: Und wann kommen wir an?\nAnna: Wir kommen um zehn Uhr in Berlin an."
+    },
+    {
+      "title": "Mit dem Auto oder zu Fuß?",
+      "body": "Sarah: Fährst du mit dem Auto?\nLukas: Nein, ich gehe zu Fuß.\nSarah: Ich fahre mit dem Bus.\nLukas: Die Fahrt ist kurz."
+    },
+    {
+      "title": "In München umsteigen",
+      "body": "Frau Schmidt: Wir fahren nach München.\nTim: Müssen wir umsteigen?\nFrau Schmidt: Ja, in München. Der Zug kommt um zwölf Uhr an.\nTim: Gut, danke."
+    },
+    {
+      "title": "Der Fahrplan",
+      "body": "Anna: Der Bus fährt um sieben Uhr ab.\nSarah: Und die Fahrt dauert eine Stunde.\nAnna: Dann kommen wir um acht Uhr an.\nSarah: Ja, pünktlich!"
+    },
+    {
+      "title": "Zu spät!",
+      "body": "Lukas: Der Zug ist spät! Er fährt um neun Uhr ab, nicht um acht.\nTim: Oh nein! Und unser Zug nach Berlin?\nLukas: Er kommt von Gleis zwei, in Richtung Berlin.\nTim: Schnell, wir laufen!"
+    }
+  ],
+  "reading": {
+    "title": "Ein Fahrplan",
+    "text": "Der Zug fährt um acht Uhr von Gleis eins in Richtung Berlin ab. Die Fahrt dauert zwei Stunden. Wir kommen um zehn Uhr pünktlich in Berlin an. Wir müssen nicht umsteigen. Am Abend ist der Bus nach Hause spät. Anna geht dann zu Fuß."
+  },
+  "culture": {
+    "title": "Trains and Timetables",
+    "body": "Trains are a popular way to travel in Germany, and every station has big timetable boards. But even in Germany a train can be late — then people say: 'Der Zug hat Verspätung!'"
+  },
+  "grammar": {
+    "title": "abfahren and ankommen: Separable Verbs and Times",
+    "body": "1. abfahren and ankommen are separable: the prefix goes to the end. Der Zug fährt um acht Uhr ab. Wir kommen um zehn Uhr an.\n2. Questions: Wann fährt der Zug ab? Wann kommen wir in Berlin an? Wo fährt der Bus ab? — Von Gleis eins.\n3. Transport with mit + dative: mit dem Bus, mit dem Zug, mit dem Auto. But: zu Fuß gehen (no mit!).\n4. Times: um acht Uhr (at eight o'clock). Example: Die Fahrt dauert zwei Stunden.",
+    "quizzes": [
+      {
+        "question": "Der Bus fährt um sieben Uhr ___.",
+        "questionAr": "كمّل الفراغ: Der Bus fährt um sieben Uhr ___.",
+        "options": [
+          "ab",
+          "an",
+          "auf"
+        ],
+        "optionsAr": [
+          "ab (يمشي)",
+          "an (يوصل)",
+          "auf (على/يفتح)"
+        ],
+        "answer": "ab"
+      },
+      {
+        "question": "Wir kommen um zehn Uhr in Berlin ___.",
+        "questionAr": "كمّل الفراغ: Wir kommen um zehn Uhr in Berlin ___.",
+        "options": [
+          "an",
+          "ab",
+          "zu"
+        ],
+        "optionsAr": [
+          "an (نوصل)",
+          "ab (نمشي)",
+          "zu (إلى)"
+        ],
+        "answer": "an"
+      },
+      {
+        "question": "Ich fahre ___ dem Auto in die Stadt.",
+        "questionAr": "كمّل الفراغ: Ich fahre ___ dem Auto in die Stadt.",
+        "options": [
+          "mit",
+          "nach",
+          "bei"
+        ],
+        "optionsAr": [
+          "mit (بـ)",
+          "nach (إلى)",
+          "bei (عند)"
+        ],
+        "answer": "mit"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "The train departs at nine o'clock.",
+      "questionAr": "القطر بيمشي الساعة تسعة.",
+      "answer": "Der Zug fährt um neun Uhr ab."
+    },
+    {
+      "question": "We arrive in Munich at twelve o'clock.",
+      "questionAr": "إحنا بنوصل ميونخ الساعة اتناشر.",
+      "answer": "Wir kommen um zwölf Uhr in München an."
+    }
+  ],
+  "listening": {
+    "title": "Listening: At the Station",
+    "steps": [
+      "Listen: when does the train depart?",
+      "Listen: when does it arrive?"
+    ],
+    "script": "Achtung! Der Zug nach München fährt um neun Uhr von Gleis zwei ab. Er kommt um elf Uhr in München an. Die Fahrt dauert zwei Stunden.",
+    "quiz": {
+      "question": "When does the train depart?",
+      "questionAr": "القطر بيمشي الساعة كام؟",
+      "options": [
+        "At nine o'clock",
+        "At eleven o'clock",
+        "At two o'clock"
+      ],
+      "optionsAr": [
+        "الساعة تسعة",
+        "الساعة حداشر",
+        "الساعة اتنين"
+      ],
+      "answer": "At nine o'clock"
+    }
+  },
+  "writing": "Write 4-5 sentences about a journey: Wohin fährst du? Womit? Wann fährst du ab? Wann kommst du an?",
+  "model": "Ich fahre mit dem Zug nach Berlin. Der Zug fährt um acht Uhr ab. Die Fahrt dauert zwei Stunden. Ich komme um zehn Uhr in Berlin an.",
+  "checkpoint": "Can you read a timetable and use abfahren and ankommen with times?",
+  "vocabQuiz": [
+    {
+      "word": "ankommen",
+      "options": [
+        "to arrive",
+        "to depart",
+        "to book"
+      ],
+      "optionsAr": [
+        "يوصل",
+        "يمشي",
+        "يحجز"
+      ],
+      "answer": "to arrive"
+    },
+    {
+      "word": "das Auto",
+      "options": [
+        "the car",
+        "the bus",
+        "the train"
+      ],
+      "optionsAr": [
+        "العربية",
+        "الأتوبيس",
+        "القطر"
+      ],
+      "answer": "the car"
+    }
+  ],
+  "comprehension": {
+    "question": "How long is the train ride in the reading text?",
+    "questionAr": "رحلة القطر مدتها قد إيه في نص القراءة؟",
+    "options": [
+      "Two hours",
+      "One hour",
+      "Ten hours"
+    ],
+    "optionsAr": [
+      "ساعتين",
+      "ساعة واحدة",
+      "عشر ساعات"
+    ],
+    "answer": "Two hours"
+  },
+  "trueFalse": [
+    {
+      "statement": "The train to Berlin departs at eight o'clock.",
+      "statementAr": "قطر برلين بيمشي الساعة تمانية.",
+      "answer": true
+    },
+    {
+      "statement": "They have to change trains on the way.",
+      "statementAr": "هما لازم يبدّلوا القطر في السكة.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Timetable Review",
+    "instructions": "Choose the correct answer. Old friends are here too: der Zug, der Bahnhof, müssen.",
+    "quiz": [
+      {
+        "question": "Recycle: Wir ___ eine Fahrkarte kaufen. (day 13)",
+        "questionAr": "مراجعة — كمّل الفراغ: Wir ___ eine Fahrkarte kaufen.",
+        "options": [
+          "müssen",
+          "muss",
+          "müsst"
+        ],
+        "optionsAr": [
+          "müssen (لـ wir)",
+          "muss (لـ ich/er)",
+          "müsst (لـ ihr)"
+        ],
+        "answer": "müssen"
+      },
+      {
+        "question": "Der Zug kommt um zehn Uhr ___ Bahnhof an.",
+        "questionAr": "كمّل الفراغ: Der Zug kommt um zehn Uhr ___ Bahnhof an.",
+        "options": [
+          "am",
+          "vom",
+          "nach"
+        ],
+        "optionsAr": [
+          "am (an dem)",
+          "vom (von dem)",
+          "nach (إلى)"
+        ],
+        "answer": "am"
+      },
+      {
+        "question": "Anna geht ___ Fuß in die Stadt.",
+        "questionAr": "كمّل الفراغ: Anna geht ___ Fuß in die Stadt.",
+        "options": [
+          "zu",
+          "mit",
+          "nach"
+        ],
+        "optionsAr": [
+          "zu (zu Fuß — مشي)",
+          "mit (مع)",
+          "nach (إلى)"
+        ],
+        "answer": "zu"
+      }
+    ]
+  },
+  "id": 48
+}

@@ -1,0 +1,269 @@
+{
+  "level": "A1.3",
+  "title": "Tag 44: Wo? Wechselpräpositionen mit Dativ",
+  "subtitle": "Two-Way Prepositions with the Dative (Position)",
+  "description": "Today you describe where things are: auf, an, über, vor and hinter with the dative answer the question Wo?",
+  "focus": "two-way prepositions for position (Wo? + dative): auf, an, über, vor, hinter",
+  "objectives": [
+    "Describe where things are in a room",
+    "Use auf, an, über, vor, hinter with the dative",
+    "Use the contractions am and im",
+    "Ask and answer Wo ist …?",
+    "Describe a picture of a room"
+  ],
+  "vocabulary": [
+    [
+      "auf",
+      "on (top of) (على)",
+      "Das Buch ist auf dem Tisch."
+    ],
+    [
+      "an",
+      "on (a wall) / at (على الحيطة / عند)",
+      "Die Karte ist an der Wand."
+    ],
+    [
+      "über",
+      "above / over (فوق)",
+      "Die Lampe ist über dem Tisch."
+    ],
+    [
+      "vor",
+      "in front of (قدّام)",
+      "Ich warte vor der Tür."
+    ],
+    [
+      "hinter",
+      "behind (ورا)",
+      "Der Schlüssel ist hinter dem Buch."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Wo ist der Schlüssel?",
+      "body": "Tim: Wo ist der Schlüssel?\nAnna: Der Schlüssel ist hinter dem Buch.\nTim: Und das Buch?\nAnna: Das Buch ist auf dem Tisch."
+    },
+    {
+      "title": "Die Karte an der Wand",
+      "body": "Frau Schmidt: Die Karte ist an der Wand.\nLukas: Und die Uhr?\nFrau Schmidt: Die Uhr ist über der Tür.\nLukas: Alles klar."
+    },
+    {
+      "title": "Vor dem Haus",
+      "body": "Sarah: Wo ist der Bus?\nTim: Der Bus ist vor dem Haus.\nSarah: Und die Treppe?\nTim: Die Treppe ist an der Ecke. Dein Fahrrad ist hinter dem Haus."
+    },
+    {
+      "title": "Im Zimmer",
+      "body": "Anna: Mein Zimmer ist schön. Das Bett ist an der Wand.\nTim: Wo ist dein Tisch?\nAnna: Der Tisch ist am Fenster.\nTim: Und der Stuhl ist vor dem Tisch."
+    },
+    {
+      "title": "Auf dem Tisch",
+      "body": "Lukas: Was ist auf dem Tisch?\nSarah: Ein Foto. Und die Tasche ist auf dem Boden.\nLukas: Und an der Wand?\nSarah: An der Wand ist eine Karte."
+    }
+  ],
+  "reading": {
+    "title": "Unser Haus",
+    "text": "Unser Haus ist klein und schön. Die Treppe ist in der Ecke. Mein Zimmer ist oben. Das Bett ist an der Wand, der Tisch ist am Fenster. Auf dem Tisch ist ein Buch und die Lampe ist über dem Tisch. Meine Tasche ist auf dem Boden."
+  },
+  "culture": {
+    "title": "Describing a Picture",
+    "body": "In the Goethe A1 speaking test you often describe a picture: where is the table, where is the lamp? With auf, an, unter, vor and hinter + dative you can say where everything is."
+  },
+  "grammar": {
+    "title": "Two-Way Prepositions: Wo? → Dative",
+    "body": "1. Nine prepositions can take the dative or the accusative: in, an, auf, unter, über, vor, hinter, neben, zwischen. You know in, auf, unter and neben from day 20.\n2. For position — the question Wo? (where?) — they take the dative: der/das → dem, die → der.\n3. Examples: auf dem Tisch, an der Wand, über dem Tisch, vor der Tür, hinter dem Haus.\n4. Contractions: an dem = am, in dem = im. Example: Der Tisch ist am Fenster. Der Schlüssel ist im Zimmer.",
+    "quizzes": [
+      {
+        "question": "Die Karte ist an ___ Wand.",
+        "questionAr": "كمّل الفراغ: Die Karte ist an ___ Wand.",
+        "options": [
+          "der",
+          "dem",
+          "die"
+        ],
+        "optionsAr": [
+          "der (للمؤنث في الـ Dativ)",
+          "dem (للمذكر/المحايد)",
+          "die (دي للـ Akkusativ)"
+        ],
+        "answer": "der"
+      },
+      {
+        "question": "Die Lampe ist über ___ Tisch.",
+        "questionAr": "كمّل الفراغ: Die Lampe ist über ___ Tisch.",
+        "options": [
+          "dem",
+          "der",
+          "den"
+        ],
+        "optionsAr": [
+          "dem (للمذكر في الـ Dativ)",
+          "der (للمؤنث)",
+          "den (دي للـ Akkusativ)"
+        ],
+        "answer": "dem"
+      },
+      {
+        "question": "Ich warte ___ der Tür.",
+        "questionAr": "كمّل الفراغ: Ich warte ___ der Tür.",
+        "options": [
+          "vor",
+          "hinter",
+          "über"
+        ],
+        "optionsAr": [
+          "vor (قدّام)",
+          "hinter (ورا)",
+          "über (فوق)"
+        ],
+        "answer": "vor"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "The book is on the table and the card is on the wall.",
+      "questionAr": "الكتاب على الترابيزة والكارت على الحيطة.",
+      "answer": "Das Buch ist auf dem Tisch und die Karte ist an der Wand."
+    },
+    {
+      "question": "The key is behind the book.",
+      "questionAr": "المفتاح ورا الكتاب.",
+      "answer": "Der Schlüssel ist hinter dem Buch."
+    }
+  ],
+  "listening": {
+    "title": "Listening: Where Is It?",
+    "steps": [
+      "Listen: where is the key?",
+      "Listen: where is the lamp?"
+    ],
+    "script": "Das ist mein Zimmer. Das Bett ist an der Wand. Der Schlüssel ist auf dem Tisch, hinter dem Buch. Die Lampe ist über dem Tisch.",
+    "quiz": {
+      "question": "Where is the key?",
+      "questionAr": "المفتاح فين؟",
+      "options": [
+        "On the table, behind the book",
+        "Under the bed",
+        "At the door"
+      ],
+      "optionsAr": [
+        "على الترابيزة، ورا الكتاب",
+        "تحت السرير",
+        "عند الباب"
+      ],
+      "answer": "On the table, behind the book"
+    }
+  },
+  "writing": "Describe your room in 4-5 sentences: Wo ist dein Bett? Wo ist der Tisch? Use auf, an, über, vor and hinter with the dative.",
+  "model": "Mein Zimmer ist klein. Das Bett ist an der Wand. Der Tisch ist am Fenster. Auf dem Tisch ist ein Buch. Die Lampe ist über dem Tisch.",
+  "checkpoint": "Can you say where things are with auf, an, über, vor and hinter + dative?",
+  "vocabQuiz": [
+    {
+      "word": "hinter",
+      "options": [
+        "behind",
+        "in front of",
+        "on"
+      ],
+      "optionsAr": [
+        "ورا",
+        "قدّام",
+        "على"
+      ],
+      "answer": "behind"
+    },
+    {
+      "word": "an",
+      "options": [
+        "on a wall / at",
+        "under",
+        "after"
+      ],
+      "optionsAr": [
+        "على الحيطة / عند",
+        "تحت",
+        "بعد"
+      ],
+      "answer": "on a wall / at"
+    }
+  ],
+  "comprehension": {
+    "question": "Where is the lamp in the reading text?",
+    "questionAr": "اللمبة فين في نص القراءة؟",
+    "options": [
+      "Over the table",
+      "On the floor",
+      "Behind the door"
+    ],
+    "optionsAr": [
+      "فوق الترابيزة",
+      "على الأرض",
+      "ورا الباب"
+    ],
+    "answer": "Over the table"
+  },
+  "trueFalse": [
+    {
+      "statement": "The table is at the window.",
+      "statementAr": "الترابيزة عند الشباك.",
+      "answer": true
+    },
+    {
+      "statement": "The bag is under the table.",
+      "statementAr": "الشنطة تحت الترابيزة.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Position Review",
+    "instructions": "Choose the correct answer. Old friends are here too: unter, neben, der Schlüssel.",
+    "quiz": [
+      {
+        "question": "Recycle: Der Schlüssel ist ___ dem Tisch. (under)",
+        "questionAr": "مراجعة — كمّل الفراغ: Der Schlüssel ist ___ dem Tisch.",
+        "options": [
+          "unter",
+          "über",
+          "vor"
+        ],
+        "optionsAr": [
+          "unter (تحت)",
+          "über (فوق)",
+          "vor (قدّام)"
+        ],
+        "answer": "unter"
+      },
+      {
+        "question": "Das Bett ist ___ der Wand.",
+        "questionAr": "كمّل الفراغ: Das Bett ist ___ der Wand.",
+        "options": [
+          "an",
+          "auf",
+          "mit"
+        ],
+        "optionsAr": [
+          "an (على/عند)",
+          "auf (على سطح)",
+          "mit (مع)"
+        ],
+        "answer": "an"
+      },
+      {
+        "question": "Die Uhr ist ___ der Tür. (above)",
+        "questionAr": "كمّل الفراغ: Die Uhr ist ___ der Tür.",
+        "options": [
+          "über",
+          "unter",
+          "hinter"
+        ],
+        "optionsAr": [
+          "über (فوق)",
+          "unter (تحت)",
+          "hinter (ورا)"
+        ],
+        "answer": "über"
+      }
+    ]
+  },
+  "id": 44
+}

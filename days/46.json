@@ -1,0 +1,269 @@
+{
+  "level": "A1.3",
+  "title": "Tag 46: Im Hotel: Ein Zimmer buchen",
+  "subtitle": "At the Hotel: Booking a Room",
+  "description": "Today you book a room at the reception: polite questions with möchte, prices per night, and breakfast included.",
+  "focus": "booking a room, polite forms at the reception (möchte, Haben Sie …?)",
+  "objectives": [
+    "Book a single room politely",
+    "Ask if a room is free",
+    "Ask what a night costs",
+    "Say how many nights you stay",
+    "Understand 'mit Frühstück'"
+  ],
+  "vocabulary": [
+    [
+      "buchen",
+      "to book (يحجز)",
+      "Ich buche ein Zimmer im Hotel."
+    ],
+    [
+      "das Frühstück",
+      "the breakfast (الفطار)",
+      "Das Frühstück ist um acht Uhr."
+    ],
+    [
+      "die Rezeption",
+      "the reception (الريسيبشن)",
+      "Die Rezeption ist hier links."
+    ],
+    [
+      "das Einzelzimmer",
+      "the single room (أوضة فردية)",
+      "Ich möchte ein Einzelzimmer."
+    ],
+    [
+      "die Nacht",
+      "the night (الليلة)",
+      "Eine Nacht kostet sechzig Euro."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Ein Zimmer, bitte",
+      "body": "Anna: Guten Tag! Ich möchte ein Zimmer buchen.\nFrau Weber: Guten Tag! Ein Einzelzimmer?\nAnna: Ja, ein Einzelzimmer, bitte.\nFrau Weber: Willkommen im Hotel!"
+    },
+    {
+      "title": "Ist ein Zimmer frei?",
+      "body": "Tim: Guten Abend! Haben Sie ein Zimmer frei?\nFrau Weber: Ja, wir haben ein Zimmer frei. Wie viele Nächte?\nTim: Zwei Nächte, bitte.\nFrau Weber: Gut. Das Zimmer ist oben."
+    },
+    {
+      "title": "Was kostet die Nacht?",
+      "body": "Sarah: Was kostet eine Nacht?\nFrau Weber: Eine Nacht kostet sechzig Euro, mit Frühstück.\nSarah: Gut, ich buche das Zimmer für zwei Nächte.\nFrau Weber: Sehr gut. Hier ist der Schlüssel."
+    },
+    {
+      "title": "An der Rezeption",
+      "body": "Lukas: Entschuldigung, wo ist der Empfang?\nFrau Weber: Der Empfang ist hier. Und der Aufzug ist dort.\nLukas: Danke! Mein Zimmer ist oben.\nFrau Weber: Ja, Zimmer vier. Gute Nacht!"
+    },
+    {
+      "title": "Im Zimmer",
+      "body": "Tim: Das Zimmer ist schön. Ist eine Dusche hier?\nFrau Weber: Ja. Ein Handtuch ist auch im Zimmer.\nTim: Und das Frühstück?\nFrau Weber: Das Frühstück ist um acht Uhr."
+    }
+  ],
+  "reading": {
+    "title": "Anna im Hotel",
+    "text": "Anna ist im Hotel. Der Empfang ist unten, bei der Rezeption. Frau Weber sagt: Willkommen im Hotel! Anna bucht ein Einzelzimmer. Sie bleibt zwei Nächte. Sie fährt mit dem Aufzug nach oben. Im Zimmer ist eine Dusche und ein Handtuch. Eine Nacht kostet sechzig Euro, mit Frühstück."
+  },
+  "culture": {
+    "title": "Hotels in Germany",
+    "body": "In Germany you check in at the Rezeption with your passport or ID card. Breakfast is often included — you book the room 'mit Frühstück'. Check-out is usually at eleven o'clock."
+  },
+  "grammar": {
+    "title": "Polite Booking: möchte and Questions",
+    "body": "1. möchte is the polite 'would like': Ich möchte ein Zimmer buchen. The infinitive goes to the end.\n2. Ask politely at the reception: Haben Sie ein Zimmer frei? Was kostet eine Nacht? Wie viele Nächte bleiben Sie?\n3. Say how long you stay with the accusative: eine Nacht, zwei Nächte, eine Woche. Example: Ich bleibe zwei Nächte.\n4. mit + dative at the hotel: ein Zimmer mit Frühstück, mit Dusche.",
+    "quizzes": [
+      {
+        "question": "Ich ___ ein Einzelzimmer buchen.",
+        "questionAr": "كمّل الفراغ: Ich ___ ein Einzelzimmer buchen.",
+        "options": [
+          "möchte",
+          "muss",
+          "geht"
+        ],
+        "optionsAr": [
+          "möchte (عايز بأدب)",
+          "muss (لازم)",
+          "geht (يمشي)"
+        ],
+        "answer": "möchte"
+      },
+      {
+        "question": "___ Sie ein Zimmer frei?",
+        "questionAr": "كمّل الفراغ: ___ Sie ein Zimmer frei?",
+        "options": [
+          "Haben",
+          "Habt",
+          "Ist"
+        ],
+        "optionsAr": [
+          "Haben (لـ Sie)",
+          "Habt (لـ ihr)",
+          "Ist (يكون)"
+        ],
+        "answer": "Haben"
+      },
+      {
+        "question": "Wir buchen ein Zimmer ___ Frühstück.",
+        "questionAr": "كمّل الفراغ: Wir buchen ein Zimmer ___ Frühstück.",
+        "options": [
+          "mit",
+          "bei",
+          "nach"
+        ],
+        "optionsAr": [
+          "mit (مع)",
+          "bei (عند)",
+          "nach (بعد/إلى)"
+        ],
+        "answer": "mit"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "I would like to book a single room.",
+      "questionAr": "أنا عايز أحجز أوضة فردية.",
+      "answer": "Ich möchte ein Einzelzimmer buchen."
+    },
+    {
+      "question": "What does one night cost?",
+      "questionAr": "الليلة بكام؟",
+      "answer": "Was kostet eine Nacht?"
+    }
+  ],
+  "listening": {
+    "title": "Listening: At the Reception",
+    "steps": [
+      "Listen: what room does Sarah book?",
+      "Listen: what does one night cost?"
+    ],
+    "script": "Guten Tag! Ich bin Sarah. Ich möchte ein Einzelzimmer buchen, für zwei Nächte. Eine Nacht kostet sechzig Euro, mit Frühstück. Die Rezeption ist hier links.",
+    "quiz": {
+      "question": "What does one night cost?",
+      "questionAr": "الليلة الواحدة بكام؟",
+      "options": [
+        "60 euros",
+        "16 euros",
+        "6 euros"
+      ],
+      "optionsAr": [
+        "٦٠ يورو",
+        "١٦ يورو",
+        "٦ يورو"
+      ],
+      "answer": "60 euros"
+    }
+  },
+  "writing": "Write 4-5 sentences: you are at a hotel reception. Book a room, ask the price and ask about breakfast.",
+  "model": "Guten Tag! Ich möchte ein Einzelzimmer für zwei Nächte buchen. Was kostet eine Nacht mit Frühstück? Mein Name ist Tim. Vielen Dank!",
+  "checkpoint": "Can you book a room politely, ask the price per night and understand 'mit Frühstück'?",
+  "vocabQuiz": [
+    {
+      "word": "buchen",
+      "options": [
+        "to book",
+        "to send",
+        "to write"
+      ],
+      "optionsAr": [
+        "يحجز",
+        "يبعت",
+        "يكتب"
+      ],
+      "answer": "to book"
+    },
+    {
+      "word": "die Nacht",
+      "options": [
+        "the night",
+        "the breakfast",
+        "the reception"
+      ],
+      "optionsAr": [
+        "الليلة",
+        "الفطار",
+        "الريسيبشن"
+      ],
+      "answer": "the night"
+    }
+  ],
+  "comprehension": {
+    "question": "How many nights does Anna stay in the reading text?",
+    "questionAr": "Anna هتقعد كام ليلة في نص القراءة؟",
+    "options": [
+      "Two nights",
+      "One night",
+      "Five nights"
+    ],
+    "optionsAr": [
+      "ليلتين",
+      "ليلة واحدة",
+      "خمس ليالي"
+    ],
+    "answer": "Two nights"
+  },
+  "trueFalse": [
+    {
+      "statement": "One night costs sixty euros with breakfast.",
+      "statementAr": "الليلة بستين يورو مع الفطار.",
+      "answer": true
+    },
+    {
+      "statement": "The reception is upstairs.",
+      "statementAr": "الريسيبشن فوق.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Hotel Review",
+    "instructions": "Choose the correct answer. Old friends are here too: der Schlüssel, das Hotel, sechzig.",
+    "quiz": [
+      {
+        "question": "Recycle: Das ___ ist in Berlin. (day 28)",
+        "questionAr": "مراجعة — كمّل الفراغ: Das ___ ist in Berlin.",
+        "options": [
+          "Hotel",
+          "Zimmer",
+          "Frühstück"
+        ],
+        "optionsAr": [
+          "Hotel (الأوتيل)",
+          "Zimmer (الأوضة)",
+          "Frühstück (الفطار)"
+        ],
+        "answer": "Hotel"
+      },
+      {
+        "question": "Ich möchte ein Zimmer ___.",
+        "questionAr": "كمّل الفراغ: Ich möchte ein Zimmer ___.",
+        "options": [
+          "buchen",
+          "buchst",
+          "bucht"
+        ],
+        "optionsAr": [
+          "buchen (المصدر — بييجي في الآخر)",
+          "buchst (لـ du)",
+          "bucht (لـ er/sie)"
+        ],
+        "answer": "buchen"
+      },
+      {
+        "question": "Eine ___ kostet sechzig Euro.",
+        "questionAr": "كمّل الفراغ: Eine ___ kostet sechzig Euro.",
+        "options": [
+          "Nacht",
+          "Frühstück",
+          "Rezeption"
+        ],
+        "optionsAr": [
+          "Nacht (الليلة)",
+          "Frühstück (الفطار)",
+          "Rezeption (الريسيبشن)"
+        ],
+        "answer": "Nacht"
+      }
+    ]
+  },
+  "id": 46
+}
