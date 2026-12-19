@@ -1,0 +1,269 @@
+{
+  "level": "A1.4",
+  "title": "Tag 76: Sprechtraining: Fragen & Bitten",
+  "subtitle": "Speaking Training: Questions and Requests (Exam: Sprechen Teil 2 + 3)",
+  "description": "Exam training for Sprechen: in Teil 2 you ask your partner questions about a card; in Teil 3 you make polite requests and react. Today you learn the phrases that score: die Bitte, der Vorschlag — and 'Ich bin einverstanden!'",
+  "focus": "Sprechen Teil 2 (questions about cards) and Teil 3 (requests and reactions)",
+  "objectives": [
+    "Ask questions about a card topic (Sprechen Teil 2)",
+    "Make polite requests with können + bitte (Sprechen Teil 3)",
+    "React to requests: Ja, gern / Tut mir leid",
+    "Make suggestions: Mein Vorschlag ist … / Ich habe eine Idee",
+    "Agree politely: Ich bin einverstanden"
+  ],
+  "vocabulary": [
+    [
+      "die Bitte",
+      "the request (الطلب)",
+      "Ich habe eine Bitte: Hilf mir bitte!"
+    ],
+    [
+      "höflich",
+      "polite (مؤدب)",
+      "Tim ist immer höflich. Er sagt bitte und danke."
+    ],
+    [
+      "die Idee",
+      "the idea (الفكرة)",
+      "Ich habe eine Idee für die Party."
+    ],
+    [
+      "der Vorschlag",
+      "the suggestion (الاقتراح)",
+      "Mein Vorschlag: Wir lernen heute im Park."
+    ],
+    [
+      "einverstanden",
+      "agreed / in agreement (موافق)",
+      "Alle sind einverstanden."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Karten: Thema Essen",
+      "body": "Tim: Das Thema auf meiner Karte ist Essen. Du bist mein Partner, Anna.\nAnna: Was isst du gern zum Frühstück?\nTim: Ich esse gern Brot mit Käse. Und du, was trinkst du gern?\nAnna: Ich trinke gern Tee."
+    },
+    {
+      "title": "Eine Bitte",
+      "body": "Lukas: Entschuldigung, ich habe eine Bitte: Kannst du mir bitte ein Glas Wasser bringen?\nSarah: Ja, gern. Hier ist dein Wasser.\nLukas: Vielen Dank, das ist sehr höflich."
+    },
+    {
+      "title": "Hilfe bei den Hausaufgaben",
+      "body": "Tim: Anna, ich brauche deine Hilfe.\nAnna: Ja, was ist?\nTim: Kannst du mir bei den Hausaufgaben helfen?\nAnna: Tut mir leid, heute kann ich nicht. Ich muss lernen.\nTim: Kein Problem!"
+    },
+    {
+      "title": "Ein Vorschlag",
+      "body": "Sarah: Ich habe einen Vorschlag: Wir fahren am Samstag ans Meer.\nLukas: Gute Idee!\nSarah: Und wir bringen einen Kuchen mit.\nLukas: Ich bin einverstanden!"
+    },
+    {
+      "title": "Das Gespräch",
+      "body": "Frau Schmidt: Jetzt kommt ein Gespräch: Tim fragt, Anna antwortet. Das Thema ist Familie.\nTim: Anna, wie viele Geschwister hast du?\nAnna: Ich habe einen Bruder und eine Schwester.\nFrau Schmidt: Gut. Jetzt tauschen wir die Rollen: Anna fragt."
+    }
+  ],
+  "reading": {
+    "title": "Sprechen in der Prüfung",
+    "text": "In der Prüfung hast du ein Gespräch mit einem Partner. In Teil 2 bekommst du eine Karte. Auf der Karte steht ein Thema, zum Beispiel Essen oder Familie. Du stellst Fragen zu dem Thema und dein Partner antwortet. Dann tauscht ihr die Rollen. In Teil 3 bittest du deinen Partner um Hilfe. Auf deiner Karte steht eine Bitte: ein Glas Wasser, ein Stift oder ein Buch. Du sagst höflich: Kannst du mir bitte helfen? Dein Partner sagt: Ja, gern. Oder: Tut mir leid, ich kann nicht. Sprich laut und klar!"
+  },
+  "culture": {
+    "title": "Bitte: The Magic Word",
+    "body": "One small word opens every door in Germany: bitte. You say it when you ask (Kannst du mir bitte helfen?), when you give something (Hier, bitte!) and as an answer to thanks. In the exam, speaking politely gives a good feeling — for you and for your partner."
+  },
+  "grammar": {
+    "title": "Sprechen: Fragen stellen, bitten, reagieren",
+    "body": "Sprechen in the exam:\nTeil 2 — Fragen zu Karten (ask your partner):\n1. Your card shows a Thema (Essen, Familie, Sport …) and question words. Build questions: Was isst du gern? Wo wohnst du? Wann hast du Geburtstag? Wie viele Geschwister hast du?\n2. Your partner answers in full sentences. Then you change the Rolle: your partner asks, you answer.\nTeil 3 — Bitten und reagieren (requests):\n3. A polite Bitte: Kannst du mir bitte das Buch geben? / Können Sie mir bitte helfen? Always with bitte!\n4. React: Ja, gern. / Natürlich, kein Problem. / Tut mir leid, ich kann heute nicht.\n5. Propose and agree: Ich habe eine Idee: … / Mein Vorschlag ist: … / Bist du einverstanden? — Ja, ich bin einverstanden.\nSpeak in whole sentences, look at your partner, and stay höflich — that is the whole secret.",
+    "quizzes": [
+      {
+        "question": "Dein Partner fragt: ‚Kannst du mir bitte helfen?' Du kannst. Was sagst du?",
+        "questionAr": "زميلك بيقولك: تقدر تساعدني؟ وإنت تقدر. تقول إيه؟",
+        "options": [
+          "Ja, gern.",
+          "Nein, danke.",
+          "Auf Wiedersehen."
+        ],
+        "optionsAr": [
+          "Ja, gern. (أيوه، بكل سرور)",
+          "Nein, danke. (لأ، شكرًا)",
+          "Auf Wiedersehen. (مع السلامة)"
+        ],
+        "answer": "Ja, gern."
+      },
+      {
+        "question": "Welche Frage passt zum Thema ‚Essen'?",
+        "questionAr": "أنو سؤال ينفع لموضوع 'الأكل'؟",
+        "options": [
+          "Was isst du gern?",
+          "Wo ist der Bahnhof?",
+          "Wie heißt du?"
+        ],
+        "optionsAr": [
+          "Was isst du gern? (بتاكل إيه بتحبه؟)",
+          "Wo ist der Bahnhof? (المحطة فين؟)",
+          "Wie heißt du? (اسمك إيه؟)"
+        ],
+        "answer": "Was isst du gern?"
+      },
+      {
+        "question": "Du hast einen Vorschlag. Was sagst du?",
+        "questionAr": "عندك اقتراح. تقول إيه؟",
+        "options": [
+          "Mein Vorschlag ist: Wir lernen im Park.",
+          "Tut mir leid.",
+          "Gute Nacht."
+        ],
+        "optionsAr": [
+          "Mein Vorschlag ist: Wir lernen im Park. (اقتراحي: نذاكر في الجنينة)",
+          "Tut mir leid. (آسف)",
+          "Gute Nacht. (تصبح على خير)"
+        ],
+        "answer": "Mein Vorschlag ist: Wir lernen im Park."
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "Can you please help me?",
+      "questionAr": "تقدر تساعدني لو سمحت؟",
+      "answer": "Kannst du mir bitte helfen?"
+    },
+    {
+      "question": "I have an idea: we are going to the sea.",
+      "questionAr": "عندي فكرة: إحنا رايحين البحر.",
+      "answer": "Ich habe eine Idee: Wir fahren ans Meer."
+    }
+  ],
+  "listening": {
+    "title": "Listening: A Message from Sarah",
+    "steps": [
+      "Listen: what does Sarah ask Tim to bring?",
+      "Listen: what is her suggestion?"
+    ],
+    "script": "Hallo Tim, hier ist Sarah. Ich habe eine Bitte: Kannst du mir morgen dein Buch bringen? Wir lernen um vier Uhr bei mir. Mein Vorschlag: Wir essen zuerst eine Pizza und lernen dann. Bist du einverstanden? Ruf mich bitte an!",
+    "quiz": {
+      "question": "What is Sarah's suggestion?",
+      "questionAr": "إيه اقتراح سارة؟",
+      "options": [
+        "First eat a pizza, then study",
+        "Study at the library",
+        "Go to the cinema"
+      ],
+      "optionsAr": [
+        "تاكلوا بيتزا الأول وبعدين تذاكروا",
+        "تذاكروا في المكتبة",
+        "تروحوا السينما"
+      ],
+      "answer": "First eat a pizza, then study"
+    }
+  },
+  "writing": "Write a dialogue for Sprechen Teil 3 (6 lines): you ask your partner politely for help with the homework, your partner says yes, you thank him/her and make a suggestion for Saturday. Begin: Ich habe eine Bitte: Kannst du mir bitte ...?",
+  "model": "Tim: Ich habe eine Bitte: Kannst du mir bei den Hausaufgaben helfen?\nAnna: Ja, gern. Wir lernen heute um vier Uhr.\nTim: Vielen Dank! Mein Vorschlag: Am Samstag fahren wir ans Meer.\nAnna: Gute Idee! Ich bin einverstanden.",
+  "checkpoint": "Can you ask questions about a card, make a polite request, react — and say 'Ich bin einverstanden'?",
+  "vocabQuiz": [
+    {
+      "word": "die Bitte",
+      "options": [
+        "the request",
+        "the idea",
+        "the agreement"
+      ],
+      "optionsAr": [
+        "الطلب",
+        "الفكرة",
+        "الموافقة"
+      ],
+      "answer": "the request"
+    },
+    {
+      "word": "der Vorschlag",
+      "options": [
+        "the suggestion",
+        "the request",
+        "the greeting"
+      ],
+      "optionsAr": [
+        "الاقتراح",
+        "الطلب",
+        "التحية"
+      ],
+      "answer": "the suggestion"
+    }
+  ],
+  "comprehension": {
+    "question": "In Teil 3, what do you ask your partner for?",
+    "questionAr": "في الجزء التالت، بتطلب من زميلك إيه؟",
+    "options": [
+      "Help",
+      "A card",
+      "Points"
+    ],
+    "optionsAr": [
+      "مساعدة",
+      "كارت",
+      "نقط"
+    ],
+    "answer": "Help"
+  },
+  "trueFalse": [
+    {
+      "statement": "In Teil 2 you get a card with a topic.",
+      "statementAr": "في الجزء التاني بتاخد كارت عليه موضوع.",
+      "answer": true
+    },
+    {
+      "statement": "In Teil 3 you must say no to every request.",
+      "statementAr": "في الجزء التالت لازم ترفض كل طلب.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Review: Days 73-75",
+    "instructions": "Choose the correct answer. Writing, signs and announcements are back.",
+    "quiz": [
+      {
+        "question": "Recycle: ‚Mit freundlichen Grüßen' ist ___.",
+        "questionAr": "مراجعة — كمّل الفراغ: ‚Mit freundlichen Grüßen' ist ___. (تحية ختامية)",
+        "options": [
+          "eine Grußformel",
+          "ein Betreff",
+          "ein Datum"
+        ],
+        "optionsAr": [
+          "eine Grußformel (تحية ختامية)",
+          "ein Betreff (موضوع)",
+          "ein Datum (تاريخ)"
+        ],
+        "answer": "eine Grußformel"
+      },
+      {
+        "question": "Recycle: Der ___ steht oben auf dem Brief.",
+        "questionAr": "مراجعة — كمّل الفراغ: Der ___ steht oben auf dem Brief. (المُرسِل)",
+        "options": [
+          "Absender",
+          "Gruß",
+          "Ausgang"
+        ],
+        "optionsAr": [
+          "Absender (مُرسِل)",
+          "Gruß (تحية)",
+          "Ausgang (مخرج)"
+        ],
+        "answer": "Absender"
+      },
+      {
+        "question": "Recycle: Das Schild sagt: Ausgang links. Du gehst ___.",
+        "questionAr": "مراجعة — كمّل الفراغ: Das Schild sagt: Ausgang links. (بتروح شمال)",
+        "options": [
+          "nach links",
+          "nach rechts",
+          "nach Hause"
+        ],
+        "optionsAr": [
+          "nach links (شمال)",
+          "nach rechts (يمين)",
+          "nach Hause (البيت)"
+        ],
+        "answer": "nach links"
+      }
+    ]
+  },
+  "id": 76
+}

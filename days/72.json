@@ -1,0 +1,269 @@
+{
+  "level": "A1.4",
+  "title": "Tag 72: Warten auf: Verben mit Präpositionen",
+  "subtitle": "Verbs with Fixed Prepositions: warten auf, bitten um, träumen von",
+  "description": "Some verbs always take the same preposition: you wait auf the bus, you ask um help, you dream von a house. Today verb + preposition + case becomes one team.",
+  "focus": "verbs with fixed prepositions: warten auf, sich freuen auf/über, bitten um, träumen von",
+  "objectives": [
+    "Use verbs with their fixed prepositions: warten auf, bitten um, träumen von",
+    "Say what you are looking forward to: sich freuen auf / über",
+    "Talk about wishes and dreams: der Wunsch, der Traum",
+    "Name your interests: das Interesse, die Lust",
+    "Ask for things politely with bitten um"
+  ],
+  "vocabulary": [
+    [
+      "bitten",
+      "to ask for (يطلب)",
+      "Ich bitte um ein Glas Wasser."
+    ],
+    [
+      "träumen",
+      "to dream (يحلم)",
+      "Sie träumt von einer Reise ans Meer."
+    ],
+    [
+      "der Traum",
+      "the dream (الحلم)",
+      "Mein Traum ist ein Haus am Meer."
+    ],
+    [
+      "das Interesse",
+      "the interest (الاهتمام)",
+      "Sein Interesse ist Fußball."
+    ],
+    [
+      "die Lust",
+      "the mood / desire (المزاج / الرغبة)",
+      "Ich habe Lust auf Musik."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Warten auf den Bus",
+      "body": "Anna: Wartest du auf den Bus?\nTim: Ja. Ich warte schon zehn Minuten.\nAnna: Der Bus kommt gleich."
+    },
+    {
+      "title": "Freude auf die Party",
+      "body": "Sarah: Freust du dich auf die Party am Samstag?\nLukas: Ja, sehr! Ich freue mich auch über dein Geschenk.\nSarah: Das freut mich!"
+    },
+    {
+      "title": "Ein Wunsch",
+      "body": "Tim: Ich habe einen Wunsch: Ich träume von einem Haus am Meer.\nAnna: Mein Traum ist eine Reise nach Italien.\nTim: Und am Abend sehen wir die Sterne am Himmel. Ich warte auf den Sommer!"
+    },
+    {
+      "title": "Die Schwester kommt",
+      "body": "Frau Schmidt: Morgen kommt meine Schwester aus Hamburg zu mir.\nTim: Freuen Sie sich auf Ihre Schwester?\nFrau Schmidt: Ja! Meine Freude ist groß. Wir kochen und lachen."
+    },
+    {
+      "title": "Eine Überraschung",
+      "body": "Lukas: Ich habe eine Überraschung für dich!\nSarah: Für mich? Was ist es?\nLukas: Ein Stern für dein Zimmer.\nSarah: Danke! Ich freue mich über den Stern."
+    }
+  ],
+  "reading": {
+    "title": "Tim wartet und träumt",
+    "text": "Tim wartet auf den Bus. Er wartet auf seine Freundin Anna und auf ihren Bruder Lukas. Lukas kommt heute aus München. Tim hat einen Wunsch: Er träumt von einer Reise ans Meer. Sein Traum ist ein kleines Haus am Meer. Am Abend sehen Tim und Anna einen Stern am Himmel. Anna hat eine Überraschung für Tim: Morgen fahren sie ans Meer! Tim lacht. Seine Freude ist groß."
+  },
+  "culture": {
+    "title": "Wunschzettel and Traumberuf",
+    "body": "Before Christmas, many children in Germany write a Wunschzettel — a wish list with all their Wünsche. And 'Was ist dein Traumberuf?' (What is your dream job?) is a classic question in the Goethe exam. Have your dream ready: a Traumberuf, a Traumhaus, a Traumstadt."
+  },
+  "grammar": {
+    "title": "Verben mit Präpositionen: auf, über, um, von",
+    "body": "Some verbs always take the same preposition. The preposition decides the case — learn verb + preposition + case as one team:\n1. warten auf + Akkusativ: Ich warte auf den Bus. Wartest du auf mich?\n2. sich freuen auf + Akkusativ = joy about the future: Ich freue mich auf die Party. Freust du dich auf das Wochenende?\n3. sich freuen über + Akkusativ = joy about something now or past: Ich freue mich über das Geschenk. Sie freut sich über die Überraschung.\n4. bitten um + Akkusativ: Ich bitte um ein Glas Wasser. Er bittet um Entschuldigung.\n5. träumen von + Dativ: Ich träume von einem Haus am Meer. Sie träumt von einer Reise.\n6. Two nouns from today: der Traum (a dream): Mein Traum ist ein Haus. And das Interesse: Mein Interesse ist Musik. And die Lust: Ich habe Lust auf Musik. (Lust auf + Akkusativ)",
+    "quizzes": [
+      {
+        "question": "Ich warte ___ den Bus.",
+        "questionAr": "أنا مستني ___ الأتوبيس.",
+        "options": [
+          "auf",
+          "von",
+          "mit"
+        ],
+        "optionsAr": [
+          "auf (مستني)",
+          "von (من)",
+          "mit (مع)"
+        ],
+        "answer": "auf"
+      },
+      {
+        "question": "Sie träumt ___ einer Reise.",
+        "questionAr": "هي بتحلم ___ سفرية.",
+        "options": [
+          "von",
+          "auf",
+          "um"
+        ],
+        "optionsAr": [
+          "von (بـ)",
+          "auf (على)",
+          "um (حول)"
+        ],
+        "answer": "von"
+      },
+      {
+        "question": "Er bittet ___ ein Ticket.",
+        "questionAr": "هو بيطلب ___ تذكرة.",
+        "options": [
+          "um",
+          "für",
+          "gegen"
+        ],
+        "optionsAr": [
+          "um (بيطلب)",
+          "für (لـ)",
+          "gegen (ضد)"
+        ],
+        "answer": "um"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "I am waiting for the train.",
+      "questionAr": "أنا مستني القطر.",
+      "answer": "Ich warte auf den Zug."
+    },
+    {
+      "question": "She is dreaming of a house by the sea.",
+      "questionAr": "هي بتحلم ببيت على البحر.",
+      "answer": "Sie träumt von einem Haus am Meer."
+    }
+  ],
+  "listening": {
+    "title": "Listening: A Phone Message from Anna",
+    "steps": [
+      "Listen: where does Anna wait?",
+      "Listen: when does the train arrive?"
+    ],
+    "script": "Hallo Tim, hier ist Anna. Ich warte am Bahnhof auf dich. Der Zug kommt um fünf Uhr an. Ich freue mich auf den Abend! Lukas hat eine Überraschung für uns: Er kocht heute. Bis gleich!",
+    "quiz": {
+      "question": "Where is Anna waiting?",
+      "questionAr": "آنا مستنية فين؟",
+      "options": [
+        "At the station",
+        "At home",
+        "In the park"
+      ],
+      "optionsAr": [
+        "في المحطة",
+        "في البيت",
+        "في الجنينة"
+      ],
+      "answer": "At the station"
+    }
+  },
+  "writing": "Write about your dreams and wishes (4-5 sentences): use warten auf, sich freuen auf/über, bitten um and träumen von. Begin: Ich warte auf ... / Ich freue mich auf ... / Mein Traum ist ...",
+  "model": "Ich warte auf den Sommer. Ich freue mich auf die Reise ans Meer. Ich freue mich über das Geschenk von meiner Schwester. Mein Traum ist ein kleines Haus am Meer. Ich bitte um ein Ticket nach Berlin.",
+  "checkpoint": "Can you say what you are waiting for, what you are looking forward to, and what you dream of — with the right preposition and case?",
+  "vocabQuiz": [
+    {
+      "word": "der Traum",
+      "options": [
+        "the dream",
+        "the visit",
+        "the star"
+      ],
+      "optionsAr": [
+        "الحلم",
+        "الزيارة",
+        "النجمة"
+      ],
+      "answer": "the dream"
+    },
+    {
+      "word": "bitten",
+      "options": [
+        "to ask for",
+        "to wait",
+        "to dream"
+      ],
+      "optionsAr": [
+        "يطلب",
+        "يستنى",
+        "يحلم"
+      ],
+      "answer": "to ask for"
+    }
+  ],
+  "comprehension": {
+    "question": "Who is coming today in the reading?",
+    "questionAr": "مين جاي النهارده في نص القراءة؟",
+    "options": [
+      "Anna's brother Lukas",
+      "Tim's sister",
+      "Frau Schmidt"
+    ],
+    "optionsAr": [
+      "لوكاس أخو آنا",
+      "أخت تيم",
+      "فرو شميت"
+    ],
+    "answer": "Anna's brother Lukas"
+  },
+  "trueFalse": [
+    {
+      "statement": "Tim dreams of a house by the sea.",
+      "statementAr": "تيم بيحلم ببيت على البحر.",
+      "answer": true
+    },
+    {
+      "statement": "Anna's surprise is a trip to the mountains.",
+      "statementAr": "مفاجأة آنا هي سفرية للجبال.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Review: Day 71 + Earlier Days",
+    "instructions": "Choose the correct answer. The accusative prepositions from day 71 are back.",
+    "quiz": [
+      {
+        "question": "Recycle: Das Geschenk ist ___ dich.",
+        "questionAr": "مراجعة — كمّل الفراغ: Das Geschenk ist ___ dich. (ليك)",
+        "options": [
+          "für",
+          "mit",
+          "von"
+        ],
+        "optionsAr": [
+          "für (لـ)",
+          "mit (مع)",
+          "von (من)"
+        ],
+        "answer": "für"
+      },
+      {
+        "question": "Recycle: Er geht ___ Hut aus dem Haus.",
+        "questionAr": "مراجعة — كمّل الفراغ: Er geht ___ Hut aus dem Haus. (من غير برنيطة)",
+        "options": [
+          "ohne",
+          "für",
+          "durch"
+        ],
+        "optionsAr": [
+          "ohne (من غير)",
+          "für (لـ)",
+          "durch (من خلال)"
+        ],
+        "answer": "ohne"
+      },
+      {
+        "question": "Recycle: Sie fährt ___ dem Zug nach Hamburg.",
+        "questionAr": "مراجعة — كمّل الفراغ: Sie fährt ___ dem Zug nach Hamburg. (بالقطر)",
+        "options": [
+          "mit",
+          "für",
+          "gegen"
+        ],
+        "optionsAr": [
+          "mit (مع)",
+          "für (لـ)",
+          "gegen (ضد)"
+        ],
+        "answer": "mit"
+      }
+    ]
+  },
+  "id": 72
+}

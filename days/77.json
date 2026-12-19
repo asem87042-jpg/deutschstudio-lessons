@@ -1,0 +1,269 @@
+{
+  "level": "A1.4",
+  "title": "Tag 77: Wiederholung & Test: Prüfungstraining",
+  "subtitle": "Review and Test: Exam Training — Your Mini Mock Exam",
+  "description": "Today is the Block 11 station and your first mini mock exam: Lesen, Hören, Schreiben and Sprechen in exam format — with points, a result, and no fear.",
+  "focus": "module test Block 11 (all four skills); mini mock exam (Probeprüfung)",
+  "objectives": [
+    "Do a mini mock exam in all four skills",
+    "Repeat Block 11: prepositions, verbs, signs, announcements, messages, requests",
+    "Count points and read your result: das Ergebnis",
+    "Say the goal: Ich bestehe die Prüfung!",
+    "Name the exam words: die Prüfung, der Punkt, das Zertifikat"
+  ],
+  "vocabulary": [
+    [
+      "die Prüfung",
+      "the exam (الامتحان)",
+      "Die Prüfung ist am Freitag."
+    ],
+    [
+      "das Ergebnis",
+      "the result (النتيجة)",
+      "Das Ergebnis ist gut: 84 Punkte."
+    ],
+    [
+      "der Punkt",
+      "the point (النقطة)",
+      "Ich habe 84 Punkte."
+    ],
+    [
+      "bestehen",
+      "to pass (an exam) (ينجح في الامتحان)",
+      "Ich bestehe die Prüfung."
+    ],
+    [
+      "das Zertifikat",
+      "the certificate (الشهادة)",
+      "Das Zertifikat kommt mit der Post."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Vor der Prüfung",
+      "body": "Frau Schmidt: Morgen ist die Prüfung. Habt ihr Angst?\nTim: Ein bisschen. Ich habe Angst vor dem Test.\nFrau Schmidt: Keine Angst! Ihr seid gut."
+    },
+    {
+      "title": "Nach dem Test",
+      "body": "Anna: Der Test ist vorbei. Wie war er?\nSarah: Lesen war gut. Hören war nicht so gut.\nAnna: Ich schreibe das Ergebnis auf mein Blatt."
+    },
+    {
+      "title": "Punkte zählen",
+      "body": "Tim: Wie viele Punkte hast du?\nLukas: Ich habe 82 Punkte. Und du?\nTim: 78 Punkte. Wir bestehen die Prüfung!"
+    },
+    {
+      "title": "Der Bleistift",
+      "body": "Sarah: Ich habe keinen Bleistift.\nAnna: Hier, nimm meinen Bleistift. Und ein Blatt Papier.\nSarah: Danke! Jetzt kann ich schreiben."
+    },
+    {
+      "title": "Das Zertifikat",
+      "body": "Lukas: Was bekommen wir nach der Prüfung?\nFrau Schmidt: Ein Zertifikat mit eurem Ergebnis. Und eine Note steht auch darauf.\nLukas: Ich zeige das Zertifikat meiner Familie."
+    }
+  ],
+  "reading": {
+    "title": "Der große Test am Freitag",
+    "text": "Der große Test ist am Freitag: die A1-Prüfung. Die Prüfung hat vier Teile: Lesen, Hören, Schreiben und Sprechen. Jeder Teil hat 25 Punkte. Die Prüfung beginnt um neun Uhr. Bringen Sie bitte einen Bleistift und ein Blatt Papier mit. Handys sind verboten. Tim hat ein bisschen Angst, aber er lernt jeden Tag. Am Montag kommt das Ergebnis: Tim hat 84 Punkte, Anna hat 79 Punkte. Sie bestehen die Prüfung und bekommen ein Zertifikat. Die Note ist gut."
+  },
+  "culture": {
+    "title": "The Goethe-Zertifikat A1",
+    "body": "The Goethe-Zertifikat A1 has four parts: Lesen, Hören, Schreiben, Sprechen. Each part gives 25 points — with 60 points or more you have bestanden (passed) and you get the Zertifikat. Schools, universities and offices in Germany know this certificate well."
+  },
+  "grammar": {
+    "title": "Review: Block 11 — The Exam Block",
+    "body": "Review: Block 11 — the exam block:\n1. Prepositions with the accusative (71): für, gegen, durch, ohne, um + Akk. Das Geschenk ist für dich. Der Kurs beginnt um neun Uhr.\n2. Verbs with prepositions (72): warten auf + Akk, sich freuen auf/über + Akk, bitten um + Akk, träumen von + Dat.\n3. Signs (73): geöffnet / geschlossen / verboten; der Eingang, der Ausgang. Read the question first!\n4. Announcements (74): die Abfahrt, die Ankunft, das Gleis, die Verspätung. Listen for the numbers!\n5. Writing (75): Absender, Datum, Betreff, Anrede, Grußformel, Unterschrift — about 30 words.\n6. Speaking (76): questions about a Thema; a polite Bitte with bitte; react: Ja, gern. / Tut mir leid.\n7. The exam (77): Die Prüfung hat vier Teile. Jeder Teil hat 25 Punkte — 100 Punkte. 60 Punkte oder mehr: bestanden! Du bekommst das Zertifikat.",
+    "quizzes": [
+      {
+        "question": "Test: Ich warte ___ den Lehrer.",
+        "questionAr": "اختبار — كمّل الفراغ: Ich warte ___ den Lehrer. (مستني)",
+        "options": [
+          "auf",
+          "um",
+          "von"
+        ],
+        "optionsAr": [
+          "auf (مستني)",
+          "um (حول)",
+          "von (من)"
+        ],
+        "answer": "auf"
+      },
+      {
+        "question": "Test: Es ist Sonntag, acht Uhr morgens. Das Geschäft ist ___.",
+        "questionAr": "اختبار — كمّل الفراغ: Das Geschäft ist ___. (مقفول)",
+        "options": [
+          "geschlossen",
+          "geöffnet",
+          "groß"
+        ],
+        "optionsAr": [
+          "geschlossen (مقفول)",
+          "geöffnet (مفتوح)",
+          "groß (كبير)"
+        ],
+        "answer": "geschlossen"
+      },
+      {
+        "question": "Test: Der Zug hat zehn Minuten ___.",
+        "questionAr": "اختبار — كمّل الفراغ: Der Zug hat zehn Minuten ___. (تأخير)",
+        "options": [
+          "Verspätung",
+          "Abfahrt",
+          "Ankunft"
+        ],
+        "optionsAr": [
+          "Verspätung (تأخير)",
+          "Abfahrt (قيام)",
+          "Ankunft (وصول)"
+        ],
+        "answer": "Verspätung"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "I pass the exam.",
+      "questionAr": "أنا هنجح في الامتحان.",
+      "answer": "Ich bestehe die Prüfung."
+    },
+    {
+      "question": "You get a certificate.",
+      "questionAr": "هتاخد شهادة.",
+      "answer": "Du bekommst ein Zertifikat."
+    }
+  ],
+  "listening": {
+    "title": "Listening: Mock Exam — An Announcement",
+    "steps": [
+      "Listen: when is the exam?",
+      "Listen: what must you bring?"
+    ],
+    "script": "Achtung, eine Durchsage für alle Schüler: Die A1-Prüfung ist am Freitag um neun Uhr. Bringen Sie bitte einen Bleistift mit. Handys sind im Zimmer verboten. Das Ergebnis kommt am Montag. Alles Gute!",
+    "quiz": {
+      "question": "When is the exam?",
+      "questionAr": "الامتحان إمتى؟",
+      "options": [
+        "On Friday at nine",
+        "On Monday at nine",
+        "On Friday at two"
+      ],
+      "optionsAr": [
+        "يوم الجمعة الساعة تسعة",
+        "يوم الاتنين الساعة تسعة",
+        "يوم الجمعة الساعة اتنين"
+      ],
+      "answer": "On Friday at nine"
+    }
+  },
+  "writing": "Exam task (Schreiben Teil 2): Write a short message to your teacher (about 30 words). Points: Du kannst am Freitag nicht zur Prüfung kommen. Du fragst: Wann ist die Prüfung für dich? Du bittest um einen neuen Termin. Use Absender, Datum, Betreff, Anrede, Grußformel and your name.",
+  "model": "Absender: Tim Berger, Gartenstraße 5, 10115 Berlin\nDatum: Berlin, den siebzehnten Dezember\nBetreff: Die Prüfung am Freitag\nSehr geehrte Frau Schmidt,\nich kann am Freitag nicht zur Prüfung kommen. Ich bin krank. Wann ist die Prüfung für mich? Ich bitte um einen neuen Termin.\nMit freundlichen Grüßen\nTim Berger",
+  "checkpoint": "Block 11 test: Can you read signs, understand announcements, write an exam message and make requests — and pass your mini mock exam?",
+  "vocabQuiz": [
+    {
+      "word": "das Ergebnis",
+      "options": [
+        "the result",
+        "the point",
+        "the certificate"
+      ],
+      "optionsAr": [
+        "النتيجة",
+        "النقطة",
+        "الشهادة"
+      ],
+      "answer": "the result"
+    },
+    {
+      "word": "bestehen",
+      "options": [
+        "to pass",
+        "to wait",
+        "to sign"
+      ],
+      "optionsAr": [
+        "ينجح",
+        "يستنى",
+        "يمضي"
+      ],
+      "answer": "to pass"
+    }
+  ],
+  "comprehension": {
+    "question": "How many points does Tim have?",
+    "questionAr": "تيم جاب كام نقطة؟",
+    "options": [
+      "84 points",
+      "79 points",
+      "25 points"
+    ],
+    "optionsAr": [
+      "٨٤ نقطة",
+      "٧٩ نقطة",
+      "٢٥ نقطة"
+    ],
+    "answer": "84 points"
+  },
+  "trueFalse": [
+    {
+      "statement": "The exam begins at nine o'clock.",
+      "statementAr": "الامتحان بيبدأ الساعة تسعة.",
+      "answer": true
+    },
+    {
+      "statement": "Anna has more points than Tim.",
+      "statementAr": "آنا جابت نقط أكتر من تيم.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Block 11 Final Review",
+    "instructions": "Choose the correct answer. Everything from Block 11 is here.",
+    "quiz": [
+      {
+        "question": "Recycle: Sie bittet ___ einen neuen Termin.",
+        "questionAr": "مراجعة — كمّل الفراغ: Sie bittet ___ einen neuen Termin. (بتطلب)",
+        "options": [
+          "um",
+          "auf",
+          "von"
+        ],
+        "optionsAr": [
+          "um (بتطلب)",
+          "auf (على)",
+          "von (من)"
+        ],
+        "answer": "um"
+      },
+      {
+        "question": "Recycle: ‚Sehr geehrte Frau Schmidt' ist ___.",
+        "questionAr": "مراجعة — كمّل الفراغ: ‚Sehr geehrte Frau Schmidt' ist ___. (نداء)",
+        "options": [
+          "eine Anrede",
+          "eine Grußformel",
+          "ein Betreff"
+        ],
+        "optionsAr": [
+          "eine Anrede (نداء)",
+          "eine Grußformel (تحية ختامية)",
+          "ein Betreff (موضوع)"
+        ],
+        "answer": "eine Anrede"
+      },
+      {
+        "question": "Recycle: Kannst du mir bitte helfen? — ___",
+        "questionAr": "مراجعة — تقدر تساعدني؟ — ___",
+        "options": [
+          "Ja, gern.",
+          "Nein, er heißt Tim.",
+          "Um neun Uhr."
+        ],
+        "optionsAr": [
+          "Ja, gern. (أيوه، بكل سرور)",
+          "Nein, er heißt Tim. (لأ، اسمه تيم)",
+          "Um neun Uhr. (الساعة تسعة)"
+        ],
+        "answer": "Ja, gern."
+      }
+    ]
+  },
+  "id": 77
+}

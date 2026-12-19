@@ -1,0 +1,269 @@
+{
+  "level": "A1.4",
+  "title": "Tag 73: Lesetraining: Schilder & Anzeigen",
+  "subtitle": "Reading Training: Signs and Notices (Exam: Lesen)",
+  "description": "Exam training for Lesen: signs, notices and short ads. You learn to find Eingang and Ausgang at once — and to see what is geöffnet, geschlossen or verboten.",
+  "focus": "reading strategies for the exam; signs, notices, prohibitions (Lesen: Schilder und kurze Texte)",
+  "objectives": [
+    "Read German signs and notices quickly (Lesen training)",
+    "Understand geöffnet, geschlossen and verboten at a glance",
+    "Find the entrance and the exit: Eingang, Ausgang",
+    "Use exam strategies: read the question first, look for key words",
+    "Name sign words: das Schild, der Pfeil, der Notausgang"
+  ],
+  "vocabulary": [
+    [
+      "das Schild",
+      "the sign (اليافطة)",
+      "Auf dem Schild steht: Geöffnet."
+    ],
+    [
+      "geöffnet",
+      "open (مفتوح)",
+      "Das Geschäft ist heute geöffnet."
+    ],
+    [
+      "geschlossen",
+      "closed (مقفول)",
+      "Die Bank ist am Sonntag geschlossen."
+    ],
+    [
+      "der Eingang",
+      "the entrance (المدخل)",
+      "Der Eingang ist hier links."
+    ],
+    [
+      "der Ausgang",
+      "the exit (المخرج)",
+      "Wo ist der Ausgang?"
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Im Geschäft",
+      "body": "Anna: Schau, das Schild! Das Geschäft ist geöffnet.\nTim: Und hier ist der Eingang. Der Pfeil zeigt nach rechts."
+    },
+    {
+      "title": "Am Bahnhof",
+      "body": "Lukas: Wo ist der Ausgang?\nSarah: Dort, links. Siehst du das Schild?\nLukas: Ja. Und die Toilette ist dort auch."
+    },
+    {
+      "title": "Im Park",
+      "body": "Tim: Hier ist ein Schild: Rauchen verboten!\nAnna: Und dort: Hunde verboten.\nTim: Gut. Wir rauchen nicht und wir haben keinen Hund."
+    },
+    {
+      "title": "Geschlossen",
+      "body": "Sarah: Das Café ist geschlossen. Auf dem Schild steht: Montag geschlossen.\nLukas: Schade! Wir trinken den Kaffee zu Hause."
+    },
+    {
+      "title": "Der Notausgang",
+      "body": "Frau Schmidt: Kinder, wo ist der Notausgang?\nTim: Dort hinten, Frau Schmidt. Das Schild ist grün.\nFrau Schmidt: Richtig. Der Notausgang ist nie geschlossen."
+    }
+  ],
+  "reading": {
+    "title": "Schilder in der Stadt",
+    "text": "Tim ist in der Stadt. Er liest die Schilder. Am Geschäft steht: Geöffnet von neun bis achtzehn Uhr. An der Tür steht: Bitte nicht rauchen! Rauchen ist hier verboten. Tim sucht die Toilette. Ein Pfeil zeigt nach links: Toilette. Dann sucht er den Ausgang. Das Schild sagt: Ausgang und Notausgang rechts. Am Abend ist das Geschäft geschlossen. Tim geht zum Ausgang und dann nach Hause."
+  },
+  "culture": {
+    "title": "Signs Everywhere: Ordnung in Public",
+    "body": "Germany loves signs: every shop door shows geöffnet or geschlossen and the opening times. In trains and libraries you see 'Ruhe, bitte!' — quiet, please. Reading the signs in the street is the fastest German lesson of all."
+  },
+  "grammar": {
+    "title": "Lesestrategien: Schilder und kurze Texte lesen",
+    "body": "Lesen in the exam (signs and notices, short texts):\n1. Strategy: first read the question, then look for the key word in the text. You do not translate every word.\n2. Sign words: das Schild (the sign), der Eingang (entrance), der Ausgang (exit), der Notausgang (emergency exit).\n3. geöffnet = open, geschlossen = closed: Das Geschäft ist geöffnet. Die Bank ist geschlossen.\n4. verboten = forbidden: Rauchen verboten! Hunde verboten. A sign is a short order — the verb stands at the end or is missing.\n5. Short forms on signs: Eingang hier. Ausgang rechts. Toilette links. No verb — the sign shows the way, and der Pfeil (the arrow) helps.",
+    "quizzes": [
+      {
+        "question": "Auf dem Schild steht: ‚Die Bank ist geschlossen.' Was ist richtig?",
+        "questionAr": "اليافطة مكتوب عليها: البنك مقفول. إيه الصح؟",
+        "options": [
+          "Man kann nicht in die Bank.",
+          "Die Bank ist geöffnet.",
+          "Die Bank ist groß."
+        ],
+        "optionsAr": [
+          "Man kann nicht in die Bank. (محدش يقدر يدخل البنك)",
+          "Die Bank ist geöffnet. (البنك مفتوح)",
+          "Die Bank ist groß. (البنك كبير)"
+        ],
+        "answer": "Man kann nicht in die Bank."
+      },
+      {
+        "question": "Du suchst die Toilette. Der Pfeil zeigt nach links. Wohin gehst du?",
+        "questionAr": "إنت بتدور على الحمام. السهم بيشاور شمال. تروح فين؟",
+        "options": [
+          "Nach links.",
+          "Nach rechts.",
+          "Nach Hause."
+        ],
+        "optionsAr": [
+          "Nach links. (شمال)",
+          "Nach rechts. (يمين)",
+          "Nach Hause. (البيت)"
+        ],
+        "answer": "Nach links."
+      },
+      {
+        "question": "Im Park steht: ‚Rauchen verboten.' Was darfst du nicht?",
+        "questionAr": "في الجنينة مكتوب: ممنوع التدخين. إيه الممنوع؟",
+        "options": [
+          "Rauchen.",
+          "Laufen.",
+          "Sitzen."
+        ],
+        "optionsAr": [
+          "Rauchen. (التدخين)",
+          "Laufen. (الجري)",
+          "Sitzen. (القعدة)"
+        ],
+        "answer": "Rauchen."
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "The shop is closed on Sunday.",
+      "questionAr": "المحل مقفول يوم الحد.",
+      "answer": "Das Geschäft ist am Sonntag geschlossen."
+    },
+    {
+      "question": "Where is the exit?",
+      "questionAr": "المخرج فين؟",
+      "answer": "Wo ist der Ausgang?"
+    }
+  ],
+  "listening": {
+    "title": "Listening: In a Shop",
+    "steps": [
+      "Listen: until when is the shop open today?",
+      "Listen: where are the toilets?"
+    ],
+    "script": "Willkommen im Geschäft! Der Eingang ist links. Die Toiletten sind rechts — der Pfeil zeigt den Weg. Das Geschäft ist heute bis achtzehn Uhr geöffnet. Morgen ist Sonntag, da ist es geschlossen. Der Ausgang ist hinten. Vielen Dank für Ihren Besuch!",
+    "quiz": {
+      "question": "How long is the shop open today?",
+      "questionAr": "المحل مفتوح لحد الساعة كام النهارده؟",
+      "options": [
+        "Until 18:00",
+        "Until 20:00",
+        "Until 12:00"
+      ],
+      "optionsAr": [
+        "لحد ١٨",
+        "لحد ٢٠",
+        "لحد ١٢"
+      ],
+      "answer": "Until 18:00"
+    }
+  },
+  "writing": "Write the signs for a small café (4 signs): the name and the opening times, one verboten sign, the way to the Toilette, and the Ausgang. Begin: Café Anna — Geöffnet: ... / Rauchen verboten! / Toilette: ... / Ausgang: ...",
+  "model": "Café Anna. Geöffnet: Montag bis Samstag, acht bis achtzehn Uhr. Rauchen verboten! Die Toilette ist links. Der Ausgang ist rechts.",
+  "checkpoint": "Can you read German signs fast — geöffnet, geschlossen, verboten, Eingang, Ausgang — and find the key word in a short text?",
+  "vocabQuiz": [
+    {
+      "word": "der Ausgang",
+      "options": [
+        "the exit",
+        "the entrance",
+        "the sign"
+      ],
+      "optionsAr": [
+        "المخرج",
+        "المدخل",
+        "اليافطة"
+      ],
+      "answer": "the exit"
+    },
+    {
+      "word": "geschlossen",
+      "options": [
+        "closed",
+        "open",
+        "forbidden"
+      ],
+      "optionsAr": [
+        "مقفول",
+        "مفتوح",
+        "ممنوع"
+      ],
+      "answer": "closed"
+    }
+  ],
+  "comprehension": {
+    "question": "Where does the arrow point for the toilets?",
+    "questionAr": "السهم بيشاور على الحمام فين؟",
+    "options": [
+      "To the left",
+      "To the right",
+      "Straight ahead"
+    ],
+    "optionsAr": [
+      "شمال",
+      "يمين",
+      "قدام"
+    ],
+    "answer": "To the left"
+  },
+  "trueFalse": [
+    {
+      "statement": "The shop is open from nine to eighteen.",
+      "statementAr": "المحل مفتوح من تسعة لتمنتاشر.",
+      "answer": true
+    },
+    {
+      "statement": "Smoking is allowed in the shop.",
+      "statementAr": "التدخين مسموح في المحل.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Review: Days 71-72",
+    "instructions": "Choose the correct answer. Waiting, dreaming and the accusative prepositions are back.",
+    "quiz": [
+      {
+        "question": "Recycle: Ich warte ___ meine Schwester.",
+        "questionAr": "مراجعة — كمّل الفراغ: Ich warte ___ meine Schwester. (مستني)",
+        "options": [
+          "auf",
+          "für",
+          "mit"
+        ],
+        "optionsAr": [
+          "auf (مستني)",
+          "für (لـ)",
+          "mit (مع)"
+        ],
+        "answer": "auf"
+      },
+      {
+        "question": "Recycle: Das Buch ist ___ meinen Bruder.",
+        "questionAr": "مراجعة — كمّل الفراغ: Das Buch ist ___ meinen Bruder. (لأخويا)",
+        "options": [
+          "für",
+          "mit",
+          "von"
+        ],
+        "optionsAr": [
+          "für (لـ)",
+          "mit (مع)",
+          "von (من)"
+        ],
+        "answer": "für"
+      },
+      {
+        "question": "Recycle: Sie träumt ___ einem Haus.",
+        "questionAr": "مراجعة — كمّل الفراغ: Sie träumt ___ einem Haus. (بتحلم بـ)",
+        "options": [
+          "von",
+          "auf",
+          "um"
+        ],
+        "optionsAr": [
+          "von (بـ)",
+          "auf (على)",
+          "um (حول)"
+        ],
+        "answer": "von"
+      }
+    ]
+  },
+  "id": 73
+}

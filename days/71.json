@@ -1,0 +1,269 @@
+{
+  "level": "A1.4",
+  "title": "Tag 71: Für, ohne, um: Akkusativpräpositionen",
+  "subtitle": "Prepositions with the Accusative: für, gegen, durch, ohne, um",
+  "description": "Today the accusative gets its own prepositions: a gift für Anna, a game gegen Berlin, a drive durch den Tunnel — and the clock with um.",
+  "focus": "prepositions with the accusative: für, gegen, durch, ohne, um; contrast: dative prepositions (mit, nach, von, bei, zu)",
+  "objectives": [
+    "Use für, gegen, durch, ohne and um with the accusative",
+    "Say who a present is for: Das Geschenk ist für …",
+    "Talk about games (gegen), ways (durch) and times (um)",
+    "Say what you do without: ohne Schirm, ohne Milch",
+    "Contrast the accusative prepositions with mit, von, bei (dative)"
+  ],
+  "vocabulary": [
+    [
+      "für",
+      "for (لـ / عشان)",
+      "Das Geschenk ist für meine Schwester."
+    ],
+    [
+      "gegen",
+      "against (ضد)",
+      "Der Ball fliegt gegen die Wand."
+    ],
+    [
+      "durch",
+      "through (عبر / من خلال)",
+      "Wir fahren durch den Tunnel."
+    ],
+    [
+      "ohne",
+      "without (بدون / من غير)",
+      "Er trinkt den Kaffee ohne Milch."
+    ],
+    [
+      "um",
+      "around / at (a time) (حول / في الساعة)",
+      "Der Kurs beginnt um neun Uhr."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Ein Geschenk für Sarah",
+      "body": "Tim: Das Buch ist für Sarah. Sie hat morgen Geburtstag.\nAnna: Sind die Blumen auch für Sarah?\nTim: Ja. Und ein Kuchen ist für Lukas."
+    },
+    {
+      "title": "Fußball im Park",
+      "body": "Tim: Wer spielt heute?\nLukas: Wir spielen gegen die Mannschaft aus München.\nTim: Schau, der Ball! Er fliegt gegen die Wand.\nLukas: Kein Problem. Wir spielen und lachen."
+    },
+    {
+      "title": "Durch den Tunnel",
+      "body": "Anna: Fahren wir durch den Tunnel?\nSarah: Ja, der Tunnel ist kurz. Dann sind wir in der Stadt.\nAnna: Ich fahre gern durch die Stadt."
+    },
+    {
+      "title": "Ohne Schirm",
+      "body": "Tim: Es regnet! Und ich bin ohne Schirm hier.\nLukas: Und ohne Hut! Nimm meinen Schirm. Ich habe eine Jacke.\nTim: Danke! Ohne dich ist der Regen kein Problem."
+    },
+    {
+      "title": "Ohne Brille",
+      "body": "Sarah: Ich finde meine Brille nicht. Ohne Brille sehe ich nichts.\nAnna: Hier ist sie, auf dem Tisch.\nSarah: Danke! Jetzt sehe ich alles."
+    }
+  ],
+  "reading": {
+    "title": "Tims schöner Tag",
+    "text": "Heute ist ein schöner Tag. Tim kauft ein Geschenk für seine Oma: ein Buch und Blumen. Am Nachmittag spielt Tim Fußball. Seine Mannschaft spielt gegen Berlin. Der Ball fliegt einmal gegen die Wand, aber das Spiel ist gut. Am Abend fährt Tim mit dem Bus durch die Stadt. Er fährt auch durch einen Tunnel. Dann regnet es. Tim ist ohne Schirm und ohne Hut unterwegs. Er hat auch seine Brille nicht. Um acht Uhr ist er zu Hause. Er trinkt einen Tee."
+  },
+  "culture": {
+    "title": "Small Gifts: Flowers for the Host",
+    "body": "When Germans invite you home, a small gift is normal: flowers, chocolate or a bottle of wine — 'Das ist für dich!' A big, expensive gift is not normal. The gift is for the host, and you give it at the door, with a smile."
+  },
+  "grammar": {
+    "title": "Präpositionen mit Akkusativ: für, gegen, durch, ohne, um",
+    "body": "1. These five prepositions always take the accusative: für, gegen, durch, ohne, um. Accusative: den/einen (m), die/eine (f), das/ein (n), die (pl).\n2. für + Akk (for): Das Geschenk ist für meinen Bruder. Für wen ist das Buch? — Für Sarah.\n3. gegen + Akk (against): Wir spielen gegen die Mannschaft aus Berlin. Der Ball fliegt gegen die Wand.\n4. durch + Akk (through): Wir fahren durch den Tunnel. Er geht durch die Tür.\n5. ohne + Akk (without): Ich trinke den Kaffee ohne Milch. Clothes often stand without an article after ohne: ohne Hut, ohne Jacke.\n6. um + Akk: (a) time: Der Film beginnt um acht Uhr. (b) around: Wir laufen um den Park.\n7. Contrast — dative prepositions (days 43/51): mit dem Bus, nach Hause, von Berlin, bei Oma, zu Hause. Rule: für/gegen/durch/ohne/um → Akkusativ; mit/nach/von/bei/zu → Dativ.",
+    "quizzes": [
+      {
+        "question": "Das Geschenk ist ___ meinen Bruder.",
+        "questionAr": "الهدية دي ___ أخويا. (لأجل)",
+        "options": [
+          "für",
+          "mit",
+          "von"
+        ],
+        "optionsAr": [
+          "für (لـ)",
+          "mit (مع)",
+          "von (من)"
+        ],
+        "answer": "für"
+      },
+      {
+        "question": "Wir spielen heute ___ die Mannschaft aus München.",
+        "questionAr": "إحنا بنلعب النهارده ___ فريق ميونخ. (ضد)",
+        "options": [
+          "gegen",
+          "durch",
+          "bei"
+        ],
+        "optionsAr": [
+          "gegen (ضد)",
+          "durch (من خلال)",
+          "bei (عند)"
+        ],
+        "answer": "gegen"
+      },
+      {
+        "question": "Der Zug kommt ___ sechs Uhr an.",
+        "questionAr": "القطر بيوصل ___ الساعة ستة. (في)",
+        "options": [
+          "um",
+          "ohne",
+          "für"
+        ],
+        "optionsAr": [
+          "um (في الساعة)",
+          "ohne (من غير)",
+          "für (لـ)"
+        ],
+        "answer": "um"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "The gift is for my sister.",
+      "questionAr": "الهدية دي لأختي.",
+      "answer": "Das Geschenk ist für meine Schwester."
+    },
+    {
+      "question": "He drinks the coffee without milk.",
+      "questionAr": "هو بيشرب القهوة من غير لبن.",
+      "answer": "Er trinkt den Kaffee ohne Milch."
+    }
+  ],
+  "listening": {
+    "title": "Listening: A Message for the Class",
+    "steps": [
+      "Listen: who is the gift for?",
+      "Listen: when does the game begin?"
+    ],
+    "script": "Guten Tag! Hier ist eine Nachricht für die Klasse: Am Samstag ist unser Fußballspiel. Wir spielen gegen die Schule aus München. Das Spiel beginnt um drei Uhr im Park. Tim kauft ein Geschenk für Frau Schmidt: Blumen und ein Buch. Und bitte: Kommt ohne Auto, der Park ist klein. Fahrt mit dem Bus durch die Stadt!",
+    "quiz": {
+      "question": "Who is the gift for?",
+      "questionAr": "الهدية دي لمين؟",
+      "options": [
+        "For Frau Schmidt",
+        "For Anna",
+        "For Lukas"
+      ],
+      "optionsAr": [
+        "لفرو شميت",
+        "لآنا",
+        "للوكاس"
+      ],
+      "answer": "For Frau Schmidt"
+    }
+  },
+  "writing": "Write 4 sentences with the new prepositions: a gift with für, a game with gegen, a way with durch, and a time with um. Begin: Das Geschenk ist für ... / Wir spielen gegen ... / Wir fahren durch ... / Der Kurs beginnt um ...",
+  "model": "Das Geschenk ist für meine Mutter. Wir spielen am Samstag gegen Berlin. Wir fahren mit dem Bus durch die Stadt. Der Deutschkurs beginnt um neun Uhr.",
+  "checkpoint": "Can you use für, gegen, durch, ohne and um with the accusative — and say how they differ from mit, von and bei?",
+  "vocabQuiz": [
+    {
+      "word": "ohne",
+      "options": [
+        "without",
+        "with",
+        "through"
+      ],
+      "optionsAr": [
+        "من غير",
+        "مع",
+        "من خلال"
+      ],
+      "answer": "without"
+    },
+    {
+      "word": "durch",
+      "options": [
+        "through",
+        "against",
+        "for"
+      ],
+      "optionsAr": [
+        "من خلال",
+        "ضد",
+        "لـ"
+      ],
+      "answer": "through"
+    }
+  ],
+  "comprehension": {
+    "question": "What does Tim buy for his grandmother?",
+    "questionAr": "تيم بيشتري إيه لجدته؟",
+    "options": [
+      "A book and flowers",
+      "A cake and tea",
+      "A hat and an umbrella"
+    ],
+    "optionsAr": [
+      "كتاب وورد",
+      "تورتة وشاي",
+      "برنيطة وشمسية"
+    ],
+    "answer": "A book and flowers"
+  },
+  "trueFalse": [
+    {
+      "statement": "Tim's team plays against Munich.",
+      "statementAr": "فريق تيم بيلعب ضد ميونخ.",
+      "answer": false
+    },
+    {
+      "statement": "Tim is at home at eight o'clock.",
+      "statementAr": "تيم بيبقى في البيت الساعة تمانية.",
+      "answer": true
+    }
+  ],
+  "review": {
+    "title": "Review: Days 64-70 + Today",
+    "instructions": "Choose the correct answer. Weather, superlative and the dative contrast are back.",
+    "quiz": [
+      {
+        "question": "Recycle: Es ___ heute. Nimm den Schirm mit!",
+        "questionAr": "مراجعة — كمّل الفراغ: Es ___ heute. (بتمطر)",
+        "options": [
+          "regnet",
+          "schneit",
+          "regnen"
+        ],
+        "optionsAr": [
+          "regnet (بتمطر)",
+          "schneit (بتنزل تلج)",
+          "regnen (المصدر)"
+        ],
+        "answer": "regnet"
+      },
+      {
+        "question": "Recycle: Das Pferd läuft ___.",
+        "questionAr": "مراجعة — كمّل الفراغ: Das Pferd läuft ___. (الأسرع)",
+        "options": [
+          "am schnellsten",
+          "am schnellste",
+          "am schneller"
+        ],
+        "optionsAr": [
+          "am schnellsten (الأسرع)",
+          "am schnellste (ناقصة حرف)",
+          "am schneller (أسرع — مقارنة)"
+        ],
+        "answer": "am schnellsten"
+      },
+      {
+        "question": "Sie fährt ___ dem Bus zur Arbeit.",
+        "questionAr": "كمّل الفراغ: Sie fährt ___ dem Bus zur Arbeit. (بالأتوبيس)",
+        "options": [
+          "mit",
+          "für",
+          "gegen"
+        ],
+        "optionsAr": [
+          "mit (مع)",
+          "für (لـ)",
+          "gegen (ضد)"
+        ],
+        "answer": "mit"
+      }
+    ]
+  },
+  "id": 71
+}

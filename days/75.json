@@ -1,0 +1,269 @@
+{
+  "level": "A1.4",
+  "title": "Tag 75: Schreibtraining: Nachrichten & E-Mails",
+  "subtitle": "Writing Training: Messages and E-Mails (Exam: Schreiben Teil 2)",
+  "description": "Exam training for Schreiben Teil 2, complete: the anatomy of a good message — Absender, Datum, Betreff, Anrede, Grußformel and Unterschrift — and a full model with about 30 words.",
+  "focus": "Schreiben Teil 2 complete: structure, greeting formulas (Grußformeln), about 30 words",
+  "objectives": [
+    "Build a message like the exam wants: Absender, Datum, Betreff",
+    "Begin and end correctly: Anrede and Grußformel",
+    "Write about 30 words that answer all the points",
+    "Sign your name: unterschreiben",
+    "Name the parts: der Gruß, das Datum, die Zeile"
+  ],
+  "vocabulary": [
+    [
+      "der Gruß",
+      "the greeting / regards (التحية)",
+      "Viele Grüße an deine Familie!"
+    ],
+    [
+      "das Datum",
+      "the date (التاريخ)",
+      "Schreib bitte das Datum auf den Brief."
+    ],
+    [
+      "der Absender",
+      "the sender (المُرسِل)",
+      "Der Absender steht oben auf dem Brief."
+    ],
+    [
+      "die Zeile",
+      "the line (السطر)",
+      "Die erste Zeile ist der Betreff."
+    ],
+    [
+      "unterschreiben",
+      "to sign (يمضي / يوقّع)",
+      "Unterschreiben Sie bitte hier!"
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Eine E-Mail schreiben",
+      "body": "Tim: Ich schreibe eine E-Mail an den Lehrer. Was kommt zuerst?\nAnna: Oben steht der Absender: dein Name und deine Adresse. Dann das Datum."
+    },
+    {
+      "title": "Der Betreff",
+      "body": "Anna: Die erste Zeile ist der Betreff: kurz und klar.\nTim: Betreff: Der Kurs am Montag. Ist das gut?\nAnna: Ja, sehr gut."
+    },
+    {
+      "title": "Die Grußformel",
+      "body": "Tim: Und was schreibe ich zum Schluss?\nAnna: Für den Lehrer ist es besser: Mit freundlichen Grüßen.\nTim: Und dann unterschreibe ich."
+    },
+    {
+      "title": "Ein Brief auf Papier",
+      "body": "Sarah: Ich schreibe einen Brief an meine Oma. Auf Papier!\nLukas: Mit einem Stift? Wie früher!\nSarah: Ja. Der Brief kommt in einen Umschlag."
+    },
+    {
+      "title": "Die Postkarte",
+      "body": "Lukas: Ich schreibe eine Postkarte aus Berlin.\nAnna: Was schreibst du?\nLukas: Liebe Grüße aus Berlin! Das Wetter ist schön."
+    }
+  ],
+  "reading": {
+    "title": "Zwei Nachrichten von Tim",
+    "text": "Tim schreibt heute zwei Nachrichten. Zuerst schreibt er eine E-Mail an Frau Schmidt:\nAbsender: Tim Berger, Gartenstraße 5, 10115 Berlin\nDatum: Berlin, den neunzehnten Dezember\nBetreff: Der Kurs am Montag\nSehr geehrte Frau Schmidt,\nich kann am Montag nicht zum Kurs kommen. Ich bin krank. Ich lerne zu Hause und komme am Mittwoch wieder.\nMit freundlichen Grüßen\nTim Berger\nDann schreibt er einen Brief an seine Oma. Er schreibt mit einem Stift auf Papier. Der Brief kommt in einen Umschlag. Auf dem Tisch liegt auch eine Postkarte aus Hamburg. Tim unterschreibt den Brief und die E-Mail. Jetzt ist alles gut."
+  },
+  "culture": {
+    "title": "Formal or Friendly? German E-Mail Manners",
+    "body": "To an office or a teacher you write: 'Sehr geehrte Frau Schmidt,' and you close with 'Mit freundlichen Grüßen'. To friends: 'Liebe Anna,' and 'Viele Grüße'. And the Betreff line is never empty in a formal mail — a small line, a big difference."
+  },
+  "grammar": {
+    "title": "Schreiben Teil 2: Die ganze Struktur",
+    "body": "Schreiben Teil 2 — the whole structure (the text has about 30 words):\n1. Oben (top): der Absender (your name and address) and das Datum (right side): Berlin, den 19. Dezember.\n2. Die Betreffzeile (subject line): short and clear: Betreff: Der Kurs am Montag.\n3. Die Anrede: formal: Sehr geehrte Frau Schmidt, / Sehr geehrter Herr Braun, — friendly: Liebe Anna, / Lieber Tim,\n4. Der Text: 2-4 short sentences. Answer every point of the task!\n5. Die Grußformel: formal: Mit freundlichen Grüßen — friendly: Viele Grüße / Liebe Grüße.\n6. Die Unterschrift: your full name. You unterschreiben (sign) under the Gruß.\nShort sentences are good sentences.",
+    "quizzes": [
+      {
+        "question": "Was steht ganz oben in einer E-Mail?",
+        "questionAr": "إيه اللي بيبقى فوق خالص في الإيميل؟",
+        "options": [
+          "Der Absender",
+          "Die Grußformel",
+          "Die Unterschrift"
+        ],
+        "optionsAr": [
+          "Der Absender (المُرسِل)",
+          "Die Grußformel (صيغة التحية الختامية)",
+          "Die Unterschrift (التوقيع)"
+        ],
+        "answer": "Der Absender"
+      },
+      {
+        "question": "Für einen Lehrer ist die Grußformel:",
+        "questionAr": "للمعلم صيغة التحية الختامية هي:",
+        "options": [
+          "Mit freundlichen Grüßen",
+          "Tschüss!",
+          "Bis später!"
+        ],
+        "optionsAr": [
+          "Mit freundlichen Grüßen (مع أطيب التحيات)",
+          "Tschüss! (سلام)",
+          "Bis später! (أشوفك بعدين)"
+        ],
+        "answer": "Mit freundlichen Grüßen"
+      },
+      {
+        "question": "‚Berlin, den 19. Dezember' ist ___.",
+        "questionAr": "'برلين، ١٩ ديسمبر' ده ___.",
+        "options": [
+          "das Datum",
+          "der Betreff",
+          "die Anrede"
+        ],
+        "optionsAr": [
+          "das Datum (التاريخ)",
+          "der Betreff (الموضوع)",
+          "die Anrede (النداء)"
+        ],
+        "answer": "das Datum"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "The sender is at the top.",
+      "questionAr": "المُرسِل بيبقى فوق.",
+      "answer": "Der Absender steht oben."
+    },
+    {
+      "question": "Please sign here.",
+      "questionAr": "امضي هنا لو سمحت.",
+      "answer": "Unterschreiben Sie bitte hier!"
+    }
+  ],
+  "listening": {
+    "title": "Listening: The Teacher Explains the Task",
+    "steps": [
+      "Listen: what do you write?",
+      "Listen: how many words?"
+    ],
+    "script": "Guten Tag! Hier ist Schreiben Teil 2: Schreiben Sie eine E-Mail an Ihren Lehrer. Schreiben Sie: Warum können Sie am Freitag nicht kommen? Was lernen Sie zu Hause? Wann kommen Sie wieder? Schreiben Sie ungefähr dreißig Wörter. Vergessen Sie den Betreff und die Grußformel nicht!",
+    "quiz": {
+      "question": "How many words should you write?",
+      "questionAr": "تكتب كام كلمة تقريبًا؟",
+      "options": [
+        "About 30",
+        "About 100",
+        "About 10"
+      ],
+      "optionsAr": [
+        "حوالي ٣٠",
+        "حوالي ١٠٠",
+        "حوالي ١٠"
+      ],
+      "answer": "About 30"
+    }
+  },
+  "writing": "Exam task (Schreiben Teil 2): Your friend Anna is ill. Write her a short message (about 30 words). Points: Du fragst: Wie geht es dir? Du schreibst: Der Kurs ist am Montag um neun Uhr. Du sagst: Ich komme am Mittwoch zu dir. Begin with the Anrede and end with a Grußformel and your name.",
+  "model": "Liebe Anna,\nwie geht es dir? Der Deutschkurs ist am Montag um neun Uhr. Ich komme am Mittwoch zu dir und bringe das Buch mit.\nViele Grüße\nTim",
+  "checkpoint": "Can you write a complete exam message — Absender, Datum, Betreff, Anrede, Grußformel, Unterschrift — in about 30 words?",
+  "vocabQuiz": [
+    {
+      "word": "der Absender",
+      "options": [
+        "the sender",
+        "the date",
+        "the line"
+      ],
+      "optionsAr": [
+        "المُرسِل",
+        "التاريخ",
+        "السطر"
+      ],
+      "answer": "the sender"
+    },
+    {
+      "word": "die Zeile",
+      "options": [
+        "the line",
+        "the greeting",
+        "the signature"
+      ],
+      "optionsAr": [
+        "السطر",
+        "التحية",
+        "التوقيع"
+      ],
+      "answer": "the line"
+    }
+  ],
+  "comprehension": {
+    "question": "What does Tim write second?",
+    "questionAr": "تيم بيكتب إيه تاني حاجة؟",
+    "options": [
+      "A letter to his grandmother",
+      "A postcard",
+      "A form"
+    ],
+    "optionsAr": [
+      "جواب لجدته",
+      "كارت",
+      "استمارة"
+    ],
+    "answer": "A letter to his grandmother"
+  },
+  "trueFalse": [
+    {
+      "statement": "The e-mail is for Frau Schmidt.",
+      "statementAr": "الإيميل لفرو شميت.",
+      "answer": true
+    },
+    {
+      "statement": "Tim writes the letter on the computer.",
+      "statementAr": "تيم بيكتب الجواب على الكمبيوتر.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Review: Days 73-74",
+    "instructions": "Choose the correct answer. Announcements and signs are back.",
+    "quiz": [
+      {
+        "question": "Recycle: Die ___ ist um zwei Uhr: Der Zug kommt an.",
+        "questionAr": "مراجعة — كمّل الفراغ: Die ___ ist um zwei Uhr. (الوصول)",
+        "options": [
+          "Ankunft",
+          "Abfahrt",
+          "Verspätung"
+        ],
+        "optionsAr": [
+          "Ankunft (وصول)",
+          "Abfahrt (قيام)",
+          "Verspätung (تأخير)"
+        ],
+        "answer": "Ankunft"
+      },
+      {
+        "question": "Recycle: Es ist Sonntag. Das Geschäft ist ___.",
+        "questionAr": "مراجعة — كمّل الفراغ: Das Geschäft ist ___. (مقفول)",
+        "options": [
+          "geschlossen",
+          "geöffnet",
+          "alt"
+        ],
+        "optionsAr": [
+          "geschlossen (مقفول)",
+          "geöffnet (مفتوح)",
+          "alt (قديم)"
+        ],
+        "answer": "geschlossen"
+      },
+      {
+        "question": "Recycle: Wo ist der ___? Ich muss raus.",
+        "questionAr": "مراجعة — كمّل الفراغ: Wo ist der ___? (المخرج)",
+        "options": [
+          "Ausgang",
+          "Eingang",
+          "Schild"
+        ],
+        "optionsAr": [
+          "Ausgang (مخرج)",
+          "Eingang (مدخل)",
+          "Schild (يافطة)"
+        ],
+        "answer": "Ausgang"
+      }
+    ]
+  },
+  "id": 75
+}

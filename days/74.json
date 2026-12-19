@@ -1,0 +1,269 @@
+{
+  "level": "A1.4",
+  "title": "Tag 74: Hörentraining: Ansagen & Durchsagen",
+  "subtitle": "Listening Training: Announcements (Exam: Hören)",
+  "description": "Exam training for Hören: station announcements and phone messages. You learn the words of every Durchsage — Gleis, Abfahrt, Ankunft, Verspätung — and how to catch the one number that matters.",
+  "focus": "listening strategies for the exam; announcements and phone messages (Hören: Ansagen und Nachrichten)",
+  "objectives": [
+    "Understand station announcements: Abfahrt, Ankunft, Gleis",
+    "Catch times and delays in a Durchsage",
+    "Use exam strategies: listen for numbers and place names",
+    "Understand a short phone message",
+    "Name announcement words: die Ansage, die Verspätung, der Anschluss"
+  ],
+  "vocabulary": [
+    [
+      "die Ansage",
+      "the announcement (الإعلان)",
+      "Hören Sie die Ansage am Bahnhof."
+    ],
+    [
+      "die Durchsage",
+      "the loudspeaker announcement (النداء بالإذاعة)",
+      "Eine Durchsage: Der Zug hat Verspätung."
+    ],
+    [
+      "die Verspätung",
+      "the delay (التأخير)",
+      "Der Zug hat zehn Minuten Verspätung."
+    ],
+    [
+      "die Abfahrt",
+      "the departure (القيام / المغادرة)",
+      "Die Abfahrt ist um zwölf Uhr."
+    ],
+    [
+      "die Ankunft",
+      "the arrival (الوصول)",
+      "Die Ankunft in Berlin ist um drei Uhr."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Am Bahnhof",
+      "body": "Tim: Hörst du die Durchsage? Der Zug nach Hamburg hat Verspätung.\nAnna: Wie viele Minuten?\nTim: Zehn Minuten. Die Ankunft in Hamburg ist um sechs Uhr."
+    },
+    {
+      "title": "Welches Gleis?",
+      "body": "Sarah: Die Abfahrt ist um neun Uhr, Gleis vier.\nLukas: Steht das im Fahrplan?\nSarah: Ja, und die Ansage sagt es auch."
+    },
+    {
+      "title": "Umsteigen in München",
+      "body": "Lukas: Wir müssen in München umsteigen.\nTim: Der Anschluss nach Berlin fährt von Gleis zwei ab."
+    },
+    {
+      "title": "Der Lautsprecher",
+      "body": "Anna: Der Lautsprecher ist sehr laut. Ich höre die Durchsage nicht gut.\nSarah: Ich schon. Der Zug kommt um zehn Uhr an."
+    },
+    {
+      "title": "Eine Nachricht für Tim",
+      "body": "Tim: Ich höre die Nachricht auf dem Handy: Der Kurs beginnt heute später.\nAnna: Warum?\nTim: Die Lehrerin ist krank. Die Ansage in der Schule sagt: Der Kurs beginnt um elf Uhr."
+    }
+  ],
+  "reading": {
+    "title": "Ein Tag am Bahnhof",
+    "text": "Tim fährt heute nach Berlin. Er ist um acht Uhr am Bahnhof. Er liest den Fahrplan: Abfahrt um neun Uhr, Gleis drei. Dann kommt eine Durchsage über den Lautsprecher: Der Zug nach Berlin hat heute fünfzehn Minuten Verspätung. Tim wartet. In München muss er umsteigen. Der Anschluss nach Berlin fährt um zwölf Uhr von Gleis fünf ab. Die Ankunft in Berlin ist um zwei Uhr. Tim ist müde, aber alles ist gut."
+  },
+  "culture": {
+    "title": "The Famous Durchsage: Trains and Minutes",
+    "body": "At every German Bahnhof you hear: 'Achtung, eine Durchsage!' Then come the facts: Gleis, Abfahrt, Verspätung. Germans plan with the Fahrplan — and everyone knows the joke that the train is the one thing that can be late. In the exam, announcements are short: listen for the number!"
+  },
+  "grammar": {
+    "title": "Hörstrategien: Ansagen und Nachrichten verstehen",
+    "body": "Hören in the exam (announcements and phone messages):\n1. Strategy: read the questions first. In an announcement you need only: Wo? Wann? Welches Gleis? Wie viele Minuten?\n2. The words of every announcement: die Ansage / die Durchsage (announcement), die Abfahrt (departure), die Ankunft (arrival), das Gleis (platform), die Verspätung (delay).\n3. Fixed sentences: Der Zug nach Berlin fährt um neun Uhr von Gleis drei ab. Der Zug hat zehn Minuten Verspätung. Die Ankunft ist um zwei Uhr.\n4. Numbers are the gold: times (um neun Uhr), minutes (zehn Minuten Verspätung), Gleis numbers (Gleis drei).\n5. No panic: in the exam you hear the announcements two times. Listen, write the number down, and check it the second time.",
+    "quizzes": [
+      {
+        "question": "Die Durchsage sagt: Der Zug hat Verspätung. Was ist los?",
+        "questionAr": "النداء بيقول: القطر متأخر. إيه اللي حاصل؟",
+        "options": [
+          "Der Zug ist zu spät.",
+          "Der Zug ist schon da.",
+          "Der Zug ist neu."
+        ],
+        "optionsAr": [
+          "Der Zug ist zu spät. (القطر متأخر)",
+          "Der Zug ist schon da. (القطر وصل خلاص)",
+          "Der Zug ist neu. (القطر جديد)"
+        ],
+        "answer": "Der Zug ist zu spät."
+      },
+      {
+        "question": "‚Ankunft: 15 Uhr.' Der Zug kommt ___ an.",
+        "questionAr": "'الوصول: ١٥'. القطر بيوصل ___.",
+        "options": [
+          "um fünfzehn Uhr",
+          "von Gleis fünf",
+          "mit Verspätung"
+        ],
+        "optionsAr": [
+          "um fünfzehn Uhr (الساعة ١٥)",
+          "von Gleis fünf (من رصيف خمسة)",
+          "mit Verspätung (بتأخير)"
+        ],
+        "answer": "um fünfzehn Uhr"
+      },
+      {
+        "question": "Du musst in München ___. Der Anschluss fährt von Gleis 5 ab.",
+        "questionAr": "لازم ___ في ميونخ. القطر اللي بعديه بيقوم من رصيف خمسة.",
+        "options": [
+          "umsteigen",
+          "abfahren",
+          "ankommen"
+        ],
+        "optionsAr": [
+          "umsteigen (تغيّر القطر)",
+          "abfahren (يقوم)",
+          "ankommen (يوصل)"
+        ],
+        "answer": "umsteigen"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "The train is ten minutes late.",
+      "questionAr": "القطر متأخر عشر دقايق.",
+      "answer": "Der Zug hat zehn Minuten Verspätung."
+    },
+    {
+      "question": "The departure is at nine o'clock.",
+      "questionAr": "القيام الساعة تسعة.",
+      "answer": "Die Abfahrt ist um neun Uhr."
+    }
+  ],
+  "listening": {
+    "title": "Listening: Two Announcements at the Station",
+    "steps": [
+      "Listen to announcement 1: which platform (Gleis)?",
+      "Listen to announcement 2: how many minutes is the delay?"
+    ],
+    "script": "Achtung, eine Durchsage! Der Zug nach Hamburg fährt heute um zehn Uhr von Gleis sechs ab. Die Ankunft in Hamburg ist um ein Uhr. Und eine zweite Durchsage: Der Zug nach München hat heute zwanzig Minuten Verspätung. Er fährt um elf Uhr von Gleis zwei ab. Wir bitten um Entschuldigung.",
+    "quiz": {
+      "question": "Announcement 2: how many minutes is the train to Munich late?",
+      "questionAr": "النداء التاني: قطر ميونخ متأخر كام دقيقة؟",
+      "options": [
+        "20 minutes",
+        "10 minutes",
+        "5 minutes"
+      ],
+      "optionsAr": [
+        "٢٠ دقيقة",
+        "١٠ دقايق",
+        "٥ دقايق"
+      ],
+      "answer": "20 minutes"
+    }
+  },
+  "writing": "Write an announcement (Durchsage) for a station: a train, a city, a time, a Gleis, and a small delay. Begin: Achtung, eine Durchsage! Der Zug nach ... fährt um ... von Gleis ... ab. Er hat ... Minuten Verspätung.",
+  "model": "Achtung, eine Durchsage! Der Zug nach Köln fährt um vierzehn Uhr von Gleis sieben ab. Er hat fünf Minuten Verspätung. Die Ankunft in Köln ist um siebzehn Uhr.",
+  "checkpoint": "Can you understand a station announcement — Abfahrt, Ankunft, Gleis and the minutes of Verspätung — the first time you hear it?",
+  "vocabQuiz": [
+    {
+      "word": "die Verspätung",
+      "options": [
+        "the delay",
+        "the departure",
+        "the arrival"
+      ],
+      "optionsAr": [
+        "التأخير",
+        "القيام",
+        "الوصول"
+      ],
+      "answer": "the delay"
+    },
+    {
+      "word": "die Abfahrt",
+      "options": [
+        "the departure",
+        "the platform",
+        "the delay"
+      ],
+      "optionsAr": [
+        "القيام",
+        "الرصيف",
+        "التأخير"
+      ],
+      "answer": "the departure"
+    }
+  ],
+  "comprehension": {
+    "question": "Where must Tim change trains?",
+    "questionAr": "تيم لازم يغيّر القطر فين؟",
+    "options": [
+      "In Munich",
+      "In Berlin",
+      "In Hamburg"
+    ],
+    "optionsAr": [
+      "في ميونخ",
+      "في برلين",
+      "في هامبورج"
+    ],
+    "answer": "In Munich"
+  },
+  "trueFalse": [
+    {
+      "statement": "Tim's train to Berlin leaves from platform 3.",
+      "statementAr": "قطر تيم لبرلين بيقوم من رصيف تلاتة.",
+      "answer": true
+    },
+    {
+      "statement": "The connection train leaves at two o'clock.",
+      "statementAr": "القطر اللي بعديه بيقوم الساعة اتنين.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Review: Days 71-73",
+    "instructions": "Choose the correct answer. Signs and prepositions are back.",
+    "quiz": [
+      {
+        "question": "Recycle: Auf dem Schild steht: Geschlossen. Das Geschäft ist ___.",
+        "questionAr": "مراجعة — كمّل الفراغ: Das Geschäft ist ___. (مقفول)",
+        "options": [
+          "nicht geöffnet",
+          "geöffnet",
+          "verboten"
+        ],
+        "optionsAr": [
+          "nicht geöffnet (مش مفتوح)",
+          "geöffnet (مفتوح)",
+          "verboten (ممنوع)"
+        ],
+        "answer": "nicht geöffnet"
+      },
+      {
+        "question": "Recycle: Wir fahren ___ den Tunnel.",
+        "questionAr": "مراجعة — كمّل الفراغ: Wir fahren ___ den Tunnel. (من خلال)",
+        "options": [
+          "durch",
+          "mit",
+          "von"
+        ],
+        "optionsAr": [
+          "durch (من خلال)",
+          "mit (مع)",
+          "von (من)"
+        ],
+        "answer": "durch"
+      },
+      {
+        "question": "Recycle: Sie freut sich ___ das Geschenk.",
+        "questionAr": "مراجعة — كمّل الفراغ: Sie freut sich ___ das Geschenk. (فرحانة بـ)",
+        "options": [
+          "über",
+          "auf",
+          "von"
+        ],
+        "optionsAr": [
+          "über (بـ)",
+          "auf (على)",
+          "von (من)"
+        ],
+        "answer": "über"
+      }
+    ]
+  },
+  "id": 74
+}
