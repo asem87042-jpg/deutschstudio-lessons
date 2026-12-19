@@ -1,0 +1,269 @@
+{
+  "level": "A1.3",
+  "title": "Tag 31: Monate, Jahreszeiten & das Datum",
+  "subtitle": "Months, Seasons and the Date",
+  "description": "Today you learn the months, the four seasons and how to say a date in German: 'im Mai' for the month and 'am dritten Mai' for the exact day.",
+  "focus": "months, seasons, dates: im + month, am + ordinal number",
+  "objectives": [
+    "Name the twelve months",
+    "Name the four seasons",
+    "Say a month with 'im': im Mai",
+    "Say a date with 'am': am dritten Mai",
+    "Talk about birthdays and the weather in the seasons"
+  ],
+  "vocabulary": [
+    [
+      "der Monat",
+      "the month (الشهر)",
+      "Der Monat Mai hat 31 Tage."
+    ],
+    [
+      "die Jahreszeit",
+      "the season (فصل السنة)",
+      "Ein Jahr hat vier Jahreszeiten."
+    ],
+    [
+      "der Frühling",
+      "the spring (الربيع)",
+      "Im Frühling ist es warm."
+    ],
+    [
+      "der Sommer",
+      "the summer (الصيف)",
+      "Im Sommer ist es heiß."
+    ],
+    [
+      "der Herbst",
+      "the autumn (الخريف)",
+      "Im Herbst ist es kalt und windig."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Der Winter ist kalt",
+      "body": "Tim: Ist der Winter deine Jahreszeit, Anna?\nAnna: Nein. Ich mag den Frühling.\nTim: Im Winter ist es sehr kalt.\nAnna: Im Frühling ist es warm und schön."
+    },
+    {
+      "title": "Das Wetter im Sommer",
+      "body": "Lukas: Wie ist das Wetter im Sommer?\nSarah: Im Sommer ist es heiß und die Sonne scheint.\nLukas: Und im Herbst?\nSarah: Im Herbst ist das Wetter kalt."
+    },
+    {
+      "title": "Die Feier im Mai",
+      "body": "Anna: Die Feier ist im Mai.\nTim: An welchem Tag?\nAnna: Am dritten Mai.\nTim: Schön! Ich komme gern."
+    },
+    {
+      "title": "Welcher Tag ist heute?",
+      "body": "Frau Schmidt: Welcher Tag ist heute?\nTim: Heute ist der zweite Juni.\nFrau Schmidt: Und welcher Monat ist es?\nTim: Es ist Juni."
+    },
+    {
+      "title": "Die Person reist im Herbst",
+      "body": "Lukas: Die Person reist im Herbst nach Berlin.\nSarah: Im Herbst? Es ist kalt!\nLukas: Ja, aber Berlin ist schön.\nSarah: Gute Reise!"
+    }
+  ],
+  "reading": {
+    "title": "Ein Jahr in Deutschland",
+    "text": "Ein Jahr hat zwölf Monate und vier Jahreszeiten. Der Winter ist kalt. Im Frühling ist das Wetter warm. Der Sommer ist heiß. Eine Person plant eine Feier im Mai. Der Tag ist der dritte Mai. Im Herbst reist die Person nach Berlin. Jede Jahreszeit ist anders."
+  },
+  "culture": {
+    "title": "Seasons in Germany",
+    "body": "Germany has four clear seasons. In winter it can snow, and the days are short. In summer the days are long and people sit outside in the evening. Many town festivals are in spring and summer."
+  },
+  "grammar": {
+    "title": "Months, Seasons and Dates",
+    "body": "1. Months: Januar, Februar, März, April, Mai, Juni, Juli, August, September, Oktober, November, Dezember. Month alone: im + month — im Mai, im Winter, im Frühling.\n2. Exact date: am + ordinal + month — am ersten Mai, am zweiten Juni, am dritten Mai, am vierten Juli, am fünften August. From 6: am sechsten, siebten, achten, neunten, zehnten.\n3. Ask: Welcher Tag ist heute? — Heute ist der zweite Juni. Welches Datum ist heute? — Der zweite Juni.",
+    "quizzes": [
+      {
+        "question": "Die Feier ist ___ Mai.",
+        "questionAr": "كمّل الفراغ: Die Feier ist ___ Mai.",
+        "options": [
+          "im",
+          "am",
+          "in"
+        ],
+        "optionsAr": [
+          "im (في شهر — للشهر)",
+          "am (في يوم — لليوم بالظبط)",
+          "in (في)"
+        ],
+        "answer": "im"
+      },
+      {
+        "question": "Die Feier ist ___ dritten Mai.",
+        "questionAr": "كمّل الفراغ: Die Feier ist ___ dritten Mai.",
+        "options": [
+          "am",
+          "im",
+          "an"
+        ],
+        "optionsAr": [
+          "am (في — لليوم بالظبط)",
+          "im (في شهر)",
+          "an (على / عند)"
+        ],
+        "answer": "am"
+      },
+      {
+        "question": "Der ___ ist kalt: Dezember, Januar, Februar.",
+        "questionAr": "كمّل الفراغ: Der ___ ist kalt: Dezember, Januar, Februar.",
+        "options": [
+          "Winter",
+          "Sommer",
+          "Monat"
+        ],
+        "optionsAr": [
+          "Winter (الشتاء)",
+          "Sommer (الصيف)",
+          "Monat (الشهر)"
+        ],
+        "answer": "Winter"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "The party is on the third of May.",
+      "questionAr": "الحفلة يوم تلاتة مايو.",
+      "answer": "Die Feier ist am dritten Mai."
+    },
+    {
+      "question": "In summer it is hot.",
+      "questionAr": "في الصيف الجو حر.",
+      "answer": "Im Sommer ist es heiß."
+    }
+  ],
+  "listening": {
+    "title": "Listening: A Date in Autumn",
+    "steps": [
+      "Listen for the month.",
+      "Listen for the exact day."
+    ],
+    "script": "Hallo! Die Feier ist im Oktober. Der Tag ist der vierte Oktober. Im Herbst ist es kalt, aber die Feier ist schön.",
+    "quiz": {
+      "question": "When is the party?",
+      "questionAr": "الحفلة إمتى؟",
+      "options": [
+        "on the fourth of October",
+        "on the third of May",
+        "in June"
+      ],
+      "optionsAr": [
+        "يوم أربعة أكتوبر",
+        "يوم تلاتة مايو",
+        "في يونيو"
+      ],
+      "answer": "on the fourth of October"
+    }
+  },
+  "writing": "Write two sentences: your favourite season and a date. Use 'Im ... ist es ...' and 'am ...'.",
+  "model": "Ich mag den Sommer. Im Sommer ist es heiß. Die Feier ist am dritten Mai.",
+  "checkpoint": "Can you name the months and seasons and say a date with 'im' and 'am'?",
+  "vocabQuiz": [
+    {
+      "word": "der Monat",
+      "options": [
+        "the month",
+        "the season",
+        "the day"
+      ],
+      "optionsAr": [
+        "الشهر",
+        "فصل السنة",
+        "اليوم"
+      ],
+      "answer": "the month"
+    },
+    {
+      "word": "der Herbst",
+      "options": [
+        "the autumn",
+        "the spring",
+        "the summer"
+      ],
+      "optionsAr": [
+        "الخريف",
+        "الربيع",
+        "الصيف"
+      ],
+      "answer": "the autumn"
+    }
+  ],
+  "comprehension": {
+    "question": "When is the party in the reading text?",
+    "questionAr": "الحفلة إمتى في نص القراءة؟",
+    "options": [
+      "on the third of May",
+      "in winter",
+      "on the second of June"
+    ],
+    "optionsAr": [
+      "يوم تلاتة مايو",
+      "في الشتاء",
+      "يوم اتنين يونيو"
+    ],
+    "answer": "on the third of May"
+  },
+  "trueFalse": [
+    {
+      "statement": "For a month alone we say 'im Mai'.",
+      "statementAr": "للشهر لوحده بنقول «im Mai».",
+      "answer": true
+    },
+    {
+      "statement": "For an exact date we say 'im dritten Mai'.",
+      "statementAr": "لليوم بالظبط بنقول «im dritten Mai».",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Dates Review",
+    "instructions": "Choose the correct answer. Old words are here too: kalt, warm, die Sonne.",
+    "quiz": [
+      {
+        "question": "Recycle: Im Winter ist es ___.",
+        "questionAr": "مراجعة — كمّل الفراغ: Im Winter ist es ___.",
+        "options": [
+          "kalt",
+          "heiß",
+          "dritten"
+        ],
+        "optionsAr": [
+          "kalt (بارد)",
+          "heiß (حر / سخن)",
+          "dritten (التالت)"
+        ],
+        "answer": "kalt"
+      },
+      {
+        "question": "Der Kurs ist ___ Januar.",
+        "questionAr": "كمّل الفراغ: Der Kurs ist ___ Januar.",
+        "options": [
+          "im",
+          "am",
+          "um"
+        ],
+        "optionsAr": [
+          "im (في شهر)",
+          "am (في يوم بالظبط)",
+          "um (حول / الساعة)"
+        ],
+        "answer": "im"
+      },
+      {
+        "question": "Heute ist der ___ Juni.",
+        "questionAr": "كمّل الفراغ: Heute ist der ___ Juni.",
+        "options": [
+          "zweite",
+          "zweiten",
+          "zwei Monat"
+        ],
+        "optionsAr": [
+          "zweite (التاني — بعد der)",
+          "zweiten (التاني — بعد am)",
+          "zwei Monat (تركيب غلط)"
+        ],
+        "answer": "zweite"
+      }
+    ]
+  },
+  "id": 31
+}

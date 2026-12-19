@@ -1,0 +1,269 @@
+{
+  "level": "A1.3",
+  "title": "Tag 29: Das Alphabet & buchstabieren",
+  "subtitle": "The Alphabet and Spelling",
+  "description": "Today you learn the German alphabet and spell names, phone numbers and e-mail addresses — exactly what you need at the start of the Goethe A1 speaking test.",
+  "focus": "alphabet, spelling, personal data: address, phone number, e-mail",
+  "objectives": [
+    "Name the letters of the German alphabet",
+    "Spell your name slowly and clearly",
+    "Say and spell a phone number",
+    "Say and spell an e-mail address",
+    "Give your address in German"
+  ],
+  "vocabulary": [
+    [
+      "der Buchstabe",
+      "the letter (الحرف)",
+      "Der Buchstabe A ist der erste Buchstabe."
+    ],
+    [
+      "die Adresse",
+      "the address (العنوان)",
+      "Meine Adresse ist Bahnhofstraße 5."
+    ],
+    [
+      "die Telefonnummer",
+      "the phone number (رقم التليفون)",
+      "Meine Telefonnummer ist null eins fünf sieben."
+    ],
+    [
+      "die E-Mail",
+      "the e-mail (الإيميل)",
+      "Meine E-Mail ist tim@post.de."
+    ],
+    [
+      "die Zahl",
+      "the number (الرقم)",
+      "Die Zahl ist fünf."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Im Kurs: Namen buchstabieren",
+      "body": "Frau Schmidt: Guten Morgen, Gruppe! Wie heißt du?\nTim: Ich heiße Tim.\nFrau Schmidt: Buchstabiere bitte: Tim.\nTim: T-I-M.\nFrau Schmidt: Sehr gut, Tim!"
+    },
+    {
+      "title": "Die Person im Büro",
+      "body": "Frau Schmidt: Die Person im Büro fragt: Wie ist Ihre Adresse?\nAnna: Meine Adresse ist Bahnhofstraße 5.\nFrau Schmidt: Und Ihre Telefonnummer?\nAnna: Null, eins, fünf, sieben, zwei, drei, vier."
+    },
+    {
+      "title": "Das Buch",
+      "body": "Tim: Anna, was ist das?\nAnna: Das ist ein Buch.\nTim: Buchstabiere bitte: Buch.\nAnna: B-U-C-H.\nTim: Danke!"
+    },
+    {
+      "title": "Der Test am Freitag",
+      "body": "Lukas: Der Test ist am Freitag.\nSarah: Buchstabiere bitte: Test.\nLukas: T-E-S-T.\nSarah: Gut. Der Test ist klein."
+    },
+    {
+      "title": "Die E-Mail von Anna",
+      "body": "Tim: Wie ist deine E-Mail, Anna?\nAnna: Anna@post.de. A-N-N-A, ät, P-O-S-T, Punkt, D-E.\nTim: Danke, Anna!"
+    }
+  ],
+  "reading": {
+    "title": "Ein Tag im Deutschkurs",
+    "text": "Der Tag im Deutschkurs beginnt um neun Uhr. Die Gruppe ist klein. Eine Person buchstabiert ihren Namen: S-A-R-A-H. Anna liest im Buch. Der Test ist am Freitag. Frau Schmidt schreibt eine E-Mail. Am Ende sagt die Gruppe: Auf Wiedersehen!"
+  },
+  "culture": {
+    "title": "Spelling in Germany",
+    "body": "In offices and on the phone, Germans often spell names letter by letter. For e-mail addresses they say 'ät' for @ and 'Punkt' for the dot. Clear spelling is part of the Goethe A1 speaking test."
+  },
+  "grammar": {
+    "title": "The Alphabet and Spelling",
+    "body": "1. The alphabet: A (a), B (be), C (ce), D (de), E (e), F (ef), G (ge), H (ha), I (i), J (jot), K (ka), L (el), M (em), N (en), O (o), P (pe), Q (qu), R (er), S (es), T (te), U (u), V (vau), W (we), X (ix), Y (ypsilon), Z (zett). Also: Ä, Ö, Ü and ß (Eszett).\n2. Ask: Wie buchstabiert man das? — Buchstabiere bitte!\n3. In an e-mail: @ = ät, . = Punkt, - = Bindestrich. Example: tim@post.de = T-I-M, ät, P-O-S-T, Punkt, D-E.",
+    "quizzes": [
+      {
+        "question": "Wie buchstabiert man 'Tim'?",
+        "questionAr": "بنتهجّى «Tim» إزاي؟",
+        "options": [
+          "T-I-M",
+          "T-E-M",
+          "D-I-M"
+        ],
+        "optionsAr": [
+          "T-I-M",
+          "T-E-M",
+          "D-I-M"
+        ],
+        "answer": "T-I-M"
+      },
+      {
+        "question": "Der Buchstabe B heißt ___.",
+        "questionAr": "حرف الـ B اسمه ___.",
+        "options": [
+          "be",
+          "ce",
+          "de"
+        ],
+        "optionsAr": [
+          "be (بي)",
+          "ce (تسي)",
+          "de (دي)"
+        ],
+        "answer": "be"
+      },
+      {
+        "question": "In 'tim@post.de' kommt nach dem ät ___.",
+        "questionAr": "في «tim@post.de» بييجي بعد الـ ät ___.",
+        "options": [
+          "P-O-S-T",
+          "T-I-M",
+          "B-U-C-H"
+        ],
+        "optionsAr": [
+          "P-O-S-T",
+          "T-I-M",
+          "B-U-C-H"
+        ],
+        "answer": "P-O-S-T"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "My name is Anna. A-N-N-A.",
+      "questionAr": "اسمي Anna. A-N-N-A.",
+      "answer": "Ich heiße Anna. A-N-N-A."
+    },
+    {
+      "question": "What is your phone number?",
+      "questionAr": "إيه رقم تليفونك؟",
+      "answer": "Wie ist deine Telefonnummer?"
+    }
+  ],
+  "listening": {
+    "title": "Listening: Tim's Data",
+    "steps": [
+      "Listen for Tim's name.",
+      "Listen for the end of the phone number."
+    ],
+    "script": "Guten Tag! Ich heiße Tim. Ich buchstabiere meinen Namen: T-I-M. Meine Telefonnummer ist null, eins, fünf, sieben, zwei, drei, vier. Meine E-Mail ist tim@post.de. Meine Adresse ist Bahnhofstraße 5.",
+    "quiz": {
+      "question": "Tim's phone number ends with ___.",
+      "questionAr": "رقم تليفون تيم بيخلص بـ ___.",
+      "options": [
+        "zwei, drei, vier",
+        "fünf, sechs, sieben",
+        "eins, zwei, drei"
+      ],
+      "optionsAr": [
+        "zwei, drei, vier (اتنين، تلاتة، أربعة)",
+        "fünf, sechs, sieben (خمسة، ستة، سبعة)",
+        "eins, zwei, drei (واحد، اتنين، تلاتة)"
+      ],
+      "answer": "zwei, drei, vier"
+    }
+  },
+  "writing": "Write your name, phone number and e-mail address. Spell your name with hyphens, for example: A-N-N-A.",
+  "model": "Ich heiße Tim. T-I-M. Meine Telefonnummer ist null, eins, fünf, sieben. Meine E-Mail ist tim@post.de.",
+  "checkpoint": "Can you spell your name, say your phone number and spell your e-mail address in German? Then Sprechen Teil 1 can begin!",
+  "vocabQuiz": [
+    {
+      "word": "der Buchstabe",
+      "options": [
+        "the letter",
+        "the number",
+        "the address"
+      ],
+      "optionsAr": [
+        "الحرف",
+        "الرقم",
+        "العنوان"
+      ],
+      "answer": "the letter"
+    },
+    {
+      "word": "die Telefonnummer",
+      "options": [
+        "the phone number",
+        "the e-mail",
+        "the letter"
+      ],
+      "optionsAr": [
+        "رقم التليفون",
+        "الإيميل",
+        "الحرف"
+      ],
+      "answer": "the phone number"
+    }
+  ],
+  "comprehension": {
+    "question": "How is the group in the reading text?",
+    "questionAr": "المجموعة عاملة إزاي في نص القراءة؟",
+    "options": [
+      "small",
+      "big",
+      "loud"
+    ],
+    "optionsAr": [
+      "صغيرة",
+      "كبيرة",
+      "صوتها عالي"
+    ],
+    "answer": "small"
+  },
+  "trueFalse": [
+    {
+      "statement": "The German alphabet also has Ä, Ö, Ü and ß.",
+      "statementAr": "الأبجدية الألمانية فيها كمان Ä وÖ وÜ وß.",
+      "answer": true
+    },
+    {
+      "statement": "An e-mail address never has a dot.",
+      "statementAr": "عنوان الإيميل عمره ما بيكون فيه نقطة.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Alphabet Review",
+    "instructions": "Choose the correct answer. Old words are here too: der Kaffee, das Wasser, heute.",
+    "quiz": [
+      {
+        "question": "Recycle: Ich trinke einen ___.",
+        "questionAr": "مراجعة — كمّل الفراغ: Ich trinke einen ___.",
+        "options": [
+          "Kaffee",
+          "Buchstabe",
+          "Test"
+        ],
+        "optionsAr": [
+          "Kaffee (قهوة)",
+          "Buchstabe (حرف)",
+          "Test (اختبار)"
+        ],
+        "answer": "Kaffee"
+      },
+      {
+        "question": "Wie buchstabiert man 'Anna'?",
+        "questionAr": "بنتهجّى «Anna» إزاي؟",
+        "options": [
+          "A-N-N-A",
+          "A-M-M-A",
+          "A-N-A-N"
+        ],
+        "optionsAr": [
+          "A-N-N-A",
+          "A-M-M-A",
+          "A-N-A-N"
+        ],
+        "answer": "A-N-N-A"
+      },
+      {
+        "question": "Die ___ ist Bahnhofstraße 5.",
+        "questionAr": "كمّل الفراغ: Die ___ ist Bahnhofstraße 5.",
+        "options": [
+          "Adresse",
+          "Zahl",
+          "E-Mail"
+        ],
+        "optionsAr": [
+          "Adresse (العنوان)",
+          "Zahl (الرقم)",
+          "E-Mail (الإيميل)"
+        ],
+        "answer": "Adresse"
+      }
+    ]
+  },
+  "id": 29
+}

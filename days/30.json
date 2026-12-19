@@ -1,0 +1,269 @@
+{
+  "level": "A1.3",
+  "title": "Tag 30: Länder, Sprachen & Nationalitäten",
+  "subtitle": "Countries, Languages and Nationalities",
+  "description": "Today you talk about countries and languages. You learn the verb 'sprechen' and say where people come from and which languages they speak — without an article before countries and languages.",
+  "focus": "verb sprechen, countries and languages without article, origin",
+  "objectives": [
+    "Conjugate 'sprechen': ich spreche, du sprichst, er spricht",
+    "Name countries without an article: aus Ägypten, in Deutschland",
+    "Name languages: Deutsch, Englisch, Arabisch",
+    "Say where you come from",
+    "Say which languages you speak"
+  ],
+  "vocabulary": [
+    [
+      "sprechen",
+      "to speak (يتكلم)",
+      "Ich spreche Deutsch."
+    ],
+    [
+      "die Sprache",
+      "the language (اللغة)",
+      "Deutsch ist eine Sprache."
+    ],
+    [
+      "das Land",
+      "the country (البلد)",
+      "Ägypten ist ein Land."
+    ],
+    [
+      "Englisch",
+      "English (الإنجليزية)",
+      "Ich spreche Englisch."
+    ],
+    [
+      "Arabisch",
+      "Arabic (العربية)",
+      "Sie spricht Arabisch."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Die Welt ist groß",
+      "body": "Tim: Die Welt ist groß. Woher kommst du?\nAnna: Ich komme aus Ägypten.\nTim: Ich komme aus Deutschland.\nAnna: Die Welt hat viele Länder."
+    },
+    {
+      "title": "Sprachen in der Familie",
+      "body": "Lukas: Sprichst du Arabisch, Sarah?\nSarah: Ja, meine Familie spricht Arabisch.\nLukas: Spricht deine Familie auch Englisch?\nSarah: Ja, ein bisschen."
+    },
+    {
+      "title": "Der Schüler aus Spanien",
+      "body": "Frau Schmidt: Der Schüler kommt aus Spanien.\nTim: Spricht er Spanisch?\nFrau Schmidt: Ja, und er lernt Deutsch.\nTim: Ich lerne auch Deutsch."
+    },
+    {
+      "title": "Die Schülerin aus Italien",
+      "body": "Anna: Die Schülerin kommt aus Italien.\nLukas: Spricht sie Italienisch?\nAnna: Ja. Sie spricht auch Englisch.\nLukas: Toll!"
+    },
+    {
+      "title": "Das Buch ist auf Deutsch",
+      "body": "Sarah: Das Buch ist auf Deutsch.\nTim: Ich lese das Buch langsam.\nSarah: Ich spreche Deutsch und Arabisch.\nTim: Ich spreche Deutsch und Englisch."
+    }
+  ],
+  "reading": {
+    "title": "Menschen und Sprachen",
+    "text": "Die Welt hat viele Länder und viele Sprachen. Tim kommt aus Deutschland und spricht Deutsch. Anna kommt aus Ägypten. Ihre Familie spricht Arabisch. Ein Schüler aus Spanien lernt Deutsch. Eine Schülerin aus Italien spricht Italienisch und Englisch. Anna liest ein Buch auf Deutsch. Alle lernen zusammen."
+  },
+  "culture": {
+    "title": "Languages in Germany",
+    "body": "Many people in Germany speak more than one language. Children learn English at school, and many families speak Turkish, Arabic or another language at home. The official language of Germany is German."
+  },
+  "grammar": {
+    "title": "sprechen; Countries and Languages",
+    "body": "1. sprechen is irregular: ich spreche, du sprichst, er/sie spricht, wir sprechen, ihr sprecht, sie sprechen.\n2. Countries usually have NO article: Ich komme aus Ägypten. Ich wohne in Deutschland. (But: die Türkei, die Schweiz, der Iran — learn these three as fixed forms.)\n3. Languages after 'sprechen' have no article and start with a capital letter: Ich spreche Deutsch / Englisch / Arabisch.",
+    "quizzes": [
+      {
+        "question": "Du ___ sehr gut Deutsch.",
+        "questionAr": "كمّل الفراغ: Du ___ sehr gut Deutsch.",
+        "options": [
+          "sprichst",
+          "spricht",
+          "sprechen"
+        ],
+        "optionsAr": [
+          "sprichst (بتتكلم — لـ du)",
+          "spricht (بيتكلم — لـ er/sie)",
+          "sprechen (بيتكلموا / إحنا بنتكلم)"
+        ],
+        "answer": "sprichst"
+      },
+      {
+        "question": "Er ___ aus Spanien.",
+        "questionAr": "كمّل الفراغ: Er ___ aus Spanien.",
+        "options": [
+          "kommt",
+          "kommt aus",
+          "aus kommt"
+        ],
+        "optionsAr": [
+          "kommt (بييجي)",
+          "kommt aus (بييجي من)",
+          "aus kommt (ترتيب غلط)"
+        ],
+        "answer": "kommt"
+      },
+      {
+        "question": "Ich spreche ___.",
+        "questionAr": "كمّل الفراغ: Ich spreche ___.",
+        "options": [
+          "Arabisch",
+          "arabisch Land",
+          "das Arabisch"
+        ],
+        "optionsAr": [
+          "Arabisch (العربية)",
+          "arabisch Land (تركيب غلط)",
+          "das Arabisch (بأداة — غلط هنا)"
+        ],
+        "answer": "Arabisch"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "I come from Egypt and I speak Arabic.",
+      "questionAr": "أنا من مصر وبتكلم عربي.",
+      "answer": "Ich komme aus Ägypten und ich spreche Arabisch."
+    },
+    {
+      "question": "She speaks English and German.",
+      "questionAr": "هي بتتكلم إنجليزي وألماني.",
+      "answer": "Sie spricht Englisch und Deutsch."
+    }
+  ],
+  "listening": {
+    "title": "Listening: Where Are You From?",
+    "steps": [
+      "Listen for the country.",
+      "Listen: Which language is new for the speaker?"
+    ],
+    "script": "Hallo! Ich komme aus Ägypten. Ich spreche Arabisch und Englisch. Jetzt lerne ich Deutsch in Berlin.",
+    "quiz": {
+      "question": "Which language does the speaker learn now?",
+      "questionAr": "المُتحدث بيتعلم أي لغة دلوقتي؟",
+      "options": [
+        "German",
+        "English",
+        "Arabic"
+      ],
+      "optionsAr": [
+        "الألمانية",
+        "الإنجليزية",
+        "العربية"
+      ],
+      "answer": "German"
+    }
+  },
+  "writing": "Write three sentences: your country, your language and one more language you learn. Use 'Ich komme aus ...' and 'Ich spreche ...'.",
+  "model": "Ich komme aus Ägypten. Ich spreche Arabisch. Ich lerne Deutsch.",
+  "checkpoint": "Can you conjugate 'sprechen' and talk about countries and languages without an article?",
+  "vocabQuiz": [
+    {
+      "word": "sprechen",
+      "options": [
+        "to speak",
+        "to learn",
+        "to come"
+      ],
+      "optionsAr": [
+        "يتكلم",
+        "يتعلم",
+        "ييجي"
+      ],
+      "answer": "to speak"
+    },
+    {
+      "word": "die Sprache",
+      "options": [
+        "the language",
+        "the country",
+        "the letter"
+      ],
+      "optionsAr": [
+        "اللغة",
+        "البلد",
+        "الحرف"
+      ],
+      "answer": "the language"
+    }
+  ],
+  "comprehension": {
+    "question": "Where does Anna come from in the reading text?",
+    "questionAr": "أنا جاية منين في نص القراءة؟",
+    "options": [
+      "from Egypt",
+      "from Spain",
+      "from Italy"
+    ],
+    "optionsAr": [
+      "من مصر",
+      "من إسبانيا",
+      "من إيطاليا"
+    ],
+    "answer": "from Egypt"
+  },
+  "trueFalse": [
+    {
+      "statement": "Countries like 'Ägypten' and 'Deutschland' usually have no article.",
+      "statementAr": "بلاد زي «Ägypten» و«Deutschland» غالبًا من غير أداة.",
+      "answer": true
+    },
+    {
+      "statement": "'Du spricht' is the correct form of 'sprechen'.",
+      "statementAr": "«Du spricht» هي الصيغة الصحيحة لفعل «sprechen».",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Countries Review",
+    "instructions": "Choose the correct answer. Old words are here too: die Frau, der Kaffee, lernen.",
+    "quiz": [
+      {
+        "question": "Recycle: Die ___ trinkt einen Kaffee.",
+        "questionAr": "مراجعة — كمّل الفراغ: Die ___ trinkt einen Kaffee.",
+        "options": [
+          "Frau",
+          "Sprache",
+          "Welt"
+        ],
+        "optionsAr": [
+          "Frau (الست)",
+          "Sprache (اللغة)",
+          "Welt (العالم)"
+        ],
+        "answer": "Frau"
+      },
+      {
+        "question": "Wir ___ Deutsch.",
+        "questionAr": "كمّل الفراغ: Wir ___ Deutsch.",
+        "options": [
+          "sprechen",
+          "spricht",
+          "sprichst"
+        ],
+        "optionsAr": [
+          "sprechen (بنتكلم — لـ wir)",
+          "spricht (بيتكلم — لـ er/sie)",
+          "sprichst (بتتكلم — لـ du)"
+        ],
+        "answer": "sprechen"
+      },
+      {
+        "question": "Das Land heißt ___.",
+        "questionAr": "كمّل الفراغ: Das Land heißt ___.",
+        "options": [
+          "Deutschland",
+          "Deutsch Sprache",
+          "die Deutsch"
+        ],
+        "optionsAr": [
+          "Deutschland (ألمانيا)",
+          "Deutsch Sprache (تركيب غلط)",
+          "die Deutsch (غلط)"
+        ],
+        "answer": "Deutschland"
+      }
+    ]
+  },
+  "id": 30
+}

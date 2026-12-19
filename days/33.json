@@ -1,0 +1,269 @@
+{
+  "level": "A1.3",
+  "title": "Tag 33: Es gibt & ein- im Akkusativ",
+  "subtitle": "Es gibt and ein- in the Accusative",
+  "description": "Today you describe places with 'es gibt': there is a garden, a square, a bridge and a river. You practise 'einen, ein, eine' and 'kein-' in the accusative.",
+  "focus": "es gibt + accusative, ein-/kein- in the accusative, describing places",
+  "objectives": [
+    "Use 'es gibt' with the accusative: Es gibt einen Garten",
+    "Choose einen / ein / eine after 'es gibt'",
+    "Use 'kein-' in the accusative: Es gibt keinen Park",
+    "Ask: Gibt es ...?",
+    "Describe a place with garden, square, bridge and river"
+  ],
+  "vocabulary": [
+    [
+      "es gibt",
+      "there is / there are (يوجد)",
+      "Es gibt einen Garten."
+    ],
+    [
+      "der Garten",
+      "the garden (الحديقة)",
+      "Der Garten ist groß und schön."
+    ],
+    [
+      "der Platz",
+      "the square / place (الميدان)",
+      "Es gibt einen Platz in der Stadt."
+    ],
+    [
+      "die Brücke",
+      "the bridge (الجسر / الكوبري)",
+      "Die Brücke ist alt."
+    ],
+    [
+      "der Fluss",
+      "the river (النهر)",
+      "Der Fluss ist lang."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Ein schöner Tag in der Stadt",
+      "body": "Tim: Der Tag ist schön. Was gibt es hier?\nAnna: Es gibt einen Garten und einen Platz.\nTim: Gibt es auch einen Fluss?\nAnna: Ja, der Fluss ist dort."
+    },
+    {
+      "title": "Die Gruppe am Fluss",
+      "body": "Lukas: Die Gruppe ist am Fluss.\nSarah: Gibt es eine Brücke?\nLukas: Ja, es gibt eine Brücke.\nSarah: Schön! Wir gehen zur Brücke."
+    },
+    {
+      "title": "Die Person fragt",
+      "body": "Frau Schmidt: Die Person fragt: Gibt es einen Garten?\nTim: Nein, es gibt keinen Garten.\nFrau Schmidt: Gibt es einen Platz?\nTim: Ja, es gibt einen Platz."
+    },
+    {
+      "title": "Das Buch über die Stadt",
+      "body": "Anna: Das Buch ist über Berlin.\nLukas: Was gibt es in Berlin?\nAnna: Es gibt einen Fluss und viele Brücken.\nLukas: Ich lese das Buch."
+    },
+    {
+      "title": "Wir sehen eine Brücke",
+      "body": "Sarah: Wir sehen eine Brücke!\nTim: Und dort ist ein Garten.\nSarah: Gibt es einen Platz?\nTim: Ja, der Platz ist groß."
+    }
+  ],
+  "reading": {
+    "title": "Eine kleine Stadt",
+    "text": "Der Tag beginnt in einer kleinen Stadt. Eine Gruppe besucht die Stadt. Es gibt einen Garten und einen großen Platz. Eine Person liest ein Buch am Fluss. Wir sehen eine alte Brücke. Es gibt keinen Park, aber die Stadt ist schön."
+  },
+  "culture": {
+    "title": "Squares and Rivers",
+    "body": "Many German towns have a central square, the Marktplatz, with a market and cafés. Rivers like the Rhein, the Donau and the Elbe are important for the cities on their banks."
+  },
+  "grammar": {
+    "title": "es gibt + Accusative",
+    "body": "1. 'Es gibt' is always followed by the accusative: Es gibt einen Garten (der), ein Haus (das), eine Brücke (die), viele Plätze (plural).\n2. ein- in the accusative: der → einen / keinen; das → ein / kein; die → eine / keine; plural → keine.\n3. Question: Gibt es einen Park? — Ja, es gibt einen Park. / Nein, es gibt keinen Park.",
+    "quizzes": [
+      {
+        "question": "Es gibt ___ Garten.",
+        "questionAr": "كمّل الفراغ: Es gibt ___ Garten.",
+        "options": [
+          "einen",
+          "ein",
+          "eine"
+        ],
+        "optionsAr": [
+          "einen (واحد — مذكر Akkusativ)",
+          "ein (واحد — محايد)",
+          "eine (واحدة — مؤنث)"
+        ],
+        "answer": "einen"
+      },
+      {
+        "question": "Es gibt ___ Brücke.",
+        "questionAr": "كمّل الفراغ: Es gibt ___ Brücke.",
+        "options": [
+          "eine",
+          "einen",
+          "ein"
+        ],
+        "optionsAr": [
+          "eine (واحدة — مؤنث)",
+          "einen (مذكر Akkusativ)",
+          "ein (محايد)"
+        ],
+        "answer": "eine"
+      },
+      {
+        "question": "Nein, es gibt ___ Platz.",
+        "questionAr": "كمّل الفراغ: Nein, es gibt ___ Platz.",
+        "options": [
+          "keinen",
+          "kein",
+          "keine"
+        ],
+        "optionsAr": [
+          "keinen (مفيش — مذكر Akkusativ)",
+          "kein (محايد)",
+          "keine (مؤنث / جمع)"
+        ],
+        "answer": "keinen"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "There is a bridge in the city.",
+      "questionAr": "فيه كوبري في المدينة.",
+      "answer": "Es gibt eine Brücke in der Stadt."
+    },
+    {
+      "question": "There is no garden here.",
+      "questionAr": "مفيش حديقة هنا.",
+      "answer": "Es gibt keinen Garten hier."
+    }
+  ],
+  "listening": {
+    "title": "Listening: What Is in the Town?",
+    "steps": [
+      "Listen for two places.",
+      "Listen: Is there a park?"
+    ],
+    "script": "Hallo! In meiner Stadt gibt es einen Fluss und eine Brücke. Es gibt einen großen Platz. Es gibt keinen Park.",
+    "quiz": {
+      "question": "What is NOT in the town?",
+      "questionAr": "إيه اللي مش موجود في المدينة؟",
+      "options": [
+        "a park",
+        "a river",
+        "a bridge"
+      ],
+      "optionsAr": [
+        "حديقة / بارك",
+        "نهر",
+        "كوبري"
+      ],
+      "answer": "a park"
+    }
+  },
+  "writing": "Write three sentences about your town. Use 'Es gibt einen/ein/eine ...' and one sentence with 'kein-'.",
+  "model": "In meiner Stadt gibt es einen Fluss. Es gibt eine Brücke. Es gibt keinen Park.",
+  "checkpoint": "Can you describe a place with 'es gibt' and the accusative forms of 'ein-' and 'kein-'?",
+  "vocabQuiz": [
+    {
+      "word": "es gibt",
+      "options": [
+        "there is / there are",
+        "there was",
+        "I give"
+      ],
+      "optionsAr": [
+        "يوجد",
+        "كان فيه",
+        "أنا بدي"
+      ],
+      "answer": "there is / there are"
+    },
+    {
+      "word": "die Brücke",
+      "options": [
+        "the bridge",
+        "the river",
+        "the garden"
+      ],
+      "optionsAr": [
+        "الكوبري",
+        "النهر",
+        "الحديقة"
+      ],
+      "answer": "the bridge"
+    }
+  ],
+  "comprehension": {
+    "question": "What does the group see in the reading text?",
+    "questionAr": "المجموعة بتشوف إيه في نص القراءة؟",
+    "options": [
+      "an old bridge",
+      "a big park",
+      "a new hotel"
+    ],
+    "optionsAr": [
+      "كوبري قديم",
+      "بارك كبير",
+      "فندق جديد"
+    ],
+    "answer": "an old bridge"
+  },
+  "trueFalse": [
+    {
+      "statement": "After 'es gibt' we use the accusative.",
+      "statementAr": "بعد «es gibt» بنستخدم الـ Akkusativ.",
+      "answer": true
+    },
+    {
+      "statement": "'Es gibt eine Garten' is correct.",
+      "statementAr": "«Es gibt eine Garten» صح.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Places Review",
+    "instructions": "Choose the correct answer. Old words are here too: die Stadt, das Haus, groß.",
+    "quiz": [
+      {
+        "question": "Recycle: Die ___ ist groß.",
+        "questionAr": "مراجعة — كمّل الفراغ: Die ___ ist groß.",
+        "options": [
+          "Stadt",
+          "Brücke Fluss",
+          "gibt"
+        ],
+        "optionsAr": [
+          "Stadt (المدينة)",
+          "Brücke Fluss (تركيب غلط)",
+          "gibt (بيعطي / يوجد)"
+        ],
+        "answer": "Stadt"
+      },
+      {
+        "question": "Es gibt ___ Haus.",
+        "questionAr": "كمّل الفراغ: Es gibt ___ Haus.",
+        "options": [
+          "ein",
+          "einen",
+          "eine"
+        ],
+        "optionsAr": [
+          "ein (واحد — محايد)",
+          "einen (مذكر Akkusativ)",
+          "eine (مؤنث)"
+        ],
+        "answer": "ein"
+      },
+      {
+        "question": "Gibt es einen Fluss? — Ja, es ___ einen Fluss.",
+        "questionAr": "كمّل الفراغ: Gibt es einen Fluss? — Ja, es ___ einen Fluss.",
+        "options": [
+          "gibt",
+          "gibst",
+          "geben"
+        ],
+        "optionsAr": [
+          "gibt (يوجد)",
+          "gibst (بتدي — لـ du)",
+          "geben (بندّي / بيدّوا)"
+        ],
+        "answer": "gibt"
+      }
+    ]
+  },
+  "id": 33
+}

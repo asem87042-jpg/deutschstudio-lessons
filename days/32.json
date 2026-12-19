@@ -1,0 +1,269 @@
+{
+  "level": "A1.3",
+  "title": "Tag 32: Große Zahlen & Preise",
+  "subtitle": "Big Numbers and Prices",
+  "description": "Today numbers grow up: one hundred, one thousand, one million, years and prices with euros and cents. You practise hearing and saying big numbers slowly and clearly.",
+  "focus": "numbers 100 to 1,000,000, years, prices in euros and cents",
+  "objectives": [
+    "Count in hundreds and thousands: hundert, tausend",
+    "Say a million: eine Million",
+    "Say a year: zweitausendsechsundzwanzig",
+    "Say prices: 250 Euro und 50 Cent",
+    "Understand big numbers in listening"
+  ],
+  "vocabulary": [
+    [
+      "hundert",
+      "one hundred (مائة)",
+      "Das Buch kostet hundert Euro."
+    ],
+    [
+      "tausend",
+      "one thousand (ألف)",
+      "Die Stadt hat tausend Häuser."
+    ],
+    [
+      "die Million",
+      "the million (المليون)",
+      "Die Stadt hat eine Million Menschen."
+    ],
+    [
+      "das Jahr",
+      "the year (السنة / العام)",
+      "Ein Jahr hat zwölf Monate."
+    ],
+    [
+      "der Preis",
+      "the price (السعر)",
+      "Der Preis ist gut."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Das Buch kostet hundert Euro",
+      "body": "Tim: Wie viel kostet das Buch?\nAnna: Das Buch kostet hundert Euro.\nTim: Hundert Euro? Das ist viel!\nAnna: Ja, aber das Buch ist sehr gut."
+    },
+    {
+      "title": "Der Schüler lernt Zahlen",
+      "body": "Frau Schmidt: Der Schüler lernt Zahlen.\nLukas: Hundert, tausend, zehntausend!\nFrau Schmidt: Sehr gut. Und eine Million?\nLukas: Eine Million ist groß!"
+    },
+    {
+      "title": "Die Schülerin kauft ein Hemd",
+      "body": "Sarah: Wie viel kostet das Hemd?\nAnna: Die Schülerin zahlt 250 Euro und 50 Cent.\nSarah: Der Preis ist hoch.\nAnna: Ja, das Hemd ist teuer."
+    },
+    {
+      "title": "Im Test: Zahlen hören",
+      "body": "Frau Schmidt: Im Test hört ihr Zahlen: tausend, hunderttausend.\nTim: Ich höre: tausend.\nFrau Schmidt: Richtig! Und jetzt: eine Million.\nTim: Eine Million!"
+    },
+    {
+      "title": "Preise und Cent",
+      "body": "Lukas: Das Brot kostet zwei Euro und 30 Cent.\nSarah: Und der Kaffee?\nLukas: Der Kaffee kostet drei Euro und 50 Cent.\nSarah: Gut, ich kaufe Brot und Kaffee."
+    }
+  ],
+  "reading": {
+    "title": "Zahlen in der Stadt",
+    "text": "Das Buch im Fenster kostet hundert Euro. Ein Schüler lernt die Zahlen: hundert, tausend, eine Million. Eine Schülerin kauft ein Hemd für 250 Euro und 50 Cent. Im Test sagt Frau Schmidt große Zahlen. Der Cent ist klein, aber der Preis ist wichtig. Die Stadt hat eine Million Menschen."
+  },
+  "culture": {
+    "title": "Prices in Germany",
+    "body": "Prices in Germany are written with a comma: 2,50 € means two euros and fifty cents. Large numbers use a dot or a space: 1.000 is one thousand. Shops must show the full price with tax."
+  },
+  "grammar": {
+    "title": "Big Numbers, Years and Prices",
+    "body": "1. Hundreds: 100 einhundert, 200 zweihundert, 300 dreihundert … 900 neunhundert. Thousands: 1.000 eintausend, 2.000 zweitausend, 100.000 einhunderttausend. 1.000.000 = eine Million.\n2. Years after 2000: 2026 = zweitausendsechsundzwanzig. Years before: 1999 = neunzehnhundertneunundneunzig.\n3. Prices: 2,50 € = zwei Euro fünfzig / zwei Euro und 50 Cent. Ask: Wie viel kostet das? Was kostet das?",
+    "quizzes": [
+      {
+        "question": "200 heißt ___.",
+        "questionAr": "كمّل الفراغ: 200 heißt ___.",
+        "options": [
+          "zweihundert",
+          "zweitausend",
+          "zweiundzwanzig"
+        ],
+        "optionsAr": [
+          "zweihundert (مائتين)",
+          "zweitausend (ألفين)",
+          "zweiundzwanzig (اتنين وعشرين)"
+        ],
+        "answer": "zweihundert"
+      },
+      {
+        "question": "Das Jahr 2026 heißt ___.",
+        "questionAr": "كمّل الفراغ: Das Jahr 2026 heißt ___.",
+        "options": [
+          "zweitausendsechsundzwanzig",
+          "zweihundertsechsundzwanzig",
+          "sechsundzwanzigtausend"
+        ],
+        "optionsAr": [
+          "zweitausendsechsundzwanzig",
+          "zweihundertsechsundzwanzig",
+          "sechsundzwanzigtausend"
+        ],
+        "answer": "zweitausendsechsundzwanzig"
+      },
+      {
+        "question": "2,50 € — der Preis ist ___.",
+        "questionAr": "كمّل الفراغ: 2,50 € — der Preis ist ___.",
+        "options": [
+          "zwei Euro und 50 Cent",
+          "zwei Euro und 50 Euro",
+          "fünfzig Euro"
+        ],
+        "optionsAr": [
+          "zwei Euro und 50 Cent (يوروين وخمسين سنت)",
+          "zwei Euro und 50 Euro (غلط)",
+          "fünfzig Euro (خمسين يورو)"
+        ],
+        "answer": "zwei Euro und 50 Cent"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "The book costs one hundred euros.",
+      "questionAr": "الكتاب تمنه مائة يورو.",
+      "answer": "Das Buch kostet hundert Euro."
+    },
+    {
+      "question": "How much is the shirt?",
+      "questionAr": "القميص بكام؟",
+      "answer": "Wie viel kostet das Hemd?"
+    }
+  ],
+  "listening": {
+    "title": "Listening: A Price and a Year",
+    "steps": [
+      "Listen for the price.",
+      "Listen for the year."
+    ],
+    "script": "Guten Tag! Das Fahrrad kostet tausend Euro. Das Jahr ist zweitausendsechsundzwanzig. Der Preis für das Buch ist hundert Euro.",
+    "quiz": {
+      "question": "How much is the bicycle?",
+      "questionAr": "العجلة بكام؟",
+      "options": [
+        "one thousand euros",
+        "one hundred euros",
+        "one million euros"
+      ],
+      "optionsAr": [
+        "ألف يورو",
+        "مائة يورو",
+        "مليون يورو"
+      ],
+      "answer": "one thousand euros"
+    }
+  },
+  "writing": "Write three prices and one year. Use 'Das ... kostet ... Euro' and 'Das Jahr ist ...'.",
+  "model": "Das Buch kostet hundert Euro. Der Kaffee kostet drei Euro und 50 Cent. Das Jahr ist zweitausendsechsundzwanzig.",
+  "checkpoint": "Can you say numbers to a million, say a year and say a price with euros and cents?",
+  "vocabQuiz": [
+    {
+      "word": "tausend",
+      "options": [
+        "one thousand",
+        "one hundred",
+        "one million"
+      ],
+      "optionsAr": [
+        "ألف",
+        "مائة",
+        "مليون"
+      ],
+      "answer": "one thousand"
+    },
+    {
+      "word": "der Preis",
+      "options": [
+        "the price",
+        "the year",
+        "the number"
+      ],
+      "optionsAr": [
+        "السعر",
+        "السنة",
+        "الرقم"
+      ],
+      "answer": "the price"
+    }
+  ],
+  "comprehension": {
+    "question": "How much is the book in the reading text?",
+    "questionAr": "الكتاب بكام في نص القراءة؟",
+    "options": [
+      "one hundred euros",
+      "one thousand euros",
+      "250 euros and 50 cents"
+    ],
+    "optionsAr": [
+      "مائة يورو",
+      "ألف يورو",
+      "250 يورو وخمسين سنت"
+    ],
+    "answer": "one hundred euros"
+  },
+  "trueFalse": [
+    {
+      "statement": "In German prices, 2,50 € means two euros and fifty cents.",
+      "statementAr": "في الأسعار الألمانية، 2,50 € معناها يوروين وخمسين سنت.",
+      "answer": true
+    },
+    {
+      "statement": "'Zweitausend' means two hundred.",
+      "statementAr": "«Zweitausend» معناها مائتين.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Numbers Review",
+    "instructions": "Choose the correct answer. Old words are here too: teuer, günstig, der Euro.",
+    "quiz": [
+      {
+        "question": "Recycle: Das Hemd ist nicht teuer, es ist ___.",
+        "questionAr": "مراجعة — كمّل الفراغ: Das Hemd ist nicht teuer, es ist ___.",
+        "options": [
+          "günstig",
+          "tausend",
+          "Million"
+        ],
+        "optionsAr": [
+          "günstig (رخيص)",
+          "tausend (ألف)",
+          "Million (مليون)"
+        ],
+        "answer": "günstig"
+      },
+      {
+        "question": "1.000 heißt ___.",
+        "questionAr": "كمّل الفراغ: 1.000 heißt ___.",
+        "options": [
+          "eintausend",
+          "einhundert",
+          "eine Million"
+        ],
+        "optionsAr": [
+          "eintausend (ألف)",
+          "einhundert (مائة)",
+          "eine Million (مليون)"
+        ],
+        "answer": "eintausend"
+      },
+      {
+        "question": "Wie viel ___ das Brot?",
+        "questionAr": "كمّل الفراغ: Wie viel ___ das Brot?",
+        "options": [
+          "kostet",
+          "kostest",
+          "kosten"
+        ],
+        "optionsAr": [
+          "kostet (بيتكلف — لـ das)",
+          "kostest (لـ du)",
+          "kosten (لـ wir/sie)"
+        ],
+        "answer": "kostet"
+      }
+    ]
+  },
+  "id": 32
+}

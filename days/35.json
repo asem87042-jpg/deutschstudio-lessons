@@ -1,0 +1,269 @@
+{
+  "level": "A1.3",
+  "title": "Tag 35: Wiederholung & Test: Fundamente",
+  "subtitle": "Review and Test: Foundations",
+  "description": "Today is the Block 5 station: a short exam simulation. You repeat the alphabet, countries and languages, dates, big numbers, 'es gibt' and the accusative pronouns — and learn the words for questions, answers and exercises.",
+  "focus": "review of days 29-34, mini test: listening and reading, exam words",
+  "objectives": [
+    "Spell a name and an e-mail address in the test",
+    "Answer questions about countries, languages and dates",
+    "Understand big numbers and prices in listening",
+    "Use 'es gibt' and accusative pronouns in sentences",
+    "Work with die Frage, die Antwort, der Satz, das Wort, die Übung"
+  ],
+  "vocabulary": [
+    [
+      "die Frage",
+      "the question (السؤال)",
+      "Die Frage ist leicht."
+    ],
+    [
+      "die Antwort",
+      "the answer (الإجابة)",
+      "Die Antwort ist richtig."
+    ],
+    [
+      "der Satz",
+      "the sentence (الجملة)",
+      "Der Satz ist kurz."
+    ],
+    [
+      "das Wort",
+      "the word (الكلمة)",
+      "Das Wort ist neu."
+    ],
+    [
+      "die Übung",
+      "the exercise (التمرين)",
+      "Die Übung ist gut."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Der Test beginnt",
+      "body": "Frau Schmidt: Der Test beginnt. Hört gut zu!\nTim: Ich bin bereit.\nFrau Schmidt: Frage eins: Buchstabiere deinen Namen.\nTim: T-I-M."
+    },
+    {
+      "title": "Das Thema: Länder",
+      "body": "Anna: Das Thema ist Länder und Sprachen.\nLukas: Ich komme aus Ägypten und spreche Arabisch.\nAnna: Gut. Ich spreche Deutsch und Englisch.\nLukas: Die Antwort ist richtig."
+    },
+    {
+      "title": "Alles klar?",
+      "body": "Sarah: Ist alles klar?\nTim: Ja, die Übung ist leicht.\nSarah: Schreibe einen Satz über deine Stadt.\nTim: Es gibt einen Fluss und eine Brücke."
+    },
+    {
+      "title": "Jetzt: Zahlen und Daten",
+      "body": "Frau Schmidt: Jetzt kommen Zahlen. Wie viel kostet das Buch?\nAnna: Es kostet hundert Euro.\nFrau Schmidt: Und wann ist die Feier?\nAnna: Am dritten Mai."
+    },
+    {
+      "title": "Die Gruppe arbeitet",
+      "body": "Lukas: Die Gruppe arbeitet gut.\nSarah: Wir sehen sie im Kurs.\nLukas: Die Lehrerin kennt uns.\nSarah: Sie hilft euch und uns."
+    }
+  ],
+  "reading": {
+    "title": "Ein kleiner Test",
+    "text": "Heute ist ein kleiner Test im Kurs. Das Thema ist: Ich und meine Stadt. Die Gruppe ist ruhig. Jetzt liest Tim einen Satz: Es gibt einen Fluss und eine Brücke. Ist alles klar? Anna schreibt die Antwort. Das Wort ist richtig. Am Ende sagt Frau Schmidt: Gut gemacht!"
+  },
+  "culture": {
+    "title": "Tests in a German Course",
+    "body": "Language courses in Germany often end a module with a short test in the exam format. The Goethe A1 test has the parts Hören, Lesen, Schreiben and Sprechen — today's station practises listening and reading."
+  },
+  "grammar": {
+    "title": "Review: Days 29-34",
+    "body": "1. Spelling: Buchstabiere bitte! — name, phone number, e-mail (@ = ät, . = Punkt).\n2. sprechen: ich spreche, du sprichst, er spricht. Countries and languages without article.\n3. Dates: im Mai (month), am dritten Mai (exact day). Numbers: hundert, tausend, eine Million; prices with Euro and Cent.\n4. Es gibt + accusative (einen/ein/eine, kein-). Pronouns: mich, dich, ihn, sie, es, uns, euch.",
+    "quizzes": [
+      {
+        "question": "Test: Ich komme aus Ägypten. Ich spreche ___.",
+        "questionAr": "اختبار — كمّل الفراغ: Ich komme aus Ägypten. Ich spreche ___.",
+        "options": [
+          "Arabisch",
+          "arabisch Land",
+          "das Arabisch"
+        ],
+        "optionsAr": [
+          "Arabisch (العربية)",
+          "arabisch Land (تركيب غلط)",
+          "das Arabisch (بأداة — غلط)"
+        ],
+        "answer": "Arabisch"
+      },
+      {
+        "question": "Test: Es gibt ___ Brücke in der Stadt.",
+        "questionAr": "اختبار — كمّل الفراغ: Es gibt ___ Brücke in der Stadt.",
+        "options": [
+          "eine",
+          "einen",
+          "ein"
+        ],
+        "optionsAr": [
+          "eine (واحدة — مؤنث)",
+          "einen (مذكر)",
+          "ein (محايد)"
+        ],
+        "answer": "eine"
+      },
+      {
+        "question": "Test: Siehst du Tim? — Ja, ich sehe ___.",
+        "questionAr": "اختبار — كمّل الفراغ: Siehst du Tim? — Ja, ich sehe ___.",
+        "options": [
+          "ihn",
+          "mich",
+          "euch"
+        ],
+        "optionsAr": [
+          "ihn (هو)",
+          "mich (أنا)",
+          "euch (إنتوا)"
+        ],
+        "answer": "ihn"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "The question is easy and the answer is correct.",
+      "questionAr": "السؤال سهل والإجابة صح.",
+      "answer": "Die Frage ist leicht. Die Antwort ist richtig."
+    },
+    {
+      "question": "There is a river in my city.",
+      "questionAr": "فيه نهر في مدينتي.",
+      "answer": "Es gibt einen Fluss in meiner Stadt."
+    }
+  ],
+  "listening": {
+    "title": "Listening: Mini Test",
+    "steps": [
+      "Listen for the date.",
+      "Listen for the price."
+    ],
+    "script": "Guten Tag! Hier ist der Mini-Test. Die Feier ist am zweiten Juni. Das Buch kostet tausend Euro. Jetzt beginnt die Übung.",
+    "quiz": {
+      "question": "How much is the book in the mini test?",
+      "questionAr": "الكتاب بكام في الاختبار الصغير؟",
+      "options": [
+        "one thousand euros",
+        "one hundred euros",
+        "three euros"
+      ],
+      "optionsAr": [
+        "ألف يورو",
+        "مائة يورو",
+        "تلاتة يورو"
+      ],
+      "answer": "one thousand euros"
+    }
+  },
+  "writing": "Write a short test answer: spell your name, write your country and language, and one sentence with 'Es gibt ...'.",
+  "model": "Ich heiße Anna. A-N-N-A. Ich komme aus Ägypten und spreche Arabisch. In meiner Stadt gibt es einen Fluss.",
+  "checkpoint": "Block 5 test: Can you spell, talk about countries and dates, understand big numbers, and use 'es gibt' and the accusative pronouns?",
+  "vocabQuiz": [
+    {
+      "word": "die Frage",
+      "options": [
+        "the question",
+        "the answer",
+        "the sentence"
+      ],
+      "optionsAr": [
+        "السؤال",
+        "الإجابة",
+        "الجملة"
+      ],
+      "answer": "the question"
+    },
+    {
+      "word": "das Wort",
+      "options": [
+        "the word",
+        "the exercise",
+        "the answer"
+      ],
+      "optionsAr": [
+        "الكلمة",
+        "التمرين",
+        "الإجابة"
+      ],
+      "answer": "the word"
+    }
+  ],
+  "comprehension": {
+    "question": "What is the topic of the small test in the reading text?",
+    "questionAr": "موضوع الاختبار الصغير إيه في نص القراءة؟",
+    "options": [
+      "Me and my city",
+      "Food and drink",
+      "The weather in winter"
+    ],
+    "optionsAr": [
+      "أنا ومدينتي",
+      "الأكل والشرب",
+      "الجو في الشتاء"
+    ],
+    "answer": "Me and my city"
+  },
+  "trueFalse": [
+    {
+      "statement": "In the test, Tim reads a sentence about a river and a bridge.",
+      "statementAr": "في الاختبار، تيم بيقرأ جملة عن نهر وكوبري.",
+      "answer": true
+    },
+    {
+      "statement": "The topic of the test is food and drink.",
+      "statementAr": "موضوع الاختبار هو الأكل والشرب.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Block 5 Final Review",
+    "instructions": "Choose the correct answer. Everything from Block 5 is here, plus old friends: der Kaffee, müssen, die Stadt.",
+    "quiz": [
+      {
+        "question": "Recycle: Ich ___ eine Fahrkarte kaufen.",
+        "questionAr": "مراجعة — كمّل الفراغ: Ich ___ eine Fahrkarte kaufen.",
+        "options": [
+          "muss",
+          "musst",
+          "müssen"
+        ],
+        "optionsAr": [
+          "muss (لازم — لـ ich)",
+          "musst (لازم — لـ du)",
+          "müssen (لازم — لـ إحنا)"
+        ],
+        "answer": "muss"
+      },
+      {
+        "question": "Die Feier ist ___ dritten Mai.",
+        "questionAr": "كمّل الفراغ: Die Feier ist ___ dritten Mai.",
+        "options": [
+          "am",
+          "im",
+          "um"
+        ],
+        "optionsAr": [
+          "am (في يوم بالظبط)",
+          "im (في شهر)",
+          "um (حول / الساعة)"
+        ],
+        "answer": "am"
+      },
+      {
+        "question": "1.000.000 ist ___.",
+        "questionAr": "كمّل الفراغ: 1.000.000 ist ___.",
+        "options": [
+          "eine Million",
+          "eintausend",
+          "einhundert"
+        ],
+        "optionsAr": [
+          "eine Million (مليون)",
+          "eintausend (ألف)",
+          "einhundert (مائة)"
+        ],
+        "answer": "eine Million"
+      }
+    ]
+  },
+  "id": 35
+}

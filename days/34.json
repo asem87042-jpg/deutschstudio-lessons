@@ -1,0 +1,269 @@
+{
+  "level": "A1.3",
+  "title": "Tag 34: Mich, dich, ihn: Pronomen im Akkusativ",
+  "subtitle": "Accusative Pronouns: mich, dich, ihn",
+  "description": "Today you stop repeating names: 'I see him', 'she knows us', 'he calls you'. You learn the accusative pronouns and where they stand in the sentence.",
+  "focus": "accusative personal pronouns mich/dich/ihn/sie/es/uns/euch, word order with pronoun objects",
+  "objectives": [
+    "Use mich, dich, ihn for singular persons",
+    "Use uns and euch for groups",
+    "Use sie and es for feminine, plural and neuter nouns",
+    "Put the pronoun after the verb: Ich sehe ihn",
+    "Answer with pronouns instead of names"
+  ],
+  "vocabulary": [
+    [
+      "mich",
+      "me (ني / إيّاي)",
+      "Anna sieht mich."
+    ],
+    [
+      "dich",
+      "you (ك — لشخص واحد)",
+      "Ich sehe dich."
+    ],
+    [
+      "ihn",
+      "him / it (ه — للمذكر)",
+      "Ich kenne ihn."
+    ],
+    [
+      "uns",
+      "us (نا)",
+      "Frau Schmidt sieht uns."
+    ],
+    [
+      "euch",
+      "you all (كم — للجمع المخاطب)",
+      "Ich sehe euch morgen."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Die Lehrerin sieht mich",
+      "body": "Tim: Die Lehrerin sieht mich.\nAnna: Sieht sie dich auch?\nTim: Ja, sie sieht dich und mich.\nAnna: Gut, wir sind da."
+    },
+    {
+      "title": "Die Studentin fragt",
+      "body": "Sarah: Die Studentin fragt: Siehst du mich?\nLukas: Ja, ich sehe dich.\nSarah: Und siehst du Anna?\nLukas: Ja, ich sehe sie."
+    },
+    {
+      "title": "Der Schüler und Herr Braun",
+      "body": "Frau Schmidt: Der Schüler ist neu. Kennst du ihn?\nTim: Nein, ich kenne ihn nicht.\nFrau Schmidt: Er heißt Lukas.\nTim: Jetzt kenne ich ihn."
+    },
+    {
+      "title": "Die Schülerin ruft uns an",
+      "body": "Anna: Die Schülerin ruft uns an.\nLukas: Ruft sie euch auch an?\nAnna: Ja, sie ruft euch am Abend an.\nLukas: Schön!"
+    },
+    {
+      "title": "Die Person kennt sie",
+      "body": "Sarah: Die Person dort kennt Anna. Sie kennt sie gut.\nTim: Kennt sie dich auch?\nSarah: Ja, sie kennt mich.\nTim: Und sie kennt uns alle."
+    }
+  ],
+  "reading": {
+    "title": "Im Kurs: Pronomen",
+    "text": "Die Lehrerin sieht mich und fragt mich. Eine Studentin sieht dich und lächelt. Der Schüler ist neu; ich kenne ihn noch nicht. Die Schülerin ruft uns an. Am Abend sieht sie euch. Eine Person kennt sie alle und hilft gern."
+  },
+  "culture": {
+    "title": "du or Sie?",
+    "body": "Friends and students use 'du' — dich. In offices and with strangers, adults use 'Sie' — the accusative is also 'Sie': Ich sehe Sie. The form is the same, the capital letter shows respect."
+  },
+  "grammar": {
+    "title": "Accusative Pronouns",
+    "body": "1. Nominative → Accusative: ich → mich, du → dich, er → ihn, sie → sie, es → es, wir → uns, ihr → euch, sie/Sie → sie/Sie.\n2. The pronoun stands after the verb, like a normal object: Ich sehe ihn. Sie ruft uns an. (With separable verbs the pronoun stays in the middle: Ich rufe dich an.)\n3. 'ihn' is for masculine persons and masculine nouns: der Mann → ihn, der Tisch → ihn. 'sie' is for feminine and plural: die Frau → sie, die Bücher → sie.",
+    "quizzes": [
+      {
+        "question": "Ich sehe Tim. Ich sehe ___.",
+        "questionAr": "كمّل الفراغ: Ich sehe Tim. Ich sehe ___.",
+        "options": [
+          "ihn",
+          "mich",
+          "euch"
+        ],
+        "optionsAr": [
+          "ihn (هو — للمذكر)",
+          "mich (أنا)",
+          "euch (إنتوا)"
+        ],
+        "answer": "ihn"
+      },
+      {
+        "question": "Anna sieht Tim und mich. Sie sieht ___.",
+        "questionAr": "كمّل الفراغ: Anna sieht Tim und mich. Sie sieht ___.",
+        "options": [
+          "uns",
+          "dich",
+          "sie"
+        ],
+        "optionsAr": [
+          "uns (إحنا)",
+          "dich (إنت)",
+          "sie (هي / هم)"
+        ],
+        "answer": "uns"
+      },
+      {
+        "question": "Kinder, ich sehe ___ morgen!",
+        "questionAr": "كمّل الفراغ: Kinder, ich sehe ___ morgen!",
+        "options": [
+          "euch",
+          "uns",
+          "ihn"
+        ],
+        "optionsAr": [
+          "euch (إنتوا — جمع مخاطب)",
+          "uns (إحنا)",
+          "ihn (هو)"
+        ],
+        "answer": "euch"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "I see you tomorrow.",
+      "questionAr": "هشوفك بكرة.",
+      "answer": "Ich sehe dich morgen."
+    },
+    {
+      "question": "She knows us.",
+      "questionAr": "هي تعرفنا.",
+      "answer": "Sie kennt uns."
+    }
+  ],
+  "listening": {
+    "title": "Listening: Who Sees Whom?",
+    "steps": [
+      "Listen: Who does Anna see?",
+      "Listen for 'ihn' and 'uns'."
+    ],
+    "script": "Hallo! Anna sieht Tim. Sie sieht ihn jeden Tag. Am Abend ruft sie uns an. Wir freuen uns.",
+    "quiz": {
+      "question": "Who does Anna call in the evening?",
+      "questionAr": "أنا بتكلم مين بالليل؟",
+      "options": [
+        "us",
+        "him",
+        "you all"
+      ],
+      "optionsAr": [
+        "إحنا",
+        "هو",
+        "إنتوا"
+      ],
+      "answer": "us"
+    }
+  },
+  "writing": "Write three sentences with pronouns. Use 'mich', 'ihn' and 'uns', for example: 'Meine Freundin sieht mich.'",
+  "model": "Mein Freund sieht mich. Ich kenne ihn. Frau Schmidt ruft uns an.",
+  "checkpoint": "Can you answer with mich, dich, ihn, uns and euch instead of repeating names?",
+  "vocabQuiz": [
+    {
+      "word": "ihn",
+      "options": [
+        "him / it (masculine)",
+        "me",
+        "us"
+      ],
+      "optionsAr": [
+        "هو (للمذكر)",
+        "أنا",
+        "إحنا"
+      ],
+      "answer": "him / it (masculine)"
+    },
+    {
+      "word": "euch",
+      "options": [
+        "you all",
+        "us",
+        "her"
+      ],
+      "optionsAr": [
+        "إنتوا",
+        "إحنا",
+        "هي"
+      ],
+      "answer": "you all"
+    }
+  ],
+  "comprehension": {
+    "question": "Who does the teacher see first in the reading text?",
+    "questionAr": "المُدرّسة بتشوف مين الأول في نص القراءة؟",
+    "options": [
+      "me (the narrator)",
+      "the new student",
+      "you all"
+    ],
+    "optionsAr": [
+      "أنا (الراوي)",
+      "الطالب الجديد",
+      "إنتوا"
+    ],
+    "answer": "me (the narrator)"
+  },
+  "trueFalse": [
+    {
+      "statement": "'Ich sehe ihn' means 'I see him'.",
+      "statementAr": "«Ich sehe ihn» معناها «أنا شايفه».",
+      "answer": true
+    },
+    {
+      "statement": "The accusative of 'wir' is 'euch'.",
+      "statementAr": "الـ Akkusativ بتاع «wir» هو «euch».",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Pronoun Review",
+    "instructions": "Choose the correct answer. Old words are here too: sehen (from the texts), der Freund, anrufen.",
+    "quiz": [
+      {
+        "question": "Recycle: Ich rufe meinen Freund an. Ich rufe ___ an.",
+        "questionAr": "مراجعة — كمّل الفراغ: Ich rufe meinen Freund an. Ich rufe ___ an.",
+        "options": [
+          "ihn",
+          "mich",
+          "euch"
+        ],
+        "optionsAr": [
+          "ihn (هو)",
+          "mich (أنا)",
+          "euch (إنتوا)"
+        ],
+        "answer": "ihn"
+      },
+      {
+        "question": "Siehst du Anna? — Ja, ich sehe ___.",
+        "questionAr": "كمّل الفراغ: Siehst du Anna? — Ja, ich sehe ___.",
+        "options": [
+          "sie",
+          "ihn",
+          "es"
+        ],
+        "optionsAr": [
+          "sie (هي)",
+          "ihn (هو)",
+          "es (هو للمحايد)"
+        ],
+        "answer": "sie"
+      },
+      {
+        "question": "Wir sind hier. Siehst du ___?",
+        "questionAr": "كمّل الفراغ: Wir sind hier. Siehst du ___?",
+        "options": [
+          "uns",
+          "dich",
+          "mich"
+        ],
+        "optionsAr": [
+          "uns (إحنا)",
+          "dich (إنت)",
+          "mich (أنا)"
+        ],
+        "answer": "uns"
+      }
+    ]
+  },
+  "id": 34
+}
