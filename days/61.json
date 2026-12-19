@@ -1,0 +1,269 @@
+{
+  "level": "A1.4",
+  "title": "Tag 61: Zuerst, dann, danach",
+  "subtitle": "First, Then, After That: Sequences, Recipes and Instructions",
+  "description": "Today you tell things in order: zuerst, dann, danach, endlich — for your morning, for a recipe and for every Anleitung.",
+  "focus": "sequencers zuerst / dann / danach / endlich, instructions and recipes",
+  "objectives": [
+    "Tell a sequence with zuerst, dann, danach and endlich",
+    "Narrate your morning in the Perfekt",
+    "Follow a recipe step by step",
+    "Give instructions with the imperative",
+    "Read an Anleitung"
+  ],
+  "vocabulary": [
+    [
+      "zuerst",
+      "first (الأول)",
+      "Zuerst koche ich Wasser."
+    ],
+    [
+      "dann",
+      "then (وبعدين)",
+      "Dann schneide ich die Tomaten."
+    ],
+    [
+      "danach",
+      "after that (بعد كده)",
+      "Danach mische ich alles."
+    ],
+    [
+      "endlich",
+      "finally (أخيرًا)",
+      "Endlich essen wir!"
+    ],
+    [
+      "die Anleitung",
+      "the instructions (التعليمات)",
+      "Ich lese die Anleitung."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Tims Morgen",
+      "body": "Frau Schmidt: Tim, was hast du heute Morgen gemacht?\nTim: Zuerst bin ich aufgestanden, dann habe ich gefrühstückt.\nFrau Schmidt: Und danach?\nTim: Danach bin ich in den Kurs gegangen."
+    },
+    {
+      "title": "In der Küche",
+      "body": "Anna: Was kochen wir heute?\nTim: Nudeln mit Tomaten. Zuerst schneiden wir die Tomaten.\nAnna: Und dann?\nTim: Dann kochen wir die Nudeln im Topf."
+    },
+    {
+      "title": "Die Pfanne",
+      "body": "Sarah: Was mache ich mit der Pfanne?\nLukas: Zuerst machst du die Pfanne auf dem Herd heiß.\nSarah: Und die Tomaten?\nLukas: Dann gibst du die Tomaten in die Pfanne."
+    },
+    {
+      "title": "Die Anleitung",
+      "body": "Tim: Die Anleitung ist lang.\nAnna: Lies die Anleitung!\nTim: Zuerst mache ich das Wasser heiß, danach kommen die Nudeln.\nAnna: Gut. Und endlich essen wir!"
+    },
+    {
+      "title": "Alles mischen",
+      "body": "Sarah: Jetzt mischen wir die Nudeln und die Tomaten.\nLukas: Und den Käse?\nSarah: Den Käse geben wir danach dazu.\nLukas: Endlich ist das Essen da!"
+    }
+  ],
+  "reading": {
+    "title": "Ein Rezept: Nudeln mit Tomaten",
+    "text": "Hier ist eine Anleitung: Nudeln mit Tomaten. Zuerst kochst du Wasser im Topf. Dann gibst du die Nudeln in das Wasser. Danach schneidest du die Tomaten und den Käse. Dann machst du die Pfanne auf dem Herd heiß und gibst die Tomaten in die Pfanne. Danach mischst du die Nudeln und die Tomaten im Topf. Endlich ist das Essen da."
+  },
+  "culture": {
+    "title": "Lunch, Abendbrot and Recipes",
+    "body": "In many German families the hot meal is lunch, and dinner is the famous Abendbrot: bread with cheese and sausage. German recipes are short and exact: first the ingredients, then the steps — zuerst, dann, danach."
+  },
+  "grammar": {
+    "title": "Telling the Order: zuerst, dann, danach, endlich",
+    "body": "1. The four sequencers: zuerst (first), dann (then), danach (after that), endlich (finally). They stand at the start of the sentence — and the verb comes second: Zuerst koche ich Wasser. Dann schneide ich die Tomaten.\n2. For stories about yesterday, chain the Perfekt (days 22-23): Zuerst bin ich aufgestanden, dann habe ich gefrühstückt, danach bin ich in den Kurs gegangen.\n3. An Anleitung (instructions, a recipe) uses the du-imperative (day 24) or Sie: Schneide die Tomaten! Nehmen Sie den Topf!\n4. dann is also the everyday connector you know: Gut, dann bis morgen!",
+    "quizzes": [
+      {
+        "question": "___ koche ich Wasser, dann schneide ich die Tomaten.",
+        "questionAr": "كمّل الفراغ: ___ koche ich Wasser, dann schneide ich die Tomaten.",
+        "options": [
+          "Zuerst",
+          "Danach",
+          "Endlich"
+        ],
+        "optionsAr": [
+          "Zuerst (الأول)",
+          "Danach (بعد كده)",
+          "Endlich (أخيرًا)"
+        ],
+        "answer": "Zuerst"
+      },
+      {
+        "question": "Zuerst schneide ich die Tomaten, ___ mische ich alles.",
+        "questionAr": "كمّل الفراغ: Zuerst schneide ich die Tomaten, ___ mische ich alles.",
+        "options": [
+          "danach",
+          "weil",
+          "denn"
+        ],
+        "optionsAr": [
+          "danach (بعد كده)",
+          "weil (عشان)",
+          "denn (لأن)"
+        ],
+        "answer": "danach"
+      },
+      {
+        "question": "___ essen wir!",
+        "questionAr": "كمّل الفراغ: ___ essen wir!",
+        "options": [
+          "Endlich",
+          "Zuerst",
+          "Weil"
+        ],
+        "optionsAr": [
+          "Endlich (أخيرًا)",
+          "Zuerst (الأول)",
+          "Weil (عشان)"
+        ],
+        "answer": "Endlich"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "First I cook the water, then I cut the tomatoes.",
+      "questionAr": "الأول بسخّن المية، وبعدين بقطّع الطماطم.",
+      "answer": "Zuerst koche ich Wasser, dann schneide ich die Tomaten."
+    },
+    {
+      "question": "After that we eat.",
+      "questionAr": "بعد كده بناكل.",
+      "answer": "Danach essen wir."
+    }
+  ],
+  "listening": {
+    "title": "Listening: A Morning in Order",
+    "steps": [
+      "Listen: what did he do first?",
+      "Listen: what did he do after breakfast?"
+    ],
+    "script": "Guten Morgen! Zuerst bin ich aufgestanden, dann habe ich gefrühstückt. Danach bin ich in den Kurs gegangen. Endlich war ich wieder zu Hause.",
+    "quiz": {
+      "question": "What did he do first?",
+      "questionAr": "هو عمل إيه الأول؟",
+      "options": [
+        "He got up",
+        "He had breakfast",
+        "He went to the course"
+      ],
+      "optionsAr": [
+        "قام من النوم",
+        "فطر",
+        "راح الكورس"
+      ],
+      "answer": "He got up"
+    }
+  },
+  "writing": "Write a recipe or your morning in 5-6 steps. Use zuerst, dann, danach and endlich. Begin: Zuerst ...",
+  "model": "Zuerst koche ich Wasser im Topf. Dann gebe ich die Nudeln in das Wasser. Danach schneide ich die Tomaten. Dann mache ich die Pfanne heiß und gebe die Tomaten dazu. Endlich mische ich alles und wir essen.",
+  "checkpoint": "Can you tell a sequence and follow a recipe with zuerst, dann, danach and endlich?",
+  "vocabQuiz": [
+    {
+      "word": "zuerst",
+      "options": [
+        "first",
+        "finally",
+        "after that"
+      ],
+      "optionsAr": [
+        "الأول",
+        "أخيرًا",
+        "بعد كده"
+      ],
+      "answer": "first"
+    },
+    {
+      "word": "die Anleitung",
+      "options": [
+        "the instructions",
+        "the recipe book",
+        "the kitchen"
+      ],
+      "optionsAr": [
+        "التعليمات",
+        "كتاب الطبخ",
+        "المطبخ"
+      ],
+      "answer": "the instructions"
+    }
+  ],
+  "comprehension": {
+    "question": "What do you cook first in the recipe?",
+    "questionAr": "بتطبخ إيه الأول في الوصفة؟",
+    "options": [
+      "Water",
+      "The tomatoes",
+      "The cheese"
+    ],
+    "optionsAr": [
+      "المية",
+      "الطماطم",
+      "الجبنة"
+    ],
+    "answer": "Water"
+  },
+  "trueFalse": [
+    {
+      "statement": "First you make the pan hot.",
+      "statementAr": "الأول بتسخّن الطاسة.",
+      "answer": false
+    },
+    {
+      "statement": "At the end you mix the noodles and the tomatoes.",
+      "statementAr": "في الآخر بتقلّب النودلز مع الطماطم.",
+      "answer": true
+    }
+  ],
+  "review": {
+    "title": "Sequence Review",
+    "instructions": "Choose the correct answer. The Perfekt from days 22-23 and the imperative from day 24 are here too.",
+    "quiz": [
+      {
+        "question": "Recycle: Zuerst ___ ich aufgestanden.",
+        "questionAr": "مراجعة — كمّل الفراغ: Zuerst ___ ich aufgestanden.",
+        "options": [
+          "bin",
+          "habe",
+          "ist"
+        ],
+        "optionsAr": [
+          "bin (قمت — فعل حركة)",
+          "habe (عندي)",
+          "ist (هو)"
+        ],
+        "answer": "bin"
+      },
+      {
+        "question": "Dann ___ ich gefrühstückt.",
+        "questionAr": "كمّل الفراغ: Dann ___ ich gefrühstückt.",
+        "options": [
+          "habe",
+          "bin",
+          "hat"
+        ],
+        "optionsAr": [
+          "habe (فطرت)",
+          "bin (أنا — حركة)",
+          "hat (هو عنده)"
+        ],
+        "answer": "habe"
+      },
+      {
+        "question": "___ die Tomaten!",
+        "questionAr": "كمّل الفراغ: ___ die Tomaten!",
+        "options": [
+          "Schneide",
+          "Schneiden",
+          "Schneidst"
+        ],
+        "optionsAr": [
+          "Schneide (قطّع — أمر لـ du)",
+          "Schneiden (المصدر)",
+          "Schneidst (بتقطّع — du)"
+        ],
+        "answer": "Schneide"
+      }
+    ]
+  },
+  "id": 61
+}

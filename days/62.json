@@ -1,0 +1,269 @@
+{
+  "level": "A1.4",
+  "title": "Tag 62: In der Apotheke & Notfall",
+  "subtitle": "At the Pharmacy and in an Emergency",
+  "description": "Today you handle the bad days: symptoms at the pharmacy, the right Medikament — and the sentences that help in a real Notfall.",
+  "focus": "pharmacy vocabulary, symptoms review, emergency phrases (112)",
+  "objectives": [
+    "Say your symptoms at the pharmacy",
+    "Understand Medikament and Tablette instructions",
+    "Say where it hurts (weh tun review)",
+    "Call for help in a Notfall: 112!",
+    "Wish someone Gute Besserung"
+  ],
+  "vocabulary": [
+    [
+      "die Medizin",
+      "medicine (الدواء)",
+      "Die Medizin hilft bei Husten."
+    ],
+    [
+      "das Medikament",
+      "the medication (العلاج)",
+      "Das Medikament ist eine Tablette."
+    ],
+    [
+      "der Schmerz",
+      "the pain (الوجع)",
+      "Ich habe Schmerzen im Bein."
+    ],
+    [
+      "die Tablette",
+      "the tablet (الحباية)",
+      "Nehmen Sie eine Tablette am Morgen!"
+    ],
+    [
+      "der Notfall",
+      "the emergency (الطوارئ)",
+      "Hilfe! Das ist ein Notfall!"
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "In der Apotheke",
+      "body": "Tim: Guten Tag! Ich habe Husten.\nApothekerin: Haben Sie auch Fieber?\nTim: Nein, nur Husten. Mein Hals tut weh.\nApothekerin: In der Apotheke haben wir einen Saft. Der Saft hilft bei Husten."
+    },
+    {
+      "title": "Die Tabletten",
+      "body": "Anna: Ich habe Kopfschmerzen.\nApothekerin: Hier sind Tabletten.\nAnna: Wie nehme ich die Tabletten?\nApothekerin: Nehmen Sie eine Tablette am Morgen und eine am Abend."
+    },
+    {
+      "title": "Das Pflaster",
+      "body": "Lukas: Meine Hand tut weh.\nApothekerin: Ist es schlimm?\nLukas: Nein, nur ein bisschen.\nApothekerin: Hier ist ein Pflaster."
+    },
+    {
+      "title": "Ein Notfall",
+      "body": "Sarah: Hilfe! Ein Mann ist krank!\nLukas: Das ist ein Notfall! Ich rufe die 112 an.\nSarah: Gut. Ich bleibe hier.\nLukas: Ich bleibe auch hier."
+    },
+    {
+      "title": "Gute Besserung",
+      "body": "Anna: Hallo Tim! Wie geht es dir?\nTim: Ich habe Fieber und Husten.\nAnna: Trink den Saft und schlaf viel!\nTim: Danke. Morgen ist das Fieber weg."
+    }
+  ],
+  "reading": {
+    "title": "Tim in der Apotheke",
+    "text": "Tim ist krank. Er hat Husten und Fieber. Sein Hals tut weh. Tim geht in die Apotheke. Die Apothekerin gibt ihm einen Saft und Tabletten. Sie sagt: 'Nehmen Sie den Saft und eine Tablette am Abend. Trinken Sie viel Wasser!' Tim hat auch ein Pflaster an der Hand. Am Abend ist das Fieber weg und Tim schläft gut."
+  },
+  "culture": {
+    "title": "112: Help in an Emergency",
+    "body": "112 is the emergency number in all of Europe — for fire and the ambulance, free from every phone. In Germany the police number is 110. And at night, one pharmacy in every town has Notdienst (emergency duty): the address is on the door of every Apotheke."
+  },
+  "grammar": {
+    "title": "At the Pharmacy: Symptoms, Instructions, Emergencies",
+    "body": "1. die Medizin is medicine in general; ein Medikament is one product: eine Tablette, ein Saft, ein Pflaster. In der Apotheke you say: Ich habe Husten. Ich habe Fieber. Mein Hals tut weh. (days 11 and 26)\n2. Instructions use the Sie-imperative: Nehmen Sie eine Tablette am Morgen! Trinken Sie viel Wasser! (day 24)\n3. Advice with sollen (days 17 and 26): Sie sollen viel schlafen.\n4. Emergency sentences: Hilfe! Das ist ein Notfall! Rufen Sie die 112 an! Ich brauche einen Arzt!",
+    "quizzes": [
+      {
+        "question": "Nehmen Sie eine ___ am Morgen!",
+        "questionAr": "كمّل الفراغ: Nehmen Sie eine ___ am Morgen!",
+        "options": [
+          "Tablette",
+          "Flasche",
+          "Packung"
+        ],
+        "optionsAr": [
+          "Tablette (حباية)",
+          "Flasche (إزازة)",
+          "Packung (علبة)"
+        ],
+        "answer": "Tablette"
+      },
+      {
+        "question": "Das ist ein ___! Rufen Sie die 112 an!",
+        "questionAr": "كمّل الفراغ: Das ist ein ___! Rufen Sie die 112 an!",
+        "options": [
+          "Notfall",
+          "Termin",
+          "Alltag"
+        ],
+        "optionsAr": [
+          "Notfall (طوارئ)",
+          "Termin (معاد)",
+          "Alltag (الحياة اليومية)"
+        ],
+        "answer": "Notfall"
+      },
+      {
+        "question": "Ich habe ___ im Bein.",
+        "questionAr": "كمّل الفراغ: Ich habe ___ im Bein.",
+        "options": [
+          "Schmerzen",
+          "Tabletten",
+          "Saft"
+        ],
+        "optionsAr": [
+          "Schmerzen (وجع)",
+          "Tabletten (حبوب)",
+          "Saft (شراب)"
+        ],
+        "answer": "Schmerzen"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "I have a cough and a fever.",
+      "questionAr": "عندي كحة وسخونية.",
+      "answer": "Ich habe Husten und Fieber."
+    },
+    {
+      "question": "Take one tablet in the evening.",
+      "questionAr": "خد حباية واحدة بالليل.",
+      "answer": "Nehmen Sie eine Tablette am Abend."
+    }
+  ],
+  "listening": {
+    "title": "Listening: At the Pharmacy",
+    "steps": [
+      "Listen: what does Tim have?",
+      "Listen: what should Tim take in the evening?"
+    ],
+    "script": "Guten Tag! Ich habe Husten und Fieber. Ich brauche eine Medizin. Mein Hals tut auch weh.",
+    "quiz": {
+      "question": "What does Tim have?",
+      "questionAr": "تيم عنده إيه؟",
+      "options": [
+        "A cough and a fever",
+        "A headache",
+        "A stomach ache"
+      ],
+      "optionsAr": [
+        "كحة وسخونية",
+        "صداع",
+        "وجع في البطن"
+      ],
+      "answer": "A cough and a fever"
+    }
+  },
+  "writing": "Write a short pharmacy dialogue (5-6 lines): Say your symptoms (Ich habe ...), ask for a Medikament and write the instruction: Nehmen Sie ...!",
+  "model": "Tim: Guten Tag! Ich habe Husten und mein Hals tut weh.\nApothekerin: Hier ist ein Saft. Trinken Sie viel Wasser!\nTim: Vielen Dank!",
+  "checkpoint": "Can you describe symptoms, understand medicine instructions and call for help?",
+  "vocabQuiz": [
+    {
+      "word": "das Medikament",
+      "options": [
+        "the medication",
+        "the pain",
+        "the emergency"
+      ],
+      "optionsAr": [
+        "العلاج",
+        "الوجع",
+        "الطوارئ"
+      ],
+      "answer": "the medication"
+    },
+    {
+      "word": "der Schmerz",
+      "options": [
+        "the pain",
+        "the tablet",
+        "the cough"
+      ],
+      "optionsAr": [
+        "الوجع",
+        "الحباية",
+        "الكحة"
+      ],
+      "answer": "the pain"
+    }
+  ],
+  "comprehension": {
+    "question": "What does the Apothekerin give Tim?",
+    "questionAr": "الصيدلانية ادت تيم إيه؟",
+    "options": [
+      "Syrup and tablets",
+      "Only a plaster",
+      "Only water"
+    ],
+    "optionsAr": [
+      "شراب وحبوب",
+      "لاصقة بس",
+      "مية بس"
+    ],
+    "answer": "Syrup and tablets"
+  },
+  "trueFalse": [
+    {
+      "statement": "Tim's throat hurts.",
+      "statementAr": "زور تيم بيوجعه.",
+      "answer": true
+    },
+    {
+      "statement": "In the evening Tim still has a fever.",
+      "statementAr": "بالليل تيم لسه عنده سخونية.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Health Review",
+    "instructions": "Choose the correct answer. The body from day 11 and sollen from day 26 are here too.",
+    "quiz": [
+      {
+        "question": "Recycle: Du ___ viel Wasser trinken.",
+        "questionAr": "مراجعة — كمّل الفراغ: Du ___ viel Wasser trinken.",
+        "options": [
+          "sollst",
+          "soll",
+          "sollen"
+        ],
+        "optionsAr": [
+          "sollst (لازم — إنت)",
+          "soll (لازم — هو)",
+          "sollen (لازم — إحنا)"
+        ],
+        "answer": "sollst"
+      },
+      {
+        "question": "Mein Bein ___ weh.",
+        "questionAr": "كمّل الفراغ: Mein Bein ___ weh.",
+        "options": [
+          "tut",
+          "tust",
+          "tun"
+        ],
+        "optionsAr": [
+          "tut (بتوجع)",
+          "tust (بتعمل)",
+          "tun (بيعملوا)"
+        ],
+        "answer": "tut"
+      },
+      {
+        "question": "___ Sie die 112 an!",
+        "questionAr": "كمّل الفراغ: ___ Sie die 112 an!",
+        "options": [
+          "Rufen",
+          "Rufe",
+          "Ruft"
+        ],
+        "optionsAr": [
+          "Rufen (اتصل — حضرتك)",
+          "Rufe (اتصل — أنا)",
+          "Ruft (بيتصل — هو)"
+        ],
+        "answer": "Rufen"
+      }
+    ]
+  },
+  "id": 62
+}

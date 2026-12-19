@@ -1,0 +1,269 @@
+{
+  "level": "A1.4",
+  "title": "Tag 63: Wiederholung & Test: Essen & Feste",
+  "subtitle": "Review and Test: Food and Parties",
+  "description": "Today is the Block 9 station: quantities, clothes, invitations, reasons and sequences — and you write an invitation under exam conditions, like Schreiben Teil 2.",
+  "focus": "review of days 57-62, Schreiben Teil 2: writing an invitation/message",
+  "objectives": [
+    "Repeat quantities and shopping",
+    "Repeat weil, denn and deshalb",
+    "Repeat zuerst, dann, danach",
+    "Write an invitation like in the exam",
+    "Say Hunger, Durst, satt, voll and leer"
+  ],
+  "vocabulary": [
+    [
+      "der Hunger",
+      "hunger (الجوع)",
+      "Ich habe Hunger."
+    ],
+    [
+      "der Durst",
+      "thirst (العطش)",
+      "Hast du Durst?"
+    ],
+    [
+      "satt",
+      "full up (شبعان)",
+      "Ich bin satt, danke."
+    ],
+    [
+      "voll",
+      "full (مليان)",
+      "Die Flasche ist voll."
+    ],
+    [
+      "leer",
+      "empty (فاضي)",
+      "Die Flasche ist leer."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Der Test beginnt",
+      "body": "Frau Schmidt: Heute ist der Test: Essen und Feste!\nTim: Ich habe Hunger. Ist die Torte da?\nFrau Schmidt: Ja. Und die Kerzen sind auf der Torte.\nTim: Gut! Ich habe auch Durst."
+    },
+    {
+      "title": "Vor der Party",
+      "body": "Anna: Die Gäste kommen um sechs.\nSarah: Die Limonade ist kalt. Die Flaschen sind voll.\nAnna: Und der Tisch?\nSarah: Der Tisch ist auch voll: Torte, Salat und Brot."
+    },
+    {
+      "title": "Guten Appetit",
+      "body": "Lukas: Guten Appetit!\nAnna: Danke! Der Nachtisch ist lecker.\nLukas: Ja. Und nach dem Nachtisch trinken wir Kaffee.\nAnna: Ich bin satt."
+    },
+    {
+      "title": "Weil-Test",
+      "body": "Frau Schmidt: Tim, warum lernst du Deutsch?\nTim: Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte.\nFrau Schmidt: Sehr gut! Und warum isst du nichts?\nTim: Ich esse nichts, denn ich bin satt."
+    },
+    {
+      "title": "Nach der Party",
+      "body": "Anna: Die Party war schön.\nTim: Ja! Die Flaschen sind jetzt leer.\nAnna: Und wir sind müde, deshalb gehen wir nach Hause.\nTim: Bis morgen!"
+    }
+  ],
+  "reading": {
+    "title": "Die Party bei Anna",
+    "text": "Anna hat Geburtstag. Die Gäste sind da. Auf dem Tisch sind eine Torte und Limonade. Die Kerzen sind auf der Torte. Die Flaschen sind voll. Anna sagt: 'Guten Appetit!' Nach dem Essen gibt es Nachtisch. Tim hat Hunger und isst viel. Sarah hat Durst und trinkt Limonade. Am Abend sind alle satt und die Flaschen sind leer. Die Party war schön."
+  },
+  "culture": {
+    "title": "Prost! and Guten Appetit!",
+    "body": "Before eating, Germans say 'Guten Appetit!' Before drinking with friends, they say 'Prost!' — and look each other in the eyes. After the party, guests say: 'Danke für die Einladung!'"
+  },
+  "grammar": {
+    "title": "Review: Days 57-62",
+    "body": "1. Quantities: ein Kilo Tomaten, eine Flasche Wasser, ein Stück Käse, ein bisschen Milch. (day 57)\n2. In the shop: Ich hätte gern eine Hose. Die Hose passt mir. Ich probiere sie an. (day 58)\n3. Reasons: Ich bleibe zu Hause, weil ich krank bin. …, denn ich bin krank. Ich bin krank, deshalb bleibe ich zu Hause. (day 60)\n4. Sequences and health: Zuerst ..., dann ..., danach ..., endlich ... (day 61) — Ich habe Husten und Fieber. Nehmen Sie eine Tablette! (day 62)",
+    "quizzes": [
+      {
+        "question": "Test: Ich bleibe zu Hause, ___ ich krank bin.",
+        "questionAr": "اختبار — كمّل الفراغ: Ich bleibe zu Hause, ___ ich krank bin.",
+        "options": [
+          "weil",
+          "denn",
+          "deshalb"
+        ],
+        "optionsAr": [
+          "weil (عشان — الفعل في الآخر)",
+          "denn (لأن)",
+          "deshalb (عشان كده)"
+        ],
+        "answer": "weil"
+      },
+      {
+        "question": "Test: Ein ___ Tomaten, bitte.",
+        "questionAr": "اختبار — كمّل الفراغ: Ein ___ Tomaten, bitte.",
+        "options": [
+          "Kilo",
+          "Flasche",
+          "Stück"
+        ],
+        "optionsAr": [
+          "Kilo (كيلو)",
+          "Flasche (إزازة)",
+          "Stück (قطعة)"
+        ],
+        "answer": "Kilo"
+      },
+      {
+        "question": "Test: ___ koche ich Wasser, dann schneide ich die Tomaten.",
+        "questionAr": "اختبار — كمّل الفراغ: ___ koche ich Wasser, dann schneide ich die Tomaten.",
+        "options": [
+          "Zuerst",
+          "Danach",
+          "Weil"
+        ],
+        "optionsAr": [
+          "Zuerst (الأول)",
+          "Danach (بعد كده)",
+          "Weil (عشان)"
+        ],
+        "answer": "Zuerst"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "I am full.",
+      "questionAr": "أنا شبعان.",
+      "answer": "Ich bin satt."
+    },
+    {
+      "question": "The bottle is empty.",
+      "questionAr": "الإزازة فاضية.",
+      "answer": "Die Flasche ist leer."
+    }
+  ],
+  "listening": {
+    "title": "Listening: The Party Test",
+    "steps": [
+      "Listen: what is on the table?",
+      "Listen: who has thirst?"
+    ],
+    "script": "Hallo! Die Party ist heute bei Anna. Ich habe Hunger. Auf dem Tisch ist eine Torte und die Limonade ist kalt. Sarah hat Durst. Guten Appetit!",
+    "quiz": {
+      "question": "What is on the table?",
+      "questionAr": "إيه اللي على الترابيزة؟",
+      "options": [
+        "A cake (Torte) and lemonade",
+        "Only bread",
+        "A pizza"
+      ],
+      "optionsAr": [
+        "تورتة وليمونادة",
+        "عيش بس",
+        "بيتزا"
+      ],
+      "answer": "A cake (Torte) and lemonade"
+    }
+  },
+  "writing": "Exam task (Schreiben Teil 2): Write an invitation (about 30 words). Points: Du hast Geburtstag. Die Party ist am Samstag um 18 Uhr bei dir zu Hause. Dein Freund soll ein Getränk mitbringen.",
+  "model": "Lieber Lukas, ich lade dich ein! Ich habe Geburtstag und wir feiern am Samstag. Die Party ist um sechs Uhr bei mir zu Hause. Bitte bring ein Getränk mit! Bis Samstag! Dein Tim",
+  "checkpoint": "Block 9 test: Can you shop with quantities, write an invitation, give reasons and follow a recipe?",
+  "vocabQuiz": [
+    {
+      "word": "der Hunger",
+      "options": [
+        "hunger",
+        "thirst",
+        "the guest"
+      ],
+      "optionsAr": [
+        "الجوع",
+        "العطش",
+        "الضيف"
+      ],
+      "answer": "hunger"
+    },
+    {
+      "word": "leer",
+      "options": [
+        "empty",
+        "full",
+        "tired"
+      ],
+      "optionsAr": [
+        "فاضي",
+        "مليان",
+        "تعبان"
+      ],
+      "answer": "empty"
+    }
+  ],
+  "comprehension": {
+    "question": "What is there after the meal?",
+    "questionAr": "بعد الأكل فيه إيه؟",
+    "options": [
+      "Dessert (Nachtisch)",
+      "Coffee",
+      "A cake"
+    ],
+    "optionsAr": [
+      "حلو (ناختيش)",
+      "قهوة",
+      "كيك"
+    ],
+    "answer": "Dessert (Nachtisch)"
+  },
+  "trueFalse": [
+    {
+      "statement": "At the end of the party the bottles are full.",
+      "statementAr": "في آخر الحفلة الإزازات مليانة.",
+      "answer": false
+    },
+    {
+      "statement": "Tim eats a lot because he is hungry.",
+      "statementAr": "تيم بياكل كتير عشان جعان.",
+      "answer": true
+    }
+  ],
+  "review": {
+    "title": "Block 9 Final Review",
+    "instructions": "Choose the correct answer. Everything from Block 9 is here.",
+    "quiz": [
+      {
+        "question": "Recycle: Ich ___ gern ein T-Shirt.",
+        "questionAr": "مراجعة — كمّل الفراغ: Ich ___ gern ein T-Shirt.",
+        "options": [
+          "hätte",
+          "habe",
+          "war"
+        ],
+        "optionsAr": [
+          "hätte (عايز بأدب)",
+          "habe (عندي)",
+          "war (كنت)"
+        ],
+        "answer": "hätte"
+      },
+      {
+        "question": "Nehmen Sie eine ___ am Abend!",
+        "questionAr": "كمّل الفراغ: Nehmen Sie eine ___ am Abend!",
+        "options": [
+          "Tablette",
+          "Flasche",
+          "Packung"
+        ],
+        "optionsAr": [
+          "Tablette (حباية)",
+          "Flasche (إزازة)",
+          "Packung (علبة)"
+        ],
+        "answer": "Tablette"
+      },
+      {
+        "question": "Bring bitte ein Getränk ___!",
+        "questionAr": "كمّل الفراغ: Bring bitte ein Getränk ___!",
+        "options": [
+          "mit",
+          "ein",
+          "an"
+        ],
+        "optionsAr": [
+          "mit (هات معاك)",
+          "ein (اعزم)",
+          "an (اتصل)"
+        ],
+        "answer": "mit"
+      }
+    ]
+  },
+  "id": 63
+}

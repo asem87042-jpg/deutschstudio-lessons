@@ -1,0 +1,269 @@
+{
+  "level": "A1.4",
+  "title": "Tag 59: Einladungen & Feste",
+  "subtitle": "Invitations and Parties (Exam: Schreiben Teil 2)",
+  "description": "Today you write a real invitation like in the exam: what, when, where — and you invite guests and ask them to bring something.",
+  "focus": "writing an invitation (Schreiben Teil 2), einladen and mitbringen (separable)",
+  "objectives": [
+    "Write an invitation with what, when and where",
+    "Invite people with einladen",
+    "Talk about guests and parties with feiern",
+    "Ask guests to bring something with mitbringen",
+    "Answer an invitation: Ja, ich komme gern!"
+  ],
+  "vocabulary": [
+    [
+      "die Einladung",
+      "the invitation (الدعوة / العزومة)",
+      "Ich schreibe eine Einladung."
+    ],
+    [
+      "einladen",
+      "to invite (يعزم)",
+      "Ich lade dich ein."
+    ],
+    [
+      "der Gast",
+      "the guest (الضيف)",
+      "Der Gast kommt um acht Uhr."
+    ],
+    [
+      "feiern",
+      "to celebrate (يحتفل)",
+      "Wir feiern am Samstag."
+    ],
+    [
+      "mitbringen",
+      "to bring along (يجيب معاه)",
+      "Bring bitte einen Salat mit!"
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Die Einladung schreiben",
+      "body": "Anna: Ich habe am Samstag Geburtstag.\nSarah: Schön! Schreibst du eine Einladung?\nAnna: Ja. Ich lade dich, Tim und Lukas ein.\nSarah: Ich komme gern!"
+    },
+    {
+      "title": "Am Telefon",
+      "body": "Anna: Hallo Tim! Ich lade dich ein.\nTim: Wann ist die Party?\nAnna: Am Samstag um sechs Uhr bei mir.\nTim: Gern! Was bringe ich mit?\nAnna: Bring bitte einen Salat mit!"
+    },
+    {
+      "title": "Die Gäste kommen",
+      "body": "Lukas: Wie viele Gäste kommen?\nAnna: Fünf Gäste. Sarah bringt ein Getränk mit.\nLukas: Und ich bringe einen Kuchen mit.\nAnna: Toll!"
+    },
+    {
+      "title": "Pizza und Cola",
+      "body": "Tim: Was essen wir auf der Party?\nAnna: Wir essen Pizza und trinken Cola.\nTim: Und ein Kuchen?\nAnna: Ja, Sarah bringt einen Kuchen mit."
+    },
+    {
+      "title": "Vor der Party",
+      "body": "Anna: Die Servietten sind auf dem Tisch.\nSarah: Und die Kerzen?\nAnna: Die Kerzen sind auch auf dem Tisch.\nSarah: Schön! Die Gäste kommen um sechs."
+    }
+  ],
+  "reading": {
+    "title": "Eine Einladung von Anna",
+    "text": "Liebe Sarah, ich lade dich ein! Ich habe Geburtstag und wir feiern am Samstag. Die Party ist um sechs Uhr bei mir zu Hause. Wir essen Pizza und trinken Cola. Auf dem Tisch sind Servietten und Kerzen. Bitte bring ein Getränk mit! Bis Samstag! Deine Anna"
+  },
+  "culture": {
+    "title": "Invitations in Germany",
+    "body": "A German invitation always answers three questions: Was? Wann? Wo? (What? When? Where?) Guests often ask: 'Was kann ich mitbringen?' And for a party at home, come on time — pünktlich, as always!"
+  },
+  "grammar": {
+    "title": "The Invitation and Separable Verbs",
+    "body": "1. An invitation (Schreiben Teil 2) has four points: the reason (Ich habe Geburtstag.), the day and time (am Samstag um sechs Uhr), the place (bei mir zu Hause) and a wish (Bitte bring ... mit!). About 30 words is perfect.\n2. einladen is separable: Ich lade dich ein. Ich lade Sie ein. Wen lädst du ein?\n3. mitbringen is separable too: Bring bitte einen Salat mit! Sarah bringt ein Getränk mit.\n4. feiern: Wir feiern am Samstag. Wir feiern meinen Geburtstag.",
+    "quizzes": [
+      {
+        "question": "Ich lade dich ___.",
+        "questionAr": "كمّل الفراغ: Ich lade dich ___.",
+        "options": [
+          "ein",
+          "an",
+          "mit"
+        ],
+        "optionsAr": [
+          "ein (أعزمك)",
+          "an (أتصل)",
+          "mit (معايا)"
+        ],
+        "answer": "ein"
+      },
+      {
+        "question": "Bring bitte einen Kuchen ___!",
+        "questionAr": "كمّل الفراغ: Bring bitte einen Kuchen ___!",
+        "options": [
+          "mit",
+          "ein",
+          "an"
+        ],
+        "optionsAr": [
+          "mit (هات معاك)",
+          "ein (اعزم)",
+          "an (اتصل)"
+        ],
+        "answer": "mit"
+      },
+      {
+        "question": "Wir ___ am Samstag.",
+        "questionAr": "كمّل الفراغ: Wir ___ am Samstag.",
+        "options": [
+          "feiern",
+          "feiert",
+          "feiere"
+        ],
+        "optionsAr": [
+          "feiern (بنحتفل — إحنا)",
+          "feiert (بيحتفل — هو)",
+          "feiere (بحتفل — أنا)"
+        ],
+        "answer": "feiern"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "I invite you.",
+      "questionAr": "أنا عازمك.",
+      "answer": "Ich lade dich ein."
+    },
+    {
+      "question": "Please bring a drink.",
+      "questionAr": "من فضلك هات مشروب معاك.",
+      "answer": "Bring bitte ein Getränk mit!"
+    }
+  ],
+  "listening": {
+    "title": "Listening: An Invitation",
+    "steps": [
+      "Listen: when is the party?",
+      "Listen: what should Sarah bring?"
+    ],
+    "script": "Hallo Sarah! Ich lade dich ein. Meine Party ist am Samstag um sechs Uhr bei mir. Bitte bring ein Getränk mit. Bis Samstag!",
+    "quiz": {
+      "question": "When is the party?",
+      "questionAr": "الحفلة إمتى؟",
+      "options": [
+        "On Saturday at six",
+        "On Friday at six",
+        "On Saturday at eight"
+      ],
+      "optionsAr": [
+        "السبت الساعة ستة",
+        "الجمعة الساعة ستة",
+        "السبت الساعة تمانية"
+      ],
+      "answer": "On Saturday at six"
+    }
+  },
+  "writing": "Exam task (Schreiben Teil 2): Write an invitation to a friend (about 30 words). Points: Du hast Geburtstag. Die Party ist am Samstag um 18 Uhr. Die Party ist bei dir zu Hause. Dein Freund soll einen Salat mitbringen.",
+  "model": "Lieber Tim, ich lade dich ein! Ich habe Geburtstag und wir feiern am Samstag. Die Party ist um sechs Uhr bei mir zu Hause. Bitte bring einen Salat mit! Bis Samstag! Deine Anna",
+  "checkpoint": "Can you write an invitation like in the exam — what, when, where?",
+  "vocabQuiz": [
+    {
+      "word": "die Einladung",
+      "options": [
+        "the invitation",
+        "the guest",
+        "the party"
+      ],
+      "optionsAr": [
+        "الدعوة",
+        "الضيف",
+        "الحفلة"
+      ],
+      "answer": "the invitation"
+    },
+    {
+      "word": "mitbringen",
+      "options": [
+        "to bring along",
+        "to invite",
+        "to celebrate"
+      ],
+      "optionsAr": [
+        "يجيب معاه",
+        "يعزم",
+        "يحتفل"
+      ],
+      "answer": "to bring along"
+    }
+  ],
+  "comprehension": {
+    "question": "What should Sarah bring?",
+    "questionAr": "Sarah تجيب إيه معاها؟",
+    "options": [
+      "A drink",
+      "A cake",
+      "A salad"
+    ],
+    "optionsAr": [
+      "مشروب",
+      "كيك",
+      "سلطة"
+    ],
+    "answer": "A drink"
+  },
+  "trueFalse": [
+    {
+      "statement": "The party is at Anna's home.",
+      "statementAr": "الحفلة في بيت Anna.",
+      "answer": true
+    },
+    {
+      "statement": "The party is on Friday.",
+      "statementAr": "الحفلة يوم الجمعة.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Party Review",
+    "instructions": "Choose the correct answer. Dates from day 31 and times from day 51 are here too.",
+    "quiz": [
+      {
+        "question": "Recycle: Die Party ist ___ Samstag.",
+        "questionAr": "مراجعة — كمّل الفراغ: Die Party ist ___ Samstag.",
+        "options": [
+          "am",
+          "um",
+          "im"
+        ],
+        "optionsAr": [
+          "am (يوم)",
+          "um (ساعة)",
+          "im (شهر)"
+        ],
+        "answer": "am"
+      },
+      {
+        "question": "Die Party beginnt ___ sechs Uhr.",
+        "questionAr": "كمّل الفراغ: Die Party beginnt ___ sechs Uhr.",
+        "options": [
+          "um",
+          "am",
+          "im"
+        ],
+        "optionsAr": [
+          "um (ساعة)",
+          "am (يوم)",
+          "im (شهر)"
+        ],
+        "answer": "um"
+      },
+      {
+        "question": "Mein Geburtstag ist ___ Mai.",
+        "questionAr": "كمّل الفراغ: Mein Geburtstag ist ___ Mai.",
+        "options": [
+          "im",
+          "am",
+          "um"
+        ],
+        "optionsAr": [
+          "im (شهر)",
+          "am (يوم)",
+          "um (ساعة)"
+        ],
+        "answer": "im"
+      }
+    ]
+  },
+  "id": 59
+}

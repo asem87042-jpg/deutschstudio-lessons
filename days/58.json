@@ -1,0 +1,269 @@
+{
+  "level": "A1.4",
+  "title": "Tag 58: Passt es? Kleidung kaufen",
+  "subtitle": "Buying Clothes: I Would Like …, Sizes and Trying On",
+  "description": "Today you buy clothes politely: Ich hätte gern ein T-Shirt — and you ask for your size, try things on and check: Passt es?",
+  "focus": "Ich hätte gern (polite formula), passen + dative, anprobieren (separable), sizes",
+  "objectives": [
+    "Ask for clothes politely with Ich hätte gern",
+    "Say your size with Größe",
+    "Try clothes on with anprobieren",
+    "Say if something fits with passen",
+    "Buy clothes in a shop"
+  ],
+  "vocabulary": [
+    [
+      "die Größe",
+      "the size (المقاس)",
+      "Welche Größe haben Sie?"
+    ],
+    [
+      "passen",
+      "to fit (ييجي على المقاس)",
+      "Die Hose passt mir gut."
+    ],
+    [
+      "anprobieren",
+      "to try on (يقيس قبل ما يشتري)",
+      "Ich probiere das T-Shirt an."
+    ],
+    [
+      "das T-Shirt",
+      "the T-shirt (التيشيرت)",
+      "Ich hätte gern ein T-Shirt."
+    ],
+    [
+      "die Hose",
+      "the trousers (البنطلون)",
+      "Die Hose ist zu klein."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Im Geschäft",
+      "body": "Anna: Guten Tag! Ich hätte gern ein T-Shirt.\nVerkäuferin: Gern. Welche Größe?\nAnna: Größe M, bitte.\nVerkäuferin: Hier ist ein T-Shirt in Größe M."
+    },
+    {
+      "title": "Die Hose",
+      "body": "Lukas: Ich hätte gern eine Hose.\nVerkäuferin: Welche Größe haben Sie?\nLukas: Größe 42.\nVerkäuferin: Hier. Probieren Sie die Hose an!"
+    },
+    {
+      "title": "Das Kleid",
+      "body": "Sarah: Ich hätte gern das Kleid dort.\nVerkäuferin: Das Kleid ist sehr schön. Und der Rock hier ist auch schön.\nSarah: Ich probiere das Kleid an.\nVerkäuferin: Es passt sehr gut."
+    },
+    {
+      "title": "Die Bluse",
+      "body": "Anna: Die Bluse ist schön. Ist sie in Größe 38 da?\nVerkäuferin: Ja, hier ist die Bluse in Größe 38.\nAnna: Ich probiere sie an.\nVerkäuferin: Sie passt gut!"
+    },
+    {
+      "title": "An der Kasse",
+      "body": "Tim: Die Schuhe sind gut. Sie passen mir.\nVerkäuferin: Zahlen Sie hier an der Kasse, bitte.\nTim: Die Schuhe kosten vierzig Euro. Ich kaufe sie.\nVerkäuferin: Danke! Auf Wiedersehen!"
+    }
+  ],
+  "reading": {
+    "title": "Anna probiert an",
+    "text": "Anna ist in einem Geschäft. Sie kauft ein Kleid und eine Bluse. Sie probiert das Kleid an: Es passt gut. Der Rock ist zu klein, aber die Bluse passt. An der Kasse kauft Anna auch Schuhe. Die Schuhe sind Größe 42 und passen gut. Anna ist froh."
+  },
+  "culture": {
+    "title": "Clothing Sizes in Germany",
+    "body": "German clothing sizes are numbers: 36, 38, 40, 42 for clothes and 39 to 45 for shoes — plus S, M and L. In the shop you ask: 'Welche Größe haben Sie?' You can try everything on in the Umkleidekabine (fitting room)."
+  },
+  "grammar": {
+    "title": "Ich hätte gern, passen and anprobieren",
+    "body": "1. Ich hätte gern + accusative is the polite shop formula: Ich hätte gern ein T-Shirt. Ich hätte gern eine Hose. It is the polite brother of ich möchte (days 2 and 25) — learn it as a fixed formula.\n2. passen + dative: Die Hose passt mir. Die Schuhe passen mir gut. Passt es? — Ja, es passt. / Nein, es ist zu groß / zu klein.\n3. anprobieren is separable: Ich probiere die Hose an. Probieren Sie das Kleid an!\n4. Sizes: Welche Größe haben Sie? — Größe M. Größe 42. Die Schuhe sind Größe 42.",
+    "quizzes": [
+      {
+        "question": "Ich ___ gern dieses T-Shirt.",
+        "questionAr": "كمّل الفراغ: Ich ___ gern dieses T-Shirt.",
+        "options": [
+          "hätte",
+          "habe",
+          "hatte"
+        ],
+        "optionsAr": [
+          "hätte (ياريت / عايز بأدب)",
+          "habe (عندي)",
+          "hatte (كان عندي)"
+        ],
+        "answer": "hätte"
+      },
+      {
+        "question": "Die Hose ___ mir gut.",
+        "questionAr": "كمّل الفراغ: Die Hose ___ mir gut.",
+        "options": [
+          "passt",
+          "passen",
+          "pass"
+        ],
+        "optionsAr": [
+          "passt (مقاسها مظبوط)",
+          "passen (مقاسهم مظبوط)",
+          "pass (من غير تصريف)"
+        ],
+        "answer": "passt"
+      },
+      {
+        "question": "Ich probiere die Jacke ___.",
+        "questionAr": "كمّل الفراغ: Ich probiere die Jacke ___.",
+        "options": [
+          "an",
+          "aus",
+          "ab"
+        ],
+        "optionsAr": [
+          "an (أقيس)",
+          "aus (أملا / أطفي)",
+          "ab (ألغي)"
+        ],
+        "answer": "an"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "I would like a T-shirt.",
+      "questionAr": "أنا عايز تيشيرت.",
+      "answer": "Ich hätte gern ein T-Shirt."
+    },
+    {
+      "question": "The trousers fit me well.",
+      "questionAr": "البنطلون مقاسه مظبوط عليا.",
+      "answer": "Die Hose passt mir gut."
+    }
+  ],
+  "listening": {
+    "title": "Listening: In the Shop",
+    "steps": [
+      "Listen: what does the woman want?",
+      "Listen: which size does she want?"
+    ],
+    "script": "Guten Tag! Ich hätte gern eine Bluse in Größe 38. Ich probiere sie an. Sie passt gut. Ich kaufe die Bluse.",
+    "quiz": {
+      "question": "Which size does she want?",
+      "questionAr": "هي عايزة مقاس كام؟",
+      "options": [
+        "Size 38",
+        "Size 40",
+        "Size M"
+      ],
+      "optionsAr": [
+        "مقاس ٣٨",
+        "مقاس ٤٠",
+        "مقاس M"
+      ],
+      "answer": "Size 38"
+    }
+  },
+  "writing": "Write a short shop dialogue (5-6 lines): Say Ich hätte gern ..., ask for your Größe, probiere etwas an and say: Es passt / Es passt nicht.",
+  "model": "Anna: Guten Tag! Ich hätte gern eine Hose.\nVerkäuferin: Welche Größe?\nAnna: Größe 40. Ich probiere die Hose an. Sie passt mir gut. Ich kaufe sie.",
+  "checkpoint": "Can you buy clothes politely, ask for your size and try things on?",
+  "vocabQuiz": [
+    {
+      "word": "die Größe",
+      "options": [
+        "the size",
+        "the trousers",
+        "the T-shirt"
+      ],
+      "optionsAr": [
+        "المقاس",
+        "البنطلون",
+        "التيشيرت"
+      ],
+      "answer": "the size"
+    },
+    {
+      "word": "anprobieren",
+      "options": [
+        "to try on",
+        "to fit",
+        "to buy"
+      ],
+      "optionsAr": [
+        "يقيس قبل ما يشتري",
+        "ييجي على المقاس",
+        "يشتري"
+      ],
+      "answer": "to try on"
+    }
+  ],
+  "comprehension": {
+    "question": "What is too small in the reading text?",
+    "questionAr": "إيه اللي صغير في نص القراءة؟",
+    "options": [
+      "The skirt (Rock)",
+      "The dress",
+      "The blouse"
+    ],
+    "optionsAr": [
+      "الجيبة",
+      "الفستان",
+      "البلوزة"
+    ],
+    "answer": "The skirt (Rock)"
+  },
+  "trueFalse": [
+    {
+      "statement": "The blouse fits Anna.",
+      "statementAr": "البلوزة مقاسها مظبوط على Anna.",
+      "answer": true
+    },
+    {
+      "statement": "Anna buys shoes in size 38.",
+      "statementAr": "Anna اشترت جزمة مقاس ٣٨.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Shopping Review",
+    "instructions": "Choose the correct answer. Clothes from day 9 and dieser from day 39 are here too.",
+    "quiz": [
+      {
+        "question": "Recycle: Ich kaufe ___ Pullover.",
+        "questionAr": "مراجعة — كمّل الفراغ: Ich kaufe ___ Pullover.",
+        "options": [
+          "den",
+          "der",
+          "dem"
+        ],
+        "optionsAr": [
+          "den (مفعول به)",
+          "der (فاعل)",
+          "dem (مجرور)"
+        ],
+        "answer": "den"
+      },
+      {
+        "question": "___ T-Shirt hier ist rot.",
+        "questionAr": "كمّل الفراغ: ___ T-Shirt hier ist rot.",
+        "options": [
+          "Dieses",
+          "Dieser",
+          "Diese"
+        ],
+        "optionsAr": [
+          "Dieses (محايد)",
+          "Dieser (مذكر)",
+          "Diese (مؤنث)"
+        ],
+        "answer": "Dieses"
+      },
+      {
+        "question": "Ich hätte gern ___ Jacke.",
+        "questionAr": "كمّل الفراغ: Ich hätte gern ___ Jacke.",
+        "options": [
+          "eine",
+          "ein",
+          "einen"
+        ],
+        "optionsAr": [
+          "eine (مؤنث)",
+          "ein (محايد)",
+          "einen (مفعول مذكر)"
+        ],
+        "answer": "eine"
+      }
+    ]
+  },
+  "id": 58
+}

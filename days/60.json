@@ -1,0 +1,269 @@
+{
+  "level": "A1.4",
+  "title": "Tag 60: Weil & denn: Gründe geben",
+  "subtitle": "Giving Reasons: weil, denn and deshalb",
+  "description": "Today your German grows up: you give reasons. Ich bleibe zu Hause, weil ich krank bin — with weil the verb goes to the end!",
+  "focus": "weil clauses (verb at the end), denn, deshalb, aber and oder",
+  "objectives": [
+    "Answer Warum with a weil clause",
+    "Put the verb at the end after weil",
+    "Give a reason with denn",
+    "Continue with deshalb",
+    "Connect ideas with aber and oder"
+  ],
+  "vocabulary": [
+    [
+      "weil",
+      "because (عشان)",
+      "Ich bleibe zu Hause, weil ich krank bin."
+    ],
+    [
+      "denn",
+      "because (لأن)",
+      "Ich bleibe zu Hause, denn ich bin krank."
+    ],
+    [
+      "aber",
+      "but (لكن / بس)",
+      "Der Film ist lang, aber gut."
+    ],
+    [
+      "oder",
+      "or (أو)",
+      "Kommt Anna oder Lukas?"
+    ],
+    [
+      "deshalb",
+      "that's why (عشان كده)",
+      "Ich bin krank, deshalb bleibe ich zu Hause."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Warum Deutsch?",
+      "body": "Frau Schmidt: Tim, warum lernst du Deutsch?\nTim: Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte.\nFrau Schmidt: Und du, Anna?\nAnna: Ich lerne Deutsch, weil die Sprache schön ist."
+    },
+    {
+      "title": "Krank zu Hause",
+      "body": "Sarah: Warum bist du heute zu Hause?\nLukas: Ich bleibe zu Hause, denn ich bin krank.\nSarah: Und Anna?\nLukas: Anna bleibt auch zu Hause, weil sie müde ist."
+    },
+    {
+      "title": "Das Wetter",
+      "body": "Tim: Das Wetter ist heute schlecht.\nAnna: Ja, deshalb bleiben wir zu Hause.\nTim: Ich mache einen Kaffee.\nAnna: Und ich lese ein Buch."
+    },
+    {
+      "title": "Der Grund",
+      "body": "Frau Schmidt: Tim, du bist spät. Was ist der Grund?\nTim: Der Bus war spät.\nFrau Schmidt: Und deshalb bist du müde?\nTim: Ja. Morgen stehe ich früh auf."
+    },
+    {
+      "title": "Die Meinung",
+      "body": "Anna: Meine Meinung: Der Film ist gut, aber lang.\nTim: Ja, der Film ist gut. Aber ich bin müde.\nAnna: Deshalb gehst du jetzt nach Hause?\nTim: Ja. Bis morgen!"
+    }
+  ],
+  "reading": {
+    "title": "Warum ich Deutsch lerne",
+    "text": "Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte. Der Grund ist einfach: Ich mag Deutschland und die Sprache. Das Wetter in Deutschland ist oft kalt, aber das ist kein Problem. Ich stehe früh auf und lerne jeden Tag. Am Abend bin ich müde, deshalb gehe ich früh ins Bett. Ich komme nie spät zum Kurs. Meine Meinung: Deutsch ist schön und wichtig."
+  },
+  "culture": {
+    "title": "Saying Why in Germany",
+    "body": "Germans like a clear reason. Late for a meeting? Say why, short and true: 'Entschuldigung, der Bus war spät.' A good reason with weil is always better than no reason at all."
+  },
+  "grammar": {
+    "title": "weil, denn, deshalb — and aber / oder",
+    "body": "1. weil sends the verb to the END of its clause: Ich bleibe zu Hause, weil ich krank bin. Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte. (The modal möchte goes last too.)\n2. denn keeps the normal word order: Ich bleibe zu Hause, denn ich bin krank. weil and denn mean the same — only the word order is different.\n3. deshalb starts a new main clause, verb second: Ich bin krank, deshalb bleibe ich zu Hause.\n4. aber (but) and oder (or) join two main clauses: Der Film ist lang, aber gut. Kommst du heute oder morgen?",
+    "quizzes": [
+      {
+        "question": "Er bleibt zu Hause, weil er müde ___.",
+        "questionAr": "كمّل الفراغ: Er bleibt zu Hause, weil er müde ___.",
+        "options": [
+          "ist",
+          "er ist",
+          "ist er"
+        ],
+        "optionsAr": [
+          "ist (الفعل في الآخر بعد weil)",
+          "er ist (ترتيب عادي)",
+          "ist er (ترتيب السؤال)"
+        ],
+        "answer": "ist"
+      },
+      {
+        "question": "Ich bin müde, ___ bleibe ich zu Hause.",
+        "questionAr": "كمّل الفراغ: Ich bin müde, ___ bleibe ich zu Hause.",
+        "options": [
+          "deshalb",
+          "weil",
+          "denn"
+        ],
+        "optionsAr": [
+          "deshalb (عشان كده)",
+          "weil (عشان — الفعل بيروح الآخر)",
+          "denn (لأن)"
+        ],
+        "answer": "deshalb"
+      },
+      {
+        "question": "Der Film ist lang, ___ gut.",
+        "questionAr": "كمّل الفراغ: Der Film ist lang, ___ gut.",
+        "options": [
+          "aber",
+          "oder",
+          "weil"
+        ],
+        "optionsAr": [
+          "aber (لكن)",
+          "oder (أو)",
+          "weil (عشان)"
+        ],
+        "answer": "aber"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "I stay at home because I am ill.",
+      "questionAr": "أنا قاعد في البيت عشان عيان.",
+      "answer": "Ich bleibe zu Hause, weil ich krank bin."
+    },
+    {
+      "question": "He is tired, that's why he sleeps.",
+      "questionAr": "هو تعبان، عشان كده بينام.",
+      "answer": "Er ist müde, deshalb schläft er."
+    }
+  ],
+  "listening": {
+    "title": "Listening: Why German?",
+    "steps": [
+      "Listen: why does he learn German?",
+      "Listen: why does he stay at home today?"
+    ],
+    "script": "Hallo! Ich lerne seit einem Jahr Deutsch, weil ich in Berlin arbeiten möchte. Heute ist das Wetter schlecht, deshalb bleibe ich zu Hause und lerne.",
+    "quiz": {
+      "question": "Why does he learn German?",
+      "questionAr": "هو بيتعلم ألماني ليه؟",
+      "options": [
+        "Because he wants to work in Berlin",
+        "Because he is ill",
+        "Because the weather is bad"
+      ],
+      "optionsAr": [
+        "عشان عايز يشتغل في برلين",
+        "عشان عيان",
+        "عشان الجو وحش"
+      ],
+      "answer": "Because he wants to work in Berlin"
+    }
+  },
+  "writing": "Write 4-5 sentences with reasons: Warum lernst du Deutsch? Warum bleibst du heute zu Hause? Use weil, denn and deshalb.",
+  "model": "Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte. Ich lerne jeden Tag, denn die Sprache ist wichtig. Heute ist das Wetter schlecht, deshalb bleibe ich zu Hause und lerne.",
+  "checkpoint": "Can you give reasons with weil, denn and deshalb?",
+  "vocabQuiz": [
+    {
+      "word": "weil",
+      "options": [
+        "because",
+        "but",
+        "or"
+      ],
+      "optionsAr": [
+        "عشان",
+        "لكن",
+        "أو"
+      ],
+      "answer": "because"
+    },
+    {
+      "word": "deshalb",
+      "options": [
+        "that's why",
+        "because (verb-final)",
+        "or"
+      ],
+      "optionsAr": [
+        "عشان كده",
+        "عشان (weil)",
+        "أو"
+      ],
+      "answer": "that's why"
+    }
+  ],
+  "comprehension": {
+    "question": "What is the writer's opinion?",
+    "questionAr": "رأي الكاتب إيه؟",
+    "options": [
+      "German is beautiful and important",
+      "German is easy",
+      "German is boring"
+    ],
+    "optionsAr": [
+      "الألماني جميل ومهم",
+      "الألماني سهل",
+      "الألماني ممل"
+    ],
+    "answer": "German is beautiful and important"
+  },
+  "trueFalse": [
+    {
+      "statement": "The writer never comes late to the course.",
+      "statementAr": "الكاتب عمره ما بيتأخر على الكورس.",
+      "answer": true
+    },
+    {
+      "statement": "In the evening he goes late to bed.",
+      "statementAr": "بالليل بينام متأخر.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Reasons Review",
+    "instructions": "Choose the correct answer. Modals and seit from day 51 are here too.",
+    "quiz": [
+      {
+        "question": "Recycle: Ich lerne ___ einem Jahr Deutsch.",
+        "questionAr": "مراجعة — كمّل الفراغ: Ich lerne ___ einem Jahr Deutsch.",
+        "options": [
+          "seit",
+          "vor",
+          "um"
+        ],
+        "optionsAr": [
+          "seit (بقالي)",
+          "vor (من — فاتت)",
+          "um (في الساعة)"
+        ],
+        "answer": "seit"
+      },
+      {
+        "question": "Sie bleibt zu Hause, weil sie krank ___.",
+        "questionAr": "كمّل الفراغ: Sie bleibt zu Hause, weil sie krank ___.",
+        "options": [
+          "ist",
+          "sie ist",
+          "ist sie"
+        ],
+        "optionsAr": [
+          "ist (الفعل في الآخر)",
+          "sie ist (ترتيب عادي)",
+          "ist sie (ترتيب السؤال)"
+        ],
+        "answer": "ist"
+      },
+      {
+        "question": "Ich möchte kommen, ___ ich habe einen Termin.",
+        "questionAr": "كمّل الفراغ: Ich möchte kommen, ___ ich habe einen Termin.",
+        "options": [
+          "aber",
+          "oder",
+          "deshalb"
+        ],
+        "optionsAr": [
+          "aber (لكن)",
+          "oder (أو)",
+          "deshalb (عشان كده)"
+        ],
+        "answer": "aber"
+      }
+    ]
+  },
+  "id": 60
+}

@@ -1,0 +1,269 @@
+{
+  "level": "A1.4",
+  "title": "Tag 57: Ein Kilo Tomaten: Mengen & Verpackungen",
+  "subtitle": "Quantities and Packaging: a Kilo, a Bottle, a Piece",
+  "description": "Today you shop like a German: ein Kilo Tomaten, eine Flasche Wasser, ein Stück Käse — quantities and packaging for the market and the supermarket.",
+  "focus": "quantity phrases (ein Kilo / eine Flasche / ein Stück / eine Packung), ein bisschen",
+  "objectives": [
+    "Buy food with ein Kilo, eine Flasche and ein Stück",
+    "Ask for a packet with eine Packung",
+    "Say 'a little' with ein bisschen",
+    "Ask what a kilo costs",
+    "Write a shopping list with quantities"
+  ],
+  "vocabulary": [
+    [
+      "das Kilo",
+      "the kilo (الكيلو)",
+      "Ein Kilo Tomaten, bitte."
+    ],
+    [
+      "die Flasche",
+      "the bottle (الإزازة)",
+      "Eine Flasche Wasser, bitte."
+    ],
+    [
+      "das Stück",
+      "the piece (القطعة)",
+      "Ein Stück Käse, bitte."
+    ],
+    [
+      "die Packung",
+      "the packet (العلبة)",
+      "Eine Packung Nudeln, bitte."
+    ],
+    [
+      "ein bisschen",
+      "a little (شوية)",
+      "Ein bisschen Milch, bitte."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Auf dem Markt",
+      "body": "Tim: Guten Tag! Ein Kilo Tomaten, bitte.\nVerkäuferin: Gern. Hier sind die Tomaten. Noch etwas?\nTim: Ja, ein bisschen Käse, bitte.\nVerkäuferin: Hier ist der Käse. Das macht vier Euro."
+    },
+    {
+      "title": "Im Supermarkt",
+      "body": "Anna: Wir brauchen eine Flasche Wasser.\nLukas: Und eine Packung Nudeln.\nAnna: Und ein Kilo Äpfel.\nLukas: Gut. Der Supermarkt ist groß."
+    },
+    {
+      "title": "Ein Stück Käse",
+      "body": "Sarah: Guten Tag! Ich möchte ein Stück Käse.\nVerkäuferin: Dieses Stück hier?\nSarah: Ja, bitte. Und ein bisschen Butter.\nVerkäuferin: Hier, bitte. Noch etwas?"
+    },
+    {
+      "title": "Die Tüte",
+      "body": "Tim: Ich habe ein Kilo Tomaten und eine Packung Nudeln.\nVerkäuferin: Brauchen Sie eine Tüte?\nTim: Ja, gern. Eine Tüte, bitte.\nVerkäuferin: Hier ist die Tüte."
+    },
+    {
+      "title": "Zu Hause",
+      "body": "Anna: Was haben wir?\nTim: Ein Kilo Tomaten, ein Stück Käse und eine Flasche Milch.\nAnna: Und die Butter?\nTim: Die Butter ist in der Tüte."
+    }
+  ],
+  "reading": {
+    "title": "Einkaufen auf dem Markt",
+    "text": "Anna ist auf dem Markt. Sie kauft ein Kilo Tomaten und ein Stück Käse. Sie kauft auch eine Packung Nudeln und ein bisschen Butter. Die Verkäuferin ist freundlich. Sie legt die Tomaten und den Käse in eine Tüte. Anna zahlt fünf Euro und geht nach Hause."
+  },
+  "culture": {
+    "title": "The Wochenmarkt and the Pfand",
+    "body": "Many German towns have a Wochenmarkt (weekly market) with fresh food. And careful with bottles: many have a Pfand — a deposit of 25 cents. You pay it with the drink and get it back when you return the bottle."
+  },
+  "grammar": {
+    "title": "Quantities: ein Kilo, eine Flasche, ein Stück",
+    "body": "1. For food you buy by weight or packaging, German uses a quantity word + the food without an article: ein Kilo Tomaten, ein Kilo Äpfel.\n2. eine Flasche + drink: eine Flasche Wasser, eine Flasche Milch. ein Stück + food: ein Stück Käse, ein Stück Kuchen. eine Packung + food: eine Packung Nudeln.\n3. ein bisschen = a little: ein bisschen Käse, ein bisschen Wasser. It never changes.\n4. The quantity word carries its own article: das Kilo → ein Kilo, die Flasche → eine Flasche, das Stück → ein Stück, die Packung → eine Packung. (ein- declension from day 33.) Ask: Was kostet ein Kilo Tomaten?",
+    "quizzes": [
+      {
+        "question": "Ich möchte ___ Kilo Tomaten.",
+        "questionAr": "كمّل الفراغ: Ich möchte ___ Kilo Tomaten.",
+        "options": [
+          "ein",
+          "eine",
+          "einen"
+        ],
+        "optionsAr": [
+          "ein (das Kilo — محايد)",
+          "eine (die Flasche — مؤنث)",
+          "einen (مفعول به مذكر)"
+        ],
+        "answer": "ein"
+      },
+      {
+        "question": "Eine ___ Wasser, bitte.",
+        "questionAr": "كمّل الفراغ: Eine ___ Wasser, bitte.",
+        "options": [
+          "Flasche",
+          "Kilo",
+          "Stück"
+        ],
+        "optionsAr": [
+          "Flasche (إزازة)",
+          "Kilo (كيلو)",
+          "Stück (قطعة)"
+        ],
+        "answer": "Flasche"
+      },
+      {
+        "question": "___ bisschen Käse, bitte.",
+        "questionAr": "كمّل الفراغ: ___ bisschen Käse, bitte.",
+        "options": [
+          "Ein",
+          "Eine",
+          "Einen"
+        ],
+        "optionsAr": [
+          "Ein (شوية — ثابتة)",
+          "Eine",
+          "Einen"
+        ],
+        "answer": "Ein"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "A kilo of tomatoes, please.",
+      "questionAr": "كيلو طماطم، من فضلك.",
+      "answer": "Ein Kilo Tomaten, bitte."
+    },
+    {
+      "question": "I would like a bottle of water.",
+      "questionAr": "أنا عايز إزازة مية.",
+      "answer": "Ich möchte eine Flasche Wasser."
+    }
+  ],
+  "listening": {
+    "title": "Listening: At the Market",
+    "steps": [
+      "Listen: what does the man buy?",
+      "Listen: how much does it cost?"
+    ],
+    "script": "Guten Tag! Ich möchte ein Kilo Tomaten und ein Stück Käse. Und eine Flasche Wasser, bitte. Das macht sechs Euro.",
+    "quiz": {
+      "question": "What does the man buy?",
+      "questionAr": "الراجل بيشتري إيه؟",
+      "options": [
+        "Tomatoes, cheese and water",
+        "Bread, milk and eggs",
+        "Apples and cake"
+      ],
+      "optionsAr": [
+        "طماطم وجبنة ومية",
+        "عيش ولبن وبيض",
+        "تفاح وكيك"
+      ],
+      "answer": "Tomatoes, cheese and water"
+    }
+  },
+  "writing": "Write your shopping list for the market: 5 things with quantities. Begin: Ich kaufe ein Kilo ..., eine Flasche ..., ein Stück ...",
+  "model": "Ich kaufe ein Kilo Tomaten, eine Flasche Wasser und ein Stück Käse. Ich kaufe auch eine Packung Nudeln und ein bisschen Butter. Das kostet acht Euro.",
+  "checkpoint": "Can you buy food with kilos, bottles, pieces and packets?",
+  "vocabQuiz": [
+    {
+      "word": "das Kilo",
+      "options": [
+        "the kilo",
+        "the bottle",
+        "the piece"
+      ],
+      "optionsAr": [
+        "الكيلو",
+        "الإزازة",
+        "القطعة"
+      ],
+      "answer": "the kilo"
+    },
+    {
+      "word": "die Packung",
+      "options": [
+        "the packet",
+        "the bottle",
+        "a little"
+      ],
+      "optionsAr": [
+        "العلبة",
+        "الإزازة",
+        "شوية"
+      ],
+      "answer": "the packet"
+    }
+  ],
+  "comprehension": {
+    "question": "How much does Anna pay at the market?",
+    "questionAr": "Anna دفعت كام في السوق؟",
+    "options": [
+      "Five euros",
+      "Four euros",
+      "Six euros"
+    ],
+    "optionsAr": [
+      "خمسة يورو",
+      "أربعة يورو",
+      "ستة يورو"
+    ],
+    "answer": "Five euros"
+  },
+  "trueFalse": [
+    {
+      "statement": "Anna buys a kilo of tomatoes.",
+      "statementAr": "Anna بتشتري كيلو طماطم.",
+      "answer": true
+    },
+    {
+      "statement": "Anna pays six euros.",
+      "statementAr": "Anna دفعت ستة يورو.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Quantities Review",
+    "instructions": "Choose the correct answer. Prices from days 3 and 32 and es gibt from day 33 are here too.",
+    "quiz": [
+      {
+        "question": "Recycle: Es ___ eine Flasche Wasser auf dem Tisch.",
+        "questionAr": "مراجعة — كمّل الفراغ: Es ___ eine Flasche Wasser auf dem Tisch.",
+        "options": [
+          "gibt",
+          "gibst",
+          "geben"
+        ],
+        "optionsAr": [
+          "gibt (فيه / يوجد)",
+          "gibst (بتدي)",
+          "geben (بندّي)"
+        ],
+        "answer": "gibt"
+      },
+      {
+        "question": "Ein Kilo Tomaten ___ vier Euro.",
+        "questionAr": "كمّل الفراغ: Ein Kilo Tomaten ___ vier Euro.",
+        "options": [
+          "kostet",
+          "kosten",
+          "kostest"
+        ],
+        "optionsAr": [
+          "kostet (بيكلف)",
+          "kosten (بيكلفوا)",
+          "kostest (بتكلف)"
+        ],
+        "answer": "kostet"
+      },
+      {
+        "question": "Ich kaufe ___ Flasche Milch.",
+        "questionAr": "كمّل الفراغ: Ich kaufe ___ Flasche Milch.",
+        "options": [
+          "eine",
+          "ein",
+          "einen"
+        ],
+        "optionsAr": [
+          "eine (مؤنث)",
+          "ein (محايد)",
+          "einen (مفعول مذكر)"
+        ],
+        "answer": "eine"
+      }
+    ]
+  },
+  "id": 57
+}
