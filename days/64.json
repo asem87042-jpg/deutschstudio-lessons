@@ -1,0 +1,269 @@
+{
+  "level": "A1.4",
+  "title": "Tag 64: Es regnet: Wetter komplett",
+  "subtitle": "The Weather, Complete: Rain, Snow, Wind and Clouds",
+  "description": "Today the weather is yours: Es regnet, es schneit, es ist windig — and you understand a real Wetterbericht with clouds, temperature and a storm.",
+  "focus": "weather verbs regnen / schneien with es, windig, the weather report",
+  "objectives": [
+    "Say Es regnet and Es schneit",
+    "Describe wind and clouds: windig, die Wolke",
+    "Understand a weather report with the temperature",
+    "Talk about snow in winter",
+    "Write a short weather report"
+  ],
+  "vocabulary": [
+    [
+      "regnen",
+      "to rain (تمطر)",
+      "Es regnet heute."
+    ],
+    [
+      "schneien",
+      "to snow (تنزل تلج)",
+      "Im Winter schneit es."
+    ],
+    [
+      "windig",
+      "windy (هوا شديد)",
+      "Es ist windig und kalt."
+    ],
+    [
+      "die Wolke",
+      "the cloud (السحابة)",
+      "Am Himmel sind viele Wolken."
+    ],
+    [
+      "der Schnee",
+      "the snow (التلج)",
+      "Die Kinder spielen im Schnee."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Wie ist das Wetter?",
+      "body": "Anna: Hallo Tim! Wie ist das Wetter bei dir?\nTim: Es regnet. Der Himmel ist grau und es ist kalt.\nAnna: Bei mir regnet es nicht. Die Sonne ist da.\nTim: Das ist schön!"
+    },
+    {
+      "title": "Der Wetterbericht",
+      "body": "Lukas: Was sagt der Wetterbericht?\nSarah: Heute ist es windig. Die Temperatur ist zehn Grad.\nLukas: Und morgen?\nSarah: Morgen schneit es. Die Temperatur ist null Grad."
+    },
+    {
+      "title": "Schnee im Winter",
+      "body": "Tim: Im Winter schneit es oft.\nAnna: Ja, der Schnee ist schön. Die Kinder spielen im Schnee.\nTim: Und die Wolken?\nAnna: Heute sind keine Wolken am Himmel."
+    },
+    {
+      "title": "Wind und Nebel",
+      "body": "Sarah: Heute Morgen ist Nebel da.\nLukas: Ja, und es ist windig. Ich sehe den Himmel nicht.\nSarah: Am Mittag ist der Nebel weg.\nLukas: Gut. Dann ist das Wetter besser."
+    },
+    {
+      "title": "Blitz und Donner",
+      "body": "Anna: Am Abend regnet es stark.\nTim: Ja, es gibt Blitz und Donner.\nAnna: Der Himmel ist dunkel.\nTim: Wir bleiben zu Hause."
+    }
+  ],
+  "reading": {
+    "title": "Das Wetter in Deutschland",
+    "text": "Das Wetter in Deutschland ist jeden Tag anders. Heute Morgen ist Nebel da und der Himmel ist grau. Die Temperatur ist fünf Grad. Am Mittag regnet es und es ist windig. Am Abend gibt es Blitz und Donner. Morgen schneit es. Die Kinder freuen sich: Sie spielen gern im Schnee."
+  },
+  "culture": {
+    "title": "Talking about the Weather",
+    "body": "The weather is Germany's favourite small talk: 'Schönes Wetter heute!' Germans check the Wetterbericht every morning, because the weather can change three times in one day — rain, sun and wind before lunch."
+  },
+  "grammar": {
+    "title": "Weather Verbs: es regnet, es schneit",
+    "body": "1. Weather verbs stand with es: Es regnet. Es schneit. The question is short: Regnet es? — Ja, es regnet. / Nein, es regnet nicht.\n2. More weather with sein: Es ist windig. Es ist kalt. Es ist warm. (days 12 and 27)\n3. The Wetterbericht says: Heute ist es windig. Die Temperatur ist zehn Grad. Am Himmel sind viele Wolken.\n4. der Regen (day 12) is the noun, regnen is the verb: Der Regen ist kalt. Es regnet heute.",
+    "quizzes": [
+      {
+        "question": "Es ___ heute. Die Straße ist nass.",
+        "questionAr": "كمّل الفراغ: Es ___ heute. (الدنيا بتمطر)",
+        "options": [
+          "regnet",
+          "regnen",
+          "regnest"
+        ],
+        "optionsAr": [
+          "regnet (بتمطر)",
+          "regnen (المصدر)",
+          "regnest (بتمطر — إنت)"
+        ],
+        "answer": "regnet"
+      },
+      {
+        "question": "Im Winter ___ es oft.",
+        "questionAr": "كمّل الفراغ: Im Winter ___ es oft. (بينزل تلج)",
+        "options": [
+          "schneit",
+          "schneien",
+          "schneist"
+        ],
+        "optionsAr": [
+          "schneit (بينزل تلج)",
+          "schneien (المصدر)",
+          "schneist (بتنزل تلج — إنت)"
+        ],
+        "answer": "schneit"
+      },
+      {
+        "question": "Es ist ___ und kalt. Der Wind ist stark.",
+        "questionAr": "كمّل الفراغ: Es ist ___ und kalt.",
+        "options": [
+          "windig",
+          "Wolke",
+          "Schnee"
+        ],
+        "optionsAr": [
+          "windig (هوا شديد)",
+          "Wolke (سحابة)",
+          "Schnee (تلج)"
+        ],
+        "answer": "windig"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "It is raining today.",
+      "questionAr": "الدنيا بتمطر النهارده.",
+      "answer": "Es regnet heute."
+    },
+    {
+      "question": "In winter it snows.",
+      "questionAr": "في الشتا بينزل تلج.",
+      "answer": "Im Winter schneit es."
+    }
+  ],
+  "listening": {
+    "title": "Listening: The Weather Report",
+    "steps": [
+      "Listen: what is the weather like in the morning?",
+      "Listen: what is the temperature?"
+    ],
+    "script": "Guten Morgen! Der Wetterbericht: Am Morgen ist es windig und kalt. Die Temperatur ist acht Grad. Am Mittag regnet es. Morgen schneit es.",
+    "quiz": {
+      "question": "What is the temperature?",
+      "questionAr": "درجة الحرارة كام؟",
+      "options": [
+        "Eight degrees",
+        "Ten degrees",
+        "Zero degrees"
+      ],
+      "optionsAr": [
+        "تمانية",
+        "عشرة",
+        "صفر"
+      ],
+      "answer": "Eight degrees"
+    }
+  },
+  "writing": "Write a short weather report for your town: 4-5 sentences for today and tomorrow. Begin: Heute ist es ... Die Temperatur ist ... Morgen ...",
+  "model": "Heute ist es windig und kalt. Die Temperatur ist neun Grad. Am Himmel sind viele Wolken. Am Abend regnet es. Morgen schneit es und die Kinder spielen im Schnee.",
+  "checkpoint": "Can you describe the weather and understand a weather report?",
+  "vocabQuiz": [
+    {
+      "word": "regnen",
+      "options": [
+        "to rain",
+        "to snow",
+        "to fit"
+      ],
+      "optionsAr": [
+        "تمطر",
+        "تنزل تلج",
+        "ييجي على المقاس"
+      ],
+      "answer": "to rain"
+    },
+    {
+      "word": "die Wolke",
+      "options": [
+        "the cloud",
+        "the snow",
+        "the bottle"
+      ],
+      "optionsAr": [
+        "السحابة",
+        "التلج",
+        "الإزازة"
+      ],
+      "answer": "the cloud"
+    }
+  ],
+  "comprehension": {
+    "question": "When is there thunder and lightning in the reading?",
+    "questionAr": "البرق والرعد إمتى في نص القراءة؟",
+    "options": [
+      "In the evening",
+      "In the morning",
+      "At midday"
+    ],
+    "optionsAr": [
+      "بالليل",
+      "الصبح",
+      "الضهر"
+    ],
+    "answer": "In the evening"
+  },
+  "trueFalse": [
+    {
+      "statement": "In the morning there is fog.",
+      "statementAr": "الصبح فيه شبورة.",
+      "answer": true
+    },
+    {
+      "statement": "Tomorrow it rains.",
+      "statementAr": "بكرة هتمطر.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Weather Review",
+    "instructions": "Choose the correct answer. The weather words from day 12 and the seasons from day 31 are here too.",
+    "quiz": [
+      {
+        "question": "Recycle: Die ___ ist da und es ist warm.",
+        "questionAr": "مراجعة — كمّل الفراغ: Die ___ ist da und es ist warm.",
+        "options": [
+          "Sonne",
+          "Wolke",
+          "Temperatur"
+        ],
+        "optionsAr": [
+          "Sonne (الشمس)",
+          "Wolke (سحابة)",
+          "Temperatur (درجة الحرارة)"
+        ],
+        "answer": "Sonne"
+      },
+      {
+        "question": "Der Winter beginnt im ___.",
+        "questionAr": "كمّل الفراغ: Der Winter beginnt im ___.",
+        "options": [
+          "Dezember",
+          "Juni",
+          "April"
+        ],
+        "optionsAr": [
+          "Dezember (ديسمبر)",
+          "Juni (يونيو)",
+          "April (أبريل)"
+        ],
+        "answer": "Dezember"
+      },
+      {
+        "question": "Es regnet. Der ___ ist nass.",
+        "questionAr": "كمّل الفراغ: Es regnet. Der ___ ist nass. (المطر)",
+        "options": [
+          "Regen",
+          "Schnee",
+          "Wind"
+        ],
+        "optionsAr": [
+          "Regen (المطر)",
+          "Schnee (التلج)",
+          "Wind (الهوا)"
+        ],
+        "answer": "Regen"
+      }
+    ]
+  },
+  "id": 64
+}

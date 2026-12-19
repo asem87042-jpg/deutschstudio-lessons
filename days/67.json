@@ -1,0 +1,269 @@
+{
+  "level": "A1.4",
+  "title": "Tag 67: Handy, Computer & E-Mail",
+  "subtitle": "Phone, Computer and E-Mail: How an E-Mail Is Built",
+  "description": "Today you master the digital day: das Handy, der Computer, die App — and you write an e-mail with Betreff, Anrede and Grußformel, like in Schreiben Teil 2.",
+  "focus": "e-mail anatomy: Betreff, Anrede, Grußformel (Schreiben Teil 2), klicken",
+  "objectives": [
+    "Talk about das Handy and der Computer",
+    "Use an app and click: die App, klicken",
+    "Know the parts of an e-mail: Betreff, Anrede, Grußformel",
+    "Write the Betreff of an e-mail",
+    "Write a short e-mail"
+  ],
+  "vocabulary": [
+    [
+      "der Computer",
+      "the computer (الكمبيوتر)",
+      "Ich arbeite am Computer."
+    ],
+    [
+      "das Handy",
+      "the mobile phone (الموبايل)",
+      "Das Handy ist auf dem Tisch."
+    ],
+    [
+      "der Betreff",
+      "the subject line (عنوان الرسالة)",
+      "Der Betreff ist wichtig."
+    ],
+    [
+      "die App",
+      "the app (التطبيق)",
+      "Ich lerne Deutsch mit der App."
+    ],
+    [
+      "klicken",
+      "to click (يكليك)",
+      "Ich klicke auf die App."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Das neue Handy",
+      "body": "Anna: Mein Handy ist neu.\nTim: Schön! Hast du die Deutsch-App?\nAnna: Ja. Ich klicke hier und lerne Deutsch.\nTim: Die App ist toll!"
+    },
+    {
+      "title": "Am Computer",
+      "body": "Lukas: Der Computer geht nicht. Der Bildschirm ist schwarz.\nSarah: Die Tastatur ist neu, aber das Passwort ist weg.\nLukas: Schreib das Passwort hier!\nSarah: Gut. Jetzt geht es."
+    },
+    {
+      "title": "Eine E-Mail schreiben",
+      "body": "Frau Schmidt: Tim, schreib eine E-Mail an den Kurs!\nTim: Was ist der Betreff?\nFrau Schmidt: Der Betreff ist: Mein Deutschkurs.\nTim: Und die Anrede?\nFrau Schmidt: Schreib: Liebe Frau Schmidt!"
+    },
+    {
+      "title": "Der Anhang",
+      "body": "Anna: Ich schicke dir eine E-Mail.\nTim: Ist ein Foto im Anhang?\nAnna: Ja, das Foto ist im Anhang.\nTim: Ich klicke auf den Anhang. Danke!"
+    },
+    {
+      "title": "Die Nachricht",
+      "body": "Sarah: Ich schicke eine Nachricht an Lukas.\nAnna: Mit dem Handy oder am Computer?\nSarah: Mit dem Handy. Die Nachricht ist kurz.\nAnna: Gut. Lukas antwortet am Abend."
+    }
+  ],
+  "reading": {
+    "title": "Eine E-Mail von Tim",
+    "text": "Tim sitzt am Computer. Der Bildschirm ist groß und die Tastatur ist neu. Er schreibt eine E-Mail an Anna. Das ist die E-Mail:\nBetreff: Die Party am Samstag\nLiebe Anna,\nich lade dich ein! Die Party ist am Samstag um sechs Uhr bei mir. Im Anhang ist ein Foto von unserem Haus.\nViele Grüße\nTim\nAnna liest die E-Mail und die Nachricht auf dem Handy. Sie braucht kein Passwort. Sie antwortet gleich."
+  },
+  "culture": {
+    "title": "E-Mail Manners in Germany",
+    "body": "A German e-mail is polite and clear: a Betreff (subject), an Anrede (Hallo Tim, / Liebe Frau Schmidt,) and a closing — 'Viele Grüße' for friends, 'Mit freundlichen Grüßen' for formal letters. Germans answer e-mails fast and keep them short."
+  },
+  "grammar": {
+    "title": "The Anatomy of an E-Mail",
+    "body": "1. An e-mail has four parts: der Betreff (the subject line: Betreff: Die Party), die Anrede (Hallo Tim, / Liebe Frau Schmidt,), the text, and die Grußformel at the end (Viele Grüße / Mit freundlichen Grüßen) + your name.\n2. Digital verbs: klicken (Ich klicke auf die App.), schicken (day 47: Ich schicke eine E-Mail.), schreiben (Ich schreibe eine Nachricht.).\n3. am Computer = at the computer: Ich arbeite am Computer. Ich schreibe die E-Mail am Computer.\n4. im Anhang = in the attachment: Das Foto ist im Anhang.",
+    "quizzes": [
+      {
+        "question": "Ganz oben in der E-Mail steht der ___.",
+        "questionAr": "كمّل الفراغ: Ganz oben in der E-Mail steht der ___. (عنوان الرسالة)",
+        "options": [
+          "Betreff",
+          "Anhang",
+          "Computer"
+        ],
+        "optionsAr": [
+          "Betreff (عنوان الرسالة)",
+          "Anhang (المرفق)",
+          "Computer (الكمبيوتر)"
+        ],
+        "answer": "Betreff"
+      },
+      {
+        "question": "Ich ___ auf die App.",
+        "questionAr": "كمّل الفراغ: Ich ___ auf die App. (بكليك)",
+        "options": [
+          "klicke",
+          "klickst",
+          "klicken"
+        ],
+        "optionsAr": [
+          "klicke (بكليك — أنا)",
+          "klickst (بتكليك — إنت)",
+          "klicken (المصدر)"
+        ],
+        "answer": "klicke"
+      },
+      {
+        "question": "Die E-Mail endet mit der ___.",
+        "questionAr": "كمّل الفراغ: Die E-Mail endet mit der ___. (التحية الختامية)",
+        "options": [
+          "Grußformel",
+          "Anrede",
+          "App"
+        ],
+        "optionsAr": [
+          "Grußformel (التحية الختامية)",
+          "Anrede (المخاطبة)",
+          "App (التطبيق)"
+        ],
+        "answer": "Grußformel"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "I am writing an e-mail.",
+      "questionAr": "أنا بكتب إيميل.",
+      "answer": "Ich schreibe eine E-Mail."
+    },
+    {
+      "question": "The photo is in the attachment.",
+      "questionAr": "الصورة في المرفق.",
+      "answer": "Das Foto ist im Anhang."
+    }
+  ],
+  "listening": {
+    "title": "Listening: A Short E-Mail",
+    "steps": [
+      "Listen: what is the Betreff?",
+      "Listen: when is the party?"
+    ],
+    "script": "Hallo! Hier ist eine E-Mail von Tim. Der Betreff ist: Die Party. Tim schreibt: Liebe Anna, die Party ist am Samstag um sechs Uhr. Viele Grüße, Tim.",
+    "quiz": {
+      "question": "What is the subject (Betreff)?",
+      "questionAr": "عنوان الرسالة (الـ Betreff) إيه؟",
+      "options": [
+        "The party",
+        "The course",
+        "The photo"
+      ],
+      "optionsAr": [
+        "الحفلة",
+        "الكورس",
+        "الصورة"
+      ],
+      "answer": "The party"
+    }
+  },
+  "writing": "Exam task (Schreiben Teil 2): Write a short e-mail to a friend (about 30 words). Begin with the Betreff, then the Anrede (Lieber ... / Liebe ...), 2-3 sentences, the Grußformel (Viele Grüße) and your name.",
+  "model": "Betreff: Am Wochenende\nLieber Lukas,\nich habe am Samstag frei. Wollen wir Fußball spielen? Wir treffen uns um drei Uhr im Park.\nViele Grüße\nTim",
+  "checkpoint": "Can you name the parts of an e-mail and write a short one?",
+  "vocabQuiz": [
+    {
+      "word": "der Betreff",
+      "options": [
+        "the subject line",
+        "the app",
+        "the mobile phone"
+      ],
+      "optionsAr": [
+        "عنوان الرسالة",
+        "التطبيق",
+        "الموبايل"
+      ],
+      "answer": "the subject line"
+    },
+    {
+      "word": "klicken",
+      "options": [
+        "to click",
+        "to send",
+        "to read"
+      ],
+      "optionsAr": [
+        "يكليك",
+        "يبعت",
+        "يقرا"
+      ],
+      "answer": "to click"
+    }
+  ],
+  "comprehension": {
+    "question": "What is in the attachment of Tim's e-mail?",
+    "questionAr": "فيه إيه في مرفق إيميل تيم؟",
+    "options": [
+      "A photo of the house",
+      "A ticket",
+      "A form"
+    ],
+    "optionsAr": [
+      "صورة البيت",
+      "تذكرة",
+      "استمارة"
+    ],
+    "answer": "A photo of the house"
+  },
+  "trueFalse": [
+    {
+      "statement": "Anna needs a password.",
+      "statementAr": "Anna محتاجة باسوورد.",
+      "answer": false
+    },
+    {
+      "statement": "The party is on Saturday at six.",
+      "statementAr": "الحفلة السبت الساعة ستة.",
+      "answer": true
+    }
+  ],
+  "review": {
+    "title": "Digital Review",
+    "instructions": "Choose the correct answer. schicken from day 47 and the address words from day 29 are here too.",
+    "quiz": [
+      {
+        "question": "Recycle: Ich ___ dir eine E-Mail. (schicken)",
+        "questionAr": "مراجعة — كمّل الفراغ: Ich ___ dir eine E-Mail.",
+        "options": [
+          "schicke",
+          "schickst",
+          "schicken"
+        ],
+        "optionsAr": [
+          "schicke (ببعت — أنا)",
+          "schickst (بتبعت — إنت)",
+          "schicken (المصدر)"
+        ],
+        "answer": "schicke"
+      },
+      {
+        "question": "Meine ___ ist: Tim Neumann, Hauptstraße 5.",
+        "questionAr": "كمّل الفراغ: Meine ___ ist: Tim Neumann, Hauptstraße 5. (العنوان)",
+        "options": [
+          "Adresse",
+          "E-Mail",
+          "App"
+        ],
+        "optionsAr": [
+          "Adresse (العنوان)",
+          "E-Mail (الإيميل)",
+          "App (التطبيق)"
+        ],
+        "answer": "Adresse"
+      },
+      {
+        "question": "Ich schreibe die E-Mail ___ Computer.",
+        "questionAr": "كمّل الفراغ: Ich schreibe die E-Mail ___ Computer. (على الكمبيوتر)",
+        "options": [
+          "am",
+          "im",
+          "um"
+        ],
+        "optionsAr": [
+          "am (على / عند)",
+          "im (في)",
+          "um (في الساعة)"
+        ],
+        "answer": "am"
+      }
+    ]
+  },
+  "id": 67
+}

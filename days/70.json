@@ -1,0 +1,269 @@
+{
+  "level": "A1.4",
+  "title": "Tag 70: Wiederholung & Test: Freizeit & Medien",
+  "subtitle": "Review and Test: Free Time, Media and Nature",
+  "description": "Today is the Block 10 station: weather, sport, media, e-mails, animals and the superlative — and you hear a Wetterbericht and announcements, like in the exam.",
+  "focus": "review of days 64-69, listening: weather report and announcements",
+  "objectives": [
+    "Repeat the weather and the superlative",
+    "Repeat sport, media and e-mail words",
+    "Understand a weather report and announcements",
+    "Name nature words: Natur, Baum, Tier, Wald, Meer",
+    "Write a weather report"
+  ],
+  "vocabulary": [
+    [
+      "die Natur",
+      "nature (الطبيعة)",
+      "Die Natur ist schön."
+    ],
+    [
+      "der Baum",
+      "the tree (الشجرة)",
+      "Der Baum ist groß."
+    ],
+    [
+      "das Tier",
+      "the animal (الحيوان)",
+      "Die Katze ist ein Tier."
+    ],
+    [
+      "der Wald",
+      "the forest (الغابة)",
+      "Wir gehen in den Wald."
+    ],
+    [
+      "das Meer",
+      "the sea (البحر)",
+      "Wir fahren ans Meer."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Der Test beginnt",
+      "body": "Frau Schmidt: Heute ist der Test: Freizeit und Medien!\nTim: Zuerst das Wetter: Es regnet heute.\nFrau Schmidt: Gut. Und wer läuft am schnellsten?\nTim: Ben! Er ist der Schnellste."
+    },
+    {
+      "title": "Im Wald",
+      "body": "Anna: Der Wald ist schön. Die Bäume sind groß.\nSarah: Schau, ein Tier! Und ein Blatt ist auf dem Weg.\nAnna: Die Natur ist toll.\nSarah: Ja, wir bleiben hier."
+    },
+    {
+      "title": "Am Meer",
+      "body": "Lukas: Wir fahren ans Meer!\nTim: Am Strand ist es warm und die Sonne ist da.\nLukas: Und dort ist eine Insel.\nTim: Das Meer ist groß und schön."
+    },
+    {
+      "title": "Am See",
+      "body": "Anna: Der See ist groß und das Wasser ist kalt.\nSarah: Die Wiese ist groß. Wir sitzen auf der Wiese.\nAnna: Ein Vogel singt.\nSarah: Das ist ein schöner Tag in der Natur."
+    },
+    {
+      "title": "Nach dem Test",
+      "body": "Frau Schmidt: Der Test ist gut, Tim!\nTim: Danke! Sport und Tiere sind toll.\nFrau Schmidt: Und die E-Mail?\nTim: Der Betreff ist wichtig. Ich weiß das jetzt!"
+    }
+  ],
+  "reading": {
+    "title": "Ein Tag in der Natur",
+    "text": "Heute fahren wir in die Natur. Zuerst gehen wir in den Wald. Die Bäume sind groß und ein Tier läuft weg. Ein Blatt ist auf dem Weg. Danach sind wir an einem See. Die Wiese am See ist groß und grün. Am Mittag fahren wir ans Meer. Am Strand ist es warm. Wir sehen eine Insel im Meer. Der Tag in der Natur ist schön."
+  },
+  "culture": {
+    "title": "Wandern: Germany Goes Hiking",
+    "body": "Germans love the Natur: Wandern (hiking) in the Wald, swimming in a See, holidays at the Meer. On Sundays the forests and lakes are full of families — with good shoes, a Rucksack and a plan."
+  },
+  "grammar": {
+    "title": "Review: Days 64-69",
+    "body": "1. Weather: Es regnet. Es schneit. Es ist windig und kalt. Die Temperatur ist zehn Grad. (day 64)\n2. Sport: Wir trainieren am Dienstag. Unsere Mannschaft gewinnt. (day 65)\n3. Media and e-mail: Wir wollen ins Kino gehen. (66) — Der Betreff, die Anrede, die Grußformel. (67)\n4. Animals and superlative: Ich habe eine Katze. (68) — Das Pferd läuft am schnellsten. Der Nil ist der längste Fluss. (69)",
+    "quizzes": [
+      {
+        "question": "Test: Es ___ heute. Nimm den Schirm mit!",
+        "questionAr": "اختبار — كمّل الفراغ: Es ___ heute. (بتمطر)",
+        "options": [
+          "regnet",
+          "schneit",
+          "regnen"
+        ],
+        "optionsAr": [
+          "regnet (بتمطر)",
+          "schneit (بتنزل تلج)",
+          "regnen (المصدر)"
+        ],
+        "answer": "regnet"
+      },
+      {
+        "question": "Test: Das Pferd läuft ___.",
+        "questionAr": "اختبار — كمّل الفراغ: Das Pferd läuft ___. (الأسرع)",
+        "options": [
+          "am schnellsten",
+          "am schnellste",
+          "am schneller"
+        ],
+        "optionsAr": [
+          "am schnellsten (الأسرع)",
+          "am schnellste (ناقصة حرف)",
+          "am schneller (أسرع — مقارنة)"
+        ],
+        "answer": "am schnellsten"
+      },
+      {
+        "question": "Test: Ganz oben in einer E-Mail steht der ___.",
+        "questionAr": "اختبار — كمّل الفراغ: Ganz oben in einer E-Mail steht der ___.",
+        "options": [
+          "Betreff",
+          "Anhang",
+          "Fernseher"
+        ],
+        "optionsAr": [
+          "Betreff (عنوان الرسالة)",
+          "Anhang (المرفق)",
+          "Fernseher (التلفزيون)"
+        ],
+        "answer": "Betreff"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "We are driving to the sea.",
+      "questionAr": "إحنا رايحين البحر.",
+      "answer": "Wir fahren ans Meer."
+    },
+    {
+      "question": "The tree is big.",
+      "questionAr": "الشجرة كبيرة.",
+      "answer": "Der Baum ist groß."
+    }
+  ],
+  "listening": {
+    "title": "Listening: Weather Report and Announcement",
+    "steps": [
+      "Listen to the Wetterbericht: what is the temperature?",
+      "Listen to the announcement: when does the course begin today?"
+    ],
+    "script": "Guten Morgen! Der Wetterbericht: Heute ist es warm und die Sonne ist da. Die Temperatur ist 22 Grad. Es regnet nicht. Und jetzt eine Nachricht an alle Schüler: Der Deutschkurs beginnt heute um neun Uhr. Der Lehrer wartet im Zimmer. Viel Spaß!",
+    "quiz": {
+      "question": "What is the temperature today?",
+      "questionAr": "درجة الحرارة النهارده كام؟",
+      "options": [
+        "22 degrees",
+        "10 degrees",
+        "5 degrees"
+      ],
+      "optionsAr": [
+        "٢٢",
+        "١٠",
+        "٥"
+      ],
+      "answer": "22 degrees"
+    }
+  },
+  "writing": "Write a weather report (4 sentences) and 3 sentences about a day in nature. Begin: Heute ist es ... Die Temperatur ist ... / Wir fahren in den Wald ...",
+  "model": "Heute ist es warm. Die Temperatur ist 24 Grad. Es regnet nicht und die Sonne ist da. Wir fahren in die Natur. Im Wald sind die Bäume groß. Am See ist das Wasser kalt. Der Tag ist schön.",
+  "checkpoint": "Block 10 test: Can you talk about weather, sport, media, animals and nature — and build the superlative?",
+  "vocabQuiz": [
+    {
+      "word": "der Wald",
+      "options": [
+        "the forest",
+        "the tree",
+        "the sea"
+      ],
+      "optionsAr": [
+        "الغابة",
+        "الشجرة",
+        "البحر"
+      ],
+      "answer": "the forest"
+    },
+    {
+      "word": "das Meer",
+      "options": [
+        "the sea",
+        "nature",
+        "the animal"
+      ],
+      "optionsAr": [
+        "البحر",
+        "الطبيعة",
+        "الحيوان"
+      ],
+      "answer": "the sea"
+    }
+  ],
+  "comprehension": {
+    "question": "Where are they at midday in the reading?",
+    "questionAr": "هما فين الضهر في نص القراءة؟",
+    "options": [
+      "At the sea",
+      "In the forest",
+      "At the lake"
+    ],
+    "optionsAr": [
+      "عند البحر",
+      "في الغابة",
+      "عند البحيرة"
+    ],
+    "answer": "At the sea"
+  },
+  "trueFalse": [
+    {
+      "statement": "First they go into the forest.",
+      "statementAr": "الأول بيروحوا الغابة.",
+      "answer": true
+    },
+    {
+      "statement": "The meadow is at the sea.",
+      "statementAr": "المرج عند البحر.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Block 10 Final Review",
+    "instructions": "Choose the correct answer. Everything from Block 10 is here.",
+    "quiz": [
+      {
+        "question": "Recycle: Unsere Mannschaft ___ das Spiel.",
+        "questionAr": "مراجعة — كمّل الفراغ: Unsere Mannschaft ___ das Spiel. (بتفوز)",
+        "options": [
+          "gewinnt",
+          "gewinnen",
+          "gewinnst"
+        ],
+        "optionsAr": [
+          "gewinnt (بتفوز — هي)",
+          "gewinnen (بنفوز — إحنا)",
+          "gewinnst (بتفوز — إنت)"
+        ],
+        "answer": "gewinnt"
+      },
+      {
+        "question": "Anna spielt ___ sehr gut.",
+        "questionAr": "كمّل الفراغ: Anna spielt ___ sehr gut.",
+        "options": [
+          "Gitarre",
+          "Zeitung",
+          "Betreff"
+        ],
+        "optionsAr": [
+          "Gitarre (جيتار)",
+          "Zeitung (جورنال)",
+          "Betreff (عنوان رسالة)"
+        ],
+        "answer": "Gitarre"
+      },
+      {
+        "question": "Ich habe ___ Handy.",
+        "questionAr": "كمّل الفراغ: Ich habe ___ Handy. (عندي موبايل)",
+        "options": [
+          "ein",
+          "eine",
+          "einen"
+        ],
+        "optionsAr": [
+          "ein (محايد)",
+          "eine (مؤنث)",
+          "einen (مفعول مذكر)"
+        ],
+        "answer": "ein"
+      }
+    ]
+  },
+  "id": 70
+}

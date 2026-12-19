@@ -1,0 +1,269 @@
+{
+  "level": "A1.4",
+  "title": "Tag 65: Sport & Vereine",
+  "subtitle": "Sport and Clubs: Teams, Training and Winning",
+  "description": "Today you join the German sports world: a Verein, a Mannschaft, training on Tuesday — and on Saturday your team wins.",
+  "focus": "sport words, der Verein, gewinnen and trainieren",
+  "objectives": [
+    "Talk about sport with der Sport and der Fußball",
+    "Say which team wins with gewinnen",
+    "Talk about your Mannschaft",
+    "Say when you train with trainieren",
+    "Make a sports date with a friend"
+  ],
+  "vocabulary": [
+    [
+      "der Sport",
+      "sport (الرياضة)",
+      "Ich mache gern Sport."
+    ],
+    [
+      "der Fußball",
+      "football (كرة القدم)",
+      "Wir spielen Fußball."
+    ],
+    [
+      "gewinnen",
+      "to win (يفوز)",
+      "Unsere Mannschaft gewinnt."
+    ],
+    [
+      "die Mannschaft",
+      "the team (الفريق)",
+      "Die Mannschaft trainiert heute."
+    ],
+    [
+      "trainieren",
+      "to train (يتدرب)",
+      "Wir trainieren am Dienstag."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Im Verein",
+      "body": "Tim: Ich spiele Fußball in einem Verein.\nAnna: Schön! Ich mache auch gern Sport.\nTim: Unser Verein ist groß. Komm doch mit!\nAnna: Gern! Wann trainiert ihr?"
+    },
+    {
+      "title": "Das Training",
+      "body": "Lukas: Wann trainiert die Mannschaft?\nSarah: Wir trainieren am Dienstag und am Donnerstag.\nLukas: Und das Spiel?\nSarah: Das Spiel ist am Samstag."
+    },
+    {
+      "title": "Das Spiel am Samstag",
+      "body": "Anna: Heute spielt unsere Mannschaft. Berlin spielt auch.\nTim: Ich hoffe, wir gewinnen!\nAnna: Der Ball ist neu und die Spieler sind gut.\nTim: Ein Tor! Unsere Mannschaft gewinnt 2:1."
+    },
+    {
+      "title": "Welchen Sport machst du?",
+      "body": "Sarah: Machst du Sport, Lukas?\nLukas: Ja, ich schwimme und laufe.\nSarah: Ich tanze gern und spiele Tennis.\nLukas: Sport ist toll!"
+    },
+    {
+      "title": "Der Trainer",
+      "body": "Tim: Unser Trainer ist sehr gut.\nAnna: Was sagt der Trainer?\nTim: Er sagt: Trainieren ist wichtig!\nAnna: Und manchmal verlieren wir auch. Das ist Sport."
+    }
+  ],
+  "reading": {
+    "title": "Ein Samstag im Sportverein",
+    "text": "Tim ist in einem Verein. Seine Mannschaft spielt Fußball. Am Dienstag und am Donnerstag trainieren die Spieler. Der Trainer ist gut und freundlich. Am Samstag ist das Spiel. Viele Leute sind da. Tim schießt den Ball ins Tor. Seine Mannschaft gewinnt 2:1. Alle sind froh. Manchmal verliert die Mannschaft auch, aber das ist nicht schlimm."
+  },
+  "culture": {
+    "title": "The Verein: Germany's Club Life",
+    "body": "Germany runs on Vereine (clubs): millions of people are members of a Sportverein — for football, swimming, dancing, everything. The club is cheap, local and social: you pay a small Beitrag (fee) and train with your Mannschaft every week."
+  },
+  "grammar": {
+    "title": "Sport: spielen, machen, trainieren, gewinnen",
+    "body": "1. Sports with spielen: Fußball spielen, Tennis spielen. Sport with machen: Sport machen. Ich mache gern Sport.\n2. trainieren is regular: ich trainiere, du trainierst, wir trainieren. Wir trainieren am Dienstag.\n3. gewinnen: ich gewinne, er gewinnt, wir gewinnen. Unsere Mannschaft gewinnt. The friendly opposite is verlieren (to lose): Manchmal verlieren wir auch.\n4. In a club: Ich bin in einem Verein. (in + dative for Wo?, day 44) Die Mannschaft = the team, die Spieler = the players.",
+    "quizzes": [
+      {
+        "question": "Wir ___ am Dienstag und am Donnerstag.",
+        "questionAr": "كمّل الفراغ: Wir ___ am Dienstag. (بنتدرب)",
+        "options": [
+          "trainieren",
+          "trainiert",
+          "trainiere"
+        ],
+        "optionsAr": [
+          "trainieren (بنتدرب — إحنا)",
+          "trainiert (بيتدرب — هو)",
+          "trainiere (بتدرب — أنا)"
+        ],
+        "answer": "trainieren"
+      },
+      {
+        "question": "Unsere Mannschaft ___ heute 2:1.",
+        "questionAr": "كمّل الفراغ: Unsere Mannschaft ___ heute. (بتفوز)",
+        "options": [
+          "gewinnt",
+          "gewinnen",
+          "gewinnst"
+        ],
+        "optionsAr": [
+          "gewinnt (بتفوز — هي)",
+          "gewinnen (بنفوز — إحنا)",
+          "gewinnst (بتفوز — إنت)"
+        ],
+        "answer": "gewinnt"
+      },
+      {
+        "question": "Ich spiele ___ in einem Verein.",
+        "questionAr": "كمّل الفراغ: Ich spiele ___ in einem Verein.",
+        "options": [
+          "Fußball",
+          "Sport",
+          "Mannschaft"
+        ],
+        "optionsAr": [
+          "Fußball (كرة قدم)",
+          "Sport (رياضة)",
+          "Mannschaft (فريق)"
+        ],
+        "answer": "Fußball"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "We train on Tuesday.",
+      "questionAr": "إحنا بنتدرب يوم التلات.",
+      "answer": "Wir trainieren am Dienstag."
+    },
+    {
+      "question": "Our team wins.",
+      "questionAr": "فريقنا بيفوز.",
+      "answer": "Unsere Mannschaft gewinnt."
+    }
+  ],
+  "listening": {
+    "title": "Listening: At the Sports Club",
+    "steps": [
+      "Listen: when does the team train?",
+      "Listen: when is the match?"
+    ],
+    "script": "Hallo! Ich bin Tim. Ich spiele Fußball in einem Verein. Wir trainieren am Donnerstag. Das Spiel ist am Samstag. Unsere Mannschaft ist gut!",
+    "quiz": {
+      "question": "When does the team train?",
+      "questionAr": "الفريق بيتدرب إمتى؟",
+      "options": [
+        "On Thursday",
+        "On Tuesday",
+        "On Saturday"
+      ],
+      "optionsAr": [
+        "يوم الخميس",
+        "يوم التلات",
+        "يوم السبت"
+      ],
+      "answer": "On Thursday"
+    }
+  },
+  "writing": "Write 4-5 sentences about your sport: Ich spiele ... / Ich mache ... Wir trainieren am ... Unsere Mannschaft ...",
+  "model": "Ich spiele Fußball in einem Verein. Wir trainieren am Dienstag und am Donnerstag. Unsere Mannschaft ist gut. Am Samstag gewinnen wir oft. Sport macht Spaß!",
+  "checkpoint": "Can you talk about sport, your team and your training?",
+  "vocabQuiz": [
+    {
+      "word": "die Mannschaft",
+      "options": [
+        "the team",
+        "the ball",
+        "the club"
+      ],
+      "optionsAr": [
+        "الفريق",
+        "الكورة",
+        "النادي"
+      ],
+      "answer": "the team"
+    },
+    {
+      "word": "trainieren",
+      "options": [
+        "to train",
+        "to win",
+        "to play"
+      ],
+      "optionsAr": [
+        "يتدرب",
+        "يفوز",
+        "يلعب"
+      ],
+      "answer": "to train"
+    }
+  ],
+  "comprehension": {
+    "question": "How does the match end in the reading?",
+    "questionAr": "الماتش خلص كام في نص القراءة؟",
+    "options": [
+      "2:1 for Tim's team",
+      "1:1",
+      "0:2"
+    ],
+    "optionsAr": [
+      "٢:١ لفريق تيم",
+      "١:١",
+      "٠:٢"
+    ],
+    "answer": "2:1 for Tim's team"
+  },
+  "trueFalse": [
+    {
+      "statement": "The team trains on Tuesday and Thursday.",
+      "statementAr": "الفريق بيتدرب التلات والخميس.",
+      "answer": true
+    },
+    {
+      "statement": "The team never loses.",
+      "statementAr": "الفريق عمره ما بيخسر.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Sport Review",
+    "instructions": "Choose the correct answer. Sport verbs from days 7 and 16 and reflexives from day 36 are here too.",
+    "quiz": [
+      {
+        "question": "Recycle: Wir ___ uns um fünf Uhr am Park.",
+        "questionAr": "مراجعة — كمّل الفراغ: Wir ___ uns um fünf Uhr. (بنتقابل)",
+        "options": [
+          "treffen",
+          "triffst",
+          "trifft"
+        ],
+        "optionsAr": [
+          "treffen (بنتقابل — إحنا)",
+          "triffst (بتتقابل — إنت)",
+          "trifft (بيتقابل — هو)"
+        ],
+        "answer": "treffen"
+      },
+      {
+        "question": "Anna ___ sehr gern. (tanzen)",
+        "questionAr": "كمّل الفراغ: Anna ___ sehr gern.",
+        "options": [
+          "tanzt",
+          "tanzen",
+          "tanz"
+        ],
+        "optionsAr": [
+          "tanzt (بترقص)",
+          "tanzen (المصدر)",
+          "tanz (من غير تصريف)"
+        ],
+        "answer": "tanzt"
+      },
+      {
+        "question": "Ich ___ Fußball spielen lernen.",
+        "questionAr": "كمّل الفراغ: Ich ___ Fußball spielen lernen. (عايز)",
+        "options": [
+          "will",
+          "wollen",
+          "willst"
+        ],
+        "optionsAr": [
+          "will (عايز — أنا)",
+          "wollen (عايزين — إحنا)",
+          "willst (عايز — إنت)"
+        ],
+        "answer": "will"
+      }
+    ]
+  },
+  "id": 65
+}

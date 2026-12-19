@@ -1,0 +1,269 @@
+{
+  "level": "A1.4",
+  "title": "Tag 66: Kino, Musik & Zeitung",
+  "subtitle": "Cinema, Music and the Newspaper: Planning Your Free Time",
+  "description": "Today you plan your free time like a German: a film at the Kino, a guitar at home, the Zeitung at breakfast and a Krimi on the Fernseher.",
+  "focus": "media words, leisure plans with modal verbs (review in context)",
+  "objectives": [
+    "Talk about films and the Kino",
+    "Say which instrument you play: die Gitarre",
+    "Read die Zeitung and watch the Fernseher",
+    "Plan free time with wollen and können",
+    "Suggest a plan for the weekend"
+  ],
+  "vocabulary": [
+    [
+      "das Kino",
+      "the cinema (السينما)",
+      "Wir gehen ins Kino."
+    ],
+    [
+      "das Instrument",
+      "the instrument (الآلة الموسيقية)",
+      "Die Gitarre ist ein Instrument."
+    ],
+    [
+      "die Gitarre",
+      "the guitar (الجيتار)",
+      "Anna spielt Gitarre."
+    ],
+    [
+      "die Zeitung",
+      "the newspaper (الجورنال)",
+      "Ich lese die Zeitung am Morgen."
+    ],
+    [
+      "der Fernseher",
+      "the TV set (التلفزيون)",
+      "Der Fernseher ist im Zimmer."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Ins Kino",
+      "body": "Tim: Am Freitag wollen wir ins Kino gehen.\nAnna: Welchen Film sehen wir?\nTim: Der Film beginnt um acht Uhr.\nAnna: Gut. Ich kaufe die Tickets."
+    },
+    {
+      "title": "Musik zu Hause",
+      "body": "Sarah: Spielst du ein Instrument?\nLukas: Ja, ich spiele Gitarre.\nSarah: Ich höre gern Musik. Das Lied hier ist schön.\nLukas: Unsere Band spielt am Samstag."
+    },
+    {
+      "title": "Die Zeitung am Morgen",
+      "body": "Anna: Ich lese die Zeitung am Morgen.\nTim: Und ich höre Musik.\nAnna: Die Zeitung ist heute interessant.\nTim: Ja, und der Kaffee ist gut."
+    },
+    {
+      "title": "Fernsehen am Abend",
+      "body": "Lukas: Der Fernseher ist neu.\nSarah: Heute Abend kommt ein Krimi.\nLukas: Die Sendung beginnt um acht Uhr.\nSarah: Gut, wir sehen fern."
+    },
+    {
+      "title": "Pläne fürs Wochenende",
+      "body": "Tim: Was machen wir am Wochenende?\nAnna: Am Freitag gehen wir in ein Konzert.\nTim: Und am Samstag?\nAnna: Am Samstag spielen wir Fußball."
+    }
+  ],
+  "reading": {
+    "title": "Freizeit am Wochenende",
+    "text": "Am Wochenende haben Tim und Anna frei. Am Freitag gehen sie in ein Konzert. Eine Band spielt Musik. Ein Lied ist sehr schön und die Leute tanzen. Am Samstag liest Tim die Zeitung und Anna spielt Gitarre. Am Abend sehen sie fern: Ein Krimi kommt im Fernseher. Die Sendung ist spannend. Am Sonntag gehen sie ins Kino."
+  },
+  "culture": {
+    "title": "The Tatort on Sunday Evening",
+    "body": "On Sunday at 20:15, Germany watches Tatort — a crime series on TV since 1970. Friends meet at home or in a Kneipe (pub) to watch it together. It is the country's most famous television ritual."
+  },
+  "grammar": {
+    "title": "Media and Modal Verbs: Planning Free Time",
+    "body": "1. Media words: das Kino, die Zeitung, der Fernseher. fernsehen (day 15) is the verb, der Fernseher is the box: Wir sehen fern. Der Fernseher ist neu.\n2. Instruments stand without an article after spielen: Ich spiele Gitarre. Spielst du ein Instrument?\n3. Plans take modal verbs — the infinitive goes to the end (days 8, 16, 17): Wir wollen ins Kino gehen. Kannst du Gitarre spielen? Am Freitag müssen wir früh aufstehen.\n4. ins Kino = in das Kino (Wohin? + accusative, day 45): Wir gehen ins Kino. Wir gehen in ein Konzert.",
+    "quizzes": [
+      {
+        "question": "Wir ___ ins Kino gehen.",
+        "questionAr": "كمّل الفراغ: Wir ___ ins Kino gehen. (عايزين)",
+        "options": [
+          "wollen",
+          "will",
+          "wollt"
+        ],
+        "optionsAr": [
+          "wollen (عايزين — إحنا)",
+          "will (عايز — أنا)",
+          "wollt (عايزين — إنتو)"
+        ],
+        "answer": "wollen"
+      },
+      {
+        "question": "Spielst du ein ___?",
+        "questionAr": "كمّل الفراغ: Spielst du ein ___?",
+        "options": [
+          "Instrument",
+          "Zeitung",
+          "Fernseher"
+        ],
+        "optionsAr": [
+          "Instrument (آلة موسيقية)",
+          "Zeitung (جورنال)",
+          "Fernseher (تلفزيون)"
+        ],
+        "answer": "Instrument"
+      },
+      {
+        "question": "Der Film beginnt um acht Uhr im ___.",
+        "questionAr": "كمّل الفراغ: Der Film beginnt um acht Uhr im ___.",
+        "options": [
+          "Kino",
+          "Zeitung",
+          "Gitarre"
+        ],
+        "optionsAr": [
+          "Kino (سينما)",
+          "Zeitung (جورنال)",
+          "Gitarre (جيتار)"
+        ],
+        "answer": "Kino"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "We want to go to the cinema.",
+      "questionAr": "إحنا عايزين نروح السينما.",
+      "answer": "Wir wollen ins Kino gehen."
+    },
+    {
+      "question": "I read the newspaper in the morning.",
+      "questionAr": "أنا بقرا الجورنال الصبح.",
+      "answer": "Ich lese die Zeitung am Morgen."
+    }
+  ],
+  "listening": {
+    "title": "Listening: Plans for Friday",
+    "steps": [
+      "Listen: where do they go on Friday?",
+      "Listen: when does the film begin?"
+    ],
+    "script": "Hallo Anna! Am Freitag wollen wir ins Kino gehen. Der Film ist neu und beginnt um acht Uhr. Ich kaufe die Tickets. Bis Freitag!",
+    "quiz": {
+      "question": "When does the film begin?",
+      "questionAr": "الفيلم بيبدأ الساعة كام؟",
+      "options": [
+        "At eight",
+        "At six",
+        "At nine"
+      ],
+      "optionsAr": [
+        "الساعة تمانية",
+        "الساعة ستة",
+        "الساعة تسعة"
+      ],
+      "answer": "At eight"
+    }
+  },
+  "writing": "Write your plan for the weekend: 4-5 sentences with wollen and können. Begin: Am Freitag will ich ... Am Samstag kann ich ...",
+  "model": "Am Freitag will ich ins Kino gehen. Der Film beginnt um acht Uhr. Am Samstag kann ich Gitarre spielen und die Zeitung lesen. Am Abend sehe ich fern. Das Wochenende ist schön!",
+  "checkpoint": "Can you talk about films, music and the newspaper and plan your free time?",
+  "vocabQuiz": [
+    {
+      "word": "die Zeitung",
+      "options": [
+        "the newspaper",
+        "the guitar",
+        "the cinema"
+      ],
+      "optionsAr": [
+        "الجورنال",
+        "الجيتار",
+        "السينما"
+      ],
+      "answer": "the newspaper"
+    },
+    {
+      "word": "der Fernseher",
+      "options": [
+        "the TV set",
+        "the instrument",
+        "the newspaper"
+      ],
+      "optionsAr": [
+        "التلفزيون",
+        "الآلة الموسيقية",
+        "الجورنال"
+      ],
+      "answer": "the TV set"
+    }
+  ],
+  "comprehension": {
+    "question": "What do Tim and Anna watch on TV in the reading?",
+    "questionAr": "تيم وAnna بيتفرجوا على إيه في التلفزيون في نص القراءة؟",
+    "options": [
+      "A crime film (Krimi)",
+      "A concert",
+      "The news"
+    ],
+    "optionsAr": [
+      "فيلم بوليسي",
+      "حفلة",
+      "الأخبار"
+    ],
+    "answer": "A crime film (Krimi)"
+  },
+  "trueFalse": [
+    {
+      "statement": "On Friday they go to a concert.",
+      "statementAr": "يوم الجمعة بيروحوا حفلة.",
+      "answer": true
+    },
+    {
+      "statement": "On Sunday they play football.",
+      "statementAr": "يوم الحد بيلعبوا كورة.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Media Review",
+    "instructions": "Choose the correct answer. Modals from days 16-17 and der Film from day 22 are here too.",
+    "quiz": [
+      {
+        "question": "Recycle: Du ___ heute nicht kommen. (dürfen)",
+        "questionAr": "مراجعة — كمّل الفراغ: Du ___ heute nicht kommen.",
+        "options": [
+          "darfst",
+          "darf",
+          "dürfen"
+        ],
+        "optionsAr": [
+          "darfst (مسموح لك — إنت)",
+          "darf (مسموح له — هو)",
+          "dürfen (مسموح لنا — إحنا)"
+        ],
+        "answer": "darfst"
+      },
+      {
+        "question": "Der ___ war sehr spannend. (Film)",
+        "questionAr": "كمّل الفراغ: Der ___ war sehr spannend.",
+        "options": [
+          "Film",
+          "Fernseher",
+          "Kino"
+        ],
+        "optionsAr": [
+          "Film (الفيلم)",
+          "Fernseher (التلفزيون)",
+          "Kino (السينما)"
+        ],
+        "answer": "Film"
+      },
+      {
+        "question": "Sie ___ Gitarre spielen. (können)",
+        "questionAr": "كمّل الفراغ: Sie ___ Gitarre spielen. (هي تقدر)",
+        "options": [
+          "kann",
+          "kannst",
+          "können"
+        ],
+        "optionsAr": [
+          "kann (تقدر — هي)",
+          "kannst (تقدر — إنت)",
+          "können (يقدروا — هما)"
+        ],
+        "answer": "kann"
+      }
+    ]
+  },
+  "id": 66
+}

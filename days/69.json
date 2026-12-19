@@ -1,0 +1,269 @@
+{
+  "level": "A1.4",
+  "title": "Tag 69: Am größten, am besten: Superlativ",
+  "subtitle": "The Superlative: the Biggest, the Best, the Fastest",
+  "description": "Today you speak in records: der größte Berg, das schnellste Auto — who is am größten, am besten, am schnellsten, am meisten?",
+  "focus": "superlative: am -sten and der/die/das -ste",
+  "objectives": [
+    "Build the superlative: am größten, am besten",
+    "Say favourites with am liebsten",
+    "Compare records with am schnellsten and am meisten",
+    "Use der/die/das -ste: der größte Berg",
+    "Write records about your world"
+  ],
+  "vocabulary": [
+    [
+      "am größten",
+      "the biggest (الأكبر)",
+      "Der Bär ist am größten."
+    ],
+    [
+      "am besten",
+      "the best (الأحسن)",
+      "Unsere Mannschaft spielt am besten."
+    ],
+    [
+      "am liebsten",
+      "most gladly / favourite (أكتر حاجة بحبها)",
+      "Ich trinke am liebsten Kaffee."
+    ],
+    [
+      "am schnellsten",
+      "the fastest (الأسرع)",
+      "Das Pferd läuft am schnellsten."
+    ],
+    [
+      "am meisten",
+      "the most (الأكتر)",
+      "Anna liest am meisten."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Der größte Berg",
+      "body": "Frau Schmidt: Was ist der höchste Berg der Welt?\nTim: Der Everest! Er ist fast 9.000 Meter hoch.\nFrau Schmidt: Ja, das ist ein Rekord.\nTim: Die Welt ist groß!"
+    },
+    {
+      "title": "Sport-Rekorde",
+      "body": "Anna: Wer läuft am schnellsten?\nLukas: Ben läuft am schnellsten von allen.\nAnna: Und unsere Mannschaft?\nLukas: Sie spielt heute am besten!"
+    },
+    {
+      "title": "Wer liest am meisten?",
+      "body": "Sarah: Ich lese jeden Tag ein Buch.\nTim: Anna liest am meisten. Sie liest zehn Bücher im Monat.\nSarah: Und du?\nTim: Ich höre am liebsten Musik."
+    },
+    {
+      "title": "Am liebsten",
+      "body": "Anna: Was isst du am liebsten?\nLukas: Ich esse am liebsten Pizza.\nAnna: Und was trinkst du am liebsten?\nLukas: Cola. Und du?\nAnna: Ich trinke am liebsten Wasser."
+    },
+    {
+      "title": "Der längste Fluss",
+      "body": "Frau Schmidt: Der Nil ist der längste Fluss der Welt.\nTim: Und die Sahara?\nFrau Schmidt: Die Sahara ist die größte Wüste der Welt.\nTim: Und der größte Ozean?\nFrau Schmidt: Der Pazifik. Die Welt ist interessant!"
+    }
+  ],
+  "reading": {
+    "title": "Rekorde in der Welt",
+    "text": "Die Welt ist voller Rekorde. Der Everest ist der höchste Berg der Welt. Der Nil ist der längste Fluss. Die Sahara ist die größte Wüste. Der Pazifik ist der größte Ozean. Das schnellste Auto der Welt fährt 400 Kilometer in der Stunde. Anna liest am meisten: zehn Bücher im Monat. Tim spielt am liebsten Fußball. Und das Pferd? Es läuft am schnellsten von allen Tieren hier."
+  },
+  "culture": {
+    "title": "The Zugspitze",
+    "body": "Germany's highest mountain is die Zugspitze — 2.962 metres, almost 3.000. You can go up by train and cable car. On a clear day you see four countries from the top: Germany, Austria, Switzerland and Italy."
+  },
+  "grammar": {
+    "title": "The Superlative: am -sten and der -ste",
+    "body": "1. The ladder: groß – größer – am größten. schnell – schneller – am schnellsten. The superlative with am answers: Wie? / Wer? Das Pferd läuft am schnellsten.\n2. Irregular ladders: gut – besser – am besten. gern – lieber – am liebsten. viel – mehr – am meisten. (besser and lieber are old friends from days 6 and 27.)\n3. Before a noun, the superlative takes der/die/das + -ste: der größte Berg, die längste Straße, das schnellste Auto. Der Everest ist der höchste Berg der Welt.\n4. am meisten = the most (quantity): Anna liest am meisten. Wer hat am meisten Bücher?",
+    "quizzes": [
+      {
+        "question": "Das Pferd läuft ___.",
+        "questionAr": "كمّل الفراغ: Das Pferd läuft ___. (الأسرع)",
+        "options": [
+          "am schnellsten",
+          "am schneller",
+          "am schnellste"
+        ],
+        "optionsAr": [
+          "am schnellsten (الأسرع)",
+          "am schneller (أسرع — مقارنة)",
+          "am schnellste (ناقصة حرف)"
+        ],
+        "answer": "am schnellsten"
+      },
+      {
+        "question": "Unsere Mannschaft spielt ___!",
+        "questionAr": "كمّل الفراغ: Unsere Mannschaft spielt ___! (الأحسن)",
+        "options": [
+          "am besten",
+          "am gutsten",
+          "am besser"
+        ],
+        "optionsAr": [
+          "am besten (الأحسن)",
+          "am gutsten (مش موجودة)",
+          "am besser (أحسن — مقارنة)"
+        ],
+        "answer": "am besten"
+      },
+      {
+        "question": "Der Nil ist der ___ Fluss der Welt.",
+        "questionAr": "كمّل الفراغ: Der Nil ist der ___ Fluss der Welt. (الأطول)",
+        "options": [
+          "längste",
+          "längsten",
+          "länger"
+        ],
+        "optionsAr": [
+          "längste (الأطول)",
+          "längsten (صيغة تانية)",
+          "länger (أطول — مقارنة)"
+        ],
+        "answer": "längste"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "I like drinking coffee most.",
+      "questionAr": "أكتر حاجة بحب أشربها القهوة.",
+      "answer": "Ich trinke am liebsten Kaffee."
+    },
+    {
+      "question": "The horse runs the fastest.",
+      "questionAr": "الحصان بيجري الأسرع.",
+      "answer": "Das Pferd läuft am schnellsten."
+    }
+  ],
+  "listening": {
+    "title": "Listening: A Record Quiz",
+    "steps": [
+      "Listen: who runs the fastest?",
+      "Listen: what does Anna do the most?"
+    ],
+    "script": "Willkommen bei unserem Quiz! Wer läuft am schnellsten? Ben läuft am schnellsten. Und Anna? Anna liest am meisten. Sie liest jeden Tag.",
+    "quiz": {
+      "question": "Who runs the fastest?",
+      "questionAr": "مين بيجري الأسرع؟",
+      "options": [
+        "Ben",
+        "Anna",
+        "Tim"
+      ],
+      "optionsAr": [
+        "بن",
+        "أنا",
+        "تيم"
+      ],
+      "answer": "Ben"
+    }
+  },
+  "writing": "Write records about your family or class: 4-5 sentences. Begin: Mein Bruder ist am größten. Ich laufe am schnellsten. Meine Mutter kocht am besten ...",
+  "model": "Mein Bruder ist am größten. Meine Schwester läuft am schnellsten. Ich lese am meisten und höre am liebsten Musik. Meine Mutter kocht am besten. Unsere Familie ist toll!",
+  "checkpoint": "Can you build records with am größten, am besten, am liebsten, am schnellsten and am meisten?",
+  "vocabQuiz": [
+    {
+      "word": "am liebsten",
+      "options": [
+        "most gladly / favourite",
+        "the biggest",
+        "the most"
+      ],
+      "optionsAr": [
+        "أكتر حاجة بحبها",
+        "الأكبر",
+        "الأكتر"
+      ],
+      "answer": "most gladly / favourite"
+    },
+    {
+      "word": "am meisten",
+      "options": [
+        "the most",
+        "the best",
+        "the fastest"
+      ],
+      "optionsAr": [
+        "الأكتر",
+        "الأحسن",
+        "الأسرع"
+      ],
+      "answer": "the most"
+    }
+  ],
+  "comprehension": {
+    "question": "How fast is the fastest car in the reading?",
+    "questionAr": "أسرع عربية في نص القراءة بتمشي كام؟",
+    "options": [
+      "400 kilometres per hour",
+      "100 kilometres per hour",
+      "9.000 metres"
+    ],
+    "optionsAr": [
+      "٤٠٠ كيلو في الساعة",
+      "١٠٠ كيلو في الساعة",
+      "٩٠٠٠ متر"
+    ],
+    "answer": "400 kilometres per hour"
+  },
+  "trueFalse": [
+    {
+      "statement": "The Nile is the longest river.",
+      "statementAr": "النيل أطول نهر.",
+      "answer": true
+    },
+    {
+      "statement": "The Sahara is the smallest desert.",
+      "statementAr": "الصحرا الكبرى أصغر صحرا.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Superlative Review",
+    "instructions": "Choose the correct answer. The comparatives from day 27 and gern/lieber are here too.",
+    "quiz": [
+      {
+        "question": "Recycle: Der Bär ist ___ als die Maus.",
+        "questionAr": "مراجعة — كمّل الفراغ: Der Bär ist ___ als die Maus. (أكبر)",
+        "options": [
+          "größer",
+          "groß",
+          "am größten"
+        ],
+        "optionsAr": [
+          "größer (أكبر — مقارنة)",
+          "groß (كبير)",
+          "am größten (الأكبر)"
+        ],
+        "answer": "größer"
+      },
+      {
+        "question": "Ich trinke ___ Tee als Kaffee. (gern)",
+        "questionAr": "كمّل الفراغ: Ich trinke ___ Tee als Kaffee. (أحب أكتر)",
+        "options": [
+          "lieber",
+          "am liebsten",
+          "gern"
+        ],
+        "optionsAr": [
+          "lieber (أحب أكتر — مقارنة)",
+          "am liebsten (أكتر حاجة بحبها)",
+          "gern (بحب)"
+        ],
+        "answer": "lieber"
+      },
+      {
+        "question": "Sie ist ___ Schülerin in der Klasse. (gut)",
+        "questionAr": "كمّل الفراغ: Sie ist ___ Schülerin in der Klasse. (الأحسن)",
+        "options": [
+          "die beste",
+          "die besser",
+          "die gutste"
+        ],
+        "optionsAr": [
+          "die beste (الأحسن)",
+          "die besser (أحسن — مقارنة)",
+          "die gutste (مش موجودة)"
+        ],
+        "answer": "die beste"
+      }
+    ]
+  },
+  "id": 69
+}

@@ -1,0 +1,269 @@
+{
+  "level": "A1.4",
+  "title": "Tag 68: Tiere & Haustiere",
+  "subtitle": "Animals and Pets: Cats, Birds, Fish and Horses",
+  "description": "Today the animal world opens: die Katze, der Vogel, der Fisch, das Pferd — and you say which Haustier you have.",
+  "focus": "animal words, haben + accusative in context",
+  "objectives": [
+    "Name animals: Katze, Vogel, Fisch, Pferd, Maus",
+    "Say what pet you have with haben + accusative",
+    "Describe animals: groß, klein, schnell",
+    "Talk about animals on a farm and in a zoo",
+    "Write about your favourite animal"
+  ],
+  "vocabulary": [
+    [
+      "die Katze",
+      "the cat (القطة)",
+      "Die Katze ist klein."
+    ],
+    [
+      "der Vogel",
+      "the bird (العصفور)",
+      "Der Vogel ist im Park."
+    ],
+    [
+      "der Fisch",
+      "the fish (السمكة)",
+      "Der Fisch ist im Wasser."
+    ],
+    [
+      "das Pferd",
+      "the horse (الحصان)",
+      "Das Pferd ist groß."
+    ],
+    [
+      "die Maus",
+      "the mouse (الفار)",
+      "Die Maus ist sehr klein."
+    ]
+  ],
+  "dialogues": [
+    {
+      "title": "Meine Katze",
+      "body": "Anna: Hast du ein Haustier?\nTim: Ja, ich habe eine Katze.\nAnna: Wie heißt deine Katze?\nTim: Sie heißt Luna und ist sehr klein."
+    },
+    {
+      "title": "Im Zoo",
+      "body": "Sarah: Schau, der Bär ist groß!\nLukas: Und der Löwe ist stark.\nSarah: Ich mag das Pferd. Es ist schön.\nLukas: Der Löwe schläft jetzt."
+    },
+    {
+      "title": "Auf dem Bauernhof",
+      "body": "Tim: Auf dem Bauernhof gibt es eine Kuh.\nAnna: Und ein Schwein und drei Enten.\nTim: Die Kuh gibt Milch.\nAnna: Die Enten schwimmen im Wasser."
+    },
+    {
+      "title": "Vögel und Fische",
+      "body": "Lukas: Der Vogel singt am Morgen.\nSarah: Und die Fische sind im Wasser.\nLukas: Mein Fisch ist rot.\nSarah: Vögel und Fische sind schöne Tiere."
+    },
+    {
+      "title": "Eine Maus im Haus",
+      "body": "Anna: Hilfe! Eine Maus ist im Haus!\nTim: Die Maus ist klein und grau.\nAnna: Meine Katze sieht die Maus.\nTim: Die Maus läuft weg. Alles ist gut."
+    }
+  ],
+  "reading": {
+    "title": "Tiere auf dem Bauernhof und im Zoo",
+    "text": "Auf dem Bauernhof gibt es viele Tiere: eine Kuh, ein Schwein und drei Enten. Die Kuh gibt Milch. Die Enten schwimmen im Wasser und die Fische sind auch im Wasser. Ein Vogel singt auf dem Haus. Die Katze jagt eine Maus. Im Zoo ist ein Bär. Der Bär ist groß und stark. Der Löwe schläft. Das Pferd steht auf dem Bauernhof und frisst. Alle Tiere sind schön."
+  },
+  "culture": {
+    "title": "Pets in Germany",
+    "body": "Millions of German homes have a Haustier (pet). Cats are number one, dogs number two. For a dog you pay a Hundesteuer (dog tax) in most towns, and dogs are welcome in many restaurants — with a bowl of water, of course."
+  },
+  "grammar": {
+    "title": "Animals and haben + Accusative",
+    "body": "1. The animal words with their articles: die Katze, der Vogel, der Fisch, das Pferd, die Maus — and der Hund (day 17). Plurals: die Katzen, die Vögel, die Fische, die Pferde, die Mäuse.\n2. haben + accusative (days 6 and 18): Ich habe einen Hund. Ich habe eine Katze. Ich habe ein Pferd. Hast du ein Haustier?\n3. Animals in places: Der Vogel ist im Park. Der Fisch ist im Wasser. Das Pferd ist auf dem Bauernhof.\n4. Ein Tier is every animal: Die Katze ist ein Tier. Der Bär ist ein großes Tier. (adjective endings, day 41)",
+    "quizzes": [
+      {
+        "question": "Ich habe ___ Katze.",
+        "questionAr": "كمّل الفراغ: Ich habe ___ Katze. (عندي قطة)",
+        "options": [
+          "eine",
+          "ein",
+          "einen"
+        ],
+        "optionsAr": [
+          "eine (مؤنث)",
+          "ein (محايد)",
+          "einen (مفعول مذكر)"
+        ],
+        "answer": "eine"
+      },
+      {
+        "question": "Ich habe ___ Pferd.",
+        "questionAr": "كمّل الفراغ: Ich habe ___ Pferd. (عندي حصان)",
+        "options": [
+          "ein",
+          "eine",
+          "einen"
+        ],
+        "optionsAr": [
+          "ein (محايد)",
+          "eine (مؤنث)",
+          "einen (مفعول مذكر)"
+        ],
+        "answer": "ein"
+      },
+      {
+        "question": "Der ___ singt am Morgen.",
+        "questionAr": "كمّل الفراغ: Der ___ singt am Morgen. (العصفور)",
+        "options": [
+          "Vogel",
+          "Fisch",
+          "Bär"
+        ],
+        "optionsAr": [
+          "Vogel (عصفور)",
+          "Fisch (سمكة)",
+          "Bär (دب)"
+        ],
+        "answer": "Vogel"
+      }
+    ]
+  },
+  "translations": [
+    {
+      "question": "I have a cat.",
+      "questionAr": "أنا عندي قطة.",
+      "answer": "Ich habe eine Katze."
+    },
+    {
+      "question": "The fish is in the water.",
+      "questionAr": "السمكة في المية.",
+      "answer": "Der Fisch ist im Wasser."
+    }
+  ],
+  "listening": {
+    "title": "Listening: My Pet",
+    "steps": [
+      "Listen: what pet does Anna have?",
+      "Listen: what colour is it?"
+    ],
+    "script": "Hallo! Ich bin Anna. Ich habe ein Haustier: eine Katze. Meine Katze heißt Luna. Sie ist klein und grau. Sie spielt gern im Park.",
+    "quiz": {
+      "question": "What pet does Anna have?",
+      "questionAr": "Anna عندها حيوان إيه؟",
+      "options": [
+        "A cat",
+        "A dog",
+        "A horse"
+      ],
+      "optionsAr": [
+        "قطة",
+        "كلب",
+        "حصان"
+      ],
+      "answer": "A cat"
+    }
+  },
+  "writing": "Write 4-5 sentences about your pet or your favourite animal: Ich habe ... / Mein Lieblingstier ist ... Er/Sie ist ... Er/Sie spielt ...",
+  "model": "Ich habe eine Katze. Meine Katze heißt Luna. Sie ist klein und grau. Sie spielt gern und schläft viel. Ich mag meine Katze sehr.",
+  "checkpoint": "Can you name the animals and say what pet you have?",
+  "vocabQuiz": [
+    {
+      "word": "das Pferd",
+      "options": [
+        "the horse",
+        "the bird",
+        "the mouse"
+      ],
+      "optionsAr": [
+        "الحصان",
+        "العصفور",
+        "الفار"
+      ],
+      "answer": "the horse"
+    },
+    {
+      "word": "der Vogel",
+      "options": [
+        "the bird",
+        "the fish",
+        "the cat"
+      ],
+      "optionsAr": [
+        "العصفور",
+        "السمكة",
+        "القطة"
+      ],
+      "answer": "the bird"
+    }
+  ],
+  "comprehension": {
+    "question": "What does the cow give in the reading?",
+    "questionAr": "البقرة بتدي إيه في نص القراءة؟",
+    "options": [
+      "Milk",
+      "Water",
+      "Eggs"
+    ],
+    "optionsAr": [
+      "لبن",
+      "مية",
+      "بيض"
+    ],
+    "answer": "Milk"
+  },
+  "trueFalse": [
+    {
+      "statement": "The lion is sleeping in the zoo.",
+      "statementAr": "الأسد نايم في حديقة الحيوان.",
+      "answer": true
+    },
+    {
+      "statement": "The horse is in the water.",
+      "statementAr": "الحصان في المية.",
+      "answer": false
+    }
+  ],
+  "review": {
+    "title": "Animal Review",
+    "instructions": "Choose the correct answer. der Hund from day 17 and big/small from day 27 are here too.",
+    "quiz": [
+      {
+        "question": "Recycle: Ich habe ___ Hund.",
+        "questionAr": "مراجعة — كمّل الفراغ: Ich habe ___ Hund. (عندي كلب)",
+        "options": [
+          "einen",
+          "ein",
+          "eine"
+        ],
+        "optionsAr": [
+          "einen (مفعول مذكر)",
+          "ein (محايد)",
+          "eine (مؤنث)"
+        ],
+        "answer": "einen"
+      },
+      {
+        "question": "Das Pferd ist ___ als die Maus.",
+        "questionAr": "كمّل الفراغ: Das Pferd ist ___ als die Maus. (أكبر)",
+        "options": [
+          "größer",
+          "groß",
+          "großen"
+        ],
+        "optionsAr": [
+          "größer (أكبر — مقارنة)",
+          "groß (كبير)",
+          "großen (صيغة غلط هنا)"
+        ],
+        "answer": "größer"
+      },
+      {
+        "question": "Die Katze ___ im Haus. (schlafen)",
+        "questionAr": "كمّل الفراغ: Die Katze ___ im Haus.",
+        "options": [
+          "schläft",
+          "schlafen",
+          "schläfst"
+        ],
+        "optionsAr": [
+          "schläft (بتنام — هي)",
+          "schlafen (المصدر)",
+          "schläfst (بتنام — إنت)"
+        ],
+        "answer": "schläft"
+      }
+    ]
+  },
+  "id": 68
+}
