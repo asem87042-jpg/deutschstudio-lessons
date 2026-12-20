@@ -70,7 +70,7 @@
   },
   "grammar": {
     "title": "Rückblick: Präsens, Modalverben, trennbare Verben",
-    "body": "Spiral review 1 — the present tense system:\n1. Present tense: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en. Strong verbs change their vowel: fahren → du fährst, er fährt; sehen → du siehst.\n2. Modal verbs: können, müssen, wollen, dürfen, sollen, möchten. The modal verb is the second word in the sentence, the main verb stands as infinitive in last position: Wir müssen auf den Turm. Ich möchte den Dom sehen.\n3. Modal meanings: können = can, müssen = must, wollen = want, dürfen = may, sollen = should, möchten = would like.\n4. Separable verbs split: aufstehen → Wir stehen früh auf. einkaufen → Ich kaufe Gemüse ein. abfahren → Das Schiff fährt um drei Uhr ab.\n5. zusammen / gemeinsam = together (with others), allein = alone, bereit = ready: Ich bin bereit.",
+    "body": "Spiral review 1 — the present tense system:\n1. Present tense: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en. Strong verbs change their vowel: fahren → du fährst, er fährt; sehen → du siehst.\n2. Modal verbs: können, müssen, wollen, dürfen, sollen, möchten. The modal verb stands in second position in the sentence, the main verb stands as infinitive in last position: Wir müssen auf den Turm. Ich möchte den Dom sehen.\n3. Modal meanings: können = can, müssen = must, wollen = want, dürfen = may, sollen = should, möchten = would like.\n4. Separable verbs split: aufstehen → Wir stehen früh auf. einkaufen → Ich kaufe Gemüse ein. abfahren → Das Schiff fährt um drei Uhr ab.\n5. zusammen / gemeinsam = together (with others), allein = alone, bereit = ready: Ich bin bereit.",
     "quizzes": [
       {
         "question": "Wir ___ den Dom sehen.",
@@ -82,14 +82,14 @@
         ],
         "optionsAr": [
           "möchten (عايزين)",
-          "möchte (عايز — للمفرد)",
-          "möchtet (عايزين — لـ ihr)"
+          "möchte (عايز)",
+          "möchtet (عايزين)"
         ],
         "answer": "möchten"
       },
       {
         "question": "Das Schiff ___ um drei Uhr ___.",
-        "questionAr": "السفينة ___ الساعة تلاتة. (بتقوم — فعل منفصل)",
+        "questionAr": "كمّل الفراغ: Das Schiff ___ um drei Uhr ___. (فعل منفصل: abfahren)",
         "options": [
           "fährt … ab",
           "abfährt … um",
@@ -97,23 +97,23 @@
         ],
         "optionsAr": [
           "fährt … ab (بتقوم)",
-          "abfährt … um (ترتيب غلط)",
-          "fahren … ab (مصدر)"
+          "abfährt … um",
+          "fahren … ab"
         ],
         "answer": "fährt … ab"
       },
       {
         "question": "Ihr ___ um acht Uhr am Bahnhof sein.",
-        "questionAr": "لازم تبقوا في المحطة الساعة تمانية. (sollen)",
+        "questionAr": "كمّل الفراغ: Ihr ___ um acht Uhr am Bahnhof sein. (sollen)",
         "options": [
           "sollt",
           "sollen",
           "soll"
         ],
         "optionsAr": [
-          "sollt (لازم — لـ ihr)",
-          "sollen (لازم — لـ wir/sie)",
-          "soll (لازم — للمفرد)"
+          "sollt (لازم)",
+          "sollen (لازم)",
+          "soll (لازم)"
         ],
         "answer": "sollt"
       }
@@ -155,7 +155,7 @@
     }
   },
   "writing": "Write about a day in Köln (4-5 sentences in the present tense): use two modal verbs and two separable verbs. Begin: Wir sind in Köln. Ich möchte ... / Wir stehen früh auf und ...",
-  "model": "Wir sind in Köln. Ich möchte den Dom sehen. Wir stehen früh auf und frühstücken gemeinsam. Dann fahren wir mit einem Schiff. Am Abend kaufe ich ein Geschenk ein.",
+  "model": "Wir sind in Köln. Ich möchte den Dom sehen. Wir stehen früh auf und frühstücken gemeinsam. Dann können wir mit dem Schiff fahren. Am Abend kaufe ich ein Geschenk ein.",
   "checkpoint": "Spiral review 1: Can you talk about a trip in the present tense — with modal verbs and separable verbs split correctly?",
   "vocabQuiz": [
     {
@@ -229,7 +229,7 @@
         "optionsAr": [
           "haben (لعبنا)",
           "sind (لحركة)",
-          "ist (للمفرد)"
+          "ist"
         ],
         "answer": "haben"
       },

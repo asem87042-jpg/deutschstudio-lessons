@@ -70,7 +70,7 @@
   },
   "grammar": {
     "title": "Hörstrategien: Ansagen und Nachrichten verstehen",
-    "body": "Hören in the exam (announcements and phone messages):\n1. Strategy: read the questions first. In an announcement you need only: Wo? Wann? Welches Gleis? Wie viele Minuten?\n2. The words of every announcement: die Ansage / die Durchsage (announcement), die Abfahrt (departure), die Ankunft (arrival), das Gleis (platform), die Verspätung (delay).\n3. Fixed sentences: Der Zug nach Berlin fährt um neun Uhr von Gleis drei ab. Der Zug hat zehn Minuten Verspätung. Die Ankunft ist um zwei Uhr.\n4. Numbers are the gold: times (um neun Uhr), minutes (zehn Minuten Verspätung), Gleis numbers (Gleis drei).\n5. No panic: in the exam you hear the announcements two times. Listen, write the number down, and check it the second time.",
+    "body": "Hören in the exam (announcements and phone messages):\n1. Strategy: read the questions first. In an announcement you need only: Wo? Wann? Welches Gleis? Wie viele Minuten?\n2. The words of every announcement: die Ansage / die Durchsage (announcement), die Abfahrt (departure), die Ankunft (arrival), das Gleis (platform), die Verspätung (delay).\n3. Fixed sentences: Der Zug nach Berlin fährt um neun Uhr von Gleis drei ab. Der Zug hat zehn Minuten Verspätung. Die Ankunft ist um zwei Uhr.\n4. Numbers are the gold: times (um neun Uhr), minutes (zehn Minuten Verspätung), Gleis numbers (Gleis drei).\n5. No panic: in Hören Teil 1 and Teil 3 you hear every text two times. But the announcements in Teil 2 you hear only ONE time — listen carefully the first time!",
     "quizzes": [
       {
         "question": "Die Durchsage sagt: Der Zug hat Verspätung. Was ist los?",
@@ -155,7 +155,7 @@
     }
   },
   "writing": "Write an announcement (Durchsage) for a station: a train, a city, a time, a Gleis, and a small delay. Begin: Achtung, eine Durchsage! Der Zug nach ... fährt um ... von Gleis ... ab. Er hat ... Minuten Verspätung.",
-  "model": "Achtung, eine Durchsage! Der Zug nach Köln fährt um vierzehn Uhr von Gleis sieben ab. Er hat fünf Minuten Verspätung. Die Ankunft in Köln ist um siebzehn Uhr.",
+  "model": "Achtung, eine Durchsage! Der Zug nach Köln fährt heute erst um 14.05 Uhr von Gleis sieben ab. Er hat fünf Minuten Verspätung. Die Ankunft in Köln ist um 17.05 Uhr.",
   "checkpoint": "Can you understand a station announcement — Abfahrt, Ankunft, Gleis and the minutes of Verspätung — the first time you hear it?",
   "vocabQuiz": [
     {
@@ -249,8 +249,8 @@
         "answer": "durch"
       },
       {
-        "question": "Recycle: Sie freut sich ___ das Geschenk.",
-        "questionAr": "مراجعة — كمّل الفراغ: Sie freut sich ___ das Geschenk. (فرحانة بـ)",
+        "question": "Recycle: Sie freut sich ___ das Geschenk. (She already has the gift.)",
+        "questionAr": "مراجعة — كمّل الفراغ: Sie freut sich ___ das Geschenk. (المقصود: هي استلمت الهدية خلاص)",
         "options": [
           "über",
           "auf",

@@ -70,10 +70,10 @@
   },
   "grammar": {
     "title": "Rückblick: Akkusativ & Dativ — Dativpronomen komplett",
-    "body": "Spiral review 2 — the cases and their pronouns:\n1. Accusative (Wen? Was?): den/einen (m), die/eine (f), das/ein (n), die (pl). Verbs: sehen, kaufen, haben, brauchen. Pronouns: mich, dich, ihn, sie, es, uns, euch, sie.\n2. Dative (Wem?): dem/einem (m/n), der/einer (f), den (pl). Verbs: helfen, danken, gefallen; geben takes dative + accusative: Ich gebe ihr das Buch.\n3. Dative pronouns — NOW COMPLETE (day 21 + today): mir, dir, ihm, ihr, uns, euch, ihnen, Ihnen. Note: uns and euch are the same in accusative and dative. ihnen = to them (small i), Ihnen = to you, formal (capital I!).\n4. The clinic — three classic errors: ‚Ich sehe dem Mann' → den Mann (sehen + Akk). ‚Ich helfe dich' → Ich helfe dir (helfen + Dat). ‚Ich gebe es ihn' → Ich gebe es ihm (geben + Dat).\n5. Short rule: Akkusativ für die Sache oder Person direkt am Verb; Dativ für die Person, die etwas bekommt oder der man hilft.",
+    "body": "Spiral review 2 — the cases and their pronouns:\n1. Accusative (Wen? Was?): den/einen (m), die/eine (f), das/ein (n), die (pl). Verbs: sehen, kaufen, haben, brauchen. Pronouns: mich, dich, ihn, sie, es, uns, euch, sie.\n2. Dative (Wem?): dem/einem (m/n), der/einer (f), den (pl). Verbs: helfen, danken, gefallen; geben takes dative + accusative: Ich gebe ihr das Buch.\n3. Dative pronouns — NOW COMPLETE (day 21 + today), by person: ich → mir, du → dir, er → ihm, sie → ihr, es → ihm, wir → uns, ihr → euch, sie → ihnen, Sie → Ihnen. Note: uns and euch are the same in accusative and dative. ihnen = to them (small i), Ihnen = to you, formal (capital I!).\n4. The clinic — three classic errors: ‚Ich sehe dem Mann' → den Mann (sehen + Akk). ‚Ich helfe dich' → Ich helfe dir (helfen + Dat). ‚Ich gebe es ihn' → Ich gebe es ihm (geben + Dat).\n5. Short rule: Akkusativ für die Sache oder Person direkt am Verb; Dativ für die Person, die etwas bekommt oder der man hilft.",
     "quizzes": [
       {
-        "question": "Ich helfe ___ gern.",
+        "question": "Ich helfe ___ gern. (you plural)",
         "questionAr": "أنا بحب أساعد___. (إنتو — Dativ)",
         "options": [
           "euch",
@@ -82,7 +82,7 @@
         ],
         "optionsAr": [
           "euch (ليكو)",
-          "ihr (هي / إنتو)",
+          "ihr (ليها)",
           "ihnen (ليهم)"
         ],
         "answer": "euch"
@@ -96,9 +96,9 @@
           "der"
         ],
         "optionsAr": [
-          "dem (للراجل — Dativ)",
-          "den (الراجل — Akkusativ)",
-          "der (للست — Dativ)"
+          "dem (للراجل)",
+          "den (الراجل)",
+          "der (للست)"
         ],
         "answer": "dem"
       },
@@ -243,7 +243,7 @@
         ],
         "optionsAr": [
           "dich (إنت)",
-          "dir (ليك — Dativ)",
+          "dir (ليك)",
           "mich (أنا)"
         ],
         "answer": "dich"
@@ -257,9 +257,9 @@
           "das"
         ],
         "optionsAr": [
-          "der (جدتها — Dativ)",
-          "die (Nominativ)",
-          "das (محايد)"
+          "der (جدتها)",
+          "die",
+          "das"
         ],
         "answer": "der"
       }

@@ -2,12 +2,12 @@
   "level": "A1.4",
   "title": "Tag 77: Wiederholung & Test: Prüfungstraining",
   "subtitle": "Review and Test: Exam Training — Your Mini Mock Exam",
-  "description": "Today is the Block 11 station and your first mini mock exam: Lesen, Hören, Schreiben and Sprechen in exam format — with points, a result, and no fear.",
+  "description": "Today is the Block 11 station: exam training for all four skills — practice tasks in exam format for Lesen, Hören, Schreiben and Sprechen, and how the points work: 25 points per part, 60 of 100 to pass.",
   "focus": "module test Block 11 (all four skills); mini mock exam (Probeprüfung)",
   "objectives": [
-    "Do a mini mock exam in all four skills",
+    "Practise all four skills with exam-format tasks",
     "Repeat Block 11: prepositions, verbs, signs, announcements, messages, requests",
-    "Count points and read your result: das Ergebnis",
+    "Understand the points: 25 per part — 60 of 100 means bestanden",
     "Say the goal: Ich bestehe die Prüfung!",
     "Name the exam words: die Prüfung, der Punkt, das Zertifikat"
   ],
@@ -70,7 +70,7 @@
   },
   "grammar": {
     "title": "Review: Block 11 — The Exam Block",
-    "body": "Review: Block 11 — the exam block:\n1. Prepositions with the accusative (71): für, gegen, durch, ohne, um + Akk. Das Geschenk ist für dich. Der Kurs beginnt um neun Uhr.\n2. Verbs with prepositions (72): warten auf + Akk, sich freuen auf/über + Akk, bitten um + Akk, träumen von + Dat.\n3. Signs (73): geöffnet / geschlossen / verboten; der Eingang, der Ausgang. Read the question first!\n4. Announcements (74): die Abfahrt, die Ankunft, das Gleis, die Verspätung. Listen for the numbers!\n5. Writing (75): Absender, Datum, Betreff, Anrede, Grußformel, Unterschrift — about 30 words.\n6. Speaking (76): questions about a Thema; a polite Bitte with bitte; react: Ja, gern. / Tut mir leid.\n7. The exam (77): Die Prüfung hat vier Teile. Jeder Teil hat 25 Punkte — 100 Punkte. 60 Punkte oder mehr: bestanden! Du bekommst das Zertifikat.",
+    "body": "Review: Block 11 — the exam block:\n1. Prepositions with the accusative (71): für, gegen, durch, ohne, um + Akk. Das Geschenk ist für dich. Der Kurs beginnt um neun Uhr.\n2. Verbs with prepositions (72): warten auf + Akk, sich freuen auf/über + Akk, bitten um + Akk, träumen von + Dat.\n3. Signs (73): geöffnet / geschlossen / verboten; der Eingang, der Ausgang. Read the question first!\n4. Announcements (74): die Abfahrt, die Ankunft, das Gleis, die Verspätung. Listen for the numbers!\n5. Writing (75): Anrede, three points, Grußformel and name — about 30 words.\n6. Speaking (76): questions about a Thema; a polite Bitte with bitte; react: Ja, gern. / Tut mir leid.\n7. The exam (77): Die Prüfung hat vier Teile. Jeder Teil hat 25 Punkte — 100 Punkte. 60 Punkte oder mehr: bestanden! Du bekommst das Zertifikat.",
     "quizzes": [
       {
         "question": "Test: Ich warte ___ den Lehrer.",
@@ -89,7 +89,7 @@
       },
       {
         "question": "Test: Es ist Sonntag, acht Uhr morgens. Das Geschäft ist ___.",
-        "questionAr": "اختبار — كمّل الفراغ: Das Geschäft ist ___. (مقفول)",
+        "questionAr": "اختبار — كمّل الفراغ: Es ist Sonntag, acht Uhr morgens. Das Geschäft ist ___.",
         "options": [
           "geschlossen",
           "geöffnet",
@@ -154,8 +154,8 @@
       "answer": "On Friday at nine"
     }
   },
-  "writing": "Exam task (Schreiben Teil 2): Write a short message to your teacher (about 30 words). Points: Du kannst am Freitag nicht zur Prüfung kommen. Du fragst: Wann ist die Prüfung für dich? Du bittest um einen neuen Termin. Use Absender, Datum, Betreff, Anrede, Grußformel and your name.",
-  "model": "Absender: Tim Berger, Gartenstraße 5, 10115 Berlin\nDatum: Berlin, den siebzehnten Dezember\nBetreff: Die Prüfung am Freitag\nSehr geehrte Frau Schmidt,\nich kann am Freitag nicht zur Prüfung kommen. Ich bin krank. Wann ist die Prüfung für mich? Ich bitte um einen neuen Termin.\nMit freundlichen Grüßen\nTim Berger",
+  "writing": "Exam task (Schreiben Teil 2): Write a short message to your teacher (about 30 words). Points: Du kannst am Freitag nicht zur Prüfung kommen. Du fragst: Wann ist die Prüfung für dich? Du bittest um einen neuen Termin. Begin with the Anrede, write the three points, and end with the Grußformel and your name.",
+  "model": "Sehr geehrte Frau Schmidt,\nich kann am Freitag nicht zur Prüfung kommen. Ich bin krank. Wann ist die Prüfung für mich? Ich bitte um einen neuen Termin.\nMit freundlichen Grüßen\nTim Berger",
   "checkpoint": "Block 11 test: Can you read signs, understand announcements, write an exam message and make requests — and pass your mini mock exam?",
   "vocabQuiz": [
     {

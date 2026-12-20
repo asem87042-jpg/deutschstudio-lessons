@@ -2,10 +2,10 @@
   "level": "A1.4",
   "title": "Tag 82: Probeprüfung: Schreiben & Sprechen",
   "subtitle": "Mock Exam 2: Writing and Speaking — Form, Message, Cards, Requests",
-  "description": "Your second timed mock exam: Schreiben Teil 1 (the form) and Teil 2 (the message), and Sprechen Teil 1 to 3 — introduce yourself, ask about cards, make requests.",
+  "description": "Exam practice: Schreiben Teil 1 (the form) and Teil 2 (the message) with two real writing tasks, and Sprechen Teil 1 to 3 — introduce yourself, ask about cards, make requests — practised with model dialogues.",
   "focus": "timed mock exam: Schreiben Teil 1 (form) and Teil 2 (message); Sprechen Teil 1 (introduce yourself, spelling), Teil 2 (card questions), Teil 3 (requests)",
   "objectives": [
-    "Fill in a form fast and correctly (Schreiben Teil 1)",
+    "Transfer the facts into a form (Schreiben Teil 1)",
     "Write the exam message in about 30 words (Schreiben Teil 2)",
     "Introduce yourself and spell your name (Sprechen Teil 1)",
     "Ask card questions and make polite requests (Sprechen Teil 2 and 3)",
@@ -70,7 +70,7 @@
   },
   "grammar": {
     "title": "Die Probeprüfung: Schreiben & Sprechen komplett",
-    "body": "Mock exam 2 — Schreiben and Sprechen, all parts:\n1. Schreiben Teil 1 — the form (day 55): Familienname, Vorname, Geburtsdatum, Adresse, Beruf. Short answers, clear letters, nothing more. This Teil is fast points.\n2. Schreiben Teil 2 — the message (day 75): Absender, Datum, Betreff, Anrede, about 30 words, Grußformel, Unterschrift. You have about twenty minutes for Schreiben in the exam — plan: form first, then the message.\n3. Sprechen Teil 1: introduce yourself (Name, Land, Wohnort, Sprachen, Beruf, Hobby) and spell: Buchstabieren Sie Ihren Namen! (day 29).\n4. Sprechen Teil 2: a card with a Thema — ask your Partner questions, answer his questions, then change roles.\n5. Sprechen Teil 3: make a Bitte with bitte and react: Ja, gern. / Tut mir leid.\n6. schwer oder leicht? Say it honestly after the mock: Das Formular war leicht. Die Nachricht war ein bisschen schwer. Both are okay — now you know your exam.",
+    "body": "Mock exam 2 — Schreiben and Sprechen, all parts:\n1. Schreiben Teil 1 — the form (day 55): Familienname, Vorname, Geburtsdatum, Adresse, Beruf. Short answers, clear letters, nothing more. This Teil is fast points.\n2. Schreiben Teil 2 — the message (day 75): Anrede, the three points of the task, about 30 words, Grußformel and your name. You have about twenty minutes for Schreiben in the exam — plan: form first, then the message.\n3. Sprechen Teil 1: introduce yourself (Name, Alter, Land, Wohnort, Sprachen, Beruf, Hobby) and spell: Buchstabieren Sie Ihren Namen! (day 29). Der Prüfer fragt auch nach einer Zahl: Und Ihre Telefonnummer?\n4. Sprechen Teil 2: a card with a Thema — ask your Partner questions, answer his questions, then change roles.\n5. Sprechen Teil 3: make a Bitte with bitte and react: Ja, gern. / Tut mir leid.\n6. schwer oder leicht? Say it honestly after this practice day: Das Formular war leicht. Die Nachricht war ein bisschen schwer. Both are okay — now you know your exam.",
     "quizzes": [
       {
         "question": "Was steht in Schreiben Teil 1 auf dem Papier?",
@@ -137,7 +137,7 @@
       "Listen: what do you write first?",
       "Listen: what is the card topic in Sprechen?"
     ],
-    "script": "Willkommen zur Probeprüfung! Zuerst schreiben Sie ein Formular: Name, Adresse, Geburtsdatum. Dann schreiben Sie eine kurze Nachricht. Nach der Pause sprechen wir: Sie stellen sich vor und buchstabieren Ihren Namen. Dann bekommen Sie eine Karte zum Thema Familie. Am Ende machen Sie eine Bitte. Wir beginnen jetzt!",
+    "script": "Willkommen zur Probeprüfung! Zuerst füllen Sie ein Formular aus: Name, Adresse, Geburtsdatum. Dann schreiben Sie eine kurze Nachricht. Nach der Pause sprechen wir: Sie stellen sich vor und buchstabieren Ihren Namen. Dann bekommen Sie eine Karte zum Thema Familie. Am Ende machen Sie eine Bitte. Wir beginnen jetzt!",
     "quiz": {
       "question": "What do you write first?",
       "questionAr": "بتكتب إيه الأول؟",
@@ -154,8 +154,8 @@
       "answer": "A form"
     }
   },
-  "writing": "Exam practice, two tasks: (1) Write the form lines for yourself: Familienname / Vorname / Geburtsdatum / Beruf. (2) Write the exam message to your teacher (about 30 words): You are ill and cannot come to the course on Friday. Use Anrede, Grußformel and your name.",
-  "model": "Familienname: Berger\nVorname: Tim\nGeburtsdatum: 12. Mai 2002\nBeruf: Schüler\n\nLiebe Frau Schmidt,\nich bin krank und kann am Freitag nicht zum Kurs kommen. Ich lerne zu Hause und komme am Montag wieder.\nViele Grüße\nTim Berger",
+  "writing": "Exam practice, two tasks: (1) Schreiben Teil 1: Read the text about Maria. Then fill in the form — write the right fact in each gap (1-5).\nText: Das ist Maria Santos. Sie ist am 12. Mai 2002 in Madrid geboren. Maria ist Schülerin. Sie wohnt in Madrid, in der Calle del Sol 8. Die Postleitzahl ist 28004.\nForm: Vorname: Maria. Familienname: (1) ___. Geburtsdatum: (2) ___. Geburtsort: (3) ___. Beruf: (4) ___. Adresse: (5) ___.\n(2) Write the exam message to your teacher (about 30 words): You are ill and cannot come to the course on Friday. Use Anrede, Grußformel and your name. Your points: 1. Say why you cannot come (you are ill). 2. Ask for the homework. 3. Say when you come back.",
+  "model": "Familienname: Santos\nVorname: Maria\nGeburtsdatum: 12.05.2002\nGeburtsort: Madrid\nBeruf: Schülerin\nAdresse: Calle del Sol 8, 28004 Madrid\n\nLiebe Frau Schmidt,\nich bin krank und kann am Freitag nicht zum Kurs kommen. Bitte schicken Sie mir die Hausaufgaben. Ich lerne zu Hause und komme am Montag wieder.\nViele Grüße\nTim Berger",
   "checkpoint": "Mock exam 2: Can you fill the form, write the message, introduce yourself and spell, ask card questions and make a request?",
   "vocabQuiz": [
     {

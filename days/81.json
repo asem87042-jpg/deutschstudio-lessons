@@ -2,13 +2,13 @@
   "level": "A1.4",
   "title": "Tag 81: Probeprüfung: Lesen & Hören",
   "subtitle": "Mock Exam 1: Reading and Listening — Working with the Clock",
-  "description": "Your first timed mock exam: Lesen and Hören in real Goethe format. The strategies for the clock: questions first, key words, work schnell but genau — and stay ruhig.",
+  "description": "Timed exam practice for Lesen and Hören: the strategies for the clock — questions first, key words, work schnell but genau — and stay ruhig. You practise with exam-format texts and learn how the real exam day runs.",
   "focus": "timed mock exam: Lesen (signs, notices, short texts) and Hören (announcements, phone messages); exam strategies",
   "objectives": [
-    "Do Lesen in exam format: signs, a notice and a short text",
-    "Do Hören in exam format: an announcement and a phone message",
+    "Practise the Lesen strategies on a short text about the exam day",
+    "Practise Hören with an announcement and a phone message",
     "Work with the clock: die Zeit is short, so plan it",
-    "Use the strategies: questions first, look for key words",
+    "Use the strategies: questions first, key words — and check the words around them",
     "Finish in good time and stay ruhig: Ich bin fertig!"
   ],
   "vocabulary": [
@@ -66,11 +66,11 @@
   },
   "culture": {
     "title": "Exam Day: How a Goethe Exam Runs",
-    "body": "At a Goethe exam you come early, you show your passport, and your phone stays off and away. Lesen and Hören come first, then a break, then Schreiben and Sprechen. The examiners are friendly — the day is long, but every part is short. Knowing the plan is half the calm."
+    "body": "At a Goethe exam you come early, you show your passport, and your phone stays off and away. The written parts run one after another — usually Hören first, then Lesen, then Schreiben — with no long break between them, and Sprechen is in a small group. The examiners are friendly — the day is long, but every part is short. Knowing the plan is half the calm."
   },
   "grammar": {
     "title": "Prüfungsstrategien: Lesen & Hören mit der Uhr",
-    "body": "Mock exam 1 — Lesen and Hören, with strategies:\n1. The clock: Lesen begins at nine. At half past nine, Hören begins. Work with the clock: die Zeit is your plan.\n2. Lesen strategy: first read the questions, then look for the key words in the text (names, numbers, geöffnet/geschlossen). You do not translate every word. Signs and notices are short — the answer is one key word.\n3. Hören strategy: read the questions before the text starts. Listen for numbers, times and place names. You hear every text two times: write the answer the first time, check it the second time.\n4. schnell, aber genau: fast, but exact. A fast wrong answer gives no point; a calm right answer gives one.\n5. fertig und ruhig: When you are fertig, use the rest of the time: read your answers again. Bleib ruhig — panic reads nothing.",
+    "body": "Mock exam 1 — Lesen and Hören, with strategies:\n1. The clock: the written parts come one after another — the recommended order is Hören, then Lesen, then Schreiben, and a centre can change the order. There is no long break between them. Plan about 20 minutes for Hören, 25 for Lesen and 20 for Schreiben; Sprechen takes about 15 minutes in a small group. Work with the clock: die Zeit is your plan.\n2. Lesen strategy: first read the questions, then look for the key words in the text (names, numbers, geöffnet/geschlossen). You do not translate every word. Signs and notices are short. Find the key word — but check the words around it: a nicht, a date or a time can change the answer.\n3. Hören strategy: read the questions before the text starts. Listen for numbers, times and place names. In Teil 1 and Teil 3 you hear every text two times: write the answer the first time, check it the second time. But the announcements in Teil 2 you hear only ONE time — and the answers there are Richtig or Falsch.\n4. schnell, aber genau: fast, but exact. A fast wrong answer gives no point; a calm right answer gives one.\n5. fertig und ruhig: When you are fertig, use the rest of the time: read your answers again. Bleib ruhig — panic reads nothing.",
     "quizzes": [
       {
         "question": "Was machst du zuerst im Lesen?",
@@ -88,19 +88,19 @@
         "answer": "Ich lese die Fragen."
       },
       {
-        "question": "Im Hören hörst du den Text ___.",
-        "questionAr": "في جزء السمع بتسمع النص ___.",
+        "question": "Die Durchsagen im Hören Teil 2 hörst du ___.",
+        "questionAr": "في جزء السمع: Die Durchsagen im Hören Teil 2 hörst du ___.",
         "options": [
-          "zwei Mal",
           "ein Mal",
-          "zehn Mal"
+          "zwei Mal",
+          "drei Mal"
         ],
         "optionsAr": [
+          "ein Mal (مرة واحدة)",
           "zwei Mal (مرتين)",
-          "ein Mal (مرة)",
-          "zehn Mal (عشر مرات)"
+          "drei Mal (تلات مرات)"
         ],
-        "answer": "zwei Mal"
+        "answer": "ein Mal"
       },
       {
         "question": "Du bist fertig und hast noch Zeit. Was ist gut?",
@@ -220,7 +220,7 @@
     "quiz": [
       {
         "question": "Recycle: Es ist Sonntag. Das Geschäft ist ___.",
-        "questionAr": "مراجعة — كمّل الفراغ: Das Geschäft ist ___. (مقفول)",
+        "questionAr": "مراجعة — كمّل الفراغ: Es ist Sonntag. Das Geschäft ist ___.",
         "options": [
           "geschlossen",
           "geöffnet",

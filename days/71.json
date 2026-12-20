@@ -53,7 +53,7 @@
     },
     {
       "title": "Ohne Schirm",
-      "body": "Tim: Es regnet! Und ich bin ohne Schirm hier.\nLukas: Und ohne Hut! Nimm meinen Schirm. Ich habe eine Jacke.\nTim: Danke! Ohne dich ist der Regen kein Problem."
+      "body": "Tim: Es regnet! Und ich bin ohne Schirm hier.\nLukas: Und ohne Hut! Nimm meinen Schirm. Ich habe eine Jacke.\nTim: Danke! Mit deinem Schirm ist der Regen kein Problem."
     },
     {
       "title": "Ohne Brille",
@@ -220,7 +220,7 @@
     "quiz": [
       {
         "question": "Recycle: Es ___ heute. Nimm den Schirm mit!",
-        "questionAr": "مراجعة — كمّل الفراغ: Es ___ heute. (بتمطر)",
+        "questionAr": "مراجعة — كمّل الفراغ: Es ___ heute. Nimm den Schirm mit!",
         "options": [
           "regnet",
           "schneit",
@@ -229,7 +229,7 @@
         "optionsAr": [
           "regnet (بتمطر)",
           "schneit (بتنزل تلج)",
-          "regnen (المصدر)"
+          "regnen"
         ],
         "answer": "regnet"
       },
@@ -243,8 +243,8 @@
         ],
         "optionsAr": [
           "am schnellsten (الأسرع)",
-          "am schnellste (ناقصة حرف)",
-          "am schneller (أسرع — مقارنة)"
+          "am schnellste",
+          "am schneller (أسرع)"
         ],
         "answer": "am schnellsten"
       },

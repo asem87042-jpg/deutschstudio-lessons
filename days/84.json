@@ -2,12 +2,12 @@
   "level": "A1.4",
   "title": "Tag 84: A1 Abschlussprüfung",
   "subtitle": "The Final A1 Exam — All Four Skills, One Big Day",
-  "description": "The final station of A1: your complete mock exam — Lesen, Hören, Schreiben, Sprechen — and then: Geschafft! Your Ergebnis, your Zertifikat and your next Ziel.",
+  "description": "The final station of A1: exam training for the big day — how the exam runs, practice tasks for Lesen, Hören, Schreiben and Sprechen, and how your Ergebnis and the Zertifikat work. Then: Geschafft! — and your next Ziel.",
   "focus": "final A1 mock exam (all modules, all skills); results, certificate and the road after A1",
   "objectives": [
-    "Do the complete final mock: Lesen, Hören, Schreiben, Sprechen",
+    "Practise all four skills in exam format one last time",
     "Use every strategy from days 73 to 82 under time",
-    "Read your Ergebnis and count your points",
+    "Understand your Ergebnis: 25 points per part — 60 of 100 to pass",
     "Say it at the finish: Geschafft!",
     "Name your next Ziel after A1: weiter lernen!"
   ],
@@ -44,8 +44,8 @@
       "body": "Frau Schmidt: Viel Glück, Kinder! Ihr schafft das.\nTim: Danke! Ich bin bereit und ruhig.\nFrau Schmidt: Dann beginnt jetzt die Abschlussprüfung."
     },
     {
-      "title": "In der Pause",
-      "body": "Anna: Lesen war leicht, Hören war ein bisschen schwer.\nLukas: Ja. Aber wir sind noch nicht fertig.\nAnna: Nach der Pause kommen Schreiben und Sprechen."
+      "title": "Zwischen den Teilen",
+      "body": "Anna: Lesen war leicht, Hören war ein bisschen schwer.\nLukas: Ja. Aber wir sind noch nicht fertig.\nAnna: Dann kommen Schreiben und Sprechen."
     },
     {
       "title": "Das Ergebnis",
@@ -62,7 +62,7 @@
   ],
   "reading": {
     "title": "Der große Tag",
-    "text": "Heute ist der große Tag: die A1-Abschlussprüfung. Frau Schmidt sagt: ‚Viel Glück! Ihr schafft das.' Am Morgen kommen Lesen und Hören. Tim liest schnell und genau, und er schreibt die Nummern sofort auf. Nach der Pause kommen Schreiben und Sprechen. Tim füllt das Formular aus, schreibt eine Nachricht und präsentiert sein Leben. Am Nachmittag kommt das Ergebnis: Tim hat 88 Punkte, Anna hat 84 Punkte. Sie haben die Prüfung bestanden! Geschafft! Am Abend gibt es ein Fest mit Musik und Kuchen. Es gibt Applaus für alle. Die Klasse singt ein Lied, und auf dem Kuchen sind Kerzen. Tim macht ein Foto mit der Kamera. Tims nächstes Ziel ist A2. Er lernt weiter."
+    "text": "Heute ist der große Tag: die A1-Abschlussprüfung. Frau Schmidt sagt: ‚Viel Glück! Ihr schafft das.' Am Morgen kommen Lesen und Hören. Tim liest schnell und genau, und er schreibt die Nummern sofort auf. Dann kommen Schreiben und Sprechen. Tim füllt das Formular aus, schreibt eine Nachricht und präsentiert sein Leben. Am Nachmittag kommt das Ergebnis: Tim hat 88 Punkte, Anna hat 84 Punkte. Sie haben die Prüfung bestanden! Geschafft! Am Abend gibt es ein Fest mit Musik und Kuchen. Es gibt Applaus für alle. Die Klasse singt ein Lied, und auf dem Kuchen sind Kerzen. Tim macht ein Foto mit der Kamera. Tims nächstes Ziel ist A2. Er lernt weiter."
   },
   "culture": {
     "title": "After A1: What the Certificate Opens",
@@ -70,7 +70,7 @@
   },
   "grammar": {
     "title": "Der große Tag: Die Abschlussprüfung im Überblick",
-    "body": "The final exam — the whole A1 in one view:\n1. The four modules: Lesen (25 Punkte), Hören (25 Punkte), Schreiben (25 Punkte), Sprechen (25 Punkte) — 100 Punkte. With 60 points or more you have bestanden (day 77).\n2. Your strategies: Lesen — questions first, key words. Hören — numbers and times, listen two times. Schreiben — form first, then the message with Anrede and Grußformel. Sprechen — whole sentences, polite requests, stay ruhig.\n3. Your A1 grammar, all of it: Präsens and modal verbs, Perfekt and war/hatte, Akkusativ and Dativ with all pronouns, prepositions, weil and denn, comparative and superlative. You know it all — practice was the way, and today is the test.\n4. After the exam: das Ergebnis, das Zertifikat — and then weiter: A2 is the next Ziel.\n5. The most important sentence today: Viel Glück — und: Ich schaffe das!",
+    "body": "The final exam — the whole A1 in one view:\n1. The four modules: Lesen (25 Punkte), Hören (25 Punkte), Schreiben (25 Punkte), Sprechen (25 Punkte) — 100 Punkte. With 60 points or more you have bestanden (day 77).\n2. Your strategies: Lesen — questions first, key words. Hören — numbers and times; Teil 1 and Teil 3 you hear two times, the announcements in Teil 2 only one time. Schreiben — form first, then the message with Anrede and Grußformel. Sprechen — whole sentences, polite requests, stay ruhig.\n3. Your A1 grammar, all of it: Präsens and modal verbs, Perfekt and war/hatte, Akkusativ and Dativ with all pronouns, prepositions, weil and denn, comparative and superlative. You know it all — practice was the way, and today is the test.\n4. After the exam: das Ergebnis, das Zertifikat — and then weiter: A2 is the next Ziel.\n5. The most important sentence today: Viel Glück — und: Ich schaffe das!",
     "quizzes": [
       {
         "question": "Wie viele Punkte hat jeder Teil der Prüfung?",
@@ -155,7 +155,7 @@
     }
   },
   "writing": "Final task, two parts: (1) Write the exam message (Schreiben Teil 2, about 30 words): thank your teacher and write your next Ziel. (2) Write three sentences: your Ergebnis, your feeling today, and your next Ziel after A1.",
-  "model": "Liebe Frau Schmidt,\nvielen Dank für den Kurs! Deutsch war am Anfang schwer, aber heute spreche ich gern. Mein nächstes Ziel ist A2.\nViele Grüße\nTim\n\nMein Ergebnis ist 88 Punkte. Ich bin stolz und glücklich. Nach A1 lerne ich weiter: Mein Ziel ist das B1-Zertifikat.",
+  "model": "Liebe Frau Schmidt,\nvielen Dank für den Kurs! Deutsch war am Anfang schwer, aber heute spreche ich gern. Mein nächstes Ziel ist A2.\nViele Grüße\nTim\n\nMein Ergebnis ist 88 Punkte. Ich bin stolz und glücklich. Mein nächstes Ziel ist A2. Später möchte ich das B1-Zertifikat machen.",
   "checkpoint": "Final day: Can you do the complete A1 exam — all four skills — and say at the finish: Geschafft!?",
   "vocabQuiz": [
     {
@@ -219,8 +219,8 @@
     "instructions": "Choose the correct answer. The whole A1 says hello one last time.",
     "quiz": [
       {
-        "question": "Recycle: Sie gibt ___ das Buch.",
-        "questionAr": "مراجعة أخيرة — كمّل الفراغ: Sie gibt ___ das Buch. (ليها)",
+        "question": "Recycle: Sie gibt ___ das Buch. (to Anna)",
+        "questionAr": "مراجعة أخيرة — كمّل الفراغ: Sie gibt ___ das Buch. (ليها — Anna)",
         "options": [
           "ihr",
           "ihm",
@@ -244,7 +244,7 @@
         "optionsAr": [
           "sind (سافرنا)",
           "haben (لأفعال تانية)",
-          "ist (للمفرد)"
+          "ist"
         ],
         "answer": "sind"
       },

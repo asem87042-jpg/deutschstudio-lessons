@@ -74,7 +74,7 @@
     "quizzes": [
       {
         "question": "Auf dem Schild steht: ‚Die Bank ist geschlossen.' Was ist richtig?",
-        "questionAr": "اليافطة مكتوب عليها: البنك مقفول. إيه الصح؟",
+        "questionAr": "اليافطة مكتوب عليها: ‚Die Bank ist geschlossen.' إيه الصح؟",
         "options": [
           "Man kann nicht in die Bank.",
           "Die Bank ist geöffnet.",
@@ -104,7 +104,7 @@
       },
       {
         "question": "Im Park steht: ‚Rauchen verboten.' Was darfst du nicht?",
-        "questionAr": "في الجنينة مكتوب: ممنوع التدخين. إيه الممنوع؟",
+        "questionAr": "في الجنينة مكتوب: ‚Rauchen verboten.' إيه الممنوع؟",
         "options": [
           "Rauchen.",
           "Laufen.",

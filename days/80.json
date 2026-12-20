@@ -70,7 +70,7 @@
   },
   "grammar": {
     "title": "Rückblick: Perfekt & Präteritum — eine Geschichte erzählen",
-    "body": "Spiral review 3 — telling stories in the past:\n1. Perfekt for the actions: haben/sein + Partizip. Movement and change take sein: Wir sind über den See gefahren. Sie sind in die Höhle gegangen. Most verbs take haben: Ich habe eine Kiste gefunden. Oma hat eine Geschichte erzählt.\n2. Präteritum for the background: war (was) and hatte (had): Der Morgen war sonnig. Sie hatte eine Lampe. In stories, sein and haben almost always stand in the Präteritum.\n3. The story shape: Am Anfang … (the beginning). Dann … (then). Plötzlich … (suddenly — the surprise!). Am Ende … / Das Ende ist … (the finish).\n4. plötzlich stands first and the verb stays second: Plötzlich war der Hund da. Plötzlich hat Tim eine Kiste gefunden.\n5. erzählen: Oma erzählt eine Geschichte. Die Geschichte hat einen Anfang und ein Ende.",
+    "body": "Spiral review 3 — telling stories in the past:\n1. Perfekt for the actions: haben/sein + Partizip. Intransitive movement and change of state take sein: Wir sind über den See gefahren. Sie sind in die Höhle gegangen. Contrast: Ich bin nach Köln gefahren. / Ich habe das Auto gefahren. Most verbs take haben: Ich habe eine Kiste gefunden. Oma hat eine Geschichte erzählt.\n2. Präteritum for the background: war (was) and hatte (had): Der Morgen war sonnig. Sie hatte eine Lampe. In stories, sein and haben almost always stand in the Präteritum.\n3. The story shape: Am Anfang … (the beginning). Dann … (then). Plötzlich … (suddenly — the surprise!). Am Ende … / Das Ende ist … (the finish).\n4. Plötzlich can come first — and the verb stays second: Plötzlich war der Hund da. Plötzlich hat Tim eine Kiste gefunden.\n5. erzählen: Oma erzählt eine Geschichte. Die Geschichte hat einen Anfang und ein Ende.",
     "quizzes": [
       {
         "question": "Wir ___ über den See gefahren.",
@@ -83,13 +83,13 @@
         "optionsAr": [
           "sind (عدينا)",
           "haben (لأفعال تانية)",
-          "hat (للمفرد)"
+          "hat"
         ],
         "answer": "sind"
       },
       {
-        "question": "Der Morgen ___ sonnig.",
-        "questionAr": "الصبح ___ مشمس. (war)",
+        "question": "Gestern ___ der Morgen sonnig.",
+        "questionAr": "كمّل الفراغ: Gestern ___ der Morgen sonnig.",
         "options": [
           "war",
           "hatte",
@@ -98,7 +98,7 @@
         "optionsAr": [
           "war (كان)",
           "hatte (كان عنده)",
-          "ist (يكون — حاضر)"
+          "ist (يكون)"
         ],
         "answer": "war"
       },
@@ -219,7 +219,7 @@
     "instructions": "Choose the correct answer. Modals and dative pronouns are back.",
     "quiz": [
       {
-        "question": "Recycle: Ich helfe ___ gern.",
+        "question": "Recycle: Ich helfe ___ gern. (you plural)",
         "questionAr": "مراجعة — كمّل الفراغ: Ich helfe ___ gern. (ليكو)",
         "options": [
           "euch",
@@ -228,7 +228,7 @@
         ],
         "optionsAr": [
           "euch (ليكو)",
-          "ihr (هي / إنتو)",
+          "ihr (ليها)",
           "ihnen (ليهم)"
         ],
         "answer": "euch"
@@ -243,8 +243,8 @@
         ],
         "optionsAr": [
           "wollen (عايزين)",
-          "will (عايز — للمفرد)",
-          "wollt (عايزين — لـ ihr)"
+          "will (عايز)",
+          "wollt (عايزين)"
         ],
         "answer": "wollen"
       },
@@ -259,7 +259,7 @@
         "optionsAr": [
           "ist (راح)",
           "hat (لأفعال تانية)",
-          "sind (للجمع)"
+          "sind"
         ],
         "answer": "ist"
       }

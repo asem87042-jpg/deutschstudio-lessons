@@ -8,8 +8,8 @@
     "Ask questions about a card topic (Sprechen Teil 2)",
     "Make polite requests with können + bitte (Sprechen Teil 3)",
     "React to requests: Ja, gern / Tut mir leid",
-    "Make suggestions: Mein Vorschlag ist … / Ich habe eine Idee",
-    "Agree politely: Ich bin einverstanden"
+    "Ask for a thing from a picture card: Kannst du mir bitte … geben?",
+    "Answer a Bitte politely — also a no: Tut mir leid, ich kann heute nicht"
   ],
   "vocabulary": [
     [
@@ -70,7 +70,7 @@
   },
   "grammar": {
     "title": "Sprechen: Fragen stellen, bitten, reagieren",
-    "body": "Sprechen in the exam:\nTeil 2 — Fragen zu Karten (ask your partner):\n1. Your card shows a Thema (Essen, Familie, Sport …) and question words. Build questions: Was isst du gern? Wo wohnst du? Wann hast du Geburtstag? Wie viele Geschwister hast du?\n2. Your partner answers in full sentences. Then you change the Rolle: your partner asks, you answer.\nTeil 3 — Bitten und reagieren (requests):\n3. A polite Bitte: Kannst du mir bitte das Buch geben? / Können Sie mir bitte helfen? Always with bitte!\n4. React: Ja, gern. / Natürlich, kein Problem. / Tut mir leid, ich kann heute nicht.\n5. Propose and agree: Ich habe eine Idee: … / Mein Vorschlag ist: … / Bist du einverstanden? — Ja, ich bin einverstanden.\nSpeak in whole sentences, look at your partner, and stay höflich — that is the whole secret.",
+    "body": "Sprechen in the exam:\nTeil 2 — Fragen zu Karten (ask your partner):\n1. Your card shows a Thema (Essen, Familie, Sport …) and a Stichwort (a key word, e.g. Frühstück). You make your own question with the key word. Build questions: Was isst du gern? Wo wohnst du? Wann hast du Geburtstag? Wie viele Geschwister hast du?\n2. Your partner answers in full sentences. Then you change the Rolle: your partner asks, you answer.\nTeil 3 — Bitten und reagieren (requests):\n3. A polite Bitte often has bitte: Kannst du mir bitte das Buch geben? / Können Sie mir bitte helfen?\n4. React: Ja, gern. / Natürlich, kein Problem. / Tut mir leid, ich kann heute nicht.\n5. Your card can also show a picture (a thing): make your Bitte with it: Kannst du mir bitte das Salz geben? And when your partner asks you, react: Ja, gern. / Tut mir leid, ich kann nicht.\nSpeak in whole sentences, look at your partner, and stay höflich — that is the whole secret.",
     "quizzes": [
       {
         "question": "Dein Partner fragt: ‚Kannst du mir bitte helfen?' Du kannst. Was sagst du?",

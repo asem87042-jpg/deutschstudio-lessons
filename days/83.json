@@ -3,7 +3,7 @@
   "title": "Tag 83: Mein Leben in Deutschland",
   "subtitle": "My Life in Germany — Your Personal Presentation (Sprechen)",
   "description": "Everything together in one personal project: you present yourself and your life in Germany — your Heimat, your Kultur, your Erfahrung — and you may be stolz.",
-  "focus": "personal presentation (Sprechen Teil 1 extended): my life, my home country, my culture, my experience with German",
+  "focus": "personal presentation (a course project): my life, my home country, my culture, my experience with German",
   "objectives": [
     "Present yourself and your life in 8-10 sentences",
     "Talk about your Heimat and your Kultur",
@@ -70,7 +70,7 @@
   },
   "grammar": {
     "title": "Die Präsentation: Mein Leben in Deutschland",
-    "body": "Your presentation — the plan (Sprechen Teil 1, long form):\n1. Anfang: Guten Tag! Ich heiße … Ich komme aus … Meine Heimat ist … Ich wohne jetzt in …\n2. Familie und Sprachen: Ich habe einen Bruder / eine Schwester. Ich spreche Arabisch, Englisch und Deutsch.\n3. Mein Leben hier: Ich lerne Deutsch in einem Kurs. Ich arbeite / Ich gehe in die Schule. Meine Hobbys sind …\n4. Meine Erfahrung: Am Anfang war Deutsch schwer. Jetzt ist es leichter. Meine schönste Erinnerung ist …\n5. stolz auf + Akkusativ: Ich bin stolz auf mein Deutsch. Ich bin stolz auf meine Familie.\n6. Questions at the finish: Hast du Fragen? — Answer in whole sentences, short and clear. Spell your name when they ask (day 29): Buchstabieren: A-B-C …",
+    "body": "Your presentation — the plan (a course project: your own long introduction — not a Goethe exam task):\n1. Anfang: Guten Tag! Ich heiße … Ich komme aus … Meine Heimat ist … Ich wohne jetzt in …\n2. Familie und Sprachen: Ich habe einen Bruder / eine Schwester. Ich spreche Arabisch, Englisch und Deutsch.\n3. Mein Leben hier: Ich lerne Deutsch in einem Kurs. Ich arbeite / Ich gehe in die Schule. Meine Hobbys sind …\n4. Meine Erfahrung: Am Anfang war Deutsch schwer. Jetzt ist es leichter. Meine schönste Erinnerung ist …\n5. stolz auf + Akkusativ: Ich bin stolz auf mein Deutsch. Ich bin stolz auf meine Familie.\n6. Questions at the finish: Hast du Fragen? — Answer in whole sentences, short and clear. Spell your name when they ask (day 29): Buchstabieren: A-B-C …",
     "quizzes": [
       {
         "question": "Ich bin stolz ___ mein Deutsch.",
@@ -155,7 +155,7 @@
     }
   },
   "writing": "Write your own presentation (8-10 sentences): your name, your Heimat, your family, your languages, your Erfahrung with German, and one thing you are stolz about. Begin: Guten Tag! Ich heiße ... Meine Heimat ist ...",
-  "model": "Guten Tag! Ich heiße Karim. Ich komme aus Ägypten. Ägypten ist meine Heimat. Jetzt lerne ich Deutsch für meine Zukunft. Meine Erfahrung ist: Am Anfang war die Sprache schwer, aber heute spreche ich gern. Ich bin stolz auf mein Deutsch und auf meine Familie.",
+  "model": "Guten Tag! Ich heiße Karim. Ich komme aus Ägypten. Ägypten ist meine Heimat. Ich habe einen Bruder. Ich spreche Arabisch und ein bisschen Deutsch. Jetzt lerne ich Deutsch für meine Zukunft. Meine Erfahrung ist: Am Anfang war die Sprache schwer, aber heute spreche ich gern. Ich bin stolz auf mein Deutsch und auf meine Familie.",
   "checkpoint": "Presentation day: Can you present your life in Germany — Heimat, Kultur, Erfahrung — and say 'Ich bin stolz auf …'?",
   "vocabQuiz": [
     {
@@ -249,8 +249,8 @@
         "answer": "Arabisch"
       },
       {
-        "question": "Recycle: Ich freue mich ___ die Präsentation.",
-        "questionAr": "مراجعة — كمّل الفراغ: Ich freue mich ___ die Präsentation. (مبسوط بـ)",
+        "question": "Recycle: Ich freue mich ___ die Präsentation. (The presentation is next week.)",
+        "questionAr": "مراجعة — كمّل الفراغ: Ich freue mich ___ die Präsentation. (المقصود: العرض لسه الأسبوع الجاي)",
         "options": [
           "auf",
           "über",

@@ -2,7 +2,7 @@
   "level": "A1.4",
   "title": "Tag 75: Schreibtraining: Nachrichten & E-Mails",
   "subtitle": "Writing Training: Messages and E-Mails (Exam: Schreiben Teil 2)",
-  "description": "Exam training for Schreiben Teil 2, complete: the anatomy of a good message — Absender, Datum, Betreff, Anrede, Grußformel and Unterschrift — and a full model with about 30 words.",
+  "description": "Exam training for Schreiben Teil 2, complete: the anatomy of a good exam message — Anrede, three content points, Grußformel and your name — and a full model with about 30 words. (Absender, Datum and Betreff belong to letters, not to the exam message.)",
   "focus": "Schreiben Teil 2 complete: structure, greeting formulas (Grußformeln), about 30 words",
   "objectives": [
     "Build a message like the exam wants: Absender, Datum, Betreff",
@@ -70,7 +70,7 @@
   },
   "grammar": {
     "title": "Schreiben Teil 2: Die ganze Struktur",
-    "body": "Schreiben Teil 2 — the whole structure (the text has about 30 words):\n1. Oben (top): der Absender (your name and address) and das Datum (right side): Berlin, den 19. Dezember.\n2. Die Betreffzeile (subject line): short and clear: Betreff: Der Kurs am Montag.\n3. Die Anrede: formal: Sehr geehrte Frau Schmidt, / Sehr geehrter Herr Braun, — friendly: Liebe Anna, / Lieber Tim,\n4. Der Text: 2-4 short sentences. Answer every point of the task!\n5. Die Grußformel: formal: Mit freundlichen Grüßen — friendly: Viele Grüße / Liebe Grüße.\n6. Die Unterschrift: your full name. You unterschreiben (sign) under the Gruß.\nShort sentences are good sentences.",
+    "body": "Schreiben Teil 2 — the whole structure (the text has about 30 words):\n1. The exam message is short: Anrede, your text, Grußformel, name. Absender, Datum and a Betreffzeile stand on a Brief (a letter) — the exam message does not need them.\n2. The task gives you three points (Leitpunkte). Answer every point — that is what the points are for!\n3. Die Anrede: formal: Sehr geehrte Frau Schmidt, / Sehr geehrter Herr Braun, — friendly: Liebe Anna, / Lieber Tim,\n4. Der Text: 2-4 short sentences. Answer every point of the task!\n5. Die Grußformel: formal: Mit freundlichen Grüßen — friendly: Viele Grüße / Liebe Grüße.\n6. Die Unterschrift: your full name. You unterschreiben (sign) under the Gruß.\nShort sentences are good sentences.",
     "quizzes": [
       {
         "question": "Was steht ganz oben in einer E-Mail?",
@@ -235,7 +235,7 @@
       },
       {
         "question": "Recycle: Es ist Sonntag. Das Geschäft ist ___.",
-        "questionAr": "مراجعة — كمّل الفراغ: Das Geschäft ist ___. (مقفول)",
+        "questionAr": "مراجعة — كمّل الفراغ: Es ist Sonntag. Das Geschäft ist ___.",
         "options": [
           "geschlossen",
           "geöffnet",
