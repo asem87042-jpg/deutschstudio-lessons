@@ -81,7 +81,7 @@
           "deshalb"
         ],
         "optionsAr": [
-          "weil (عشان — الفعل في الآخر)",
+          "weil (عشان)",
           "denn (لأن)",
           "deshalb (عشان كده)"
         ],
@@ -137,7 +137,7 @@
       "Listen: what is on the table?",
       "Listen: who has thirst?"
     ],
-    "script": "Hallo! Die Party ist heute bei Anna. Ich habe Hunger. Auf dem Tisch ist eine Torte und die Limonade ist kalt. Sarah hat Durst. Guten Appetit!",
+    "script": "Hallo! Die Party ist heute bei Anna. Ich habe Hunger. Auf dem Tisch stehen eine Torte und Limonade. Die Limonade ist kalt. Sarah hat Durst. Guten Appetit!",
     "quiz": {
       "question": "What is on the table?",
       "questionAr": "إيه اللي على الترابيزة؟",
@@ -155,7 +155,7 @@
     }
   },
   "writing": "Exam task (Schreiben Teil 2): Write an invitation (about 30 words). Points: Du hast Geburtstag. Die Party ist am Samstag um 18 Uhr bei dir zu Hause. Dein Freund soll ein Getränk mitbringen.",
-  "model": "Lieber Lukas, ich lade dich ein! Ich habe Geburtstag und wir feiern am Samstag. Die Party ist um sechs Uhr bei mir zu Hause. Bitte bring ein Getränk mit! Bis Samstag! Dein Tim",
+  "model": "Lieber Lukas, ich lade dich ein! Ich habe Geburtstag und wir feiern am Samstag. Die Party ist um 18 Uhr bei mir zu Hause. Bitte bring ein Getränk mit! Bis Samstag! Dein Tim",
   "checkpoint": "Block 9 test: Can you shop with quantities, write an invitation, give reasons and follow a recipe?",
   "vocabQuiz": [
     {
@@ -234,8 +234,8 @@
         "answer": "hätte"
       },
       {
-        "question": "Nehmen Sie eine ___ am Abend!",
-        "questionAr": "كمّل الفراغ: Nehmen Sie eine ___ am Abend!",
+        "question": "Nehmen Sie eine ___ am Abend! (medicine tablet)",
+        "questionAr": "كمّل الفراغ: Nehmen Sie eine ___ am Abend! (المقصود: حباية دوا)",
         "options": [
           "Tablette",
           "Flasche",

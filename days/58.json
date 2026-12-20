@@ -98,13 +98,13 @@
         "optionsAr": [
           "passt (مقاسها مظبوط)",
           "passen (مقاسهم مظبوط)",
-          "pass (من غير تصريف)"
+          "pass"
         ],
         "answer": "passt"
       },
       {
-        "question": "Ich probiere die Jacke ___.",
-        "questionAr": "كمّل الفراغ: Ich probiere die Jacke ___.",
+        "question": "Ich probiere die Jacke ___. (try on)",
+        "questionAr": "كمّل الفراغ: Ich probiere die Jacke ___. (المقصود: أقيس الجاكيت)",
         "options": [
           "an",
           "aus",
@@ -112,7 +112,7 @@
         ],
         "optionsAr": [
           "an (أقيس)",
-          "aus (أملا / أطفي)",
+          "aus (أجرّب)",
           "ab (ألغي)"
         ],
         "answer": "an"
@@ -155,7 +155,7 @@
     }
   },
   "writing": "Write a short shop dialogue (5-6 lines): Say Ich hätte gern ..., ask for your Größe, probiere etwas an and say: Es passt / Es passt nicht.",
-  "model": "Anna: Guten Tag! Ich hätte gern eine Hose.\nVerkäuferin: Welche Größe?\nAnna: Größe 40. Ich probiere die Hose an. Sie passt mir gut. Ich kaufe sie.",
+  "model": "Anna: Guten Tag! Ich hätte gern eine Hose.\nVerkäuferin: Welche Größe?\nAnna: Größe 40. Kann ich die Hose anprobieren?\nVerkäuferin: Ja, die Kabine ist dort.\nAnna: Es passt! Ich kaufe die Hose.\nVerkäuferin: Gut, gern!",
   "checkpoint": "Can you buy clothes politely, ask for your size and try things on?",
   "vocabQuiz": [
     {
@@ -227,9 +227,9 @@
           "dem"
         ],
         "optionsAr": [
-          "den (مفعول به)",
-          "der (فاعل)",
-          "dem (مجرور)"
+          "den",
+          "der",
+          "dem"
         ],
         "answer": "den"
       },
@@ -242,9 +242,9 @@
           "Diese"
         ],
         "optionsAr": [
-          "Dieses (محايد)",
-          "Dieser (مذكر)",
-          "Diese (مؤنث)"
+          "Dieses",
+          "Dieser",
+          "Diese"
         ],
         "answer": "Dieses"
       },
@@ -257,9 +257,9 @@
           "einen"
         ],
         "optionsAr": [
-          "eine (مؤنث)",
-          "ein (محايد)",
-          "einen (مفعول مذكر)"
+          "eine",
+          "ein",
+          "einen"
         ],
         "answer": "eine"
       }

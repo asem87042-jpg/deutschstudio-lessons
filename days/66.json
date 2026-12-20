@@ -62,7 +62,7 @@
   ],
   "reading": {
     "title": "Freizeit am Wochenende",
-    "text": "Am Wochenende haben Tim und Anna frei. Am Freitag gehen sie in ein Konzert. Eine Band spielt Musik. Ein Lied ist sehr schön und die Leute tanzen. Am Samstag liest Tim die Zeitung und Anna spielt Gitarre. Am Abend sehen sie fern: Ein Krimi kommt im Fernseher. Die Sendung ist spannend. Am Sonntag gehen sie ins Kino."
+    "text": "Am Wochenende haben Tim und Anna frei. Am Freitag gehen sie in ein Konzert. Eine Band spielt Musik. Ein Lied ist sehr schön und die Leute tanzen. Am Samstag liest Tim die Zeitung und Anna spielt Gitarre. Am Abend sehen sie fern: Im Fernsehen läuft ein Krimi. Die Sendung ist spannend. Am Sonntag gehen sie ins Kino."
   },
   "culture": {
     "title": "The Tatort on Sunday Evening",
@@ -81,9 +81,9 @@
           "wollt"
         ],
         "optionsAr": [
-          "wollen (عايزين — إحنا)",
-          "will (عايز — أنا)",
-          "wollt (عايزين — إنتو)"
+          "wollen (عايزين)",
+          "will (عايز)",
+          "wollt (عايزين)"
         ],
         "answer": "wollen"
       },
@@ -227,9 +227,9 @@
           "dürfen"
         ],
         "optionsAr": [
-          "darfst (مسموح لك — إنت)",
-          "darf (مسموح له — هو)",
-          "dürfen (مسموح لنا — إحنا)"
+          "darfst (مسموح لك)",
+          "darf (مسموح له)",
+          "dürfen (مسموح لنا)"
         ],
         "answer": "darfst"
       },
@@ -249,17 +249,17 @@
         "answer": "Film"
       },
       {
-        "question": "Sie ___ Gitarre spielen. (können)",
-        "questionAr": "كمّل الفراغ: Sie ___ Gitarre spielen. (هي تقدر)",
+        "question": "Anna ___ Gitarre spielen. (können)",
+        "questionAr": "كمّل الفراغ: Anna ___ Gitarre spielen.",
         "options": [
           "kann",
           "kannst",
           "können"
         ],
         "optionsAr": [
-          "kann (تقدر — هي)",
-          "kannst (تقدر — إنت)",
-          "können (يقدروا — هما)"
+          "kann (تقدر)",
+          "kannst (تقدر)",
+          "können (يقدروا)"
         ],
         "answer": "kann"
       }

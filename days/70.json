@@ -70,11 +70,11 @@
   },
   "grammar": {
     "title": "Review: Days 64-69",
-    "body": "1. Weather: Es regnet. Es schneit. Es ist windig und kalt. Die Temperatur ist zehn Grad. (day 64)\n2. Sport: Wir trainieren am Dienstag. Unsere Mannschaft gewinnt. (day 65)\n3. Media and e-mail: Wir wollen ins Kino gehen. (66) — Der Betreff, die Anrede, die Grußformel. (67)\n4. Animals and superlative: Ich habe eine Katze. (68) — Das Pferd läuft am schnellsten. Der Nil ist der längste Fluss. (69)",
+    "body": "1. Weather: Es regnet. Es schneit. Es ist windig und kalt. Die Temperatur ist zehn Grad. (day 64)\n2. Sport: Wir trainieren am Dienstag. Unsere Mannschaft gewinnt. (day 65)\n3. Media and e-mail: Wir wollen ins Kino gehen. (66) — Der Betreff, die Anrede, die Grußformel. (67)\n4. Animals and superlative: Ich habe eine Katze. (68) — Das Pferd läuft am schnellsten. Der Nil ist einer der längsten Flüsse der Welt. (69)",
     "quizzes": [
       {
         "question": "Test: Es ___ heute. Nimm den Schirm mit!",
-        "questionAr": "اختبار — كمّل الفراغ: Es ___ heute. (بتمطر)",
+        "questionAr": "اختبار — كمّل الفراغ: Es ___ heute. Nimm den Schirm mit!",
         "options": [
           "regnet",
           "schneit",
@@ -83,7 +83,7 @@
         "optionsAr": [
           "regnet (بتمطر)",
           "schneit (بتنزل تلج)",
-          "regnen (المصدر)"
+          "regnen"
         ],
         "answer": "regnet"
       },
@@ -97,8 +97,8 @@
         ],
         "optionsAr": [
           "am schnellsten (الأسرع)",
-          "am schnellste (ناقصة حرف)",
-          "am schneller (أسرع — مقارنة)"
+          "am schnellste",
+          "am schneller (أسرع)"
         ],
         "answer": "am schnellsten"
       },
@@ -155,7 +155,7 @@
     }
   },
   "writing": "Write a weather report (4 sentences) and 3 sentences about a day in nature. Begin: Heute ist es ... Die Temperatur ist ... / Wir fahren in den Wald ...",
-  "model": "Heute ist es warm. Die Temperatur ist 24 Grad. Es regnet nicht und die Sonne ist da. Wir fahren in die Natur. Im Wald sind die Bäume groß. Am See ist das Wasser kalt. Der Tag ist schön.",
+  "model": "Heute ist es warm. Die Temperatur ist 24 Grad. Es regnet nicht. Die Sonne scheint. Wir fahren in die Natur. Im Wald sind die Bäume groß. Am See ist das Wasser kalt.",
   "checkpoint": "Block 10 test: Can you talk about weather, sport, media, animals and nature — and build the superlative?",
   "vocabQuiz": [
     {
@@ -227,9 +227,9 @@
           "gewinnst"
         ],
         "optionsAr": [
-          "gewinnt (بتفوز — هي)",
-          "gewinnen (بنفوز — إحنا)",
-          "gewinnst (بتفوز — إنت)"
+          "gewinnt (بتفوز)",
+          "gewinnen (بنفوز)",
+          "gewinnst (بتفوز)"
         ],
         "answer": "gewinnt"
       },
@@ -257,9 +257,9 @@
           "einen"
         ],
         "optionsAr": [
-          "ein (محايد)",
-          "eine (مؤنث)",
-          "einen (مفعول مذكر)"
+          "ein",
+          "eine",
+          "einen"
         ],
         "answer": "ein"
       }

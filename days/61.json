@@ -70,7 +70,7 @@
   },
   "grammar": {
     "title": "Telling the Order: zuerst, dann, danach, endlich",
-    "body": "1. The four sequencers: zuerst (first), dann (then), danach (after that), endlich (finally). They stand at the start of the sentence — and the verb comes second: Zuerst koche ich Wasser. Dann schneide ich die Tomaten.\n2. For stories about yesterday, chain the Perfekt (days 22-23): Zuerst bin ich aufgestanden, dann habe ich gefrühstückt, danach bin ich in den Kurs gegangen.\n3. An Anleitung (instructions, a recipe) uses the du-imperative (day 24) or Sie: Schneide die Tomaten! Nehmen Sie den Topf!\n4. dann is also the everyday connector you know: Gut, dann bis morgen!",
+    "body": "1. The four sequencers: zuerst (first), dann (then), danach (after that), endlich (finally). They often stand at the start of the sentence (position 1) — and the verb comes second: Zuerst koche ich Wasser. Dann schneide ich die Tomaten. They can also stand in the middle of the sentence.\n2. For stories about yesterday, chain the Perfekt (days 22-23): Zuerst bin ich aufgestanden, dann habe ich gefrühstückt, danach bin ich in den Kurs gegangen.\n3. An Anleitung (instructions, a recipe) uses the du-imperative (day 24) or Sie: Schneide die Tomaten! Nehmen Sie den Topf!\n4. dann is also the everyday connector you know: Gut, dann bis morgen!",
     "quizzes": [
       {
         "question": "___ koche ich Wasser, dann schneide ich die Tomaten.",
@@ -103,16 +103,16 @@
         "answer": "danach"
       },
       {
-        "question": "___ essen wir!",
-        "questionAr": "كمّل الفراغ: ___ essen wir!",
+        "question": "Wir haben lange gewartet. ___ essen wir!",
+        "questionAr": "كمّل الفراغ: Wir haben lange gewartet. ___ essen wir!",
         "options": [
           "Endlich",
-          "Zuerst",
+          "Nachdem",
           "Weil"
         ],
         "optionsAr": [
           "Endlich (أخيرًا)",
-          "Zuerst (الأول)",
+          "Nachdem (بعد ما)",
           "Weil (عشان)"
         ],
         "answer": "Endlich"
@@ -121,8 +121,8 @@
   },
   "translations": [
     {
-      "question": "First I cook the water, then I cut the tomatoes.",
-      "questionAr": "الأول بسخّن المية، وبعدين بقطّع الطماطم.",
+      "question": "First I boil some water, then I cut the tomatoes.",
+      "questionAr": "الأول بغلّي المية، وبعدين بقطّع الطماطم.",
       "answer": "Zuerst koche ich Wasser, dann schneide ich die Tomaten."
     },
     {
@@ -155,7 +155,7 @@
     }
   },
   "writing": "Write a recipe or your morning in 5-6 steps. Use zuerst, dann, danach and endlich. Begin: Zuerst ...",
-  "model": "Zuerst koche ich Wasser im Topf. Dann gebe ich die Nudeln in das Wasser. Danach schneide ich die Tomaten. Dann mache ich die Pfanne heiß und gebe die Tomaten dazu. Endlich mische ich alles und wir essen.",
+  "model": "Zuerst koche ich Wasser im Topf. Dann gebe ich die Nudeln in das Wasser. Danach schneide ich die Tomaten. Dann mache ich die Pfanne heiß und gebe die Tomaten dazu. Zum Schluss mische ich alles. Endlich können wir essen!",
   "checkpoint": "Can you tell a sequence and follow a recipe with zuerst, dann, danach and endlich?",
   "vocabQuiz": [
     {
@@ -227,7 +227,7 @@
           "ist"
         ],
         "optionsAr": [
-          "bin (قمت — فعل حركة)",
+          "bin (قمت)",
           "habe (عندي)",
           "ist (هو)"
         ],
@@ -243,7 +243,7 @@
         ],
         "optionsAr": [
           "habe (فطرت)",
-          "bin (أنا — حركة)",
+          "bin (أنا)",
           "hat (هو عنده)"
         ],
         "answer": "habe"
@@ -257,9 +257,9 @@
           "Schneidst"
         ],
         "optionsAr": [
-          "Schneide (قطّع — أمر لـ du)",
-          "Schneiden (المصدر)",
-          "Schneidst (بتقطّع — du)"
+          "Schneide (قطّع)",
+          "Schneiden",
+          "Schneidst (بتقطّع)"
         ],
         "answer": "Schneide"
       }

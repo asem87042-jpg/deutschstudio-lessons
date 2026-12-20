@@ -41,7 +41,7 @@
   "dialogues": [
     {
       "title": "Meine Katze",
-      "body": "Anna: Hast du ein Haustier?\nTim: Ja, ich habe eine Katze.\nAnna: Wie heißt deine Katze?\nTim: Sie heißt Luna und ist sehr klein."
+      "body": "Anna: Hast du ein Haustier?\nTim: Nein. Und du, Anna?\nAnna: Ja, ich habe eine Katze.\nTim: Wie heißt sie?\nAnna: Sie heißt Luna und ist sehr klein."
     },
     {
       "title": "Im Zoo",
@@ -81,9 +81,9 @@
           "einen"
         ],
         "optionsAr": [
-          "eine (مؤنث)",
-          "ein (محايد)",
-          "einen (مفعول مذكر)"
+          "eine",
+          "ein",
+          "einen"
         ],
         "answer": "eine"
       },
@@ -96,9 +96,9 @@
           "einen"
         ],
         "optionsAr": [
-          "ein (محايد)",
-          "eine (مؤنث)",
-          "einen (مفعول مذكر)"
+          "ein",
+          "eine",
+          "einen"
         ],
         "answer": "ein"
       },
@@ -227,9 +227,9 @@
           "eine"
         ],
         "optionsAr": [
-          "einen (مفعول مذكر)",
-          "ein (محايد)",
-          "eine (مؤنث)"
+          "einen",
+          "ein",
+          "eine"
         ],
         "answer": "einen"
       },
@@ -242,9 +242,9 @@
           "großen"
         ],
         "optionsAr": [
-          "größer (أكبر — مقارنة)",
+          "größer (أكبر)",
           "groß (كبير)",
-          "großen (صيغة غلط هنا)"
+          "großen"
         ],
         "answer": "größer"
       },
@@ -257,9 +257,9 @@
           "schläfst"
         ],
         "optionsAr": [
-          "schläft (بتنام — هي)",
-          "schlafen (المصدر)",
-          "schläfst (بتنام — إنت)"
+          "schläft (بتنام)",
+          "schlafen",
+          "schläfst (بتنام)"
         ],
         "answer": "schläft"
       }

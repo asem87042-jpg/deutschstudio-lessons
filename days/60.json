@@ -70,7 +70,7 @@
   },
   "grammar": {
     "title": "weil, denn, deshalb — and aber / oder",
-    "body": "1. weil sends the verb to the END of its clause: Ich bleibe zu Hause, weil ich krank bin. Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte. (The modal möchte goes last too.)\n2. denn keeps the normal word order: Ich bleibe zu Hause, denn ich bin krank. weil and denn mean the same — only the word order is different.\n3. deshalb starts a new main clause, verb second: Ich bin krank, deshalb bleibe ich zu Hause.\n4. aber (but) and oder (or) join two main clauses: Der Film ist lang, aber gut. Kommst du heute oder morgen?",
+    "body": "1. weil sends the verb to the END of its clause: Ich bleibe zu Hause, weil ich krank bin. Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte. (The modal möchte goes last too.)\n2. denn keeps the normal word order: Ich bleibe zu Hause, denn ich bin krank. weil and denn both give a reason — but their structure is different: denn + main clause (the verb is in second position), weil + subordinate clause (the verb goes to the end). And a Warum-question is answered with weil, not with denn: Warum bleibst du zu Hause? — Weil ich krank bin.\n3. deshalb starts a new main clause, verb second: Ich bin krank, deshalb bleibe ich zu Hause.\n4. aber (but) and oder (or) can join words, phrases or main clauses: Der Film ist lang, aber gut. Kommst du heute oder morgen?",
     "quizzes": [
       {
         "question": "Er bleibt zu Hause, weil er müde ___.",
@@ -81,9 +81,9 @@
           "ist er"
         ],
         "optionsAr": [
-          "ist (الفعل في الآخر بعد weil)",
-          "er ist (ترتيب عادي)",
-          "ist er (ترتيب السؤال)"
+          "ist",
+          "er ist",
+          "ist er"
         ],
         "answer": "ist"
       },
@@ -97,7 +97,7 @@
         ],
         "optionsAr": [
           "deshalb (عشان كده)",
-          "weil (عشان — الفعل بيروح الآخر)",
+          "weil (عشان)",
           "denn (لأن)"
         ],
         "answer": "deshalb"
@@ -242,9 +242,9 @@
           "ist sie"
         ],
         "optionsAr": [
-          "ist (الفعل في الآخر)",
-          "sie ist (ترتيب عادي)",
-          "ist sie (ترتيب السؤال)"
+          "ist",
+          "sie ist",
+          "ist sie"
         ],
         "answer": "ist"
       },

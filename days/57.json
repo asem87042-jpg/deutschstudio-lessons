@@ -66,7 +66,7 @@
   },
   "culture": {
     "title": "The Wochenmarkt and the Pfand",
-    "body": "Many German towns have a Wochenmarkt (weekly market) with fresh food. And careful with bottles: many have a Pfand — a deposit of 25 cents. You pay it with the drink and get it back when you return the bottle."
+    "body": "Many German towns have a Wochenmarkt (weekly market) with fresh food. And careful with bottles: many have a Pfand (a deposit). Single-use bottles have a deposit of 25 cents; reusable bottles often have a smaller deposit — 8 or 15 cents. You pay it with the drink and get it back when you return the bottle."
   },
   "grammar": {
     "title": "Quantities: ein Kilo, eine Flasche, ein Stück",
@@ -81,9 +81,9 @@
           "einen"
         ],
         "optionsAr": [
-          "ein (das Kilo — محايد)",
-          "eine (die Flasche — مؤنث)",
-          "einen (مفعول به مذكر)"
+          "ein",
+          "eine",
+          "einen"
         ],
         "answer": "ein"
       },
@@ -111,7 +111,7 @@
           "Einen"
         ],
         "optionsAr": [
-          "Ein (شوية — ثابتة)",
+          "Ein (شوية)",
           "Eine",
           "Einen"
         ],
@@ -257,9 +257,9 @@
           "einen"
         ],
         "optionsAr": [
-          "eine (مؤنث)",
-          "ein (محايد)",
-          "einen (مفعول مذكر)"
+          "eine",
+          "ein",
+          "einen"
         ],
         "answer": "eine"
       }

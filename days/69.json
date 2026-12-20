@@ -56,13 +56,13 @@
       "body": "Anna: Was isst du am liebsten?\nLukas: Ich esse am liebsten Pizza.\nAnna: Und was trinkst du am liebsten?\nLukas: Cola. Und du?\nAnna: Ich trinke am liebsten Wasser."
     },
     {
-      "title": "Der längste Fluss",
-      "body": "Frau Schmidt: Der Nil ist der längste Fluss der Welt.\nTim: Und die Sahara?\nFrau Schmidt: Die Sahara ist die größte Wüste der Welt.\nTim: Und der größte Ozean?\nFrau Schmidt: Der Pazifik. Die Welt ist interessant!"
+      "title": "Der Nil",
+      "body": "Frau Schmidt: Der Nil ist einer der längsten Flüsse der Welt.\nTim: Und die Sahara?\nFrau Schmidt: Die Sahara ist die größte heiße Wüste der Welt.\nTim: Und der größte Ozean?\nFrau Schmidt: Der Pazifik. Die Welt ist interessant!"
     }
   ],
   "reading": {
     "title": "Rekorde in der Welt",
-    "text": "Die Welt ist voller Rekorde. Der Everest ist der höchste Berg der Welt. Der Nil ist der längste Fluss. Die Sahara ist die größte Wüste. Der Pazifik ist der größte Ozean. Das schnellste Auto der Welt fährt 400 Kilometer in der Stunde. Anna liest am meisten: zehn Bücher im Monat. Tim spielt am liebsten Fußball. Und das Pferd? Es läuft am schnellsten von allen Tieren hier."
+    "text": "Die Welt ist voller Rekorde. Der Everest ist der höchste Berg der Welt. Der Nil ist einer der längsten Flüsse der Welt. Die Sahara ist die größte heiße Wüste der Welt. Der Pazifik ist der größte Ozean. In einem Rennen fährt das rote Auto 300 Kilometer in der Stunde. Das blaue Auto fährt nur 200 Kilometer in der Stunde. Anna liest am meisten: zehn Bücher im Monat. Tim spielt am liebsten Fußball. Und das Pferd? Es läuft am schnellsten von allen Tieren hier."
   },
   "culture": {
     "title": "The Zugspitze",
@@ -70,7 +70,7 @@
   },
   "grammar": {
     "title": "The Superlative: am -sten and der -ste",
-    "body": "1. The ladder: groß – größer – am größten. schnell – schneller – am schnellsten. The superlative with am answers: Wie? / Wer? Das Pferd läuft am schnellsten.\n2. Irregular ladders: gut – besser – am besten. gern – lieber – am liebsten. viel – mehr – am meisten. (besser and lieber are old friends from days 6 and 27.)\n3. Before a noun, the superlative takes der/die/das + -ste: der größte Berg, die längste Straße, das schnellste Auto. Der Everest ist der höchste Berg der Welt.\n4. am meisten = the most (quantity): Anna liest am meisten. Wer hat am meisten Bücher?",
+    "body": "1. The ladder: groß – größer – am größten. schnell – schneller – am schnellsten. The superlative with am answers: Wie? / Wer? Das Pferd läuft am schnellsten.\n2. Irregular ladders: gut – besser – am besten. gern – lieber – am liebsten. viel – mehr – am meisten. (besser and lieber are old friends from days 6 and 27.)\n3. Before a noun, the superlative takes der/die/das + -ste: der größte Berg, die längste Straße, das schnellste Auto. Der Everest ist der höchste Berg der Welt.\n4. am meisten = the most (quantity): Anna liest am meisten. Wer hat die meisten Bücher?",
     "quizzes": [
       {
         "question": "Das Pferd läuft ___.",
@@ -82,8 +82,8 @@
         ],
         "optionsAr": [
           "am schnellsten (الأسرع)",
-          "am schneller (أسرع — مقارنة)",
-          "am schnellste (ناقصة حرف)"
+          "am schneller (أسرع)",
+          "am schnellste"
         ],
         "answer": "am schnellsten"
       },
@@ -97,14 +97,14 @@
         ],
         "optionsAr": [
           "am besten (الأحسن)",
-          "am gutsten (مش موجودة)",
-          "am besser (أحسن — مقارنة)"
+          "am gutsten",
+          "am besser (أحسن)"
         ],
         "answer": "am besten"
       },
       {
-        "question": "Der Nil ist der ___ Fluss der Welt.",
-        "questionAr": "كمّل الفراغ: Der Nil ist der ___ Fluss der Welt. (الأطول)",
+        "question": "Der Nil ist einer der ___ Flüsse der Welt.",
+        "questionAr": "كمّل الفراغ: Der Nil ist einer der ___ Flüsse der Welt. (الأطول)",
         "options": [
           "längste",
           "längsten",
@@ -112,10 +112,10 @@
         ],
         "optionsAr": [
           "längste (الأطول)",
-          "längsten (صيغة تانية)",
-          "länger (أطول — مقارنة)"
+          "längsten",
+          "länger (أطول)"
         ],
-        "answer": "längste"
+        "answer": "längsten"
       }
     ]
   },
@@ -188,29 +188,29 @@
     }
   ],
   "comprehension": {
-    "question": "How fast is the fastest car in the reading?",
-    "questionAr": "أسرع عربية في نص القراءة بتمشي كام؟",
+    "question": "How fast is the red car in the reading?",
+    "questionAr": "العربية الحمرا في نص القراءة بتمشي كام؟",
     "options": [
-      "400 kilometres per hour",
+      "300 kilometres per hour",
       "100 kilometres per hour",
       "9.000 metres"
     ],
     "optionsAr": [
-      "٤٠٠ كيلو في الساعة",
+      "٣٠٠ كيلو في الساعة",
       "١٠٠ كيلو في الساعة",
       "٩٠٠٠ متر"
     ],
-    "answer": "400 kilometres per hour"
+    "answer": "300 kilometres per hour"
   },
   "trueFalse": [
     {
-      "statement": "The Nile is the longest river.",
-      "statementAr": "النيل أطول نهر.",
+      "statement": "The Nile is one of the longest rivers in the world.",
+      "statementAr": "النيل واحد من أطول أنهار العالم.",
       "answer": true
     },
     {
-      "statement": "The Sahara is the smallest desert.",
-      "statementAr": "الصحرا الكبرى أصغر صحرا.",
+      "statement": "The Sahara is the smallest hot desert.",
+      "statementAr": "الصحرا الكبرى أصغر صحرا حارة.",
       "answer": false
     }
   ],
@@ -227,7 +227,7 @@
           "am größten"
         ],
         "optionsAr": [
-          "größer (أكبر — مقارنة)",
+          "größer (أكبر)",
           "groß (كبير)",
           "am größten (الأكبر)"
         ],
@@ -242,7 +242,7 @@
           "gern"
         ],
         "optionsAr": [
-          "lieber (أحب أكتر — مقارنة)",
+          "lieber (أحب أكتر)",
           "am liebsten (أكتر حاجة بحبها)",
           "gern (بحب)"
         ],
@@ -258,8 +258,8 @@
         ],
         "optionsAr": [
           "die beste (الأحسن)",
-          "die besser (أحسن — مقارنة)",
-          "die gutste (مش موجودة)"
+          "die besser (أحسن)",
+          "die gutste"
         ],
         "answer": "die beste"
       }

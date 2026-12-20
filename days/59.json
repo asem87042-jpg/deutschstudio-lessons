@@ -53,7 +53,7 @@
     },
     {
       "title": "Pizza und Cola",
-      "body": "Tim: Was essen wir auf der Party?\nAnna: Wir essen Pizza und trinken Cola.\nTim: Und ein Kuchen?\nAnna: Ja, Sarah bringt einen Kuchen mit."
+      "body": "Tim: Was essen wir auf der Party?\nAnna: Wir essen Pizza und trinken Cola.\nTim: Und ein Kuchen?\nAnna: Ja, Lukas bringt einen Kuchen mit. Sarah bringt ein Getränk mit."
     },
     {
       "title": "Vor der Party",
@@ -70,7 +70,7 @@
   },
   "grammar": {
     "title": "The Invitation and Separable Verbs",
-    "body": "1. An invitation (Schreiben Teil 2) has four points: the reason (Ich habe Geburtstag.), the day and time (am Samstag um sechs Uhr), the place (bei mir zu Hause) and a wish (Bitte bring ... mit!). About 30 words is perfect.\n2. einladen is separable: Ich lade dich ein. Ich lade Sie ein. Wen lädst du ein?\n3. mitbringen is separable too: Bring bitte einen Salat mit! Sarah bringt ein Getränk mit.\n4. feiern: Wir feiern am Samstag. Wir feiern meinen Geburtstag.",
+    "body": "1. An invitation (Schreiben Teil 2) has three points: the reason (Ich habe Geburtstag.), when and where — the day, the time and the place together (am Samstag um 18 Uhr bei mir zu Hause) — and a wish (Bitte bring ... mit!). About 30 words is perfect.\n2. einladen is separable: Ich lade dich ein. Ich lade Sie ein. Wen lädst du ein?\n3. mitbringen is separable too: Bring bitte einen Salat mit! Sarah bringt ein Getränk mit.\n4. feiern: Wir feiern am Samstag. Wir feiern meinen Geburtstag.",
     "quizzes": [
       {
         "question": "Ich lade dich ___.",
@@ -111,9 +111,9 @@
           "feiere"
         ],
         "optionsAr": [
-          "feiern (بنحتفل — إحنا)",
-          "feiert (بيحتفل — هو)",
-          "feiere (بحتفل — أنا)"
+          "feiern (بنحتفل)",
+          "feiert (بيحتفل)",
+          "feiere (بحتفل)"
         ],
         "answer": "feiern"
       }
@@ -155,7 +155,7 @@
     }
   },
   "writing": "Exam task (Schreiben Teil 2): Write an invitation to a friend (about 30 words). Points: Du hast Geburtstag. Die Party ist am Samstag um 18 Uhr. Die Party ist bei dir zu Hause. Dein Freund soll einen Salat mitbringen.",
-  "model": "Lieber Tim, ich lade dich ein! Ich habe Geburtstag und wir feiern am Samstag. Die Party ist um sechs Uhr bei mir zu Hause. Bitte bring einen Salat mit! Bis Samstag! Deine Anna",
+  "model": "Lieber Tim, ich lade dich ein! Ich habe Geburtstag und wir feiern am Samstag. Die Party ist um 18 Uhr bei mir zu Hause. Bitte bring einen Salat mit! Bis Samstag! Deine Anna",
   "checkpoint": "Can you write an invitation like in the exam — what, when, where?",
   "vocabQuiz": [
     {

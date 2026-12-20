@@ -66,15 +66,15 @@
   },
   "culture": {
     "title": "112: Help in an Emergency",
-    "body": "112 is the emergency number in all of Europe — for fire and the ambulance, free from every phone. In Germany the police number is 110. And at night, one pharmacy in every town has Notdienst (emergency duty): the address is on the door of every Apotheke."
+    "body": "112 is the emergency number across the EU — for fire and the ambulance, free from every phone. In Germany the police number is 110. And at night and on holidays, some pharmacies have Notdienst (emergency duty): you look up the nearest one — every Apotheke shows the address of the duty pharmacy on its door."
   },
   "grammar": {
     "title": "At the Pharmacy: Symptoms, Instructions, Emergencies",
     "body": "1. die Medizin is medicine in general; ein Medikament is one product: eine Tablette, ein Saft, ein Pflaster. In der Apotheke you say: Ich habe Husten. Ich habe Fieber. Mein Hals tut weh. (days 11 and 26)\n2. Instructions use the Sie-imperative: Nehmen Sie eine Tablette am Morgen! Trinken Sie viel Wasser! (day 24)\n3. Advice with sollen (days 17 and 26): Sie sollen viel schlafen.\n4. Emergency sentences: Hilfe! Das ist ein Notfall! Rufen Sie die 112 an! Ich brauche einen Arzt!",
     "quizzes": [
       {
-        "question": "Nehmen Sie eine ___ am Morgen!",
-        "questionAr": "كمّل الفراغ: Nehmen Sie eine ___ am Morgen!",
+        "question": "Nehmen Sie eine ___ am Morgen! (medicine tablet)",
+        "questionAr": "كمّل الفراغ: Nehmen Sie eine ___ am Morgen! (المقصود: حباية دوا)",
         "options": [
           "Tablette",
           "Flasche",
@@ -135,7 +135,7 @@
     "title": "Listening: At the Pharmacy",
     "steps": [
       "Listen: what does Tim have?",
-      "Listen: what should Tim take in the evening?"
+      "Listen: what hurts Tim?"
     ],
     "script": "Guten Tag! Ich habe Husten und Fieber. Ich brauche eine Medizin. Mein Hals tut auch weh.",
     "quiz": {
@@ -227,9 +227,9 @@
           "sollen"
         ],
         "optionsAr": [
-          "sollst (لازم — إنت)",
-          "soll (لازم — هو)",
-          "sollen (لازم — إحنا)"
+          "sollst (لازم)",
+          "soll (لازم)",
+          "sollen (لازم)"
         ],
         "answer": "sollst"
       },
@@ -257,9 +257,9 @@
           "Ruft"
         ],
         "optionsAr": [
-          "Rufen (اتصل — حضرتك)",
-          "Rufe (اتصل — أنا)",
-          "Ruft (بيتصل — هو)"
+          "Rufen (اتصل)",
+          "Rufe (اتصل)",
+          "Ruft (بيتصل)"
         ],
         "answer": "Rufen"
       }

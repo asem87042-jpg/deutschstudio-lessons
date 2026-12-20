@@ -74,16 +74,16 @@
     "quizzes": [
       {
         "question": "Wir ___ am Dienstag und am Donnerstag.",
-        "questionAr": "كمّل الفراغ: Wir ___ am Dienstag. (بنتدرب)",
+        "questionAr": "كمّل الفراغ: Wir ___ am Dienstag und am Donnerstag. (بنتدرب)",
         "options": [
           "trainieren",
           "trainiert",
           "trainiere"
         ],
         "optionsAr": [
-          "trainieren (بنتدرب — إحنا)",
-          "trainiert (بيتدرب — هو)",
-          "trainiere (بتدرب — أنا)"
+          "trainieren (بنتدرب)",
+          "trainiert (بيتدرب)",
+          "trainiere (بتدرب)"
         ],
         "answer": "trainieren"
       },
@@ -96,9 +96,9 @@
           "gewinnst"
         ],
         "optionsAr": [
-          "gewinnt (بتفوز — هي)",
-          "gewinnen (بنفوز — إحنا)",
-          "gewinnst (بتفوز — إنت)"
+          "gewinnt (بتفوز)",
+          "gewinnen (بنفوز)",
+          "gewinnst (بتفوز)"
         ],
         "answer": "gewinnt"
       },
@@ -139,8 +139,8 @@
     ],
     "script": "Hallo! Ich bin Tim. Ich spiele Fußball in einem Verein. Wir trainieren am Donnerstag. Das Spiel ist am Samstag. Unsere Mannschaft ist gut!",
     "quiz": {
-      "question": "When does the team train?",
-      "questionAr": "الفريق بيتدرب إمتى؟",
+      "question": "When is the next practice?",
+      "questionAr": "التدريب الجاي إمتى؟",
       "options": [
         "On Thursday",
         "On Tuesday",
@@ -227,9 +227,9 @@
           "trifft"
         ],
         "optionsAr": [
-          "treffen (بنتقابل — إحنا)",
-          "triffst (بتتقابل — إنت)",
-          "trifft (بيتقابل — هو)"
+          "treffen (بنتقابل)",
+          "triffst (بتتقابل)",
+          "trifft (بيتقابل)"
         ],
         "answer": "treffen"
       },
@@ -243,8 +243,8 @@
         ],
         "optionsAr": [
           "tanzt (بترقص)",
-          "tanzen (المصدر)",
-          "tanz (من غير تصريف)"
+          "tanzen",
+          "tanz"
         ],
         "answer": "tanzt"
       },
@@ -257,9 +257,9 @@
           "willst"
         ],
         "optionsAr": [
-          "will (عايز — أنا)",
-          "wollen (عايزين — إحنا)",
-          "willst (عايز — إنت)"
+          "will (عايز)",
+          "wollen (عايزين)",
+          "willst (عايز)"
         ],
         "answer": "will"
       }

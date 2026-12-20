@@ -2,7 +2,7 @@
   "level": "A1.4",
   "title": "Tag 67: Handy, Computer & E-Mail",
   "subtitle": "Phone, Computer and E-Mail: How an E-Mail Is Built",
-  "description": "Today you master the digital day: das Handy, der Computer, die App — and you write an e-mail with Betreff, Anrede and Grußformel, like in Schreiben Teil 2.",
+  "description": "Today you master the digital day: das Handy, der Computer, die App — and you write an e-mail: the Betreff is useful everyday e-mail practice, and for the exam (Schreiben Teil 2) you write the Anrede, the content points and the Grußformel.",
   "focus": "e-mail anatomy: Betreff, Anrede, Grußformel (Schreiben Teil 2), klicken",
   "objectives": [
     "Talk about das Handy and der Computer",
@@ -96,9 +96,9 @@
           "klicken"
         ],
         "optionsAr": [
-          "klicke (بكليك — أنا)",
-          "klickst (بتكليك — إنت)",
-          "klicken (المصدر)"
+          "klicke (بكليك)",
+          "klickst (بتكليك)",
+          "klicken"
         ],
         "answer": "klicke"
       },
@@ -154,8 +154,8 @@
       "answer": "The party"
     }
   },
-  "writing": "Exam task (Schreiben Teil 2): Write a short e-mail to a friend (about 30 words). Begin with the Betreff, then the Anrede (Lieber ... / Liebe ...), 2-3 sentences, the Grußformel (Viele Grüße) and your name.",
-  "model": "Betreff: Am Wochenende\nLieber Lukas,\nich habe am Samstag frei. Wollen wir Fußball spielen? Wir treffen uns um drei Uhr im Park.\nViele Grüße\nTim",
+  "writing": "Exam task (Schreiben Teil 2): Write a short e-mail to your friend Lukas (about 30 words). Your points: 1. Suggest playing football together. 2. Say when. 3. Ask where you meet. Begin with the Anrede (Lieber Lukas,), end with the Grußformel (Viele Grüße) and your name. (The Betreff is useful in real e-mails, but it is not part of the exam task.)",
+  "model": "Lieber Lukas,\nich habe am Samstag frei. Wollen wir zusammen Fußball spielen? Wo treffen wir uns?\nViele Grüße\nTim",
   "checkpoint": "Can you name the parts of an e-mail and write a short one?",
   "vocabQuiz": [
     {
@@ -227,15 +227,15 @@
           "schicken"
         ],
         "optionsAr": [
-          "schicke (ببعت — أنا)",
-          "schickst (بتبعت — إنت)",
-          "schicken (المصدر)"
+          "schicke (ببعت)",
+          "schickst (بتبعت)",
+          "schicken"
         ],
         "answer": "schicke"
       },
       {
-        "question": "Meine ___ ist: Tim Neumann, Hauptstraße 5.",
-        "questionAr": "كمّل الفراغ: Meine ___ ist: Tim Neumann, Hauptstraße 5. (العنوان)",
+        "question": "Meine ___ ist: Tim Berger, Gartenstraße 5.",
+        "questionAr": "كمّل الفراغ: Meine ___ ist: Tim Berger, Gartenstraße 5. (العنوان)",
         "options": [
           "Adresse",
           "E-Mail",

@@ -24,7 +24,7 @@
     ],
     [
       "windig",
-      "windy (هوا شديد)",
+      "windy (فيه هوا)",
       "Es ist windig und kalt."
     ],
     [
@@ -82,8 +82,8 @@
         ],
         "optionsAr": [
           "regnet (بتمطر)",
-          "regnen (المصدر)",
-          "regnest (بتمطر — إنت)"
+          "regnen",
+          "regnest (بتمطر)"
         ],
         "answer": "regnet"
       },
@@ -97,8 +97,8 @@
         ],
         "optionsAr": [
           "schneit (بينزل تلج)",
-          "schneien (المصدر)",
-          "schneist (بتنزل تلج — إنت)"
+          "schneien",
+          "schneist (بتنزل تلج)"
         ],
         "answer": "schneit"
       },
@@ -111,7 +111,7 @@
           "Schnee"
         ],
         "optionsAr": [
-          "windig (هوا شديد)",
+          "windig (فيه هوا)",
           "Wolke (سحابة)",
           "Schnee (تلج)"
         ],
@@ -249,8 +249,8 @@
         "answer": "Dezember"
       },
       {
-        "question": "Es regnet. Der ___ ist nass.",
-        "questionAr": "كمّل الفراغ: Es regnet. Der ___ ist nass. (المطر)",
+        "question": "Es regnet. Das Nomen ist der ___.",
+        "questionAr": "كمّل الفراغ: Es regnet. Das Nomen ist der ___.",
         "options": [
           "Regen",
           "Schnee",
