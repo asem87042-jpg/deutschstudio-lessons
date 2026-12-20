@@ -1,5 +1,5 @@
 {
- "version": 19,
+ "version": 20,
  "days": [
   {
    "id": 1,
@@ -2135,7 +2135,7 @@
    "level": "A1.4",
    "title": "Tag 57: Ein Kilo Tomaten: Mengen & Verpackungen",
    "file": "days/57.json",
-   "sha256": "4b7133a074905c6a959114bb3f7acf4a7ad342b3903fc00cdf4c8b810f737b09",
+   "sha256": "803751cbd6a726eeee6debbfe158e39d9d82289260bc650bec99419bbb9ea90f",
    "audio": [
     {
      "file": "day-57-listening.mp3",
@@ -2173,7 +2173,7 @@
    "level": "A1.4",
    "title": "Tag 58: Passt es? Kleidung kaufen",
    "file": "days/58.json",
-   "sha256": "debd35566f36181db5ba0ef2bc9ce0747885bf2ccf9757ea9b940d45eab0c510",
+   "sha256": "e52618b513810f748bf88452539b4ad2e0aea9f030c0404e42eab2f1c43b63ff",
    "audio": [
     {
      "file": "day-58-listening.mp3",
@@ -2211,7 +2211,7 @@
    "level": "A1.4",
    "title": "Tag 59: Einladungen & Feste",
    "file": "days/59.json",
-   "sha256": "0344ace44aa74d70c86989dffc27a06a26a93f5c3606d45cb37f80a30cfdc8b5",
+   "sha256": "c8df5063d14f1255be8c2cc6a568f73e32ed931de105bb72da1da917349c9f71",
    "audio": [
     {
      "file": "day-59-listening.mp3",
@@ -2231,7 +2231,7 @@
     },
     {
      "file": "day-59-dialogue-4.mp3",
-     "sha256": "7f7696abd33cf20d346d8a02795a2a646447c5c046c3b0c9e24945d02f2cc79f"
+     "sha256": "8200a3214d07a22f5e10d5b91f7ca4aa3bbd4abb35555f180c7a127ac17bc74e"
     },
     {
      "file": "day-59-dialogue-5.mp3",
@@ -2249,7 +2249,7 @@
    "level": "A1.4",
    "title": "Tag 60: Weil & denn: Gründe geben",
    "file": "days/60.json",
-   "sha256": "a90d1c781e824c5aded12ec6e161df6fe08d4ef23600ae56d3df6c2a13a09f17",
+   "sha256": "714de25ce91c133e48f900a71e88ca6af775fb9bef5f3e38cd83e15f3694479e",
    "audio": [
     {
      "file": "day-60-listening.mp3",
@@ -2287,7 +2287,7 @@
    "level": "A1.4",
    "title": "Tag 61: Zuerst, dann, danach",
    "file": "days/61.json",
-   "sha256": "14e0d9f071cd54f189d8b591d446e2c9f7adb2b6103c402b7d902c89e6573be1",
+   "sha256": "2404baf2f21ec6e6ab885500fb101b870f43abbdfcc6bfaa8cc5a885b71e19ad",
    "audio": [
     {
      "file": "day-61-listening.mp3",
@@ -2325,7 +2325,7 @@
    "level": "A1.4",
    "title": "Tag 62: In der Apotheke & Notfall",
    "file": "days/62.json",
-   "sha256": "1447d56e894a6f9c0c7b449f6e6124040c18ce1c7acce3693966a5f6d521aa2b",
+   "sha256": "dff3a48853403e13f9771b10e5c17a2923d9bc91d67088465b5ecc01dcc0b9ab",
    "audio": [
     {
      "file": "day-62-listening.mp3",
@@ -2363,11 +2363,11 @@
    "level": "A1.4",
    "title": "Tag 63: Wiederholung & Test: Essen & Feste",
    "file": "days/63.json",
-   "sha256": "4a94106482bd89f9df4fc2038188ea8f480a5f12af534f248ff559c64e47454c",
+   "sha256": "2a30c5c473f039ab50d62699a219b2b2efafb991e63e7faa3b053bae265512e8",
    "audio": [
     {
      "file": "day-63-listening.mp3",
-     "sha256": "f9a2ce1cbf761506e046ccc1e77a2fa44df9e709f571dc706a6dac4d046fedcb"
+     "sha256": "df323c72276d6ce628528a009c7443e73da3d2fbd666f77aa23c1683f98f7310"
     },
     {
      "file": "day-63-dialogue-1.mp3",
@@ -2401,7 +2401,7 @@
    "level": "A1.4",
    "title": "Tag 64: Es regnet: Wetter komplett",
    "file": "days/64.json",
-   "sha256": "930e035b4883e323e39ae3acc9c5cc4df9492deb41155c114c199b2079e5415b",
+   "sha256": "06b3e74e58bb03d933cce4bd5b6ec328bbf2ba96c3ad1ae8460c7f27454c3ca8",
    "audio": [
     {
      "file": "day-64-listening.mp3",
@@ -2439,7 +2439,7 @@
    "level": "A1.4",
    "title": "Tag 65: Sport & Vereine",
    "file": "days/65.json",
-   "sha256": "5ffab8766cc8b774bdb670d3423550359bc12b91d76ec0676e89f53ded103559",
+   "sha256": "77521dfd9944277d7d6241271e07e91c5a70810d2a1453eabdd1348f5803c99b",
    "audio": [
     {
      "file": "day-65-listening.mp3",
@@ -2477,7 +2477,7 @@
    "level": "A1.4",
    "title": "Tag 66: Kino, Musik & Zeitung",
    "file": "days/66.json",
-   "sha256": "034471a4ccaa4f3ac297769a9c8bc81c09a66849633d91dc939f12bafd15a272",
+   "sha256": "14cce85eb8f294c2ca9ac9dcb473007b50e7d5e79ea015cad14f20f8ba43f2c7",
    "audio": [
     {
      "file": "day-66-listening.mp3",
@@ -2505,7 +2505,7 @@
     },
     {
      "file": "day-66-reading.mp3",
-     "sha256": "f4e74854bc0e4c768562ab38547ca0cf6895936679889c426eb86207a4ace323"
+     "sha256": "e13b314045605cbe9dfdcc4e57ab0f235ff44419b428141332153b2a670160ab"
     }
    ]
   },
@@ -2515,7 +2515,7 @@
    "level": "A1.4",
    "title": "Tag 67: Handy, Computer & E-Mail",
    "file": "days/67.json",
-   "sha256": "d50c3dcbdce5afd2f6e26978444c25af136e95baa460d639e629dd7e3a4fb74f",
+   "sha256": "35e337f0f3e450e6a3fc134a96a84a36bc878433826acba3c48a27be18345e1c",
    "audio": [
     {
      "file": "day-67-listening.mp3",
@@ -2553,7 +2553,7 @@
    "level": "A1.4",
    "title": "Tag 68: Tiere & Haustiere",
    "file": "days/68.json",
-   "sha256": "62c20ecea35202775584dd84436422a6805d99c4e9f1d6e31d7b338753e17dee",
+   "sha256": "723291e3aefbc51a2ad773648125db02fd516d8ad9a3284099d912773af71f9f",
    "audio": [
     {
      "file": "day-68-listening.mp3",
@@ -2561,7 +2561,7 @@
     },
     {
      "file": "day-68-dialogue-1.mp3",
-     "sha256": "a1322ef8a1076ce398cdf12bc52a4835b93104e1e8d96fda50767b9d85f917fc"
+     "sha256": "525e1bec7a01d80626988fcb5b2b1aec19392b036c9396f7184ddcd8cb5371b2"
     },
     {
      "file": "day-68-dialogue-2.mp3",
@@ -2591,7 +2591,7 @@
    "level": "A1.4",
    "title": "Tag 69: Am größten, am besten: Superlativ",
    "file": "days/69.json",
-   "sha256": "89ffd8259febd6752857139e6bdbfa3cbf660956c13847d135b4ff03f076a5ca",
+   "sha256": "fd0f51ba3f33126fccf7ec2be5a889a0c898dffbd3d8c46eae6b68a1fe357c9e",
    "audio": [
     {
      "file": "day-69-listening.mp3",
@@ -2615,11 +2615,11 @@
     },
     {
      "file": "day-69-dialogue-5.mp3",
-     "sha256": "00be09c09d2957ccea1c90e098ae4a6d7457d88bf03ca4d3ea6f78a1e566e475"
+     "sha256": "ce06b2ec7faa7e78463122f7ff064f37fe14f0cc4ad5b991549e76fa699d50b2"
     },
     {
      "file": "day-69-reading.mp3",
-     "sha256": "498fe10843e6e52ed8028a4337e128e610f57ad3447fbec0f7afe9e56cdd88f1"
+     "sha256": "0036a9af60bf90f3f60400f73139d99c679fe0323fcd2485365fde13f0e22664"
     }
    ]
   },
@@ -2629,7 +2629,7 @@
    "level": "A1.4",
    "title": "Tag 70: Wiederholung & Test: Freizeit & Medien",
    "file": "days/70.json",
-   "sha256": "56dc28ebe2e8002cf00c7d816e53487454768654a6b230fc14f345adea4c512c",
+   "sha256": "946f4ff3a0fd9382d4744d4192cc995aac894d6fd9bc3e4c40c800d966ad4d2e",
    "audio": [
     {
      "file": "day-70-listening.mp3",
