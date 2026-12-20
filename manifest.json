@@ -1,5 +1,5 @@
 {
- "version": 20,
+ "version": 21,
  "days": [
   {
    "id": 1,
@@ -2667,7 +2667,7 @@
    "level": "A1.4",
    "title": "Tag 71: Für, ohne, um: Akkusativpräpositionen",
    "file": "days/71.json",
-   "sha256": "9c950e310fdb78a4aba34cb83503e1b7caca5a65a1553cc2359f65ae9a0a828d",
+   "sha256": "180b3bb41f3597d049c56404d8abe4205f8b0ee90e3f8109b77fd4bf27e9bf54",
    "audio": [
     {
      "file": "day-71-listening.mp3",
@@ -2687,7 +2687,7 @@
     },
     {
      "file": "day-71-dialogue-4.mp3",
-     "sha256": "378837fa5c4fc08c11e59b73492286674e318e9df61d1cfc0c8311067a350951"
+     "sha256": "8e483a03f0db10998db955b42033b4df83e8516de55cf0e45f69732cf28e3921"
     },
     {
      "file": "day-71-dialogue-5.mp3",
@@ -2705,7 +2705,7 @@
    "level": "A1.4",
    "title": "Tag 72: Warten auf: Verben mit Präpositionen",
    "file": "days/72.json",
-   "sha256": "583c1ad333aa254d3dc6888a58f210815523c705b635eb1396c5370987322599",
+   "sha256": "4e324e27206073289e83130cb04444fc175a0e811e4f63fff1de049dbb0c186e",
    "audio": [
     {
      "file": "day-72-listening.mp3",
@@ -2743,7 +2743,7 @@
    "level": "A1.4",
    "title": "Tag 73: Lesetraining: Schilder & Anzeigen",
    "file": "days/73.json",
-   "sha256": "795c9e606ffcc45a6f18352f568b171a6df7d3e1f28938a0a5d1a56a5c3accf9",
+   "sha256": "a62079905f6a9e80b1454397e8fa28e9d9b38227a520b6a5fd3df94f9c87e0fd",
    "audio": [
     {
      "file": "day-73-listening.mp3",
@@ -2781,7 +2781,7 @@
    "level": "A1.4",
    "title": "Tag 74: Hörentraining: Ansagen & Durchsagen",
    "file": "days/74.json",
-   "sha256": "b668b1de49e72ff0000625941ec6683a6bf3fac29153015bf6a97c6883136cc5",
+   "sha256": "6377f43e6928e4c4c59ba98982fb06adbdc9f6d75beee60a691652b6b5f4946a",
    "audio": [
     {
      "file": "day-74-listening.mp3",
@@ -2819,7 +2819,7 @@
    "level": "A1.4",
    "title": "Tag 75: Schreibtraining: Nachrichten & E-Mails",
    "file": "days/75.json",
-   "sha256": "366a4f7cac9a8a8ed79c3c3f4b0d31170cdec79a872dc332ff2160e26304601a",
+   "sha256": "fc18fbb61542ffd2c91a2fc765397f533c914edf5f93a8771c7499ec7cec8e0c",
    "audio": [
     {
      "file": "day-75-listening.mp3",
@@ -2857,7 +2857,7 @@
    "level": "A1.4",
    "title": "Tag 76: Sprechtraining: Fragen & Bitten",
    "file": "days/76.json",
-   "sha256": "cc6350c641020b90267f29801b94de90c9e57f8b696a9da3425179ebc9adf285",
+   "sha256": "9dc77e6c0305aa44c87599ce4f67f58b558bd8974dc072e1fc984967d87e8441",
    "audio": [
     {
      "file": "day-76-listening.mp3",
@@ -2895,7 +2895,7 @@
    "level": "A1.4",
    "title": "Tag 77: Wiederholung & Test: Prüfungstraining",
    "file": "days/77.json",
-   "sha256": "593207d57b8f7de0d7d06cded44cc0174e4ca95ad4f27249e37dc09d523aefa2",
+   "sha256": "a5b7d070357feabbe33dab37d0f77f8517cf5e2c54fb79b9236befe66328f48b",
    "audio": [
     {
      "file": "day-77-listening.mp3",
@@ -2933,7 +2933,7 @@
    "level": "A1.4",
    "title": "Tag 78: Rückblick 1: Präsens & Modalverben",
    "file": "days/78.json",
-   "sha256": "d3962bb478b3798800c3728b7455fcdc84537f91dbc7701941f0b374701e57dc",
+   "sha256": "914d5237da56b159aa42f9cb1e0364381931cb0632d783d7a0e947f73461f915",
    "audio": [
     {
      "file": "day-78-listening.mp3",
@@ -2971,7 +2971,7 @@
    "level": "A1.4",
    "title": "Tag 79: Rückblick 2: Akkusativ & Dativ",
    "file": "days/79.json",
-   "sha256": "d5fd7197c800b0e58f8111aa756e92d55c7579ec3dcdbddb6409941a0e41aac6",
+   "sha256": "bbc9182fc25240856984156fca3c1508857c93cb5b8f345a4c922a750e32e92c",
    "audio": [
     {
      "file": "day-79-listening.mp3",
@@ -3009,7 +3009,7 @@
    "level": "A1.4",
    "title": "Tag 80: Rückblick 3: Erzählen in der Vergangenheit",
    "file": "days/80.json",
-   "sha256": "ffb9187eadeff625a32738f03074aaf5938eb205ead58eda214e86ff0f2ea7fe",
+   "sha256": "333802f5dc38a4c6fd8d2929c4a9f25d921f40b06f21269c15e1cd42fbf9fdbf",
    "audio": [
     {
      "file": "day-80-listening.mp3",
@@ -3047,7 +3047,7 @@
    "level": "A1.4",
    "title": "Tag 81: Probeprüfung: Lesen & Hören",
    "file": "days/81.json",
-   "sha256": "c47b446e71d283d4e8bdae43bc020544c95fba9d3aa86e0088812c457009f272",
+   "sha256": "87c376eba6aba4642ea5364ca93d8981b76bb9506db399071de35108e03550d0",
    "audio": [
     {
      "file": "day-81-listening.mp3",
@@ -3085,11 +3085,11 @@
    "level": "A1.4",
    "title": "Tag 82: Probeprüfung: Schreiben & Sprechen",
    "file": "days/82.json",
-   "sha256": "32a71f29d349ccd676da2be79db2c4e74376a6fd60d595f6f0663c9224bfbb25",
+   "sha256": "7f2ae63de3a86bef444e7a0627a92bbf8d35e0cd311731e87277164543824082",
    "audio": [
     {
      "file": "day-82-listening.mp3",
-     "sha256": "a21d890f79e5ae876da0fd2bb87c71bda4e95e2457e4bc5010d58299966f40ee"
+     "sha256": "bdabfcec23ba184b4d13a3d7a3b4a115466623e3ac8c13d091a8774fcd68262c"
     },
     {
      "file": "day-82-dialogue-1.mp3",
@@ -3123,7 +3123,7 @@
    "level": "A1.4",
    "title": "Tag 83: Mein Leben in Deutschland",
    "file": "days/83.json",
-   "sha256": "5ea148a75576d2c75e6eed6e3b577c086a52c340e791dff668a4c9958e07e3aa",
+   "sha256": "da3f0b078280b1ea785e9989f8efc696b12b94d21b1ff37f9713c5844cde901c",
    "audio": [
     {
      "file": "day-83-listening.mp3",
@@ -3161,7 +3161,7 @@
    "level": "A1.4",
    "title": "Tag 84: A1 Abschlussprüfung",
    "file": "days/84.json",
-   "sha256": "7a39cd4f6d9e2af9ec11291b58940702d621218ea3539daa3fe5953eef4db78a",
+   "sha256": "af57fe0d5682f630730c3dace493f70e4ce21080ac278859c8affbb4409a8c44",
    "audio": [
     {
      "file": "day-84-listening.mp3",
@@ -3173,7 +3173,7 @@
     },
     {
      "file": "day-84-dialogue-2.mp3",
-     "sha256": "b3bc6bc431d1e2e8b4893f2b3d6021b3cb7ac91ca4287197f279a25b6a6f94a8"
+     "sha256": "a3fe8d52abade2c36fc3d334ff108a98adf5ef6d3314b8481598e2844fe9da56"
     },
     {
      "file": "day-84-dialogue-3.mp3",
@@ -3189,7 +3189,7 @@
     },
     {
      "file": "day-84-reading.mp3",
-     "sha256": "035971b80e25f2c77878e07c0ac0e2b6f541903d0046a167998cca0d05a5b5e9"
+     "sha256": "3020db6dd466f4c162be2b57590701ff9803e9555764361e554bffda0c4b0be0"
     }
    ]
   }
